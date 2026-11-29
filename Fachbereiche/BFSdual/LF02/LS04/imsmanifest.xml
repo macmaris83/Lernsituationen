@@ -130,6 +130,18 @@
       <file href="assets/bfs-materials-data.js" />
       <file href="assets/fokus.css" />
       <file href="assets/lernweg.js" />
+      <file href="assets/bac-organisation.css" />
+          <file href="assets/bac-materials.css" />
+      <file href="assets/bac-materials.js" />
+    <file href="assets/bac-focus.css" />
+    <file href="assets/bac-focus.js" />
+    <file href="assets/bac-case-rows.js" />
+    <file href="assets/bac-case-rows.css" />
+    <file href="assets/bac-glossary.css"/>
+    <file href="assets/bac-glossary.js"/>
+          <file href="pdf/GoodNotes-LS-2.4-bewerten-A.pdf" />
+      <file href="pdf/GoodNotes-LS-2.4-bewerten-B.pdf" />
+      <file href="pdf/GoodNotes-LS-2.4-bewerten-C.pdf" />
     </resource>
   </resources>
 </manifest>

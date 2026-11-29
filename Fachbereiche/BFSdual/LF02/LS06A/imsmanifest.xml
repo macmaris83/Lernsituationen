@@ -260,6 +260,18 @@
       <file href="pdf/GoodNotes-LS-2.6a-informieren.pdf" />
       <file href="pdf/GoodNotes-LS-2.6a-planen.pdf" />
       <file href="pdf/GoodNotes-LS-2.6a-reflektieren.pdf" />
+      <file href="assets/bac-organisation.css" />
+          <file href="assets/bac-materials.css" />
+      <file href="assets/bac-materials.js" />
+    <file href="assets/bac-focus.css" />
+    <file href="assets/bac-focus.js" />
+    <file href="assets/bac-case-rows.js" />
+    <file href="assets/bac-case-rows.css" />
+    <file href="assets/bac-glossary.css"/>
+    <file href="assets/bac-glossary.js"/>
+          <file href="pdf/GoodNotes-LS-2.6a-bewerten-A.pdf" />
+      <file href="pdf/GoodNotes-LS-2.6a-bewerten-B.pdf" />
+      <file href="pdf/GoodNotes-LS-2.6a-bewerten-C.pdf" />
     </resource>
   </resources>
 </manifest>

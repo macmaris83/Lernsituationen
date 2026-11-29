@@ -83,7 +83,7 @@
     }
   }
   function install() {
-    if (role==="office") { office(); return; }
+    if (role==="office") return; // Handled by bac-materials.js in this package.
     if(role==="material" || (role==="directory"&&fromPhase)) {
       const strip=document.createElement("div"); strip.className="bfs-material-strip";
       const back=goBack(); if(back)strip.append(back);

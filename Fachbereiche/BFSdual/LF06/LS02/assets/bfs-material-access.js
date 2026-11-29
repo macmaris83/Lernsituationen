@@ -44,6 +44,8 @@
     return block;
   }
   function taskInFocus() {
+    const extra=document.querySelector("details.bac-task[open][data-task-id]");
+    if(extra)return validTask(extra.dataset.taskId);
     if (!document.body.classList.contains("task-focus")) return "";
     const open=document.querySelector(".assignment-frame > .task-accordion[open]");
     return validTask(open?.closest("[data-task-id]")?.dataset.taskId);

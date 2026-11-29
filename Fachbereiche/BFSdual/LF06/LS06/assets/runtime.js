@@ -227,12 +227,21 @@
     refreshUI: render,
     getPath: () => session.read().path,
     snapshot: () => session.read(),
+    stageSituation(id, choice) {
+      if (!(requirements.responses || []).includes(id) || !Number.isInteger(choice) || choice < -1 || choice > 5) return false;
+      return session.change(state => {
+        if (state.done.includes(id)) return;
+        const previous = String(state.responses[id] || '').split(':');
+        const first = ['mc','md'].includes(previous[0]) && previous[1] === '0' ? '0' : '-';
+        state.responses[id] = 'md:' + first + ':' + choice;
+      });
+    },
     answerSituation(id, choice, right) {
       if (!(requirements.responses || []).includes(id) || !(Number.isInteger(choice) && choice >= 0 && choice < 6)) return false;
       return session.change(state => {
         if (state.done.includes(id)) return;
         const old = state.responses[id];
-        const first = typeof old === 'string' && old.startsWith('mc:') ? old.split(':')[1] : Number(choice===right);
+        const first = typeof old === 'string' && (old.startsWith('mc:') || old.startsWith('md:0:')) ? old.split(':')[1] : Number(choice===right);
         state.responses[id] = 'mc:' + first + ':' + choice;
         if (choice===right) state.done.push(id);
       });
@@ -284,7 +293,7 @@
       el.textContent = state.completed ? 'Lernpaket abgeschlossen' : 'Lernpaket abschließen';
     });
     document.querySelectorAll('[data-finish-hint]').forEach(el => {
-      el.textContent = state.completed ? session.message : ready ? 'Alle Pflichtaufgaben sind erledigt. Du kannst den Abschluss jetzt bestätigen.' : `Setze die Häkchen bei deinen erledigten Pflichtaufgaben. ${total - checked} noch offen.`;
+      el.textContent = state.completed ? session.message : ready ? 'Alle Pflichtaufgaben sind erledigt. Du kannst den Abschluss jetzt bestätigen.' : `Für den Lernpaketabschluss sind noch Pflichtaufgaben aus den vorherigen Phasen offen: ${total - checked}.`;
     });
     for (const link of document.querySelectorAll('a[data-learning-page], .page-turn a, .bfs-term-launch')) {
       const dest = new URL(link.href, location.href).pathname.split('/').at(-1);

@@ -65,11 +65,11 @@
     function showPhase() {
       const phase = location.hash.slice(1);
       office.hidden = !phases.includes(phase);
-      const needsPath = phase === 'durchfuehren' && !path();
+      const needsPath = ['durchfuehren','bewerten'].includes(phase) && !path();
       button.hidden = needsPath;
       pick.hidden = !needsPath;
       if (!office.hidden && !needsPath) {
-        const suffix = phase === 'durchfuehren' ? '-' + path() : '';
+        const suffix = ['durchfuehren','bewerten'].includes(phase) ? '-' + path() : '';
         button.href = 'pdf/GoodNotes-LS-6.9-' + phase + suffix + '.pdf';
       }
     }
@@ -79,6 +79,16 @@
   }
   const phaseBox = document.querySelector('[data-phase-exports]');
   if (!phaseBox) return;
+  if (phaseBox.hasAttribute('data-bac-review-export')) {
+    const link = phaseBox.querySelector('a[download]');
+    const original = link.getAttribute('href');
+    function updateReview() {
+      const selected = path();
+      link.href = selected ? original.replace(/-bewerten\.pdf$/, '-bewerten-' + selected + '.pdf') : original;
+    }
+    updateReview();
+    window.addEventListener('bfs-progress', updateReview);
+  }
   const pick = phaseBox.querySelector('[data-export-pick]');
   if (pick) pick.hidden = Boolean(path());
 })();
