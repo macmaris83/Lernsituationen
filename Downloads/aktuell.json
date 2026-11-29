@@ -7,13 +7,13 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG01/LS01",
-      "version": "1.8.13",
+      "version": "1.8.14",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BRC-LG01-LS01/BRC_LG01_LS01_v1.8.13_SCORM12.zip",
-      "masterSha256": "2c5c84172eeeb8465c6e91311bde4d3881b6361e8982e93165981039083e5ee9",
-      "archiveSha256": "3917248b56915f6116b818d0426665b9a9ac524801831be649de2fbe6cfa8294",
-      "files": 85
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/BRC-LG01-LS01/BRC_LG01_LS01_v1.8.14_SCORM12.zip",
+      "masterSha256": "31ed14c159f735864b9a10476c6e35d8254aff3a75b04309cfeaef487210181f",
+      "archiveSha256": "154dbbc79b1e7ab43a06a842365bc53e0b1567b36c418905400b0e71801c8ae7",
+      "files": 88
     },
     {
       "id": "BRC-LG01-LS02",
@@ -21,13 +21,13 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG01/LS02",
-      "version": "1.8.13",
+      "version": "1.8.14",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BRC-LG01-LS02/BRC_LG01_LS02_v1.8.13_SCORM12.zip",
-      "masterSha256": "6910ce79842a995cd4bd98b66b89523877ffe30469d309e64ebd2ee5e213fbe7",
-      "archiveSha256": "a4fffb0099ac133adbbf1cbe75daf6582f2539c65706b65fc3e3d3dbd7aac9ef",
-      "files": 84
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/BRC-LG01-LS02/BRC_LG01_LS02_v1.8.14_SCORM12.zip",
+      "masterSha256": "bf6585f9be3b0e50bab37a174cd5ea27ca40b94c431a872a2156d87d321f531e",
+      "archiveSha256": "1ac60475fc75b448d11da15fccd18a922505b13295495d19c4fa8d4326593e54",
+      "files": 87
     },
     {
       "id": "BRC-LG01-LS03",
@@ -35,13 +35,13 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG01/LS03",
-      "version": "1.8.13",
+      "version": "1.8.14",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BRC-LG01-LS03/BRC_LG01_LS03_v1.8.13_SCORM12.zip",
-      "masterSha256": "fa48dc87ce275779974cf7bd99e55f54bceefe80e94795fd651b47938f264efc",
-      "archiveSha256": "f6fc6cb55ef17054e11e225b89379ee6d2f1026fe3145ea23fbd90de4b61f6ea",
-      "files": 84
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/BRC-LG01-LS03/BRC_LG01_LS03_v1.8.14_SCORM12.zip",
+      "masterSha256": "f67517265f5fa81651303b31685e62b67cbffd5d78e0b6f2b410aba55a9832ac",
+      "archiveSha256": "1d326947b608c34d4e977f3564e89709a7d40cec86d0dd980e82783a8a146d1c",
+      "files": 87
     },
     {
       "id": "BRC-LG01-LS04",
@@ -49,13 +49,13 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG01/LS04",
-      "version": "1.8.15",
+      "version": "1.8.16",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BRC-LG01-LS04/BRC_LG01_LS04_v1.8.15_SCORM12.zip",
-      "masterSha256": "6b52978bb7ea0bee6325d3298af96d4b39db13c9e6d67c04f6d33ed866b1dab8",
-      "archiveSha256": "303ff3c490a84c1193e0a41e4fa2404f548bd53f698ecda2fa11fbab25fc07d7",
-      "files": 85
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/BRC-LG01-LS04/BRC_LG01_LS04_v1.8.16_SCORM12.zip",
+      "masterSha256": "79cd2704e4a1c953693acd4aaf9169d2b845a9639871749cd722bf060824254a",
+      "archiveSha256": "ecd34d024357e8ac6a417b10529787ad2953e4b83d9fa8cd098de8eb9b0e3f34",
+      "files": 88
     },
     {
       "id": "BRC-LG01-LS05",
@@ -63,13 +63,13 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG01/LS05",
-      "version": "1.8.13",
+      "version": "1.8.14",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BRC-LG01-LS05/BRC_LG01_LS05_v1.8.13_SCORM12.zip",
-      "masterSha256": "99332050ef55c66c2d238c25d00939047632fb4f93260dbf532e885b623f4dd5",
-      "archiveSha256": "ff245cd582d63a627d202b58f8154f5ba251ab03433e09be100f5e3debab7aff",
-      "files": 85
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/BRC-LG01-LS05/BRC_LG01_LS05_v1.8.14_SCORM12.zip",
+      "masterSha256": "6438d78e0fcfc4ca7d589094753d2c29c30ef95229b300e7622ebdb1c1132573",
+      "archiveSha256": "55258d0f30dc9f7e4dc80ad0a283ca0c6b1315032c40d966c2c09b17bb76e006",
+      "files": 88
     },
     {
       "id": "BRC-LG01-LS06",
@@ -77,13 +77,13 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG01/LS06",
-      "version": "1.8.13",
+      "version": "1.8.14",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BRC-LG01-LS06/BRC_LG01_LS06_v1.8.13_SCORM12.zip",
-      "masterSha256": "f598dae342948f64ca9a012cc397acd80e51930f7261c9514e0aaa7bb0ad6c09",
-      "archiveSha256": "19ab543587a418590ba0319357bcbaa8fc98bfec5efe44f4f602232d8de555b6",
-      "files": 85
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/BRC-LG01-LS06/BRC_LG01_LS06_v1.8.14_SCORM12.zip",
+      "masterSha256": "dd86731c67f23f40b35c283440f2c63d47c27e17cc476bcb8f4a85986ffdc877",
+      "archiveSha256": "f8873e88bdb82f143f4eae531720c2e3d708a774b5ef0ebfe4044904f729dc21",
+      "files": 88
     },
     {
       "id": "BRC-BIOCASA-OS",
@@ -463,13 +463,13 @@
       "bereich": "Vorlagen",
       "typ": "Vorlage",
       "master": "Vorlagen/Lernsituation_tradiert",
-      "version": "1.8.13",
+      "version": "1.8.14",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/VORLAGE-TRADIERT/Vorlage_Lernsituation_tradiert_v1.8.13_SCORM12.zip",
-      "masterSha256": "75d798837583585aea2f5f00eff2bba14ca21443bdc07db6079ef2540903dc04",
-      "archiveSha256": "483a0fb5ed0eb594b4fd09a1d72855561a93325661a2c5ef7dd4a742c715a248",
-      "files": 87
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/VORLAGE-TRADIERT/Vorlage_Lernsituation_tradiert_v1.8.14_SCORM12.zip",
+      "masterSha256": "605814305d9ae8b2a08af04ee1e7360141c8a2a464d32d31acd866014c8bc855",
+      "archiveSha256": "7b8a324c9f32a965ed3f8d403af25f246d4a385abb18f225306f4b01bb643f90",
+      "files": 90
     },
     {
       "id": "VORLAGE-FUENF-LERNWEGE",
@@ -477,13 +477,13 @@
       "bereich": "Vorlagen",
       "typ": "Vorlage",
       "master": "Vorlagen/Lernsituation_fuenf_Lernwege",
-      "version": "1.8.12",
+      "version": "1.8.13",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/VORLAGE-FUENF-LERNWEGE/Vorlage_Lernsituation_fuenf_Lernwege_v1.8.12_SCORM12.zip",
-      "masterSha256": "c09f9d357236b812c08dde1a2a409d2d11626e3df05f5f836495f0d783941ed5",
-      "archiveSha256": "5e6b28d89abeb83b8897fb3682c8d47a8cd29581a7efd5d40bccbb9faea2437d",
-      "files": 151
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/VORLAGE-FUENF-LERNWEGE/Vorlage_Lernsituation_fuenf_Lernwege_v1.8.13_SCORM12.zip",
+      "masterSha256": "bc526d4459bde0d4652145442fe6829f471103b1ad4e9f0c936fae0f1ae1c3f1",
+      "archiveSha256": "f559eb13a0eef43b03cc4ca4dcc4cdae4e415f271cd555745f5727b8724f93c5",
+      "files": 154
     },
     {
       "id": "VORLAGE-LERNPFAD",
@@ -503,13 +503,13 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG05/LS04",
-      "version": "1.8.13",
+      "version": "1.8.14",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BRC-LG05-LS04/BRC_LG05_LS04_v1.8.13_SCORM12.zip",
-      "masterSha256": "197bd8e811d6ac3a7ce3d6b9ba5f011c487aba75ea2b36f414c416c11f0136a8",
-      "archiveSha256": "239adaa5afb1e60f3c88f1227b776de0efc0657db3ad1b1b2982e3a5891c87a3",
-      "files": 144
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/BRC-LG05-LS04/BRC_LG05_LS04_v1.8.14_SCORM12.zip",
+      "masterSha256": "316c02f21cb19a4a990fc1fe90eda19876190884f1708801d2ac2e5e0f989103",
+      "archiveSha256": "672334e0896d96cebbf517ee531473011ddeda9377e177369e262728f8b87095",
+      "files": 147
     },
     {
       "id": "BRC-LG05-LS05",
@@ -517,13 +517,13 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG05/LS05",
-      "version": "1.8.13",
+      "version": "1.8.14",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BRC-LG05-LS05/BRC_LG05_LS05_v1.8.13_SCORM12.zip",
-      "masterSha256": "4bdb178c4d0b3d1c68aa63e0d8b2c79167b7fcd06bed1fc3189152ca601b02f6",
-      "archiveSha256": "0d0ce84664863a2f30d7143bea966d945842df1b916201c444763b1352a67a53",
-      "files": 151
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/BRC-LG05-LS05/BRC_LG05_LS05_v1.8.14_SCORM12.zip",
+      "masterSha256": "2792051177864995d2a74d73c9dc2e48414369d0c04655063a32f9f695518ab5",
+      "archiveSha256": "d3a1fc1e8e419b7abf69d5f905dea40dc589a8cbf74b2076fb0a81a9d88e56f3",
+      "files": 154
     },
     {
       "id": "BRC-LG05-LS06",
@@ -531,13 +531,13 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG05/LS06",
-      "version": "1.8.13",
+      "version": "1.8.14",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BRC-LG05-LS06/BRC_LG05_LS06_v1.8.13_SCORM12.zip",
-      "masterSha256": "3811934f374eb970fb0e00a95636fcad384eea54cb75aaad94f27c9dd26f466a",
-      "archiveSha256": "cc552e641e5a5a646512370482c8cb342600d311ab0e6ad9687a01a72117f78e",
-      "files": 147
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/BRC-LG05-LS06/BRC_LG05_LS06_v1.8.14_SCORM12.zip",
+      "masterSha256": "c0ffc3aad4f0b9a9fa976d7570d20587cdd429d410f0685299a3b784c1b4855c",
+      "archiveSha256": "cd559ac7f890366ea51e35b2cf8dcf8894922fce7a4ee82c20cb59e28ddba6c6",
+      "files": 150
     },
     {
       "id": "BRC-LG05-LS07",
@@ -545,13 +545,13 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG05/LS07",
-      "version": "1.8.13",
+      "version": "1.8.14",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BRC-LG05-LS07/BRC_LG05_LS07_v1.8.13_SCORM12.zip",
-      "masterSha256": "7e581399e3b81779ecabc365ca80ff7ed27fc6365f7c7af662c45b9b38ddff39",
-      "archiveSha256": "07d725d11f035b44d4771e163220b7d0589053cbb4843d09c03417b55327c082",
-      "files": 143
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/BRC-LG05-LS07/BRC_LG05_LS07_v1.8.14_SCORM12.zip",
+      "masterSha256": "f584fec515500bba132ddbd6b1ff8635dcbdf937dc0ac86b2583fab9870815be",
+      "archiveSha256": "c55de576a399f930b55b7c065a179c324daa5c0be615716f47b2d1b4e8f91579",
+      "files": 146
     },
     {
       "id": "BRC-LG05-LS08",
@@ -559,13 +559,13 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG05/LS08",
-      "version": "1.8.13",
+      "version": "1.8.14",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BRC-LG05-LS08/BRC_LG05_LS08_v1.8.13_SCORM12.zip",
-      "masterSha256": "38a03773f33eb47a96eb757c0bc3e42b428d408cffd69b6c070524007eee5536",
-      "archiveSha256": "d19c090bf70b148765e0f516edb0c5bf6580c32bd9699a1cdacb5fc29d996497",
-      "files": 144
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/BRC-LG05-LS08/BRC_LG05_LS08_v1.8.14_SCORM12.zip",
+      "masterSha256": "3e0420e09e5e64720b5edda8c2f3e236474078d2d003b84e84b39c7c87a4bb26",
+      "archiveSha256": "dc97d4172c7a9b16026f54f31d618ad165eedf8533776fb5583b10ae290ce4e7",
+      "files": 147
     },
     {
       "id": "BRC-LG05-LS09",
@@ -573,13 +573,13 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG05/LS09",
-      "version": "1.8.13",
+      "version": "1.8.14",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BRC-LG05-LS09/BRC_LG05_LS09_v1.8.13_SCORM12.zip",
-      "masterSha256": "6027534fb9a9b3d7b4e6388b686bac25aff117e149b32b2184362274471fb61c",
-      "archiveSha256": "452d655b9f79d64a9764e0b0de85b64198d2d1811a8ef886d7b8decd0880f5d4",
-      "files": 143
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/BRC-LG05-LS09/BRC_LG05_LS09_v1.8.14_SCORM12.zip",
+      "masterSha256": "ee2a9fa36fbb3678a0045938fc1da85790f392bacff9c18f0cdfa6dc925d7311",
+      "archiveSha256": "d589c655ae7d23710e9d02d2fd849d3265c6908087da2d45e6659a3420eaa0d1",
+      "files": 146
     },
     {
       "id": "BRC-LG05-LS10",
@@ -587,13 +587,13 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG05/LS10",
-      "version": "1.8.13",
+      "version": "1.8.14",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BRC-LG05-LS10/BRC_LG05_LS10_v1.8.13_SCORM12.zip",
-      "masterSha256": "5366428776be8aa121ad6d0c1d5074124e9a9e64727d839d193a3e240ade0fcf",
-      "archiveSha256": "cb0376b772914ecde7198cca11d63d74b3b73da089dac2f03ad8aaafe4af4f28",
-      "files": 147
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/BRC-LG05-LS10/BRC_LG05_LS10_v1.8.14_SCORM12.zip",
+      "masterSha256": "61afefb0c6ac2992dfe4a108a3827276fbc751117bfdbab53ecb92ca536325cf",
+      "archiveSha256": "aa739e55f7d271c27734aa689b336eacc43125aa2383e01168bf3cee4c206d0d",
+      "files": 150
     },
     {
       "id": "GESCHICHTE-J1914-Deutsches_Reich",
@@ -601,13 +601,13 @@
       "bereich": "Geschichte",
       "typ": "Lernsituation",
       "master": "Fachbereiche/Geschichte/Julikrise1914/Team_Deutsches_Reich",
-      "version": "1.8.14",
+      "version": "1.8.15",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/GESCHICHTE-J1914-Deutsches_Reich/Julikrise_1914_Deutsches_Reich_v1.8.14_SCORM12.zip",
-      "masterSha256": "83b3cbc050cb6bd93c73f80b1994092838f86c49e726c25b5eb9f2581e1a6e54",
-      "archiveSha256": "f3c5a4082b22b5ec925b427856d52e17f79b077ea304ccf089a89ab5315383ba",
-      "files": 107
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/GESCHICHTE-J1914-Deutsches_Reich/Julikrise_1914_Deutsches_Reich_v1.8.15_SCORM12.zip",
+      "masterSha256": "31127859a887682f47aaa8b55d2a3f6d0ac56c020567c454ae274fcdbdab13b8",
+      "archiveSha256": "3b4b7808fe15c35bdca6c4abc958afeb3b4a9bcc7ebf26ae17b82a780511fccd",
+      "files": 110
     },
     {
       "id": "GESCHICHTE-J1914-Frankreich",
@@ -615,13 +615,13 @@
       "bereich": "Geschichte",
       "typ": "Lernsituation",
       "master": "Fachbereiche/Geschichte/Julikrise1914/Team_Frankreich",
-      "version": "1.8.14",
+      "version": "1.8.15",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/GESCHICHTE-J1914-Frankreich/Julikrise_1914_Frankreich_v1.8.14_SCORM12.zip",
-      "masterSha256": "205a74f9ac3c6197d28c505c722383149f64c50279f80733d35cd104d85c19c1",
-      "archiveSha256": "a773465565bf5bec1c4c8a92f86a1df008cdb9bc39a24e385c39506053f7258e",
-      "files": 107
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/GESCHICHTE-J1914-Frankreich/Julikrise_1914_Frankreich_v1.8.15_SCORM12.zip",
+      "masterSha256": "2e8a01ddb9e41c2ea2a338e146925c2f2df90df4c0de9b11103f6c56767ae33b",
+      "archiveSha256": "afb5c2094cad2f9a0ea69d17411961ff6450b339d57df1b33c654fef9dbc66cd",
+      "files": 110
     },
     {
       "id": "GESCHICHTE-J1914-Grossbritannien",
@@ -629,13 +629,13 @@
       "bereich": "Geschichte",
       "typ": "Lernsituation",
       "master": "Fachbereiche/Geschichte/Julikrise1914/Team_Grossbritannien",
-      "version": "1.8.14",
+      "version": "1.8.15",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/GESCHICHTE-J1914-Grossbritannien/Julikrise_1914_Grossbritannien_v1.8.14_SCORM12.zip",
-      "masterSha256": "a78344ecae29d7b796c3ab68dfaefa3bfe440f62b36100e98547d88e357eb85c",
-      "archiveSha256": "feabb41823c0e3420cc79793f6a39c4cbf54d9ed5f1f05ca5dd44b227fab5135",
-      "files": 107
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/GESCHICHTE-J1914-Grossbritannien/Julikrise_1914_Grossbritannien_v1.8.15_SCORM12.zip",
+      "masterSha256": "40a721174b5ea0aaf10641a37f74a53193f0cd02994e5e2adc8a6c6d6ec98805",
+      "archiveSha256": "3bfbd51cdd9be4dc7933e8cd197b57f20c95bd58ec87844227e90581b0a34e87",
+      "files": 110
     },
     {
       "id": "GESCHICHTE-J1914-Oesterreich_Ungarn",
@@ -643,13 +643,13 @@
       "bereich": "Geschichte",
       "typ": "Lernsituation",
       "master": "Fachbereiche/Geschichte/Julikrise1914/Team_Oesterreich_Ungarn",
-      "version": "1.8.14",
+      "version": "1.8.15",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/GESCHICHTE-J1914-Oesterreich_Ungarn/Julikrise_1914_Oesterreich_Ungarn_v1.8.14_SCORM12.zip",
-      "masterSha256": "540ae9c2f1cfdb5eeb4060d3fb801b7657bea966daba59a0172270457a5b0b87",
-      "archiveSha256": "a15e050a99e71bd3b7bb55a6832f14d5629ec4dd71ef7b2bf5155ef94711dfff",
-      "files": 108
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/GESCHICHTE-J1914-Oesterreich_Ungarn/Julikrise_1914_Oesterreich_Ungarn_v1.8.15_SCORM12.zip",
+      "masterSha256": "eb22a63807659c5f070d0082d817831b32d323b53171ab3a5090b054ba85fe66",
+      "archiveSha256": "0dd175bfac8f428ff0059d2cdb646db26e9ea42d070b172ddbd7d0fe267b021d",
+      "files": 111
     },
     {
       "id": "GESCHICHTE-J1914-Presse",
@@ -657,13 +657,13 @@
       "bereich": "Geschichte",
       "typ": "Lernsituation",
       "master": "Fachbereiche/Geschichte/Julikrise1914/Team_Presse",
-      "version": "1.8.14",
+      "version": "1.8.15",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/GESCHICHTE-J1914-Presse/Julikrise_1914_Presse_v1.8.14_SCORM12.zip",
-      "masterSha256": "6533adb929481fd76d47f39bff7c4984a60f6f188f14890e128c4aee4501691e",
-      "archiveSha256": "4bff4dd3bf9e47679f0ccd024a11289ec80871693ddf4e37e87274c0c42eba32",
-      "files": 106
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/GESCHICHTE-J1914-Presse/Julikrise_1914_Presse_v1.8.15_SCORM12.zip",
+      "masterSha256": "b9bec7cb6c9fc6f6c9550b8b582968fc979e875a84ac305194af0044e9c605ea",
+      "archiveSha256": "56dcc2bde1dcf5d162c531164059b43f9d1ab8f47c58a266173dcabeda203b09",
+      "files": 109
     },
     {
       "id": "GESCHICHTE-J1914-Russland",
@@ -671,13 +671,13 @@
       "bereich": "Geschichte",
       "typ": "Lernsituation",
       "master": "Fachbereiche/Geschichte/Julikrise1914/Team_Russland",
-      "version": "1.8.14",
+      "version": "1.8.15",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/GESCHICHTE-J1914-Russland/Julikrise_1914_Russland_v1.8.14_SCORM12.zip",
-      "masterSha256": "74ede6125f9ed3e0746e011f577a8a276d6713c0f8064dce93adf9d323830908",
-      "archiveSha256": "1d3ce0dd0077bfefdca572132749f668619fe942b7162296c9d9cb439d528a29",
-      "files": 107
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/GESCHICHTE-J1914-Russland/Julikrise_1914_Russland_v1.8.15_SCORM12.zip",
+      "masterSha256": "36f6cc49c62582a4da0e7d0954e1c2a79e28b200ba1d4e8f222329514cb6fa5e",
+      "archiveSha256": "e4e028df873b426ebe0d5be014302c57e8b772eaa829548f191c4a82fdd79e6c",
+      "files": 110
     },
     {
       "id": "GESCHICHTE-IDN",
@@ -685,13 +685,13 @@
       "bereich": "Geschichte",
       "typ": "Lernsituation",
       "master": "Fachbereiche/Geschichte/IdentitaetUndNation/Lernpaket",
-      "version": "1.8.15",
+      "version": "1.8.16",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/GESCHICHTE-IDN/Identitaet_und_Nation_v1.8.15_SCORM12.zip",
-      "masterSha256": "5ecd32ec14fdd09f1146255fb2f927bd9b8ae681ebf94945f7737b9822beb506",
-      "archiveSha256": "581d756608263e6468d5d3f4b49ea4aa3973d0ae5cc526a492c595013b541766",
-      "files": 107
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/GESCHICHTE-IDN/Identitaet_und_Nation_v1.8.16_SCORM12.zip",
+      "masterSha256": "dcd9332697763dbabadb452078d1f37212978a66136673f59fd2077e7308b6d0",
+      "archiveSha256": "51793d22f5ec050f6557d9cdc6c323a0a7903835746b5365f3435d5c768b4f0a",
+      "files": 110
     },
     {
       "id": "LS-MASTER",
@@ -699,13 +699,13 @@
       "bereich": "Vorlagen",
       "typ": "Lernsituation",
       "master": "Vorlagen/LS-Master",
-      "version": "1.8.13",
+      "version": "1.8.14",
       "formVersion": "1.8.8",
-      "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/LS-MASTER/LS_Master_BRC_v1.8.13_SCORM12.zip",
-      "masterSha256": "f439eaf208cffe79a91b6b9cdd89a2ecf54f51a75b3d4205f053ed79a8280716",
-      "archiveSha256": "ec38809dbdcc44d2e362ada02cb2c9f4312205bf62a156d807bce2a07898112d",
-      "files": 85
+      "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
+      "archive": "Downloads/LS-MASTER/LS_Master_BRC_v1.8.14_SCORM12.zip",
+      "masterSha256": "7078d0b365e0aa2d194eae3253e6b410413c243c97219871e0cdcdf0d204bc7b",
+      "archiveSha256": "81a5bc46082a1d1d80259cef4457da256fa1f5c5330ed2dca17fdd54033e1a7b",
+      "files": 88
     },
     {
       "id": "BFSDUAL-LERNPFAD-LF01-LS1_1",

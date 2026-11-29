@@ -1,6 +1,6 @@
 {
   "title": "Vom Mythos zum Krieg · Europäische Presse",
-  "version": "1.8.14",
+  "version": "1.8.15",
   "country": "Europäische Presse",
   "format": "SCORM 1.2",
   "reference": "BRC_LG01_LS04_v1.8_SCORM12.zip",
@@ -8,7 +8,7 @@
   "changes": "Ausschließlich tradierter Lernweg 1. Alternative Aufgaben, Lernwege und PDF-Dateien entfernt; W1-Aufgaben, Kennungen, PDFs und vorhandene Lernstände erhalten.",
   "revision": "press-addition-20261102",
   "formVersion": "1.8.8",
-  "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
+  "formSourceSha256": "cd2b18238efd1ac785de9304f392c9e3de428a67e67c0fc1bbb281a830327cdf",
   "taskPolicy": {
     "preferred": 2,
     "maximumPerPhase": 4,
