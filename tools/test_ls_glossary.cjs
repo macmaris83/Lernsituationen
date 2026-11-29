@@ -45,6 +45,29 @@ const server = http.createServer((req,res)=>{
         await dialog.getByRole('button',{name:'Schließen'}).click();
         assert.equal(await inline.evaluate(e=>e===document.activeElement),true,pack.id);
       }
+      if (pack.id === 'BRC-LG01-LS01') {
+        await page.waitForFunction(() => window.SOZ_READY === true);
+        await page.evaluate(() => {
+          const K=SOZ_PROGRESS_CORE, M=SOZ_PROGRESS_META, p=K.initial(M,1);
+          p.o=true;
+          for (const id of Object.keys(M.tasks)) K.setTask(p,M,id,true);
+          for (const q of M.quiz) { p.q[q.id]=[q.correct,true]; p.qf||={}; p.qf[q.id]=true; }
+          if (M.orientationVideo) p.ov={signature:M.orientationVideo.signature,duration:100,ranges:[[0,100]],answers:Object.fromEntries(M.orientationVideo.questions.map(q=>[q.id,q.correct])),attempts:{},ended:true,complete:true};
+          if (!SOZ_PROGRESS.write(p)) throw Error('Testfortschritt nicht gespeichert');
+        });
+        await page.goto('http://127.0.0.1:'+server.address().port+'/'+pack.master+'/informieren.html');
+        await page.waitForFunction(() => window.SOZ_READY === true);
+        const card=page.locator('[data-mode-panel="1"] .assignment-frame').filter({hasText:'hinsichtlich der Betriebsart'}).first();
+        await card.locator('.task-original-preview').click();
+        const focus=card.locator('.task-focus-panel');
+        const lookup=focus.getByRole('button',{name:'Betriebsart im Glossar nachschlagen'});
+        await lookup.click();
+        assert.deepEqual(await dialog.locator('dt').allTextContents(),['Betriebsart']);
+        await page.keyboard.press('Escape');
+        assert.equal(await dialog.isVisible(),false);
+        assert.equal(await focus.isVisible(),true);
+        assert.equal(await lookup.evaluate(e=>e===document.activeElement),true);
+      }
       assert.deepEqual(errors,[],pack.id);
       await page.close();
       console.log(pack.id+' · Glossar, Suche, Schließen und Fokusrückgabe geprüft');

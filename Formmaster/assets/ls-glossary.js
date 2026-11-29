@@ -78,12 +78,21 @@
     [...ordered].sort((a, b) => b.term.length - a.term.length).map(x => esc(x.term)).join('|') +
     ')(?![\\p{L}\\p{N}])', 'giu');
   const regions = '.assignment-frame,[data-case-prose],.source-document,.lesson-content p,.lesson-content li,.material-content p,main article p,main section p';
-  const skip = 'a,button,input,textarea,select,option,summary,label,nav,header,footer,dialog,script,style,[contenteditable],.ls-glossary-inline,[aria-hidden="true"]';
+  const skip = 'a,button,.task-original-preview,input,textarea,select,option,summary,label,nav,header,footer,dialog,script,style,[contenteditable],.ls-glossary-inline,[aria-hidden="true"]';
   let pending = false;
   function decorate() {
     pending = false;
     observer.disconnect();
-    const used = new Set([...document.querySelectorAll('.ls-glossary-inline')].map(b => b.dataset.term));
+    const scopeOf = el => el.closest('.assignment-body') || document.body;
+    const seen = new Map();
+    const termsIn = scope => {
+      if (!seen.has(scope)) seen.set(scope, new Set());
+      return seen.get(scope);
+    };
+    document.querySelectorAll('.ls-glossary-inline').forEach(b => {
+      if (b.closest('.task-original-preview')) b.remove();
+      else termsIn(scopeOf(b)).add(b.dataset.term);
+    });
     document.querySelectorAll(regions).forEach(region => {
       if (region.closest(skip) || region.closest('[hidden]')) return;
       const walker = document.createTreeWalker(region, NodeFilter.SHOW_TEXT, {
@@ -92,6 +101,7 @@
       });
       const nodes = []; while (walker.nextNode()) nodes.push(walker.currentNode);
       nodes.forEach(node => {
+        const used = termsIn(scopeOf(node.parentElement));
         const fragment = document.createDocumentFragment(); let end = 0;
         for (const match of node.data.matchAll(matches)) {
           const term = known.get(match[0].toLocaleLowerCase('de'));
