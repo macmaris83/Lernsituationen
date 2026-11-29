@@ -182,6 +182,22 @@ const server=http.createServer((req,res)=>{
    const asSeconds=value=>value.split(':').map(Number).reduce((minutes,seconds)=>minutes*60+seconds);
    const reopenedClock=asSeconds(await clock.innerText()),pausedSeconds=asSeconds(pausedClock);
    assert.ok(reopenedClock<=pausedSeconds&&reopenedClock>=pausedSeconds-2,item.id+': retained clock in same task');
+   if(item.id==='BRC-LG01-LS01'){
+    const hint=task.locator('.focus-expiry-hint');
+    assert.equal(await hint.isVisible(),false,'No hint before expiry');
+    await task.getByRole('checkbox',{name:'Signalton bei Zeitablauf'}).uncheck();
+    const state=await page.evaluate(()=>JSON.stringify(SOZ_PROGRESS.read()));
+    await page.evaluate(ms=>{const now=Date.now;Date.now=()=>now()+ms;setTimeout(()=>{Date.now=now;},750);},(reopenedClock+2)*1000);
+    await hint.waitFor({state:'visible'});
+    assert.equal(await clock.innerText(),'00:00');
+    assert.match(await hint.innerText(),/Lehrkraft.*LÖPPT-Piloten/s);
+    assert.equal(await page.evaluate(()=>JSON.stringify(SOZ_PROGRESS.read())),state,'Expiry does not change learner progress or XP');
+    await hint.getByRole('button',{name:'LÖPPT-Piloten öffnen'}).click();
+    const help=page.locator('.ais-help-dialog');
+    await help.waitFor({state:'visible'});
+    await help.getByRole('button',{name:'Schließen'}).click();
+    assert.equal(await task.locator('.task-focus-panel').isVisible(),true,'Task stays open');
+   }
    }
    assert.equal(await page.locator('[data-phase-points]').isVisible(),true,item.id+': XP in focus');
    assert.equal(await page.locator('.task-focus-panel>[data-phase-points]').count(),1,item.id+': common XP placement');

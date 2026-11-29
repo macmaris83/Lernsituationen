@@ -4,7 +4,7 @@
     "master": "Fachbereiche/BRC/LG01/LS01",
     "file": "pdf/GoodNotes_LG01_LS01_W1.pdf",
     "kind": "workbook",
-    "inputHash": "0659b6e627ebf0c2ddb171b21e0bf2305655a4f5fd8df9f0189f74a97b049eee",
+    "inputHash": "f30d23ecc4b76641264efeb7e93b8ac0f42e7bedb6b9e134076d6c30285757ca",
     "pages": 9,
     "taskNumbers": [
       1,
@@ -38,14 +38,14 @@
       "4:1:1",
       "5:1:1"
     ],
-    "sha256": "c2b989399c09ee2c8a6e3e9b5283a86cf78e8cad9529f4f26d3550d900788dea"
+    "sha256": "bed80e85654a29b63371265ba02a6902c10443aaf93ce16c0e38e05143aa5816"
   },
   {
     "id": "BRC-LG01-LS01",
     "master": "Fachbereiche/BRC/LG01/LS01",
     "file": "pdf/GoodNotes_Phase_bewerten_W1.pdf",
     "kind": "phase",
-    "inputHash": "0659b6e627ebf0c2ddb171b21e0bf2305655a4f5fd8df9f0189f74a97b049eee",
+    "inputHash": "f30d23ecc4b76641264efeb7e93b8ac0f42e7bedb6b9e134076d6c30285757ca",
     "pages": 1,
     "taskNumbers": [
       13
@@ -53,14 +53,14 @@
     "taskIds": [
       "4:1:1"
     ],
-    "sha256": "e24c36690c7d297124bf3088bd19e469cbfd1e20e0afaa42535192596a708723"
+    "sha256": "4a1d943216b39b472b49859e220f209f8c2164ec0f12fb9d51387ef2d93bd909"
   },
   {
     "id": "BRC-LG01-LS01",
     "master": "Fachbereiche/BRC/LG01/LS01",
     "file": "pdf/GoodNotes_Phase_durchfuehren_W1.pdf",
     "kind": "phase",
-    "inputHash": "0659b6e627ebf0c2ddb171b21e0bf2305655a4f5fd8df9f0189f74a97b049eee",
+    "inputHash": "f30d23ecc4b76641264efeb7e93b8ac0f42e7bedb6b9e134076d6c30285757ca",
     "pages": 1,
     "taskNumbers": [
       12
@@ -68,14 +68,14 @@
     "taskIds": [
       "3:1:1"
     ],
-    "sha256": "6b9b08933da3952af3745795a1276b4960f5cf240d81c287172d130d86464f03"
+    "sha256": "6bfa693a2e63b4565fec729b54470f8bf5ec727445fb5c9372e5f130b13a84fc"
   },
   {
     "id": "BRC-LG01-LS01",
     "master": "Fachbereiche/BRC/LG01/LS01",
     "file": "pdf/GoodNotes_Phase_entscheiden_W1.pdf",
     "kind": "phase",
-    "inputHash": "0659b6e627ebf0c2ddb171b21e0bf2305655a4f5fd8df9f0189f74a97b049eee",
+    "inputHash": "f30d23ecc4b76641264efeb7e93b8ac0f42e7bedb6b9e134076d6c30285757ca",
     "pages": 2,
     "taskNumbers": [
       8,
@@ -89,14 +89,14 @@
       "2:1:3",
       "2:1:4"
     ],
-    "sha256": "7ebc61098a9aa445d88fd9a5f6e90c648708ebf70bd4bd0b259e6044ef8ee315"
+    "sha256": "1d9c362bbfcdccf6387ec14f8f48677598dd2bf06bdd7306ec6937b8a3cab8e8"
   },
   {
     "id": "BRC-LG01-LS01",
     "master": "Fachbereiche/BRC/LG01/LS01",
     "file": "pdf/GoodNotes_Phase_informieren_W1.pdf",
     "kind": "phase",
-    "inputHash": "0659b6e627ebf0c2ddb171b21e0bf2305655a4f5fd8df9f0189f74a97b049eee",
+    "inputHash": "f30d23ecc4b76641264efeb7e93b8ac0f42e7bedb6b9e134076d6c30285757ca",
     "pages": 2,
     "taskNumbers": [
       1,
@@ -108,14 +108,14 @@
       "0:1:4",
       "0:1:6"
     ],
-    "sha256": "31e3847e3441b6513afcc7d08dc272ab31d67fa79e2d36963729d34c46c94b95"
+    "sha256": "43835caeb5c8c8bd6b1e8c9b4a3200de444890ed40fa30af455d14863fc92f21"
   },
   {
     "id": "BRC-LG01-LS01",
     "master": "Fachbereiche/BRC/LG01/LS01",
     "file": "pdf/GoodNotes_Phase_planen_W1.pdf",
     "kind": "phase",
-    "inputHash": "0659b6e627ebf0c2ddb171b21e0bf2305655a4f5fd8df9f0189f74a97b049eee",
+    "inputHash": "f30d23ecc4b76641264efeb7e93b8ac0f42e7bedb6b9e134076d6c30285757ca",
     "pages": 2,
     "taskNumbers": [
       4,
@@ -129,14 +129,14 @@
       "1:1:3",
       "1:1:4"
     ],
-    "sha256": "16082a70fbae6c8ee746de73dfb33be574f442885741d2287d06bd7fd2958fc6"
+    "sha256": "dbed2e8cd19dbca448dbb49a70231f655a86758a1c14180645310a69145763c4"
   },
   {
     "id": "BRC-LG01-LS01",
     "master": "Fachbereiche/BRC/LG01/LS01",
     "file": "pdf/GoodNotes_Phase_reflektieren_W1.pdf",
     "kind": "phase",
-    "inputHash": "0659b6e627ebf0c2ddb171b21e0bf2305655a4f5fd8df9f0189f74a97b049eee",
+    "inputHash": "f30d23ecc4b76641264efeb7e93b8ac0f42e7bedb6b9e134076d6c30285757ca",
     "pages": 1,
     "taskNumbers": [
       14
@@ -144,14 +144,14 @@
     "taskIds": [
       "5:1:1"
     ],
-    "sha256": "6efa85677691689df67a94a7df53f8898f34b8c0bc7d05a95325e5e18b813868"
+    "sha256": "07a747393d3174161ce2fa319638273f0f6df06cf6a1c2e3716e81e3c3b0b04f"
   },
   {
     "id": "BRC-LG01-LS01",
     "master": "Fachbereiche/BRC/LG01/LS01",
     "file": "pdf/LG01_LS01_Gesamtdruck_A4.pdf",
     "kind": "print",
-    "inputHash": "0659b6e627ebf0c2ddb171b21e0bf2305655a4f5fd8df9f0189f74a97b049eee",
+    "inputHash": "f30d23ecc4b76641264efeb7e93b8ac0f42e7bedb6b9e134076d6c30285757ca",
     "pages": 38,
     "taskNumbers": [
       1,
@@ -185,14 +185,14 @@
       "4:1:1",
       "5:1:1"
     ],
-    "sha256": "7cf0d4eec3881a01386fbddaeea1e0de4848dfc9124bd41f61c2bfd2b2dea4ef"
+    "sha256": "59752bd71e19fa8de712c4e5cfb521f3b206067bae078bfdfd6bedc1bac4c825"
   },
   {
     "id": "BRC-LG01-LS02",
     "master": "Fachbereiche/BRC/LG01/LS02",
     "file": "pdf/GoodNotes_LG01_LS02_W1.pdf",
     "kind": "workbook",
-    "inputHash": "c38df8cdc35355792ccb7f599659074c7ce66f5f20e39603f6c2e9becb103b76",
+    "inputHash": "970059edba743a0c6d9513d9186696dd14acec33f3f9e91d1d503f5d1f72cfa2",
     "pages": 11,
     "taskNumbers": [
       1,
@@ -228,14 +228,14 @@
       "4:1:1",
       "5:1:1"
     ],
-    "sha256": "c855ccf9347b7315e18774c900d85a947368fa35e73e55686105fb858398bab5"
+    "sha256": "13c241f57c98b733985132fd878608af7daf8d6cffa5e6d3f9e552ca9c91a852"
   },
   {
     "id": "BRC-LG01-LS02",
     "master": "Fachbereiche/BRC/LG01/LS02",
     "file": "pdf/GoodNotes_Phase_bewerten_W1.pdf",
     "kind": "phase",
-    "inputHash": "c38df8cdc35355792ccb7f599659074c7ce66f5f20e39603f6c2e9becb103b76",
+    "inputHash": "970059edba743a0c6d9513d9186696dd14acec33f3f9e91d1d503f5d1f72cfa2",
     "pages": 1,
     "taskNumbers": [
       14
@@ -243,14 +243,14 @@
     "taskIds": [
       "4:1:1"
     ],
-    "sha256": "155445347dcd1c80b041e9968f305a39eff28f198b8e5a5479bb314cfa88f8b9"
+    "sha256": "6dd525783cedb169e06ec874f98bada198ca5108be1c9c2933776185c88c27da"
   },
   {
     "id": "BRC-LG01-LS02",
     "master": "Fachbereiche/BRC/LG01/LS02",
     "file": "pdf/GoodNotes_Phase_durchfuehren_W1.pdf",
     "kind": "phase",
-    "inputHash": "c38df8cdc35355792ccb7f599659074c7ce66f5f20e39603f6c2e9becb103b76",
+    "inputHash": "970059edba743a0c6d9513d9186696dd14acec33f3f9e91d1d503f5d1f72cfa2",
     "pages": 1,
     "taskNumbers": [
       13
@@ -258,14 +258,14 @@
     "taskIds": [
       "3:1:1"
     ],
-    "sha256": "80d7dc5fb4b7a34abdace7a030ad1d7834a88863b168db03c0f576e7d127bb75"
+    "sha256": "bb61e02285b34ad0bbcf8c806455251cce8920d0ac6bcb53d6f11c5a4f9e0de9"
   },
   {
     "id": "BRC-LG01-LS02",
     "master": "Fachbereiche/BRC/LG01/LS02",
     "file": "pdf/GoodNotes_Phase_entscheiden_W1.pdf",
     "kind": "phase",
-    "inputHash": "c38df8cdc35355792ccb7f599659074c7ce66f5f20e39603f6c2e9becb103b76",
+    "inputHash": "970059edba743a0c6d9513d9186696dd14acec33f3f9e91d1d503f5d1f72cfa2",
     "pages": 2,
     "taskNumbers": [
       9,
@@ -279,14 +279,14 @@
       "2:1:3",
       "2:1:4"
     ],
-    "sha256": "b7b84823dae6590230d45cf1492a29d1d5ede17c3ae779eb5a778d6142bf9ebe"
+    "sha256": "a68642551f06b9b9d526ca7e7c9d022df5a423bb79ca7e2f7f0727c624c09313"
   },
   {
     "id": "BRC-LG01-LS02",
     "master": "Fachbereiche/BRC/LG01/LS02",
     "file": "pdf/GoodNotes_Phase_informieren_W1.pdf",
     "kind": "phase",
-    "inputHash": "c38df8cdc35355792ccb7f599659074c7ce66f5f20e39603f6c2e9becb103b76",
+    "inputHash": "970059edba743a0c6d9513d9186696dd14acec33f3f9e91d1d503f5d1f72cfa2",
     "pages": 3,
     "taskNumbers": [
       1,
@@ -300,14 +300,14 @@
       "0:1:5",
       "0:1:7"
     ],
-    "sha256": "9dd8dd092ed43fac351c34139cbb5806ef7a803d3526a14f402fdf77c8af0c3c"
+    "sha256": "1059a50a3e355ac152d77129df4bd7983114c886c5e629077ff920f83908b57e"
   },
   {
     "id": "BRC-LG01-LS02",
     "master": "Fachbereiche/BRC/LG01/LS02",
     "file": "pdf/GoodNotes_Phase_planen_W1.pdf",
     "kind": "phase",
-    "inputHash": "c38df8cdc35355792ccb7f599659074c7ce66f5f20e39603f6c2e9becb103b76",
+    "inputHash": "970059edba743a0c6d9513d9186696dd14acec33f3f9e91d1d503f5d1f72cfa2",
     "pages": 3,
     "taskNumbers": [
       5,
@@ -321,14 +321,14 @@
       "1:1:3",
       "1:1:4"
     ],
-    "sha256": "d7226a85228291c236887158e5f6df339af0fa61be8562efa3d650729f2f760e"
+    "sha256": "2a94fa9d26dfebe433dbe11c9e7eae5795ad8cf855607e49e7fd823a5974cc60"
   },
   {
     "id": "BRC-LG01-LS02",
     "master": "Fachbereiche/BRC/LG01/LS02",
     "file": "pdf/GoodNotes_Phase_reflektieren_W1.pdf",
     "kind": "phase",
-    "inputHash": "c38df8cdc35355792ccb7f599659074c7ce66f5f20e39603f6c2e9becb103b76",
+    "inputHash": "970059edba743a0c6d9513d9186696dd14acec33f3f9e91d1d503f5d1f72cfa2",
     "pages": 1,
     "taskNumbers": [
       15
@@ -336,14 +336,14 @@
     "taskIds": [
       "5:1:1"
     ],
-    "sha256": "dc9482c61cb2301a4608542e527b98017b78a85802dc52e4f832a9175f2365d1"
+    "sha256": "be4f24b9303617cc03ccbcd484fa9a9145e25999108f824c198681b6f8a22f73"
   },
   {
     "id": "BRC-LG01-LS02",
     "master": "Fachbereiche/BRC/LG01/LS02",
     "file": "pdf/LG01_LS02_Gesamtdruck_A4.pdf",
     "kind": "print",
-    "inputHash": "c38df8cdc35355792ccb7f599659074c7ce66f5f20e39603f6c2e9becb103b76",
+    "inputHash": "970059edba743a0c6d9513d9186696dd14acec33f3f9e91d1d503f5d1f72cfa2",
     "pages": 39,
     "taskNumbers": [
       1,
@@ -379,14 +379,14 @@
       "4:1:1",
       "5:1:1"
     ],
-    "sha256": "acac590bffa82c64a006169fce9ddd193c9b54c9bc51b9b044eeced2f708d3ef"
+    "sha256": "d289aa6c4baccb83f02066c4852cb9e02bae0f14b088fbb187305dcd2814b3f4"
   },
   {
     "id": "BRC-LG01-LS03",
     "master": "Fachbereiche/BRC/LG01/LS03",
     "file": "pdf/GoodNotes_LG01_LS03_W1.pdf",
     "kind": "workbook",
-    "inputHash": "f34a6fda72359f7c621679604fa83d89e28e638cebe7310866cf7284b2f823fb",
+    "inputHash": "f3ed51f270fada0f87161e587994639749591bae615af11d638a7fdea5cd1eda",
     "pages": 12,
     "taskNumbers": [
       1,
@@ -420,14 +420,14 @@
       "4:1:1",
       "5:1:1"
     ],
-    "sha256": "1a81b3109701c7633a2c470129223fc4ca5bf7a2a912574bc8d725fc9fb27cfb"
+    "sha256": "d07d909702d833c312c8ada898345cee65a905649355e9ccae8b579e6e22fc04"
   },
   {
     "id": "BRC-LG01-LS03",
     "master": "Fachbereiche/BRC/LG01/LS03",
     "file": "pdf/GoodNotes_Phase_bewerten_W1.pdf",
     "kind": "phase",
-    "inputHash": "f34a6fda72359f7c621679604fa83d89e28e638cebe7310866cf7284b2f823fb",
+    "inputHash": "f3ed51f270fada0f87161e587994639749591bae615af11d638a7fdea5cd1eda",
     "pages": 1,
     "taskNumbers": [
       13
@@ -435,14 +435,14 @@
     "taskIds": [
       "4:1:1"
     ],
-    "sha256": "d5c4b266af5db2c089eeca5ae68dd26b7559498c332d4e7a39fd31bc3e4ca9e2"
+    "sha256": "24c1257d0abc6a5e6cdf7c7ab4104ecbcea8fa24ec17f06b718fe24749d5603e"
   },
   {
     "id": "BRC-LG01-LS03",
     "master": "Fachbereiche/BRC/LG01/LS03",
     "file": "pdf/GoodNotes_Phase_durchfuehren_W1.pdf",
     "kind": "phase",
-    "inputHash": "f34a6fda72359f7c621679604fa83d89e28e638cebe7310866cf7284b2f823fb",
+    "inputHash": "f3ed51f270fada0f87161e587994639749591bae615af11d638a7fdea5cd1eda",
     "pages": 1,
     "taskNumbers": [
       12
@@ -450,14 +450,14 @@
     "taskIds": [
       "3:1:1"
     ],
-    "sha256": "d5a60447d786d77af976ac2df8e7db3c773842a303fe7e7537713dae0f611b17"
+    "sha256": "a3e2a9932e761f52da50e52a05cf0bb0a8aaf3a45a1fc178e00f93949aa6af00"
   },
   {
     "id": "BRC-LG01-LS03",
     "master": "Fachbereiche/BRC/LG01/LS03",
     "file": "pdf/GoodNotes_Phase_entscheiden_W1.pdf",
     "kind": "phase",
-    "inputHash": "f34a6fda72359f7c621679604fa83d89e28e638cebe7310866cf7284b2f823fb",
+    "inputHash": "f3ed51f270fada0f87161e587994639749591bae615af11d638a7fdea5cd1eda",
     "pages": 2,
     "taskNumbers": [
       9,
@@ -469,14 +469,14 @@
       "2:1:3",
       "2:1:4"
     ],
-    "sha256": "6f6cfc3576f2d7019d850ccdf1fa6d070472804cbf9b06e91af08cd6d1850c6e"
+    "sha256": "d09d346930bdad826925a09e4cde901dcc1b9fb7a53d92aaa76d1e146d5608f4"
   },
   {
     "id": "BRC-LG01-LS03",
     "master": "Fachbereiche/BRC/LG01/LS03",
     "file": "pdf/GoodNotes_Phase_informieren_W1.pdf",
     "kind": "phase",
-    "inputHash": "f34a6fda72359f7c621679604fa83d89e28e638cebe7310866cf7284b2f823fb",
+    "inputHash": "f3ed51f270fada0f87161e587994639749591bae615af11d638a7fdea5cd1eda",
     "pages": 4,
     "taskNumbers": [
       1,
@@ -490,14 +490,14 @@
       "0:1:6",
       "0:1:8"
     ],
-    "sha256": "7242739277dd186cbe8d7f0f594066861d4d5dcbe6b5c97c2cbea8b39f2b5595"
+    "sha256": "1c6457d9516dea039c868d1186b09856c92e32aef3f97be61a9cdbc0bd364b45"
   },
   {
     "id": "BRC-LG01-LS03",
     "master": "Fachbereiche/BRC/LG01/LS03",
     "file": "pdf/GoodNotes_Phase_planen_W1.pdf",
     "kind": "phase",
-    "inputHash": "f34a6fda72359f7c621679604fa83d89e28e638cebe7310866cf7284b2f823fb",
+    "inputHash": "f3ed51f270fada0f87161e587994639749591bae615af11d638a7fdea5cd1eda",
     "pages": 3,
     "taskNumbers": [
       5,
@@ -511,14 +511,14 @@
       "1:1:3",
       "1:1:4"
     ],
-    "sha256": "e2501974e2471c5ee27563c158323fa93c6ed6a123876a071c666bfd37ee6793"
+    "sha256": "ca37cdbd8f98cb1686a87ed953e01a0b96000e902e9a3065d7a23ca82c8b70f1"
   },
   {
     "id": "BRC-LG01-LS03",
     "master": "Fachbereiche/BRC/LG01/LS03",
     "file": "pdf/GoodNotes_Phase_reflektieren_W1.pdf",
     "kind": "phase",
-    "inputHash": "f34a6fda72359f7c621679604fa83d89e28e638cebe7310866cf7284b2f823fb",
+    "inputHash": "f3ed51f270fada0f87161e587994639749591bae615af11d638a7fdea5cd1eda",
     "pages": 1,
     "taskNumbers": [
       14
@@ -526,14 +526,14 @@
     "taskIds": [
       "5:1:1"
     ],
-    "sha256": "401ce2ed00649b1ad35997d598f4740f6d8b1a1429a846d1f32fa1b5dc074688"
+    "sha256": "f1bf3f8a5c6c2675a6f78fce49af68e5165d17432fcfd063d73f20eaa6a979fc"
   },
   {
     "id": "BRC-LG01-LS03",
     "master": "Fachbereiche/BRC/LG01/LS03",
     "file": "pdf/LG01_LS03_Gesamtdruck_A4.pdf",
     "kind": "print",
-    "inputHash": "f34a6fda72359f7c621679604fa83d89e28e638cebe7310866cf7284b2f823fb",
+    "inputHash": "f3ed51f270fada0f87161e587994639749591bae615af11d638a7fdea5cd1eda",
     "pages": 41,
     "taskNumbers": [
       1,
@@ -567,14 +567,14 @@
       "4:1:1",
       "5:1:1"
     ],
-    "sha256": "53f63ba98e247868e30a4769c0b651f58cf55cd77893be9bce3d6652e3d3057f"
+    "sha256": "ebcfaceafc6a298ec81cac3b1d17edb3714053b2b3a099884c26b1b560132693"
   },
   {
     "id": "BRC-LG01-LS05",
     "master": "Fachbereiche/BRC/LG01/LS05",
     "file": "pdf/GoodNotes_LG01_LS05_W1.pdf",
     "kind": "workbook",
-    "inputHash": "f07ba77bf374f6e273dbc97eac975520df590cd1862b394654d8f23a09ab76b8",
+    "inputHash": "f3e55861db9d10bd1d14e27bdec45c5a6d93a70e8cbef83d8ec3daac9c64aef8",
     "pages": 10,
     "taskNumbers": [
       1,
@@ -606,14 +606,14 @@
       "4:1:1",
       "5:1:1"
     ],
-    "sha256": "831eb42b09e515bdb17a9483871ababe4b11a2ea0fb84987adc12dc0c5689c8b"
+    "sha256": "132203592b6a3f673a45428cfb1e996c791eb52de9272b7b035cb9cf091895d5"
   },
   {
     "id": "BRC-LG01-LS05",
     "master": "Fachbereiche/BRC/LG01/LS05",
     "file": "pdf/GoodNotes_Phase_bewerten_W1.pdf",
     "kind": "phase",
-    "inputHash": "f07ba77bf374f6e273dbc97eac975520df590cd1862b394654d8f23a09ab76b8",
+    "inputHash": "f3e55861db9d10bd1d14e27bdec45c5a6d93a70e8cbef83d8ec3daac9c64aef8",
     "pages": 1,
     "taskNumbers": [
       12
@@ -621,14 +621,14 @@
     "taskIds": [
       "4:1:1"
     ],
-    "sha256": "22d993cade2d3078b0f877d5a3bd47905a4d8ba4608f29b8d1dab2449ebfb429"
+    "sha256": "9bd9ca72baa75531b1b6296b815e6d0260d4bbfe43c287ef758fb0909fda7ed3"
   },
   {
     "id": "BRC-LG01-LS05",
     "master": "Fachbereiche/BRC/LG01/LS05",
     "file": "pdf/GoodNotes_Phase_durchfuehren_W1.pdf",
     "kind": "phase",
-    "inputHash": "f07ba77bf374f6e273dbc97eac975520df590cd1862b394654d8f23a09ab76b8",
+    "inputHash": "f3e55861db9d10bd1d14e27bdec45c5a6d93a70e8cbef83d8ec3daac9c64aef8",
     "pages": 1,
     "taskNumbers": [
       11
@@ -636,14 +636,14 @@
     "taskIds": [
       "3:1:1"
     ],
-    "sha256": "9ba7c08ca4c57c0a460ab6191bf63dd56e4d97879f7d53196ce48b82ab7dc882"
+    "sha256": "db97e2a90d977817e1efe5806f5ff681fd440f891267d1304dd9e1c07cebb3be"
   },
   {
     "id": "BRC-LG01-LS05",
     "master": "Fachbereiche/BRC/LG01/LS05",
     "file": "pdf/GoodNotes_Phase_entscheiden_W1.pdf",
     "kind": "phase",
-    "inputHash": "f07ba77bf374f6e273dbc97eac975520df590cd1862b394654d8f23a09ab76b8",
+    "inputHash": "f3e55861db9d10bd1d14e27bdec45c5a6d93a70e8cbef83d8ec3daac9c64aef8",
     "pages": 2,
     "taskNumbers": [
       9,
@@ -653,14 +653,14 @@
       "2:1:1",
       "2:1:4"
     ],
-    "sha256": "2ea6b78d2fa5f5d3b70ee36674dd983287af72cc5b2043c81488b20a3de6d6c3"
+    "sha256": "b26584a8ae93b16054ecb861843dde9e560f2660988084e4c327f6f405b84e67"
   },
   {
     "id": "BRC-LG01-LS05",
     "master": "Fachbereiche/BRC/LG01/LS05",
     "file": "pdf/GoodNotes_Phase_informieren_W1.pdf",
     "kind": "phase",
-    "inputHash": "f07ba77bf374f6e273dbc97eac975520df590cd1862b394654d8f23a09ab76b8",
+    "inputHash": "f3e55861db9d10bd1d14e27bdec45c5a6d93a70e8cbef83d8ec3daac9c64aef8",
     "pages": 3,
     "taskNumbers": [
       1,
@@ -674,14 +674,14 @@
       "0:1:6",
       "0:1:8"
     ],
-    "sha256": "ddfd0dd982d105396e1e8ab72746164454fd478c28894e398e2412ef859c997a"
+    "sha256": "efce8ab7d360690d72df9ab114badad51ff407b8fee8b308095e1fd4b4f4c9b1"
   },
   {
     "id": "BRC-LG01-LS05",
     "master": "Fachbereiche/BRC/LG01/LS05",
     "file": "pdf/GoodNotes_Phase_planen_W1.pdf",
     "kind": "phase",
-    "inputHash": "f07ba77bf374f6e273dbc97eac975520df590cd1862b394654d8f23a09ab76b8",
+    "inputHash": "f3e55861db9d10bd1d14e27bdec45c5a6d93a70e8cbef83d8ec3daac9c64aef8",
     "pages": 2,
     "taskNumbers": [
       5,
@@ -695,14 +695,14 @@
       "1:1:3",
       "1:1:4"
     ],
-    "sha256": "3def17394d1006ff5a375b3bd394f8bba5a3cb40c386db32d56e8d691c2b1315"
+    "sha256": "b3a93db318d0405bfbfe12d0350683496d6cefd9796b9eef2e43add9b97137a2"
   },
   {
     "id": "BRC-LG01-LS05",
     "master": "Fachbereiche/BRC/LG01/LS05",
     "file": "pdf/GoodNotes_Phase_reflektieren_W1.pdf",
     "kind": "phase",
-    "inputHash": "f07ba77bf374f6e273dbc97eac975520df590cd1862b394654d8f23a09ab76b8",
+    "inputHash": "f3e55861db9d10bd1d14e27bdec45c5a6d93a70e8cbef83d8ec3daac9c64aef8",
     "pages": 1,
     "taskNumbers": [
       13
@@ -710,14 +710,14 @@
     "taskIds": [
       "5:1:1"
     ],
-    "sha256": "9326a8c6ec43fd42fb06132af470184465b917ef735372c88789bd3e95646738"
+    "sha256": "66373c0d8150a3b75a51dae74b54040fa69708e8d455f18839ce8e91abdbae5a"
   },
   {
     "id": "BRC-LG01-LS05",
     "master": "Fachbereiche/BRC/LG01/LS05",
     "file": "pdf/LG01_LS05_Gesamtdruck_A4.pdf",
     "kind": "print",
-    "inputHash": "f07ba77bf374f6e273dbc97eac975520df590cd1862b394654d8f23a09ab76b8",
+    "inputHash": "f3e55861db9d10bd1d14e27bdec45c5a6d93a70e8cbef83d8ec3daac9c64aef8",
     "pages": 39,
     "taskNumbers": [
       1,
@@ -749,14 +749,14 @@
       "4:1:1",
       "5:1:1"
     ],
-    "sha256": "52cb90ac5a3efe102cf5ad60c01c0bc4d61a672afdadc98af4b6a3bf91911401"
+    "sha256": "61e473d71bfecc1349f82968a0b1814493c7ee4d8330ed59742f24a18ab90428"
   },
   {
     "id": "BRC-LG01-LS06",
     "master": "Fachbereiche/BRC/LG01/LS06",
     "file": "pdf/GoodNotes_LG01_LS06_W1.pdf",
     "kind": "workbook",
-    "inputHash": "eac974fb601e3e04d0ed422d6f1327c0fc7f78d3d99c81dbd42b77362c605b37",
+    "inputHash": "e0b4010dbe9ea3e3f5efbb0cf868636e9fbfb737a508361593fba407daa062a9",
     "pages": 10,
     "taskNumbers": [
       1,
@@ -788,14 +788,14 @@
       "4:1:1",
       "5:1:1"
     ],
-    "sha256": "e5bd15fcc2e19336559b3a36ac4c7216276fab92c8a214bf4f69e03b3189aa7d"
+    "sha256": "e82851fe16f64179babb059b639f9a8a7ab250d66ea4105b7f3f1dc3cd1402a0"
   },
   {
     "id": "BRC-LG01-LS06",
     "master": "Fachbereiche/BRC/LG01/LS06",
     "file": "pdf/GoodNotes_Phase_bewerten_W1.pdf",
     "kind": "phase",
-    "inputHash": "eac974fb601e3e04d0ed422d6f1327c0fc7f78d3d99c81dbd42b77362c605b37",
+    "inputHash": "e0b4010dbe9ea3e3f5efbb0cf868636e9fbfb737a508361593fba407daa062a9",
     "pages": 1,
     "taskNumbers": [
       12
@@ -803,14 +803,14 @@
     "taskIds": [
       "4:1:1"
     ],
-    "sha256": "bc3ce86398cfc51809719e275e2d719f787a9b0c0ebdab941d5c4d641d55d42a"
+    "sha256": "d77c7d0caf4fc2605bd7b4fcf1817ea577053966c240ed314b799e5067795a38"
   },
   {
     "id": "BRC-LG01-LS06",
     "master": "Fachbereiche/BRC/LG01/LS06",
     "file": "pdf/GoodNotes_Phase_durchfuehren_W1.pdf",
     "kind": "phase",
-    "inputHash": "eac974fb601e3e04d0ed422d6f1327c0fc7f78d3d99c81dbd42b77362c605b37",
+    "inputHash": "e0b4010dbe9ea3e3f5efbb0cf868636e9fbfb737a508361593fba407daa062a9",
     "pages": 1,
     "taskNumbers": [
       11
@@ -818,14 +818,14 @@
     "taskIds": [
       "3:1:1"
     ],
-    "sha256": "fb586e0aadcf3928d90c0d59d628db14086efd3a70817726ba7193f6f3601117"
+    "sha256": "818be89b4b453f80ac9416b6748859388151330f6285c16b8104778474db7b77"
   },
   {
     "id": "BRC-LG01-LS06",
     "master": "Fachbereiche/BRC/LG01/LS06",
     "file": "pdf/GoodNotes_Phase_entscheiden_W1.pdf",
     "kind": "phase",
-    "inputHash": "eac974fb601e3e04d0ed422d6f1327c0fc7f78d3d99c81dbd42b77362c605b37",
+    "inputHash": "e0b4010dbe9ea3e3f5efbb0cf868636e9fbfb737a508361593fba407daa062a9",
     "pages": 2,
     "taskNumbers": [
       8,
@@ -837,14 +837,14 @@
       "2:1:3",
       "2:1:4"
     ],
-    "sha256": "8f3c4916db2bd166cb9b662e50128697767e1338da53972690d7a555a66365ea"
+    "sha256": "6f4eef9abd4c7b665813d0999591bc98b46eac47a1ecec933b131aad60e9a979"
   },
   {
     "id": "BRC-LG01-LS06",
     "master": "Fachbereiche/BRC/LG01/LS06",
     "file": "pdf/GoodNotes_Phase_informieren_W1.pdf",
     "kind": "phase",
-    "inputHash": "eac974fb601e3e04d0ed422d6f1327c0fc7f78d3d99c81dbd42b77362c605b37",
+    "inputHash": "e0b4010dbe9ea3e3f5efbb0cf868636e9fbfb737a508361593fba407daa062a9",
     "pages": 3,
     "taskNumbers": [
       1,
@@ -858,14 +858,14 @@
       "0:1:7",
       "0:1:10"
     ],
-    "sha256": "4ddd3eb215a21d7e9eedf9add55a999255bda73b046b3d99502a72dd3ef037af"
+    "sha256": "949345bfdc1c74c8709e9b8d690d171e226c83a070b564c0831643d7e2c0f1fa"
   },
   {
     "id": "BRC-LG01-LS06",
     "master": "Fachbereiche/BRC/LG01/LS06",
     "file": "pdf/GoodNotes_Phase_planen_W1.pdf",
     "kind": "phase",
-    "inputHash": "eac974fb601e3e04d0ed422d6f1327c0fc7f78d3d99c81dbd42b77362c605b37",
+    "inputHash": "e0b4010dbe9ea3e3f5efbb0cf868636e9fbfb737a508361593fba407daa062a9",
     "pages": 2,
     "taskNumbers": [
       5,
@@ -877,14 +877,14 @@
       "1:1:3",
       "1:1:5"
     ],
-    "sha256": "55047affa2444a616f59137033f9f5d835ee02a556ffa23486ca76182fe6baf6"
+    "sha256": "61c670f8046bb20f15af8c73fbcb47afe4ee0b682022cefc5bd7ec6a2613e6b3"
   },
   {
     "id": "BRC-LG01-LS06",
     "master": "Fachbereiche/BRC/LG01/LS06",
     "file": "pdf/GoodNotes_Phase_reflektieren_W1.pdf",
     "kind": "phase",
-    "inputHash": "eac974fb601e3e04d0ed422d6f1327c0fc7f78d3d99c81dbd42b77362c605b37",
+    "inputHash": "e0b4010dbe9ea3e3f5efbb0cf868636e9fbfb737a508361593fba407daa062a9",
     "pages": 1,
     "taskNumbers": [
       13
@@ -892,14 +892,14 @@
     "taskIds": [
       "5:1:1"
     ],
-    "sha256": "42ac7b06545e71865e96461eda4f2c2a9ed9b0105bca2ebdff3dab836c2b8d77"
+    "sha256": "ead0e904623bbb87f64eabfcd81f98477ae7db34390d9fbc6313f72e5e3f3aab"
   },
   {
     "id": "BRC-LG01-LS06",
     "master": "Fachbereiche/BRC/LG01/LS06",
     "file": "pdf/LG01_LS06_Gesamtdruck_A4.pdf",
     "kind": "print",
-    "inputHash": "eac974fb601e3e04d0ed422d6f1327c0fc7f78d3d99c81dbd42b77362c605b37",
+    "inputHash": "e0b4010dbe9ea3e3f5efbb0cf868636e9fbfb737a508361593fba407daa062a9",
     "pages": 41,
     "taskNumbers": [
       1,
@@ -931,14 +931,14 @@
       "4:1:1",
       "5:1:1"
     ],
-    "sha256": "9d686620b826b78cf4b8bdd6fdc708f8b34323eda697a6c1100d2a6b23118ab0"
+    "sha256": "9708969acc0eb38a390c336f60e4f1edc9eb584b0b6d4c4b305bb954c784ca85"
   },
   {
     "id": "BRC-LG05-LS05",
     "master": "Fachbereiche/BRC/LG05/LS05",
     "file": "pdf/GoodNotes_Arbeitsheft_LS05_Weg1.pdf",
     "kind": "workbook",
-    "inputHash": "1f658fb041a3bc279eec0770df0ad3f04e0af96dcc18e6a2922bdfcaddc5084c",
+    "inputHash": "97ba1f8aabaa74fe8e208df2df85278d0c155d5746baf362d4f1b147cc8606c5",
     "pages": 17,
     "taskNumbers": [
       1,
@@ -974,14 +974,14 @@
       "5:1:1",
       "5:1:2"
     ],
-    "sha256": "c6607c19d4c16d3b5b1eac36cd0d861b92c6e16d0906a494af0929a103b260c3"
+    "sha256": "3347317bd94333d50ebe186e0698b152cb85bf0ef888e2a85041816936aeb892"
   },
   {
     "id": "BRC-LG05-LS05",
     "master": "Fachbereiche/BRC/LG05/LS05",
     "file": "pdf/LS05_Lernpaket_Gesamtdruck_A4.pdf",
     "kind": "print",
-    "inputHash": "1f658fb041a3bc279eec0770df0ad3f04e0af96dcc18e6a2922bdfcaddc5084c",
+    "inputHash": "97ba1f8aabaa74fe8e208df2df85278d0c155d5746baf362d4f1b147cc8606c5",
     "pages": 29,
     "taskNumbers": [
       1,
@@ -1017,14 +1017,14 @@
       "5:1:1",
       "5:1:2"
     ],
-    "sha256": "cafaefce9b8d088de8cb53bd1c61828a14d47cc811c5e58d7ab622311ee0fb5a"
+    "sha256": "9701ea0b0b1b6fe3f769c580446d872e6a4a61c971229755ae348fb6e2eebc71"
   },
   {
     "id": "BRC-LG05-LS05",
     "master": "Fachbereiche/BRC/LG05/LS05",
     "file": "pdf/pages/bewerten-W1.pdf",
     "kind": "phase",
-    "inputHash": "1f658fb041a3bc279eec0770df0ad3f04e0af96dcc18e6a2922bdfcaddc5084c",
+    "inputHash": "97ba1f8aabaa74fe8e208df2df85278d0c155d5746baf362d4f1b147cc8606c5",
     "pages": 2,
     "taskNumbers": [
       12,
@@ -1034,14 +1034,14 @@
       "4:1:1",
       "4:1:2"
     ],
-    "sha256": "2ac3028361b3e20d216b3fc1a34bbf0dfd769b79e3bbbb527a6443987afd4369"
+    "sha256": "70c41c3adf1a5de27aeee3018a57f23f08b7b78829e3c4b6f95bef78cdc27060"
   },
   {
     "id": "BRC-LG05-LS05",
     "master": "Fachbereiche/BRC/LG05/LS05",
     "file": "pdf/pages/durchfuehren-W1.pdf",
     "kind": "phase",
-    "inputHash": "1f658fb041a3bc279eec0770df0ad3f04e0af96dcc18e6a2922bdfcaddc5084c",
+    "inputHash": "97ba1f8aabaa74fe8e208df2df85278d0c155d5746baf362d4f1b147cc8606c5",
     "pages": 3,
     "taskNumbers": [
       10,
@@ -1051,14 +1051,14 @@
       "3:1:1",
       "3:1:2"
     ],
-    "sha256": "3e5539627c38ec15879989d0221911832e2593f461164396a4f0bf7e03136468"
+    "sha256": "1ad50f0c36db7a78122c686b9c01d6f968cc611a22ba6a5ae0c82b98d658e1ce"
   },
   {
     "id": "BRC-LG05-LS05",
     "master": "Fachbereiche/BRC/LG05/LS05",
     "file": "pdf/pages/entscheiden-W1.pdf",
     "kind": "phase",
-    "inputHash": "1f658fb041a3bc279eec0770df0ad3f04e0af96dcc18e6a2922bdfcaddc5084c",
+    "inputHash": "97ba1f8aabaa74fe8e208df2df85278d0c155d5746baf362d4f1b147cc8606c5",
     "pages": 4,
     "taskNumbers": [
       7,
@@ -1070,14 +1070,14 @@
       "2:1:2",
       "2:1:4"
     ],
-    "sha256": "7a1a5e49b205fb462f21fd771718602932f475e3c442dfec6c4f81addae6c9d4"
+    "sha256": "3f038db85a5997481d1312dcc66410996025cc43e94caa7bc2935acdc43ffc67"
   },
   {
     "id": "BRC-LG05-LS05",
     "master": "Fachbereiche/BRC/LG05/LS05",
     "file": "pdf/pages/informieren-W1.pdf",
     "kind": "phase",
-    "inputHash": "1f658fb041a3bc279eec0770df0ad3f04e0af96dcc18e6a2922bdfcaddc5084c",
+    "inputHash": "97ba1f8aabaa74fe8e208df2df85278d0c155d5746baf362d4f1b147cc8606c5",
     "pages": 4,
     "taskNumbers": [
       1,
@@ -1089,14 +1089,14 @@
       "0:1:4",
       "0:1:6"
     ],
-    "sha256": "35538140f2f1c51494825c87b28505fa5710fa9ebfff7e120020cd8584620ed2"
+    "sha256": "090c351556ceeaa625049bee790794eaa6155bc7813d7209ab253c53c99aa22a"
   },
   {
     "id": "BRC-LG05-LS05",
     "master": "Fachbereiche/BRC/LG05/LS05",
     "file": "pdf/pages/planen-W1.pdf",
     "kind": "phase",
-    "inputHash": "1f658fb041a3bc279eec0770df0ad3f04e0af96dcc18e6a2922bdfcaddc5084c",
+    "inputHash": "97ba1f8aabaa74fe8e208df2df85278d0c155d5746baf362d4f1b147cc8606c5",
     "pages": 3,
     "taskNumbers": [
       4,
@@ -1108,14 +1108,14 @@
       "1:1:2",
       "1:1:3"
     ],
-    "sha256": "4da8dbde55d994d2415e36b70ee53bf9ec9f33f73a4439f19ba6f415979e9875"
+    "sha256": "a61f7b52ffeb2110a06705da086e004f4bfd6d11e3c5ff45fb8962299635c403"
   },
   {
     "id": "BRC-LG05-LS05",
     "master": "Fachbereiche/BRC/LG05/LS05",
     "file": "pdf/pages/reflektieren-W1.pdf",
     "kind": "phase",
-    "inputHash": "1f658fb041a3bc279eec0770df0ad3f04e0af96dcc18e6a2922bdfcaddc5084c",
+    "inputHash": "97ba1f8aabaa74fe8e208df2df85278d0c155d5746baf362d4f1b147cc8606c5",
     "pages": 1,
     "taskNumbers": [
       14,
@@ -1125,14 +1125,14 @@
       "5:1:1",
       "5:1:2"
     ],
-    "sha256": "90d7fb1bca4f12871072074073958f8d106178f5cbdada8163039dcd99b35299"
+    "sha256": "af0c64ef4ee729b1edaccdc1c59e7701f01714115555215d89149e07964a32df"
   },
   {
     "id": "BRC-LG05-LS06",
     "master": "Fachbereiche/BRC/LG05/LS06",
     "file": "pdf/GoodNotes_Arbeitsheft_LS06_Weg1.pdf",
     "kind": "workbook",
-    "inputHash": "f1236b2945f6d5a70273a6c41e9d0daa24e1591058679d6f5640c4263e22b1c7",
+    "inputHash": "bde45b4f8d86dc1afad09ce00f89a1d90e7fe449c9da092cc41fb3348cdc64a5",
     "pages": 13,
     "taskNumbers": [
       1,
@@ -1166,14 +1166,14 @@
       "5:1:1",
       "5:1:2"
     ],
-    "sha256": "43fe4e7ebaf04dd6442de58f13e6d10b797ce805f3e1de665516c5d3e0c13fff"
+    "sha256": "169f664b348a2fcd6122ad593912d6aaf0a6e6a8e2374b9d89c433efd6f6709c"
   },
   {
     "id": "BRC-LG05-LS06",
     "master": "Fachbereiche/BRC/LG05/LS06",
     "file": "pdf/LS06_Lernpaket_Gesamtdruck_A4.pdf",
     "kind": "print",
-    "inputHash": "f1236b2945f6d5a70273a6c41e9d0daa24e1591058679d6f5640c4263e22b1c7",
+    "inputHash": "bde45b4f8d86dc1afad09ce00f89a1d90e7fe449c9da092cc41fb3348cdc64a5",
     "pages": 26,
     "taskNumbers": [
       1,
@@ -1207,14 +1207,14 @@
       "5:1:1",
       "5:1:2"
     ],
-    "sha256": "55f7e9c1691f09924e7562c0244505e3fc5f60ea245794736dedc11aa9e1dfcf"
+    "sha256": "42a22c77e612de37c1c7058e597ea31507f674841ce33b8a9bc8b508ec3ec28e"
   },
   {
     "id": "BRC-LG05-LS06",
     "master": "Fachbereiche/BRC/LG05/LS06",
     "file": "pdf/pages/bewerten-W1.pdf",
     "kind": "phase",
-    "inputHash": "f1236b2945f6d5a70273a6c41e9d0daa24e1591058679d6f5640c4263e22b1c7",
+    "inputHash": "bde45b4f8d86dc1afad09ce00f89a1d90e7fe449c9da092cc41fb3348cdc64a5",
     "pages": 2,
     "taskNumbers": [
       11,
@@ -1224,14 +1224,14 @@
       "4:1:1",
       "4:1:2"
     ],
-    "sha256": "c268dbf304e03dead05c9d854dc007e0a551f04518de2118702f546c0820632a"
+    "sha256": "d039668574f3304332d496081cae5f52a36257b195a65e6be00c90e788032eed"
   },
   {
     "id": "BRC-LG05-LS06",
     "master": "Fachbereiche/BRC/LG05/LS06",
     "file": "pdf/pages/durchfuehren-W1.pdf",
     "kind": "phase",
-    "inputHash": "f1236b2945f6d5a70273a6c41e9d0daa24e1591058679d6f5640c4263e22b1c7",
+    "inputHash": "bde45b4f8d86dc1afad09ce00f89a1d90e7fe449c9da092cc41fb3348cdc64a5",
     "pages": 2,
     "taskNumbers": [
       10
@@ -1239,14 +1239,14 @@
     "taskIds": [
       "3:1:1"
     ],
-    "sha256": "eee3162a26c29ef2719010ccf730a925386e377beb24b603817424c6f092ad87"
+    "sha256": "f39c5800e685b04d7605384087026e744a23e9c18866bc87b95e353da5a517e3"
   },
   {
     "id": "BRC-LG05-LS06",
     "master": "Fachbereiche/BRC/LG05/LS06",
     "file": "pdf/pages/entscheiden-W1.pdf",
     "kind": "phase",
-    "inputHash": "f1236b2945f6d5a70273a6c41e9d0daa24e1591058679d6f5640c4263e22b1c7",
+    "inputHash": "bde45b4f8d86dc1afad09ce00f89a1d90e7fe449c9da092cc41fb3348cdc64a5",
     "pages": 2,
     "taskNumbers": [
       7,
@@ -1258,14 +1258,14 @@
       "2:1:2",
       "2:1:3"
     ],
-    "sha256": "53b5c5564f0c608de4cdc0904bb7c26342fdb6cb516ce25d0987fac975e0e18c"
+    "sha256": "231c41c946a988e6215aa53fee275f18cee3d0b88d0e2183eb305aa39ba1483b"
   },
   {
     "id": "BRC-LG05-LS06",
     "master": "Fachbereiche/BRC/LG05/LS06",
     "file": "pdf/pages/informieren-W1.pdf",
     "kind": "phase",
-    "inputHash": "f1236b2945f6d5a70273a6c41e9d0daa24e1591058679d6f5640c4263e22b1c7",
+    "inputHash": "bde45b4f8d86dc1afad09ce00f89a1d90e7fe449c9da092cc41fb3348cdc64a5",
     "pages": 4,
     "taskNumbers": [
       1,
@@ -1277,14 +1277,14 @@
       "0:1:3",
       "0:1:5"
     ],
-    "sha256": "3610f73f6a80b6f8cef5269cb6bfa2fdec8390107cc721c5c529ced60b09f399"
+    "sha256": "6bba2fb503004f3f4eaeb66e1e58563add7a8d5d9b0b2c79e2547b42b9a5677b"
   },
   {
     "id": "BRC-LG05-LS06",
     "master": "Fachbereiche/BRC/LG05/LS06",
     "file": "pdf/pages/planen-W1.pdf",
     "kind": "phase",
-    "inputHash": "f1236b2945f6d5a70273a6c41e9d0daa24e1591058679d6f5640c4263e22b1c7",
+    "inputHash": "bde45b4f8d86dc1afad09ce00f89a1d90e7fe449c9da092cc41fb3348cdc64a5",
     "pages": 2,
     "taskNumbers": [
       4,
@@ -1296,14 +1296,14 @@
       "1:1:2",
       "1:1:3"
     ],
-    "sha256": "46cd73ba4eac590302fff441684fb92a707dbabaf7d2b20a405eb678042e6322"
+    "sha256": "a583b412cd794467bc3ed22f58146b3973f8c5e29d58b0f22358d4b827bf6818"
   },
   {
     "id": "BRC-LG05-LS06",
     "master": "Fachbereiche/BRC/LG05/LS06",
     "file": "pdf/pages/reflektieren-W1.pdf",
     "kind": "phase",
-    "inputHash": "f1236b2945f6d5a70273a6c41e9d0daa24e1591058679d6f5640c4263e22b1c7",
+    "inputHash": "bde45b4f8d86dc1afad09ce00f89a1d90e7fe449c9da092cc41fb3348cdc64a5",
     "pages": 1,
     "taskNumbers": [
       13,
@@ -1313,14 +1313,14 @@
       "5:1:1",
       "5:1:2"
     ],
-    "sha256": "6bdbf78ee7ff4f3a55e872e02d520ebd4aa0ed8d3afee00890a0a1b62058b14a"
+    "sha256": "458372d4a5082f9da471c3a8175fd9fe406e9328bd4a4ca25bfd9570daf74842"
   },
   {
     "id": "BRC-LG05-LS09",
     "master": "Fachbereiche/BRC/LG05/LS09",
     "file": "pdf/GoodNotes_Arbeitsheft_LS09_Weg1.pdf",
     "kind": "workbook",
-    "inputHash": "a7ef354b2307d55a1cbf22b9572cf1c7cb690b25b9d3a0c797ac83645de6b604",
+    "inputHash": "dcdf867a31b25df283d36d7d6c7eb3f17ccd6cb7ec36033761d311fd79f94bc4",
     "pages": 14,
     "taskNumbers": [
       1,
@@ -1352,14 +1352,14 @@
       "5:1:1",
       "5:1:2"
     ],
-    "sha256": "878aeff49e667d4bfb3a6780f9375ccec0fd41afe67cfa47aec9c191c34ba724"
+    "sha256": "501c25aa09753fde5cce172318e4f6fc9dd5ab296a0a76bf44473b99918caea2"
   },
   {
     "id": "BRC-LG05-LS09",
     "master": "Fachbereiche/BRC/LG05/LS09",
     "file": "pdf/LS09_Lernpaket_Gesamtdruck_A4.pdf",
     "kind": "print",
-    "inputHash": "a7ef354b2307d55a1cbf22b9572cf1c7cb690b25b9d3a0c797ac83645de6b604",
+    "inputHash": "dcdf867a31b25df283d36d7d6c7eb3f17ccd6cb7ec36033761d311fd79f94bc4",
     "pages": 22,
     "taskNumbers": [
       1,
@@ -1391,14 +1391,14 @@
       "5:1:1",
       "5:1:2"
     ],
-    "sha256": "587892115cab587f6499ad9fe0db5dcdccb8034382b3018331fd2b0327fa6165"
+    "sha256": "14a1163a94fa9043ba5940569a08d29352327bb3e880db91245a1c609ff79f3f"
   },
   {
     "id": "BRC-LG05-LS09",
     "master": "Fachbereiche/BRC/LG05/LS09",
     "file": "pdf/pages/bewerten-W1.pdf",
     "kind": "phase",
-    "inputHash": "a7ef354b2307d55a1cbf22b9572cf1c7cb690b25b9d3a0c797ac83645de6b604",
+    "inputHash": "dcdf867a31b25df283d36d7d6c7eb3f17ccd6cb7ec36033761d311fd79f94bc4",
     "pages": 2,
     "taskNumbers": [
       10,
@@ -1408,14 +1408,14 @@
       "4:1:1",
       "4:1:2"
     ],
-    "sha256": "1f4b89938edaca19f555e7a61e880a60da1caf2bddd1320eed5f5ced8d777947"
+    "sha256": "41c6cd902f71072a448d28d74287d74a250e9d025f05329dc4f7246754fa3372"
   },
   {
     "id": "BRC-LG05-LS09",
     "master": "Fachbereiche/BRC/LG05/LS09",
     "file": "pdf/pages/durchfuehren-W1.pdf",
     "kind": "phase",
-    "inputHash": "a7ef354b2307d55a1cbf22b9572cf1c7cb690b25b9d3a0c797ac83645de6b604",
+    "inputHash": "dcdf867a31b25df283d36d7d6c7eb3f17ccd6cb7ec36033761d311fd79f94bc4",
     "pages": 2,
     "taskNumbers": [
       9
@@ -1423,14 +1423,14 @@
     "taskIds": [
       "3:1:1"
     ],
-    "sha256": "0223fbed3745dbe272e857006800b3a3a2e27b1f492218fd631ef3cce6ab1b6c"
+    "sha256": "7a1463e41d2101d4b235164a53183b2b3bdd5ea6902c79f6d95eac42109d4bb6"
   },
   {
     "id": "BRC-LG05-LS09",
     "master": "Fachbereiche/BRC/LG05/LS09",
     "file": "pdf/pages/entscheiden-W1.pdf",
     "kind": "phase",
-    "inputHash": "a7ef354b2307d55a1cbf22b9572cf1c7cb690b25b9d3a0c797ac83645de6b604",
+    "inputHash": "dcdf867a31b25df283d36d7d6c7eb3f17ccd6cb7ec36033761d311fd79f94bc4",
     "pages": 3,
     "taskNumbers": [
       6,
@@ -1442,14 +1442,14 @@
       "2:1:2",
       "2:1:3"
     ],
-    "sha256": "98d32d7d752d8ff839924ec9d313437aa76d3f7f535d7d50e08b1df03b314be8"
+    "sha256": "a1e840aee4d068e19c0bc0a0f8adc8457fe3c677979646c7a249f3a3e4a1f1ee"
   },
   {
     "id": "BRC-LG05-LS09",
     "master": "Fachbereiche/BRC/LG05/LS09",
     "file": "pdf/pages/informieren-W1.pdf",
     "kind": "phase",
-    "inputHash": "a7ef354b2307d55a1cbf22b9572cf1c7cb690b25b9d3a0c797ac83645de6b604",
+    "inputHash": "dcdf867a31b25df283d36d7d6c7eb3f17ccd6cb7ec36033761d311fd79f94bc4",
     "pages": 4,
     "taskNumbers": [
       1,
@@ -1461,14 +1461,14 @@
       "0:1:3",
       "0:1:5"
     ],
-    "sha256": "b819fc7159bd669ddb69517994187b664726b62417b5157afbbef3f0c643688e"
+    "sha256": "b20d262071f977622da03560b6f01334d79fab17a58fc18ae8ea03715ecb61b0"
   },
   {
     "id": "BRC-LG05-LS09",
     "master": "Fachbereiche/BRC/LG05/LS09",
     "file": "pdf/pages/planen-W1.pdf",
     "kind": "phase",
-    "inputHash": "a7ef354b2307d55a1cbf22b9572cf1c7cb690b25b9d3a0c797ac83645de6b604",
+    "inputHash": "dcdf867a31b25df283d36d7d6c7eb3f17ccd6cb7ec36033761d311fd79f94bc4",
     "pages": 2,
     "taskNumbers": [
       4,
@@ -1478,14 +1478,14 @@
       "1:1:1",
       "1:1:2"
     ],
-    "sha256": "8143aaff070958889300c1f1ff38d5f6804b0d9228a41008f238777db4433fd0"
+    "sha256": "157c633c438032f781582d5baf8ea37a9606fc474552aebfeff61748b32983cb"
   },
   {
     "id": "BRC-LG05-LS09",
     "master": "Fachbereiche/BRC/LG05/LS09",
     "file": "pdf/pages/reflektieren-W1.pdf",
     "kind": "phase",
-    "inputHash": "a7ef354b2307d55a1cbf22b9572cf1c7cb690b25b9d3a0c797ac83645de6b604",
+    "inputHash": "dcdf867a31b25df283d36d7d6c7eb3f17ccd6cb7ec36033761d311fd79f94bc4",
     "pages": 1,
     "taskNumbers": [
       12,
@@ -1495,14 +1495,14 @@
       "5:1:1",
       "5:1:2"
     ],
-    "sha256": "e483b0454680d2a04584b5b2fdbfea03ecf87490edd7e92a5f91d384959cb5c8"
+    "sha256": "f6914e704066f758b03a1cca0c5c11930df3c85e2b61b94fb25ed3550044127f"
   },
   {
     "id": "BRC-LG05-LS10",
     "master": "Fachbereiche/BRC/LG05/LS10",
     "file": "pdf/GoodNotes_Arbeitsheft_LS10_Weg1.pdf",
     "kind": "workbook",
-    "inputHash": "dd1edb565974c497d2541ae43b332f100bb62df24f969b1d08bdc7377def7949",
+    "inputHash": "4c705befc9a7b4b230e61abf356e88f86d713dc2905d44b51de9568b04057cdc",
     "pages": 19,
     "taskNumbers": [
       1,
@@ -1542,14 +1542,14 @@
       "5:1:2",
       "5:1:3"
     ],
-    "sha256": "7817b284cf33fe49e9563758882d134a9231ff9e8b8a33b9faf3342c08151527"
+    "sha256": "fd96a34ff413aefff5414d8215cd48cef2ea76e65ca301b11ea699961de7a42a"
   },
   {
     "id": "BRC-LG05-LS10",
     "master": "Fachbereiche/BRC/LG05/LS10",
     "file": "pdf/LS10_Lernpaket_Gesamtdruck_A4.pdf",
     "kind": "print",
-    "inputHash": "dd1edb565974c497d2541ae43b332f100bb62df24f969b1d08bdc7377def7949",
+    "inputHash": "4c705befc9a7b4b230e61abf356e88f86d713dc2905d44b51de9568b04057cdc",
     "pages": 25,
     "taskNumbers": [
       1,
@@ -1589,14 +1589,14 @@
       "5:1:2",
       "5:1:3"
     ],
-    "sha256": "dfd03ae259f9c4cde5d302de9605a39d32b0c95eb7fba57116ac3a59e2493091"
+    "sha256": "0c355e8724722ebed350dcbae5fafe0da7a36978b19e59c7ca4dfb36fd5ee7f2"
   },
   {
     "id": "BRC-LG05-LS10",
     "master": "Fachbereiche/BRC/LG05/LS10",
     "file": "pdf/pages/bewerten-W1.pdf",
     "kind": "phase",
-    "inputHash": "dd1edb565974c497d2541ae43b332f100bb62df24f969b1d08bdc7377def7949",
+    "inputHash": "4c705befc9a7b4b230e61abf356e88f86d713dc2905d44b51de9568b04057cdc",
     "pages": 3,
     "taskNumbers": [
       12,
@@ -1608,14 +1608,14 @@
       "4:1:2",
       "4:1:3"
     ],
-    "sha256": "90ed9cb096d56fd6aa8b94314bcb47ec143c8570831c38a19a912acb127d5544"
+    "sha256": "5ca17bdedaeb1d8e239727b17c5912f8e2a52ad7ce94d7ba6bf06bd2c5a10995"
   },
   {
     "id": "BRC-LG05-LS10",
     "master": "Fachbereiche/BRC/LG05/LS10",
     "file": "pdf/pages/durchfuehren-W1.pdf",
     "kind": "phase",
-    "inputHash": "dd1edb565974c497d2541ae43b332f100bb62df24f969b1d08bdc7377def7949",
+    "inputHash": "4c705befc9a7b4b230e61abf356e88f86d713dc2905d44b51de9568b04057cdc",
     "pages": 3,
     "taskNumbers": [
       10,
@@ -1625,14 +1625,14 @@
       "3:1:1",
       "3:1:2"
     ],
-    "sha256": "9cba9a508caa4dd488732d24d7ed726e6a9c0699da1feaca92e1af355f3a7c7d"
+    "sha256": "e70923c27f19fc1ac7602a4eac9069dbaf1d421fae1ef11491c0fde7e5906b52"
   },
   {
     "id": "BRC-LG05-LS10",
     "master": "Fachbereiche/BRC/LG05/LS10",
     "file": "pdf/pages/entscheiden-W1.pdf",
     "kind": "phase",
-    "inputHash": "dd1edb565974c497d2541ae43b332f100bb62df24f969b1d08bdc7377def7949",
+    "inputHash": "4c705befc9a7b4b230e61abf356e88f86d713dc2905d44b51de9568b04057cdc",
     "pages": 4,
     "taskNumbers": [
       7,
@@ -1644,14 +1644,14 @@
       "2:1:2",
       "2:1:3"
     ],
-    "sha256": "d635516b51c7b2b18c9fd1804507e481085bfaf7152df066423efb83c98d0eb3"
+    "sha256": "0d9a4d8017ef66a5a0d018006bad02dfdbe29934dac623ac0ba5401017c6083c"
   },
   {
     "id": "BRC-LG05-LS10",
     "master": "Fachbereiche/BRC/LG05/LS10",
     "file": "pdf/pages/informieren-W1.pdf",
     "kind": "phase",
-    "inputHash": "dd1edb565974c497d2541ae43b332f100bb62df24f969b1d08bdc7377def7949",
+    "inputHash": "4c705befc9a7b4b230e61abf356e88f86d713dc2905d44b51de9568b04057cdc",
     "pages": 4,
     "taskNumbers": [
       1,
@@ -1663,14 +1663,14 @@
       "0:1:3",
       "0:1:5"
     ],
-    "sha256": "4e1603a27c2b86d6325183bc97374504f33c7eb9fac2a6566503f5956b2bd672"
+    "sha256": "a820e0aab8a3c5136931dbc58d2f9c2f42802261e88acfcfc9d5f9badc9201b4"
   },
   {
     "id": "BRC-LG05-LS10",
     "master": "Fachbereiche/BRC/LG05/LS10",
     "file": "pdf/pages/planen-W1.pdf",
     "kind": "phase",
-    "inputHash": "dd1edb565974c497d2541ae43b332f100bb62df24f969b1d08bdc7377def7949",
+    "inputHash": "4c705befc9a7b4b230e61abf356e88f86d713dc2905d44b51de9568b04057cdc",
     "pages": 3,
     "taskNumbers": [
       4,
@@ -1682,14 +1682,14 @@
       "1:1:2",
       "1:1:3"
     ],
-    "sha256": "92c3cbff180484077925ae21afb1c6059a3724ea1c8227ed97961cc63d331761"
+    "sha256": "de381bb392b45e5489b80e203b36189570cdb83501d214071120bd673b29f312"
   },
   {
     "id": "BRC-LG05-LS10",
     "master": "Fachbereiche/BRC/LG05/LS10",
     "file": "pdf/pages/reflektieren-W1.pdf",
     "kind": "phase",
-    "inputHash": "dd1edb565974c497d2541ae43b332f100bb62df24f969b1d08bdc7377def7949",
+    "inputHash": "4c705befc9a7b4b230e61abf356e88f86d713dc2905d44b51de9568b04057cdc",
     "pages": 2,
     "taskNumbers": [
       15,
@@ -1701,14 +1701,14 @@
       "5:1:2",
       "5:1:3"
     ],
-    "sha256": "2a019fe24f00a0a41a783c4145c0b98da302d637f5a8317e3f84d282daa02fed"
+    "sha256": "2dccadc82578850a8488c94c206466451a411b51601e3243d1b243a747239d49"
   },
   {
     "id": "LS-MASTER",
     "master": "Vorlagen/LS-Master",
     "file": "pdf/GoodNotes_LG01_LS03_W1.pdf",
     "kind": "workbook",
-    "inputHash": "f34a6fda72359f7c621679604fa83d89e28e638cebe7310866cf7284b2f823fb",
+    "inputHash": "f3ed51f270fada0f87161e587994639749591bae615af11d638a7fdea5cd1eda",
     "pages": 12,
     "taskNumbers": [
       1,
@@ -1742,14 +1742,14 @@
       "4:1:1",
       "5:1:1"
     ],
-    "sha256": "4fe8d3faa2efaab8e2d6e13f526e8c19c282a2be1bf66dd3eb94bc974cfef8da"
+    "sha256": "75b822251f3052ec9a994dd151cbbe78d72dacd94039c05904a6ab530633647f"
   },
   {
     "id": "LS-MASTER",
     "master": "Vorlagen/LS-Master",
     "file": "pdf/GoodNotes_Phase_bewerten_W1.pdf",
     "kind": "phase",
-    "inputHash": "f34a6fda72359f7c621679604fa83d89e28e638cebe7310866cf7284b2f823fb",
+    "inputHash": "f3ed51f270fada0f87161e587994639749591bae615af11d638a7fdea5cd1eda",
     "pages": 1,
     "taskNumbers": [
       13
@@ -1757,14 +1757,14 @@
     "taskIds": [
       "4:1:1"
     ],
-    "sha256": "1edbfea3ddee663bb941bf009da9eb81c71280ac9879a791b8770969aaa0d2b8"
+    "sha256": "a3f1c913b793b58b6f49a39796338ef8d54dbc7db041bc2818bd5ceb5b3661e2"
   },
   {
     "id": "LS-MASTER",
     "master": "Vorlagen/LS-Master",
     "file": "pdf/GoodNotes_Phase_durchfuehren_W1.pdf",
     "kind": "phase",
-    "inputHash": "f34a6fda72359f7c621679604fa83d89e28e638cebe7310866cf7284b2f823fb",
+    "inputHash": "f3ed51f270fada0f87161e587994639749591bae615af11d638a7fdea5cd1eda",
     "pages": 1,
     "taskNumbers": [
       12
@@ -1772,14 +1772,14 @@
     "taskIds": [
       "3:1:1"
     ],
-    "sha256": "40f36e208d39f36b01a6ca9f6fee056e8f32890f6afab658eb87202742a6674c"
+    "sha256": "3612d7bfccfb3f81af2dd971d21beeae3ce010af3b7d1fc3d749b2ff956cb169"
   },
   {
     "id": "LS-MASTER",
     "master": "Vorlagen/LS-Master",
     "file": "pdf/GoodNotes_Phase_entscheiden_W1.pdf",
     "kind": "phase",
-    "inputHash": "f34a6fda72359f7c621679604fa83d89e28e638cebe7310866cf7284b2f823fb",
+    "inputHash": "f3ed51f270fada0f87161e587994639749591bae615af11d638a7fdea5cd1eda",
     "pages": 2,
     "taskNumbers": [
       9,
@@ -1791,14 +1791,14 @@
       "2:1:3",
       "2:1:4"
     ],
-    "sha256": "9a980b4f77ff6705703bae2a5057f3a944f1721545225dba518cc91005cb4c8e"
+    "sha256": "5e7a1918448baaf59cf5b3156bdc46b036d7d6ce3e025e5ad8d6b17e1dd13a70"
   },
   {
     "id": "LS-MASTER",
     "master": "Vorlagen/LS-Master",
     "file": "pdf/GoodNotes_Phase_informieren_W1.pdf",
     "kind": "phase",
-    "inputHash": "f34a6fda72359f7c621679604fa83d89e28e638cebe7310866cf7284b2f823fb",
+    "inputHash": "f3ed51f270fada0f87161e587994639749591bae615af11d638a7fdea5cd1eda",
     "pages": 4,
     "taskNumbers": [
       1,
@@ -1812,14 +1812,14 @@
       "0:1:6",
       "0:1:8"
     ],
-    "sha256": "e367dd1069c69c255b68abc3b7e256908151a430a11b6abf5ca20a9d885e1ff4"
+    "sha256": "bb454ed7a6c2a5adfc2dd7e4de5b45f034e49e7ca8a6108758f37621fb818aa4"
   },
   {
     "id": "LS-MASTER",
     "master": "Vorlagen/LS-Master",
     "file": "pdf/GoodNotes_Phase_planen_W1.pdf",
     "kind": "phase",
-    "inputHash": "f34a6fda72359f7c621679604fa83d89e28e638cebe7310866cf7284b2f823fb",
+    "inputHash": "f3ed51f270fada0f87161e587994639749591bae615af11d638a7fdea5cd1eda",
     "pages": 3,
     "taskNumbers": [
       5,
@@ -1833,14 +1833,14 @@
       "1:1:3",
       "1:1:4"
     ],
-    "sha256": "2909caae43d49980b4ab79ef2ec5ae27ba1a82c19a4425b6a552c7e1d7f6c10e"
+    "sha256": "94ca4f1b0673f5243b7bf56a747945db6733ce54d19f480b76ef8fa49f7b7f83"
   },
   {
     "id": "LS-MASTER",
     "master": "Vorlagen/LS-Master",
     "file": "pdf/GoodNotes_Phase_reflektieren_W1.pdf",
     "kind": "phase",
-    "inputHash": "f34a6fda72359f7c621679604fa83d89e28e638cebe7310866cf7284b2f823fb",
+    "inputHash": "f3ed51f270fada0f87161e587994639749591bae615af11d638a7fdea5cd1eda",
     "pages": 1,
     "taskNumbers": [
       14
@@ -1848,14 +1848,14 @@
     "taskIds": [
       "5:1:1"
     ],
-    "sha256": "052dd87789aad039c87cd6de7147697b7c1d020f81a199ac1a7d4385fba12e7e"
+    "sha256": "3967c75c4da741b0bebf1eed722b6596b9e0f6fe15d0062d1704075f6dde9ca7"
   },
   {
     "id": "LS-MASTER",
     "master": "Vorlagen/LS-Master",
     "file": "pdf/LG01_LS03_Gesamtdruck_A4.pdf",
     "kind": "print",
-    "inputHash": "f34a6fda72359f7c621679604fa83d89e28e638cebe7310866cf7284b2f823fb",
+    "inputHash": "f3ed51f270fada0f87161e587994639749591bae615af11d638a7fdea5cd1eda",
     "pages": 41,
     "taskNumbers": [
       1,
@@ -1889,14 +1889,14 @@
       "4:1:1",
       "5:1:1"
     ],
-    "sha256": "1cce812f224e62ea4546e44d3cc351e08fe4c6a72c4f7b393999390f9f410504"
+    "sha256": "82800616c9224a513fb5c00833e3629ebc0ae4d03e4ede200484cb089df24001"
   },
   {
     "id": "VORLAGE-TRADIERT",
     "master": "Vorlagen/Lernsituation_tradiert",
     "file": "pdf/Gesamtdruck_LS1_1_Stufe1_A4.pdf",
     "kind": "print",
-    "inputHash": "751b4eda68a6ccd4f26d92ce0fd5c6b259c5ae5469a50a7f8a123ac6922a461d",
+    "inputHash": "d3268cb98843972c9c86b252aa9dc0e3092683dce7d009d91109b35a16660375",
     "pages": 86,
     "taskNumbers": [
       1,
@@ -1940,14 +1940,14 @@
       "5:1:2",
       "5:1:3"
     ],
-    "sha256": "392410ce3df0c9ae95c61fc7be40d453c89526b83fceffdbe4af5967e538872c"
+    "sha256": "656a18dad2c1027230f96b80491cb6ce63a2eaeff055e657ac744e37bb340b00"
   },
   {
     "id": "VORLAGE-TRADIERT",
     "master": "Vorlagen/Lernsituation_tradiert",
     "file": "pdf/GoodNotes_Arbeitsheft_LS1_1.pdf",
     "kind": "workbook",
-    "inputHash": "751b4eda68a6ccd4f26d92ce0fd5c6b259c5ae5469a50a7f8a123ac6922a461d",
+    "inputHash": "d3268cb98843972c9c86b252aa9dc0e3092683dce7d009d91109b35a16660375",
     "pages": 17,
     "taskNumbers": [
       1,
@@ -1991,14 +1991,14 @@
       "5:1:2",
       "5:1:3"
     ],
-    "sha256": "bcc6c4ff803535b8eaaeddb77580c332c47d6fbc9e3944d406b227db046ef49f"
+    "sha256": "aca0104a73c946c590f3cc0418b2e41ef323992721b917d1545c61786e1b69af"
   },
   {
     "id": "VORLAGE-TRADIERT",
     "master": "Vorlagen/Lernsituation_tradiert",
     "file": "pdf/GoodNotes_Phase_bewerten_W1.pdf",
     "kind": "phase",
-    "inputHash": "751b4eda68a6ccd4f26d92ce0fd5c6b259c5ae5469a50a7f8a123ac6922a461d",
+    "inputHash": "d3268cb98843972c9c86b252aa9dc0e3092683dce7d009d91109b35a16660375",
     "pages": 3,
     "taskNumbers": [
       13,
@@ -2012,14 +2012,14 @@
       "4:1:3",
       "4:1:4"
     ],
-    "sha256": "7025186ff1807ff1dbd34d089d07004e6920276e59211988e20322399020f0c9"
+    "sha256": "b6c04fc5359bb5cde4192d1a8fa17f090a2739f4c85d524b9fd26d1968df2dac"
   },
   {
     "id": "VORLAGE-TRADIERT",
     "master": "Vorlagen/Lernsituation_tradiert",
     "file": "pdf/GoodNotes_Phase_durchfuehren_W1.pdf",
     "kind": "phase",
-    "inputHash": "751b4eda68a6ccd4f26d92ce0fd5c6b259c5ae5469a50a7f8a123ac6922a461d",
+    "inputHash": "d3268cb98843972c9c86b252aa9dc0e3092683dce7d009d91109b35a16660375",
     "pages": 3,
     "taskNumbers": [
       10,
@@ -2031,14 +2031,14 @@
       "3:1:3",
       "3:1:5"
     ],
-    "sha256": "8fa5cdae09f6a844bea5884c4f4ececc20671d9f92826ae1459b465db8fe1475"
+    "sha256": "a61277e91b1c521b1c2845db3e8f84896931a94a8f0899f4ed1a18399f3ec5fd"
   },
   {
     "id": "VORLAGE-TRADIERT",
     "master": "Vorlagen/Lernsituation_tradiert",
     "file": "pdf/GoodNotes_Phase_entscheiden_W1.pdf",
     "kind": "phase",
-    "inputHash": "751b4eda68a6ccd4f26d92ce0fd5c6b259c5ae5469a50a7f8a123ac6922a461d",
+    "inputHash": "d3268cb98843972c9c86b252aa9dc0e3092683dce7d009d91109b35a16660375",
     "pages": 3,
     "taskNumbers": [
       7,
@@ -2050,14 +2050,14 @@
       "2:1:4",
       "2:1:6"
     ],
-    "sha256": "a3af1adefc1dba29e35bf7c0b215e3cc24a2b65b3b56e4d5ce15df80c50a898f"
+    "sha256": "a78f0f1692d8f24d21d9716d15164f540c5b9b7b21daccfe2da2217ccd2aa0d5"
   },
   {
     "id": "VORLAGE-TRADIERT",
     "master": "Vorlagen/Lernsituation_tradiert",
     "file": "pdf/GoodNotes_Phase_informieren_W1.pdf",
     "kind": "phase",
-    "inputHash": "751b4eda68a6ccd4f26d92ce0fd5c6b259c5ae5469a50a7f8a123ac6922a461d",
+    "inputHash": "d3268cb98843972c9c86b252aa9dc0e3092683dce7d009d91109b35a16660375",
     "pages": 3,
     "taskNumbers": [
       1,
@@ -2069,14 +2069,14 @@
       "0:1:3",
       "0:1:5"
     ],
-    "sha256": "8e225112f57e5459f54967fa514a1e4cc595e8fd1310dd69f87d10834c75fbe3"
+    "sha256": "1beae57caa03f2eaefc498f90e46ead04a38e065fd68b75242bd72a33a31f5ac"
   },
   {
     "id": "VORLAGE-TRADIERT",
     "master": "Vorlagen/Lernsituation_tradiert",
     "file": "pdf/GoodNotes_Phase_planen_W1.pdf",
     "kind": "phase",
-    "inputHash": "751b4eda68a6ccd4f26d92ce0fd5c6b259c5ae5469a50a7f8a123ac6922a461d",
+    "inputHash": "d3268cb98843972c9c86b252aa9dc0e3092683dce7d009d91109b35a16660375",
     "pages": 3,
     "taskNumbers": [
       4,
@@ -2088,14 +2088,14 @@
       "1:1:3",
       "1:1:5"
     ],
-    "sha256": "3799c5fef4d8ce8030f1dee0e29e7b4fb5a0a3267054e1a941ae3b031e35a7b8"
+    "sha256": "3c7895ee717b18c5314fde7f481143825519f3370e008a8e97d8b7b142f7e89d"
   },
   {
     "id": "VORLAGE-TRADIERT",
     "master": "Vorlagen/Lernsituation_tradiert",
     "file": "pdf/GoodNotes_Phase_reflektieren_W1.pdf",
     "kind": "phase",
-    "inputHash": "751b4eda68a6ccd4f26d92ce0fd5c6b259c5ae5469a50a7f8a123ac6922a461d",
+    "inputHash": "d3268cb98843972c9c86b252aa9dc0e3092683dce7d009d91109b35a16660375",
     "pages": 2,
     "taskNumbers": [
       17,
@@ -2107,6 +2107,6 @@
       "5:1:2",
       "5:1:3"
     ],
-    "sha256": "719c272831d2346be02f2220f580292a9bb7ea9963faaf5a6021faea229ff8bc"
+    "sha256": "7ef43638f48263ca086ae5d74359e0527dfd89f8dd06879dbd8b388c2dca6bbb"
   }
 ]

@@ -318,5 +318,10 @@ body[data-mode="1"] .mode-badge{background:#333;color:white}body[data-mode="2"] 
 body.material-reading .lesson-content :is(.role-dossier,.ruler-dossier){background:#fffdf8!important;border:1px solid #d7d1c3;border-radius:3px;box-shadow:0 3px 12px #3a342516}
 @media print{body.material-reading .lesson-content :is(.role-dossier,.ruler-dossier){background:#fff!important;box-shadow:none}}
 
+
+.focus-expiry-hint{margin-top:.6rem;padding:.65rem .75rem;border-left:4px solid #009bd9;border-radius:.35rem;background:#edf5fb;color:#173758;font-size:.88rem;text-align:left}
+.focus-expiry-hint p{margin:0}
+.focus-expiry-hint button{margin-top:.45rem;min-height:44px;white-space:normal}
+
 /* Existing template footer controls use this shared monochrome icon class. */
 .footer-utils{flex-wrap:wrap;align-items:center}.footer-utils [data-document-pdf],.footer-utils [data-editor-link]{display:inline-flex;align-items:center;gap:6px}.footer-action-icon{width:20px;height:20px;flex:none;vertical-align:middle;color:#59636d}
