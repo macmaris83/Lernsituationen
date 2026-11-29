@@ -1,0 +1,305 @@
+{
+  "BRC-LG01-LS01": [
+    [
+      "Geschäftsidee",
+      "Eine Vorstellung davon, welches Problem ein Unternehmen für welche Menschen lösen und womit es Geld verdienen kann."
+    ],
+    [
+      "Zielgruppe",
+      "Die Menschen oder Betriebe, für die ein Angebot besonders nützlich sein soll."
+    ],
+    [
+      "Anspruchsgruppe",
+      "Personen oder Gruppen, die vom Handeln eines Unternehmens betroffen sind oder Erwartungen daran haben."
+    ],
+    [
+      "Betriebsart",
+      "Einordnung eines Betriebs nach seiner typischen Leistung, etwa Herstellung, Handel oder Dienstleistung."
+    ],
+    [
+      "Geschäftsprozess",
+      "Eine Folge zusammenhängender Tätigkeiten, die ein bestimmtes betriebliches Ergebnis hervorbringt."
+    ],
+    [
+      "Ressourcen",
+      "Mittel, die ein Team einsetzen kann, etwa Arbeitszeit, Wissen, Geld oder Ausstattung."
+    ]
+  ],
+  "BRC-LG01-LS02": [
+    [
+      "Standortfaktor",
+      "Ein Merkmal eines Ortes, das für einen Betrieb günstig oder ungünstig sein kann, etwa Verkehrsanbindung oder Miete."
+    ],
+    [
+      "Gründungsfahrplan",
+      "Eine geordnete Übersicht der Schritte, Zuständigkeiten und Termine bis zur Gründung."
+    ],
+    [
+      "Unternehmensberatung",
+      "Externe fachliche Unterstützung, die Informationen und Empfehlungen liefert. Die Entscheidung bleibt beim Gründerteam."
+    ],
+    [
+      "Ressourcencheck",
+      "Prüfung, welche Mittel und Fähigkeiten vorhanden sind und was noch fehlt."
+    ],
+    [
+      "Businessplan",
+      "Ein schriftlicher Plan, der Idee, Markt, Umsetzung und Finanzierung eines Unternehmens aufeinander abstimmt."
+    ]
+  ],
+  "BRC-LG01-LS03": [
+    [
+      "Businessplan",
+      "Ein schriftlicher Plan, der Idee, Markt, Umsetzung und Finanzierung aufeinander abstimmt."
+    ],
+    [
+      "Marketingmix",
+      "Die Abstimmung von Produkt, Preis, Vertrieb und Kommunikation auf das gewählte Angebot und seine Zielgruppe."
+    ],
+    [
+      "Kapitalbedarf",
+      "Der Betrag, den ein Betrieb für Investitionen und den laufenden Start benötigt, bevor ausreichend Geld eingeht."
+    ],
+    [
+      "Zielgruppe",
+      "Die Menschen oder Betriebe, an deren Bedarf der Betrieb sein Angebot ausrichtet."
+    ],
+    [
+      "Wettbewerb",
+      "Die Konkurrenz um Kundschaft zwischen Anbietern, deren Angebote denselben oder einen ähnlichen Bedarf erfüllen."
+    ],
+    [
+      "Eigenkapital",
+      "Mittel, die Eigentümerinnen und Eigentümer selbst einbringen oder im Unternehmen belassen."
+    ]
+  ],
+  "BRC-LG01-LS04": [
+    [
+      "Pitch",
+      "Eine kurze Präsentation, die ein Vorhaben und die Begründung für eine gewünschte Entscheidung auf den Punkt bringt."
+    ],
+    [
+      "Business Angel",
+      "Eine private Person, die eigenes Geld in junge Unternehmen investiert und häufig Erfahrung oder Kontakte einbringt."
+    ],
+    [
+      "Kapitalanfrage",
+      "Eine Bitte um Finanzierung, die zeigt, wie viel Geld gebraucht wird und wofür es eingesetzt werden soll."
+    ],
+    [
+      "Nutzenversprechen",
+      "Eine klare Aussage darüber, welches Problem ein Angebot löst und welchen Vorteil die Zielgruppe davon hat."
+    ],
+    [
+      "Feedback",
+      "Eine konkrete Rückmeldung, anhand derer das Team erkennt, was verständlich war und was es verbessern kann."
+    ]
+  ],
+  "BRC-LG01-LS05": [
+    [
+      "Rechtsform",
+      "Der rechtliche Rahmen eines Unternehmens. Er regelt unter anderem Haftung, Leitung und Beteiligung."
+    ],
+    [
+      "Haftung",
+      "Die Pflicht, im rechtlich vorgesehenen Umfang für Schulden oder andere Verpflichtungen einzustehen."
+    ],
+    [
+      "Einzelunternehmen",
+      "Ein Unternehmen einer einzelnen natürlichen Person, die grundsätzlich auch mit ihrem Privatvermögen haftet."
+    ],
+    [
+      "OHG",
+      "Eine offene Handelsgesellschaft. Ihre Gesellschafter haften grundsätzlich persönlich und unbeschränkt für Gesellschaftsschulden."
+    ],
+    [
+      "KG",
+      "Eine Kommanditgesellschaft. Mindestens ein Gesellschafter haftet unbeschränkt; die Außenhaftung der Kommanditisten ist grundsätzlich begrenzt."
+    ],
+    [
+      "GmbH",
+      "Gesellschaft mit beschränkter Haftung. Für ihre Verbindlichkeiten haftet grundsätzlich das Gesellschaftsvermögen."
+    ],
+    [
+      "Entscheidungsmatrix",
+      "Eine Tabelle, in der Optionen anhand gleicher Kriterien verglichen und bei Bedarf gewichtet werden."
+    ]
+  ],
+  "BRC-LG01-LS06": [
+    [
+      "Kaufvertrag",
+      "Eine Vereinbarung, durch die der Verkäufer die Sache übergeben und das Eigentum verschaffen muss, während der Käufer den vereinbarten Preis zahlen und die Sache abnehmen muss."
+    ],
+    [
+      "Angebot",
+      "Eine hinreichend bestimmte Erklärung, mit deren Annahme ein Vertrag zustande kommen kann."
+    ],
+    [
+      "Annahme",
+      "Die Zustimmung zu einem Angebot. Werden dessen Bedingungen geändert, ist es regelmäßig ein neues Angebot."
+    ],
+    [
+      "Mängelrüge",
+      "Die Mitteilung an den Verkäufer, dass und in welcher Hinsicht die gelieferte Ware mangelhaft ist."
+    ],
+    [
+      "Nacherfüllung",
+      "Ein Anspruch bei mangelhafter Leistung, der beim Kauf grundsätzlich durch Beseitigung des Mangels oder Lieferung einer mangelfreien Sache erfüllt wird."
+    ],
+    [
+      "Skonto",
+      "Ein Preisabzug, wenn eine Rechnung rechtzeitig innerhalb einer dafür eingeräumten Frist bezahlt wird."
+    ]
+  ],
+  "VORLAGE-TRADIERT": [
+    [
+      "Alltagstheorie",
+      "Eine Erklärung aus Erfahrungen und persönlichen Annahmen, die noch nicht systematisch überprüft ist."
+    ],
+    [
+      "Beobachtung",
+      "Das gezielte Wahrnehmen und Festhalten dessen, was in einer Situation sichtbar oder hörbar ist."
+    ],
+    [
+      "Interpretation",
+      "Eine mögliche Deutung einer Beobachtung. Sie sollte von der Beschreibung des Beobachteten getrennt werden."
+    ],
+    [
+      "Wissenschaftliche Erkenntnis",
+      "Eine Aussage, die aus nachvollziehbaren Verfahren und überprüfbaren Belegen gewonnen wurde."
+    ],
+    [
+      "Berufsrolle",
+      "Erwartungen, Aufgaben und Verantwortung, die mit einer beruflichen Tätigkeit verbunden sind."
+    ]
+  ],
+  "LS-MASTER": [
+    [
+      "Businessplan",
+      "Ein schriftlicher Plan, der Idee, Markt, Umsetzung und Finanzierung aufeinander abstimmt."
+    ],
+    [
+      "Marketingmix",
+      "Die Abstimmung von Produkt, Preis, Vertrieb und Kommunikation auf das gewählte Angebot und seine Zielgruppe."
+    ],
+    [
+      "Kapitalbedarf",
+      "Der Betrag, den ein Betrieb für Investitionen und den laufenden Start benötigt, bevor ausreichend Geld eingeht."
+    ],
+    [
+      "Zielgruppe",
+      "Die Menschen oder Betriebe, an deren Bedarf der Betrieb sein Angebot ausrichtet."
+    ],
+    [
+      "Wettbewerb",
+      "Die Konkurrenz um Kundschaft zwischen Anbietern, deren Angebote denselben oder einen ähnlichen Bedarf erfüllen."
+    ],
+    [
+      "Eigenkapital",
+      "Mittel, die Eigentümerinnen und Eigentümer selbst einbringen oder im Unternehmen belassen."
+    ]
+  ],
+  "VORLAGE-FUENF-LERNWEGE": [
+    [
+      "Businessplan",
+      "Ein schriftlicher Plan, der Idee, Markt, Umsetzung und Finanzierung aufeinander abstimmt."
+    ],
+    [
+      "Marketingmix",
+      "Die Abstimmung von Produkt, Preis, Vertrieb und Kommunikation auf das gewählte Angebot und seine Zielgruppe."
+    ],
+    [
+      "Kapitalbedarf",
+      "Der Betrag, den ein Betrieb für Investitionen und den laufenden Start benötigt, bevor ausreichend Geld eingeht."
+    ],
+    [
+      "Zielgruppe",
+      "Die Menschen oder Betriebe, an deren Bedarf der Betrieb sein Angebot ausrichtet."
+    ],
+    [
+      "Wettbewerb",
+      "Die Konkurrenz um Kundschaft zwischen Anbietern, deren Angebote denselben oder einen ähnlichen Bedarf erfüllen."
+    ],
+    [
+      "Eigenkapital",
+      "Mittel, die Eigentümerinnen und Eigentümer selbst einbringen oder im Unternehmen belassen."
+    ]
+  ],
+  "BRC-LG05-LS06": [
+    [
+      "FTE (Full-Time Equivalent)",
+      "Vollzeitäquivalent: Einheit für den Arbeitsumfang einer Vollzeitstelle; Teilzeitstellen werden entsprechend ihrem Anteil an der Vollzeitarbeitszeit berücksichtigt.",
+      "Die gleichzeitig benötigte Besetzung von zehn Personen ist nicht automatisch ein Personalbedarf von zehn Vollzeitäquivalenten."
+    ],
+    [
+      "Zeitautonomie",
+      "Möglichkeit, Lage und Verteilung der eigenen Arbeitszeit innerhalb betrieblicher und gesetzlicher Grenzen mitzugestalten.",
+      "In Modell B planen Teams ihre Schichten mit; die Mindestbesetzung muss trotzdem eingehalten werden."
+    ],
+    [
+      "Flex-Pool",
+      "Freiwilliger Kreis von Beschäftigten, der nach vorheriger Vereinbarung zusätzliche Arbeitseinsätze zur Abdeckung von Bedarfsspitzen übernimmt.",
+      "Modell C nutzt vereinbarte zusätzliche Einsätze, wenn BioCasa vorübergehend mehr Personal benötigt."
+    ],
+    [
+      "Qualifikationszulage",
+      "Zusätzliche Vergütung für nachgewiesene berufliche Fähigkeiten, die über die Anforderungen einer einzelnen Tätigkeit hinausgehen.",
+      "In Modell C erhalten Beschäftigte nach nachgewiesener Mehrfachqualifikation monatlich eine zusätzliche Zahlung."
+    ],
+    [
+      "Schichtzulage",
+      "Zusätzliche Vergütung, die Beschäftigte für Arbeit in bestimmten Schichten als Ausgleich für die damit verbundenen Belastungen erhalten.",
+      "Modell A sieht zusätzlich zum bisherigen Entgelt eine monatliche Zahlung für die Schichtarbeit vor."
+    ],
+    [
+      "Anwesenheitsbonus",
+      "Zusätzliche Zahlung, deren Anspruch daran geknüpft ist, dass Beschäftigte eine vorgegebene Grenze an Fehltagen nicht überschreiten.",
+      "Modell A koppelt eine jährliche Zahlung an höchstens drei Fehltage; mögliche gesundheitliche Fehlanreize sind zu prüfen."
+    ],
+    [
+      "Rücklaufquote",
+      "Prozentualer Anteil der tatsächlich an einer Befragung teilnehmenden Personen an der gesamten dafür angesprochenen Personengruppe.",
+      "Die 52 eingegangenen Antworten werden zu den 64 Beschäftigten ins Verhältnis gesetzt."
+    ],
+    [
+      "Zustimmungsanteil",
+      "Prozentualer Anteil der zustimmenden Personen an allen gültigen Antworten auf eine bestimmte Aussage der Befragung.",
+      "BioCasa ermittelt, welcher Anteil der 52 Befragten die Dienstpläne als zu kurzfristig empfindet."
+    ],
+    [
+      "Krankenquote",
+      "Anteil der krankheitsbedingt ausgefallenen Arbeitstage an allen vorgesehenen Arbeitstagen im jeweils betrachteten Zeitraum, ausgedrückt in Prozent.",
+      "BioCasa vergleicht die Ausfallquote von Produktion und Lager mit dem Vorjahreswert, ohne daraus vorschnell eine Ursache abzuleiten."
+    ],
+    [
+      "Fluktuationsquote",
+      "Prozentuales Verhältnis der Austritte aus dem Unternehmen im Beobachtungsjahr zum durchschnittlichen Personalbestand im gleichen Zeitraum.",
+      "Die Werte für Produktion und Verwaltung beschreiben tatsächliche Austritte und sind von einer bloßen Wechselabsicht zu unterscheiden."
+    ],
+    [
+      "Betriebsvereinbarung",
+      "Gemeinsam von Arbeitgeber und Betriebsrat beschlossene Vereinbarung, die betriebliche Angelegenheiten innerhalb ihres zulässigen Regelungsbereichs verbindlich ordnet.",
+      "Für die BioCasa-Planung werden keine zusätzlichen Vereinbarungen zwischen Geschäftsführung und Betriebsrat als bereits vorhanden unterstellt."
+    ],
+    [
+      "Tarifvertrag",
+      "Vereinbarung einer Gewerkschaft mit einem Arbeitgeber oder Arbeitgeberverband über Arbeitsbedingungen, beispielsweise Entgelt oder Arbeitszeit.",
+      "Das Rechtsmaterial unterscheidet Vereinbarungen der Tarifparteien von gemeinsam mit dem Betriebsrat getroffenen betrieblichen Regelungen."
+    ],
+    [
+      "Akkordlohn",
+      "Entgeltform, bei der die geleistete Arbeitsmenge maßgeblich bestimmt, wie hoch die Vergütung der beschäftigten Person ausfällt.",
+      "Das Rechtsmaterial nennt mengenbezogene Vergütung als Gegenstand, für den Beteiligungsrechte des Betriebsrats zu beachten sind."
+    ],
+    [
+      "Leistungsprämie",
+      "Zusätzliche Zahlung für zuvor festgelegte Leistungen oder Ergebnisse, die neben einer vereinbarten Grundvergütung gewährt wird.",
+      "Eine Prämie kann auf bestimmte Ergebnisse ausgerichtet werden; BioCasa muss dabei mögliche Fehlanreize berücksichtigen."
+    ],
+    [
+      "Zwei-Faktoren-Theorie",
+      "Herzbergs Motivationsmodell unterscheidet Bedingungen, deren Mangel Unzufriedenheit auslösen kann, von arbeitsbezogenen Faktoren, die Zufriedenheit fördern können.",
+      "BioCasa prüft sowohl Entgelt und Arbeitsbedingungen als auch Verantwortung und Entwicklung, statt alle Maßnahmen gleichzusetzen."
+    ]
+  ]
+}
