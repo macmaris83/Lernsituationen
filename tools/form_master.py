@@ -10,6 +10,7 @@ from pathlib import Path
 import re
 
 import master
+import ls_glossary
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = 'Formmaster/manifest.json'
@@ -163,6 +164,9 @@ def plan(root):
             if target in region_targets:
                 raise ValueError(f'Doppelte XP-UI-Zielregion: {target}')
             region_targets.add(target)
+    glossary = spec.get('glossary')
+    # Word lists are package content, not layout: editing one list does not bump unrelated packages.
+    authored = json.loads(master.within(source, glossary['authored']).read_text(encoding='utf-8')) if glossary else {}
     fingerprint = hashlib.sha256(encoded({'manifest': spec, 'sources': {
         name: master.digest(value) for name, value in sorted(source_bytes.items())}})).hexdigest()
     writes, changed = {}, {}
@@ -215,6 +219,8 @@ def plan(root):
                 stage(destination, content, package_changes, folder)
         if spec.get('regions') and not matched:
             raise ValueError(f'{item["id"]}: kein kompatibler XP-UI-Anschluss')
+        if glossary:
+            stage(folder / ls_glossary.ASSETS[2], ls_glossary.data_for(folder, item['id'], authored), package_changes, folder)
         form_changed = item.get('formVersion') != spec['version'] or item.get('formSourceSha256') != fingerprint
         old_version = item['version']
         new_version = max([old_version, spec['version']], key=master.version)
@@ -247,6 +253,8 @@ def plan(root):
             original = page.read_bytes().decode('utf-8')
             value = re.sub(r'(<[^>]+data-package-version[^>]*>\s*Version\s+)[0-9]+\.[0-9]+(?:\.[0-9]+)?',
                            lambda m: m[1] + new_version, original)
+            if glossary and ls_glossary.is_learner_page(page.name):
+                value = ls_glossary.decorate_page(value)
             def cache_key(match):
                 if match[3] not in managed:
                     return match[0]
@@ -257,6 +265,8 @@ def plan(root):
         original = manifest.read_bytes().decode('utf-8')
         value = re.sub(r'(<title>[^<]*? · )[0-9]+\.[0-9]+(?:\.[0-9]+)?(</title>)',
                        lambda m: m[1] + new_version + m[2], original)
+        if glossary:
+            value = ls_glossary.decorate_manifest(value)
         stage(manifest, value.encode(), package_changes, folder)
         if package_changes or form_changed or old_version != new_version:
             changed[item['id']] = sorted(package_changes)

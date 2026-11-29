@@ -6,9 +6,9 @@
   </metadata>
   <organizations default="ORG">
     <organization identifier="ORG" structure="hierarchical">
-      <title>Identität und Nation · 1.8.15</title>
+      <title>Identität und Nation · 1.8.16</title>
       <item identifier="ITEM" identifierref="RES_IDENTITAET_NATION" isvisible="true">
-        <title>Identität und Nation · 1.8.15</title>
+        <title>Identität und Nation · 1.8.16</title>
       </item>
     </organization>
   </organizations>
@@ -120,6 +120,9 @@
       <file href="progress-meta.js" />
       <file href="reflektieren.html" />
       <file href="scorm.html" />
-    </resource>
+          <file href="assets/ls-glossary.css" />
+      <file href="assets/ls-glossary.js" />
+      <file href="assets/ls-glossary-data.js" />
+</resource>
   </resources>
 </manifest>

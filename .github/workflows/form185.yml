@@ -32,6 +32,10 @@ jobs:
         env:
           NODE_PATH: /tmp/form185-tests/node_modules
         run: node tools/test_form185_browser.cjs
+      - name: Glossar, Suche und Lupenfunktion prüfen
+        env:
+          NODE_PATH: /tmp/form185-tests/node_modules
+        run: node tools/test_ls_glossary.cjs
       - name: Materialoberflächen und unveränderte Materialtexte prüfen
         if: always()
         env:

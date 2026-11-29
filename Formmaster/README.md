@@ -151,3 +151,21 @@ Beschriftungen und die vorhandene Phasennavigation bleiben lesbar.
 `assets/points-ui.js` stellt für jede Lernsituation ein Gesamtbudget von 100 XP sicher. Ohne Fachbegriffscheck bleibt das Verhältnis von Aufgaben zu Handlungssituation 5:3 (62,5 zu 37,5 XP); bestehende 100-XP-Verteilungen mit Fachbegriffscheck bleiben erhalten. Die Fortschrittsdaten und Freischaltungen werden nicht durch UI-Werte ersetzt.
 
 `assets/material-access.js` ordnet die bisher pauschal als PDF dargestellten BRC-LG01-Materialien und den LS-Master anhand ihrer tatsächlichen Dokumentart passenden Outlook-, Teams-, OneNote-, SAP- oder Acrobat-Oberflächen zu. Der originale Materialinhalt bleibt bestehen. Bereits passende LG05- und Geschichtsoberflächen behalten ihre Darstellung.
+
+### Glossar mit Lupenfunktion
+
+Der Formmaster ergänzt die Lernseiten, ohne die Aufträge oder ihre Daten zu
+ändern. Die Lupe öffnet den jeweiligen Fachbegriff in einem Suchdialog in
+derselben Seite. Fokus und aktuelle Aufgabe bleiben erhalten. Der Glossarbutton
+ist auf jeder Lernseite erreichbar, auch wenn im sichtbaren Text kein Begriff
+markiert ist. Im Unterricht gespeicherte Daten werden nicht beschrieben.
+
+Wenn ein Fachbegriffscheck vorhanden ist, übernehmen wir seine Definitionen und
+Fallbezüge. Zusätzliche oder sonst fehlende Fachbegriffe stehen in
+`Formmaster/glossar-fachbegriffe.json` unter der Paket-ID. Beim Hinzufügen
+eines neuen Masters muss eine dieser Quellen vorliegen. Der Export erzeugt die
+einzelnen Glossardateien reproduzierbar; diese Dateien nicht separat bearbeiten.
+Die BFSdual-Zweige mit eigener Runtime und bereits vorhandenen Lupen werden
+nicht mit den BRC-/Geschichtspaketen überschrieben.
+
+Test: `node tools/test_ls_glossary.cjs` (Playwright und Chromium).

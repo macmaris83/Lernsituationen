@@ -117,6 +117,9 @@
       <file href="progress-meta.js" />
       <file href="reflektieren.html" />
       <file href="scorm.html" />
-    <file href="assets/revision185-core.js"/><file href="assets/package-completion.js"/><file href="assets/package-completion.css"/></resource>
+    <file href="assets/revision185-core.js"/><file href="assets/package-completion.js"/><file href="assets/package-completion.css"/>      <file href="assets/ls-glossary.css" />
+      <file href="assets/ls-glossary.js" />
+      <file href="assets/ls-glossary-data.js" />
+</resource>
   </resources>
 </manifest>

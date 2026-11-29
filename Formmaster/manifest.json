@@ -6,7 +6,10 @@
     "packageVersion": "1.8.8",
     "commit": "716c0f49e227706fec9a33f544db26cc17052d5d"
   },
+  "glossary": {"authored": "glossar-fachbegriffe.json"},
   "files": [
+    {"source": "assets/ls-glossary.css", "target": "assets/ls-glossary.css"},
+    {"source": "assets/ls-glossary.js", "target": "assets/ls-glossary.js"},
     {
       "source": "assets/styles.css",
       "target": "assets/styles.css",
