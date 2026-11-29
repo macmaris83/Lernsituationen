@@ -60,8 +60,18 @@
   }
   search.addEventListener('input', () => draw());
   launch.addEventListener('click', () => open('', launch));
-  close.addEventListener('click', () => modal.close());
-  modal.addEventListener('close', () => { if (trigger?.isConnected) trigger.focus(); });
+  function dismiss() {
+    modal.close();
+    if (trigger?.isConnected) trigger.focus();
+  }
+  close.addEventListener('click', dismiss);
+  modal.addEventListener('keydown', event => {
+    // The search input can consume Escape to clear its value in Chromium.
+    if (event.key !== 'Escape' || event.isComposing) return;
+    event.preventDefault();
+    event.stopPropagation();
+    dismiss();
+  });
   const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const known = new Map(ordered.map(x => [x.term.toLocaleLowerCase('de'), x.term]));
   const matches = new RegExp('(?<![\\p{L}\\p{N}])(' +
