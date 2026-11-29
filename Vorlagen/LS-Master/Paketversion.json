@@ -1,9 +1,9 @@
 {
-  "version": "1.8.13",
+  "version": "1.8.14",
   "formVersion": "1.8.8",
   "updated": "2026-11-11",
   "changes": "Ausschließlich tradierter Lernweg 1. Alternative Aufgaben, Lernwege und PDF-Dateien entfernt; W1-Aufgaben, Kennungen, PDFs und vorhandene Lernstände erhalten.",
-  "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
+  "formSourceSha256": "6b653a704f7b320d48dcb82c52b189a1cbca4da15abe69b399065e298beca52e",
   "designReference": {
     "id": "BRC-LG01-LS03",
     "commit": "e078eb9698954cad17b22f090c212597996fa05b"
