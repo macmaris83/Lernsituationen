@@ -111,6 +111,8 @@ Erschließe die Angaben und Unterlagen für deinen Auftrag.
 
 Lesen Sie [M02](#m02). Legen Sie für jede Altersstufe fest, was Global Bike prüfen muss. Notieren Sie für jede Regel eine BGB-Stelle.
 
+**Optionales Lernvideo · Taschengeldparagraf (§ 110 BGB), 3:26 bis 5:30.** Achten Sie darauf, warum es einen Unterschied macht, ob ein minderjähriger Kunde sofort vollständig mit Geld bezahlt, das ihm für diesen Kauf oder zur freien Verfügung überlassen wurde, oder ob er auf Rechnung kauft. Prüfen Sie Ihre Begründung mit M02. Ohne Video nutzen Sie denselben Abschnitt in M02. [Zum Videoabschnitt](https://www.youtube.com/watch?v=WGeys5XsTOM&t=206s).
+
 *Fachbuchverweis · Für diesen Auftrag ist keine Buchseite hinterlegt.*
 
 <span class="assignment-time" data-task-id="BFSDUAL-LF02-LS03-T07" data-task-minutes="57">57 Minuten</span>
