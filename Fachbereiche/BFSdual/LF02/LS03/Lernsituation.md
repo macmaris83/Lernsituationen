@@ -450,7 +450,7 @@ M02.2 – Die drei Stufen der Geschäftsfähigkeit
 
 **Leitfrage:** Welche Bedeutung hat das Alter?
 
-Unter sieben Jahren sind Kinder geschäftsunfähig. Ihre eigenen Willenserklärungen sind nichtig, auch bei kleinen Einkäufen. Eltern können in ihrem Namen handeln. Ab sieben bis einschließlich 17 Jahren sind Minderjährige beschränkt geschäftsfähig. Verträge können insbesondere bei lediglich rechtlichem Vorteil, Zustimmung oder unter den Voraussetzungen des § 110 BGB wirksam sein. Fehlt die erforderliche Zustimmung, ist ein Vertrag zunächst grundsätzlich schwebend unwirksam. Ab 18 Jahren besteht im Regelfall volle Geschäftsfähigkeit.
+Unter sieben Jahren sind Kinder geschäftsunfähig. Diese Stufe heißt Geschäftsunfähigkeit. Ihre eigenen Willenserklärungen sind nichtig, auch bei kleinen Einkäufen. Eltern können in ihrem Namen handeln. Ab sieben bis einschließlich 17 Jahren sind Minderjährige beschränkt geschäftsfähig. Verträge können insbesondere bei lediglich rechtlichem Vorteil, Zustimmung oder unter den Voraussetzungen des § 110 BGB wirksam sein. Fehlt die erforderliche Zustimmung, ist ein Vertrag zunächst grundsätzlich schwebend unwirksam. Ab 18 Jahren besteht im Regelfall volle Geschäftsfähigkeit.
 
 **Beispiel bei Global Bike:** Ein vierjähriges Kind möchte einen Reflektor für 2 Euro kaufen: seine eigene Erklärung ist nichtig. Ein 13-Jähriger darf mit vorheriger Zustimmung einen Fahrradcomputer auf Rechnung kaufen. Eine 20-Jährige benötigt keine Zustimmung ihrer Eltern.
 
