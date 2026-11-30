@@ -55,7 +55,7 @@ def main(root=ROOT):
         print('Traditional-path migration already applied; preservation checks run separately.')
         return
     catalog_path=root/'master-katalog.json';catalog=json.loads(catalog_path.read_text())
-    targets=[p for p in catalog['packages'] if p['typ']=='Lernsituation' or p['id']=='VORLAGE-TRADIERT']
+    targets=checks.legacy_w1_packages(catalog)
     before={p['id']:checks.capture(root,p) for p in targets}
     fixture=root/FIXTURE
     if fixture.exists():assert json.loads(fixture.read_text())==before,'Preservation baseline differs from current source.'
