@@ -159,6 +159,8 @@ Karte `BFSDUAL-LF02-LS03-B03`
 - Eigentum kann nicht erworben werden.
 - Der Kauf gilt immer, wenn sofort gezahlt wird.
 
+**Rückmeldung:** Unter sieben Jahren ist die eigene Willenserklärung nichtig, auch beim Kauf eines Reflektors für zwei Euro. Vergleiche in M02: Warum kann ein Baby ein Fahrrad besitzen, das vierjährige Kind den Reflektor aber nicht selbst wirksam kaufen?
+
 Karte `BFSDUAL-LF02-LS03-B04`
 
 **4. Beschränkte Geschäftsfähigkeit**
