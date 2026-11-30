@@ -598,7 +598,7 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF02/LS03",
-      "version": "1.8.16",
+      "version": "1.8.18",
       "archiveStem": "BFSDUAL_LF02_LS03",
       "manifestOnly": true,
       "formVersion": "1.8.8",
