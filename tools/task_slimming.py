@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Group the traditional tasks into 1–4 coherent assignments per phase.
 
-No instructional sub-step is removed. Existing singleton identities and content
-remain unchanged; grouped completion requires every previous constituent task.
+The original grouping preserves the instruction text. The subsequent BRC
+editorial revision removes redundant steps. Grouped completion requires every
+previous constituent task.
 The report is also the explicit old/new migration fixture for regression tests.
 Uses only the Python standard library and the repository's span parser.
 """
@@ -314,4 +315,10 @@ def apply(root):
     return saved
 
 if __name__=='__main__':
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1]);args=parser.parse_args();apply(args.root)
+    from condense_brc_w1 import apply as apply_brc_editorial
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[1])
+    root = parser.parse_args().root.resolve()
+    apply(root)
+    apply_brc_editorial(root)

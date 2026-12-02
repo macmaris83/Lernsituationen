@@ -2,8 +2,7 @@
 
 Die Reihe setzt den bereitgestellten narrativen Reihenplan mit der zuletzt
 freigegebenen Oberfläche und SCORM-Technik um. Sechs Lernsituationen umfassen
-zusammen **74 Unterrichtsstunden**. Jede enthält **fünf alternative Lernwege**;
-die Wege werden zeitlich nicht addiert.
+zusammen **74 Unterrichtsstunden**. Jede nutzt ausschließlich den **tradierten Lernweg**.
 
 | LS | Lernsituation | Umfang | SCORM-Paket |
 |---|---|---:|---|
@@ -20,12 +19,7 @@ als eigene SCORM-Aktivität hochladen.
 
 ## Lernweg und Unterricht
 
-W1 ist stark geführt, W2 begleitet, W3 teiloffen, W4 selbstgesteuert mit
-Checkpoints und W5 Löppt. Die Kennfarben folgen dem Reihenplan; Hausfarben und
-Bedienelemente bleiben im freigegebenen BBS-Design. Die Lehrkraft wählt den Weg im
-bestehenden Lehrkräftemodus. Für die Verteilung einen konfigurierten SCORM-Export
-erstellen; die Schüleransicht zeigt keine alternativen Lernwege oder Wegauswahl.
-Jedes Paket startet standardmäßig mit W1.
+Die Schüleransicht und der Lehrkräfte-Editor verwenden denselben tradierten Lernweg. Die Pflichtaufträge sind je Phase auf höchstens vier begrenzt und über alle Aufgabenphasen fortlaufend nummeriert.
 
 Die Handlungssituation und ihre fallbezogenen Kurzprüfungen führen in die
 Aufgabenphasen. Die fünf Kurzprüfungen pro LS enthalten jeweils sechs
@@ -39,22 +33,14 @@ Materials erreichbar.
 
 ## Arbeitshefte, Druck und Bearbeitung
 
-Jede der sechs Aufgabenphasen bietet ausschließlich ihre eigenen
-GoodNotes-Arbeitsheftseiten im aktuellen Lernweg. Je Paket sind 30 Teil-Arbeitshefte
-und fünf zusammengeführte Arbeitshefte enthalten. Der Schülerzugang bietet keine
-vollständige GoodNotes-Datei in Orientierung oder Handlungssituation an.
+Jede Aufgabenphase bietet ihre eigenen GoodNotes-Arbeitsheftseiten an. Das
+Paket enthält sechs Phasen-PDFs, das zusammengeführte Arbeitsheft und den
+Gesamtdruck. Der Gesamtdruck enthält Orientierung, Handlungssituation,
+Arbeitsaufträge und Materialien. Er ist in der Fußleiste neben dem Editor
+erreichbar. Die PDFs werden aus dem aktuellen Stand der Master erzeugt.
 
-Das PDF-Symbol steht ausschließlich unten rechts neben dem Lehrkräftezugang.
-Die Gesamtdruck-PDF enthält Orientierung, Handlungssituation, die W1-Aufgaben und
-sämtliche Materialien. Die vollständigen Arbeitshefte für W2–W5 liegen getrennt
-im Paket. Die aktuelle Druckansicht berücksichtigt den ausgewählten Weg und
-gespeicherte Seitenänderungen. Nach redaktionellen Änderungen die aktuelle
-Druckansicht nutzen; die vorab erzeugten PDF-Arbeitshefte enthalten die
-ursprüngliche Quellfassung. Die sichtbaren Aufgaben und der Akkordeon-Fokus werden
-aus denselben gespeicherten Seiteninhalten erzeugt.
-
-Aufgaben, Fallgeschichte, Materialtexte, Tabellen, Quellen und fachliche Sicherung
-stammen vollständig aus dem [Reihenplan](quellen/Reihenplan.md).
+Der [Reihenplan](quellen/Reihenplan.md) dokumentiert die ursprüngliche Reihe.
+Die aktuellen Arbeitsaufträge stehen in den jeweiligen LS-Mastern.
 Kompetenzen sind ohne fachliche Kürzung in die Ich-Perspektive übertragen.
 Aufgabenzeiten sind zusätzliche Orientierungsvorschläge, deren Summe pro Weg
 genau zum Phasenbudget passt, einschließlich halber Unterrichtsstunden.
@@ -110,6 +96,6 @@ Die aktualisierten Pakete können alte Lernstände derselben sechs BioCasa-Paket
 
 ## LS04 · Verkürzter Business-Angel-Pitch (1.8.11)
 
-Sechs Unterrichtsstunden, neun Aufgaben je Lernweg, höchstens fünf Folien, vier Minuten Pitch und zwei Minuten Rückfragen. Die detaillierte Kredit-/Leasinganalyse entfällt. Materialien, Kurztest, Lösungen und PDF-Arbeitshefte sind auf dieselbe Fassung abgestimmt.
+Sechs Unterrichtsstunden, neun Aufgaben, höchstens fünf Folien, vier Minuten Pitch und zwei Minuten Rückfragen. Die detaillierte Kredit-/Leasinganalyse entfällt. Materialien, Kurztest, Lösungen und PDF-Arbeitshefte sind auf dieselbe Fassung abgestimmt.
 
 Die Paketidentität und Kompetenzkennungen bleiben erhalten. Die inhaltlich neuen Aufgaben, Orientierung und Einstiegsfragen erhalten neue Signaturen und gelten daher nicht automatisch durch alte Haken als erledigt. Kompetenzreflexionen bleiben gespeichert.

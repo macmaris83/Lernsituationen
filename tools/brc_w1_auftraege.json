@@ -1,0 +1,151 @@
+{
+  "BRC-LG01-LS01": {
+    "1": "Analysieren Sie das Startproblem in einer Tabelle mit vier Gründerprofilen aus M1/M2 (Stärke, Ziel, Sorge) und zwei belegten Kundenbedürfnissen aus M3.",
+    "2": "Ordnen Sie die Ziele aus M1–M4 in einer Zielmatrix. Unterscheiden Sie wirtschaftliche, soziale und ökologische Ziele sowie Sach- und Formalziele. Ergänzen Sie zwei Zielkonflikte mit wichtigen Anspruchsgruppen.",
+    "3": "Skizzieren Sie die BioCasa-Prozesskette vom Einkauf bis zum Zahlungseingang. Nutzen Sie M6 als Vergleich und begründen Sie die Betriebsart anhand von M5 in einem Satz.",
+    "4": "Planen Sie die Abstimmung der Geschäftsidee in einer Tabelle mit Entscheidung, Zuständigkeit und Termin.",
+    "6": "Erstellen Sie eine Zielmatrix mit je zwei überprüfbaren wirtschaftlichen, sozialen und ökologischen Zielen samt Termin. Kennzeichnen Sie Zielharmonie, Zielkonflikt und Zielneutralität.",
+    "8": "Vergleichen Sie aus Sicht der vier Gründer den überregionalen Start mit fünf Gerichten und den regionalen Start mit drei Gerichten für eine klar umrissene Zielgruppe.",
+    "10": "Entscheiden Sie sich für eine Geschäftsidee. Halten Sie Zielgruppe, Nutzenversprechen und Startsortiment fest.",
+    "12": "Erstellen Sie die Tischvorlage „Gemeinsame Geschäftsidee“ für Berg & Macher. Nutzen Sie Ihre Ergebnisse aus den vorigen Phasen und markieren Sie offene Beratungsfragen.",
+    "13": "Überprüfen Sie eine fremde Tischvorlage auf Kundennutzen, überprüfbare Ziele, Umgang mit Zielkonflikten und stimmige Betriebsart samt Prozesskette. Geben Sie zwei Stärken und einen Verbesserungshinweis. Überarbeiten Sie Ihre Vorlage.",
+    "14": "Reflektieren Sie in drei Sätzen, welche Information Ihre Sicht verändert hat, welcher Zielkonflikt schwierig war und was Sie im Team künftig anders machen."
+  },
+  "BRC-LG01-LS02": {
+    "1": "Ordnen Sie die offenen Gründungsvoraussetzungen aus M1/M2 in einer Tabelle nach persönlichen, sachlichen und rechtlichen Fragen. Markieren Sie die größten Risiken.",
+    "2": "Erstellen Sie mit M2/M3 eine Liste offener Fragen vor Mietbindung oder Umbau. Kennzeichnen Sie Fragen, für die dem Team Fachwissen oder eine zuständige Person fehlt.",
+    "3": "Prüfen Sie die Quellen aus M4 in einer Tabelle mit zuständiger Stelle, Kontaktzeitpunkt und erforderlichem Nachweis. Markieren Sie belastbare Quellen und begründen Sie, welche Links eine amtliche Quelle brauchen.",
+    "4": "Erläutern Sie mit M5 in zwei Sätzen, welche Informationen aus dem Gründungsfahrplan in den Businessplan einfließen.",
+    "5": "Planen Sie die Maßnahmen auf einem Zeitstrahl von der Standortprüfung bis einen Monat nach Tätigkeitsbeginn. Tragen Sie für jede Maßnahme Zuständigkeit, Vertretung und Nachweis ein.",
+    "13": "Erstellen Sie den Gründungsfahrplan als Tabelle mit Maßnahme, Zuständigkeit, externer Stelle oder Quelle, Termin, Nachweis und Status.",
+    "14": "Überprüfen Sie einen fremden Fahrplan auf Quellen, Standortprioritäten, Zuständigkeiten und rechtsformabhängige Schritte. Geben Sie einen konkreten Verbesserungshinweis und überarbeiten Sie Ihren Plan.",
+    "15": "Reflektieren Sie in drei Sätzen eine kritische Abhängigkeit im Gründungsfahrplan, ein Merkmal einer belastbaren Quelle und Ihren möglichen Beitrag im Team.",
+    "9": "Begründen Sie anhand Ihrer Kriterien die Wahl von zwei Beratungsthemen für Berg & Macher. Ordnen Sie die übrigen Maßnahmen dem Team oder der zuständigen Stelle zu."
+  },
+  "BRC-LG01-LS03": {
+    "1": "Vergleichen Sie die fünf Produktkonzepte aus M2 in einer Tabelle nach Entwicklungsstand, Kundennutzen, Produktionsrisiko und Eignung für den Start. Nutzen Sie das Problem aus M1 als Maßstab.",
+    "2": "Leiten Sie aus M3/M4 eine Marktpositionierung ab. Halten Sie Zielgruppe und Kaufkriterien, Wettbewerb, Preis, Absatzwege, Marktchancen und Risiken auf einer Seite fest.",
+    "3": "Berechnen Sie mit M5 in einer Tabelle Kapitalbedarf, Eigenkapital und Finanzierungslücke. Ergänzen Sie Jahresabsatz, verfügbare Jahreskapazität und operativen Zahlungsmittelüberschuss vor Finanzierung, Steuern und Abschreibungen.",
+    "4": "Ordnen Sie den sechs Widersprüchen aus M5 jeweils eine notwendige Businessplan-Entscheidung zu. Kennzeichnen Sie die wichtigste offene Annahme.",
+    "6": "Skizzieren Sie die Abhängigkeiten zwischen Zielgruppe, Marketing, Absatz, Produktionskapazität, Personal und Kapitalbedarf.",
+    "9": "Begründen Sie mit Ihrem Produkt- und Marktvergleich die Wahl von Startsortiment, Hauptzielgruppe und Marktpositionierung.",
+    "11": "Beurteilen Sie, ob Absatzmenge und Produktionslinie zur Startstrategie passen. Berücksichtigen Sie eine kleinere Anlage oder Lohnfertigung und halten Sie die wichtigste Risikomaßnahme fest.",
+    "12": "Erstellen Sie den Businessplan BioCasa mit Rechentabellen und einer abschließenden Kurzfassung. Kennzeichnen Sie Zahlen mit Einheit, Zeitraum und Annahme.",
+    "13": "Überprüfen Sie einen fremden Businessplan auf die Verbindung von Zielgruppe, Marketing, Absatz, Kapazität und Finanzierung. Halten Sie Abweichungen mit Fundstelle und Korrekturvorschlag fest. Überarbeiten Sie Ihren Plan.",
+    "14": "Reflektieren Sie in drei Sätzen eine Entscheidung mit Folgen für andere Kapitel, das Risiko bei 20 Prozent weniger Absatz und eine Verbesserung Ihrer Arbeitsweise."
+  },
+  "BRC-LG01-LS04": {
+    "1": "Erstellen Sie mit M1 einen Kurzsteckbrief zur Geschäftsidee mit Kapitalbedarf, Eigenmitteln und Finanzierungslücke.",
+    "5": "Berechnen Sie mit M4 die verbleibende Finanzierungslücke bei einer Angel-Beteiligung von 300.000 Euro. Stellen Sie den Bedarf vorher und nachher gegenüber.",
+    "6": "Begründen Sie für den Pitch das Angebot von 20 Prozent Anteilen mit einem Nutzen und einem Nachteil. Nennen Sie das wichtigste Geschäftsrisiko und eine Gegenmaßnahme.",
+    "7": "Präsentieren Sie das Pitchdeck mit höchstens fünf Folien in vier Minuten. Alle Teammitglieder sprechen. Kennzeichnen Sie in den zwei Minuten Rückfragen Planwerte, Annahmen und Zusagen.",
+    "8": "Bewerten Sie den Pitch nach M6 mit einer Stärke und einem konkreten Verbesserungshinweis. Überarbeiten Sie als Pitchteam eine Folie oder Kernaussage."
+  },
+  "BRC-LG01-LS05": {
+    "1": "Analysieren Sie den Entscheidungskonflikt aus M1–M3 in einer Gründerübersicht mit Beiträgen, Interessen, Entscheidungsrechten und Haftungsbereitschaft bei den geplanten Verpflichtungen.",
+    "2": "Vergleichen Sie Einzelunternehmen, OHG, KG und GmbH mit M4 in einer Tabelle. Kriterien sind Beteiligung, Kapital, Register, Geschäftsführung, Vertretung und Haftung. Belegen Sie Aussagen zu Register, Vertretung und Haftung.",
+    "3": "Beurteilen Sie mit M3/M4 vier Haftungsfälle: die Lieferantenforderung über 180.000 Euro, den Vertrag vor GmbH-Eintragung, die voll geleistete Kommanditeinlage und die persönliche Bürgschaft. Geben Sie je Fall eine Fundstelle an.",
+    "4": "Skizzieren Sie mit M6 den Weg von der Rechtsformwahl bis zum wirksamen Auftreten der Gesellschaft.",
+    "5": "Beurteilen Sie die Gewichte in M5 für BioCasa. Begründen Sie Änderungen im Team und halten Sie die Summe bei 100 Prozent.",
+    "6": "Planen Sie die Rechtsformwahl in Stichpunkten: Grenzbedingungen, Nutzwertanalyse, Sensitivitätsprüfung und Ausgestaltung.",
+    "9": "Empfehlen Sie mit der gewichteten Matrix aus M5 und Ihren Grenzbedingungen eine Rechtsform. Prüfen Sie in der Matrix, ob zehn Prozentpunkte mehr oder weniger Gewicht beim Haftungsschutz die Rangfolge verändern.",
+    "10": "Entwerfen Sie für die empfohlene Rechtsform ein Beteiligungs- und Leitungsmodell mit Rollen, Vertretungsrechten und Zustimmungsvorbehalten. Berücksichtigen Sie Kapital- und Fachbeiträge.",
+    "11": "Erstellen Sie die Beschlussvorlage zur Rechtsform mit Alternativen, Kriterien, Empfehlung, Leitungsregeln, Risiken und nächstem Gründungsschritt.",
+    "12": "Überprüfen Sie eine fremde Beschlussvorlage auf Haftung, Register, Geschäftsführung, Vertretung und tragfähige Empfehlung. Belegen Sie Korrekturen mit M4 und überarbeiten Sie Ihre Vorlage vor der Abstimmung.",
+    "13": "Reflektieren Sie in drei Sätzen, welches Kriterium Ihr Urteil bestimmt hat, wann persönliche Haftung möglich bleibt und was im Notariatsgespräch geklärt werden soll."
+  },
+  "BRC-LG01-LS06": {
+    "1": "Prüfen Sie mit M1/M4 in einer chronologischen Vertragsnotiz, wann der Kaufvertrag wirksam zustande kam. Halten Sie Angebot und Annahme, Vertretungsbefugnis, endgültige Vertragsbedingungen und Hauptpflichten fest.",
+    "2": "Vergleichen Sie die vier Zahlungsoptionen aus M2 in einer Tabelle nach Kosten, Liquidität, Ausfallrisiko und Kundenakzeptanz. Berechnen Sie die Kosten für 52.200 Euro netto.",
+    "3": "Erstellen Sie mit M3–M5 einen Reklamationsbefund mit Art, Menge und Nettowert der Mängel, Frist der Mängelrüge und möglicher Nacherfüllung. Kennzeichnen Sie ungeklärte Forderungen.",
+    "4": "Vergleichen Sie die Beschäftigungsoptionen aus M6 in einer Tabelle nach verfügbaren Stunden, Kosten in 13 Wochen, Stundenkosten und Bindung. Markieren Sie prüfbedürftige Klauseln im Vertragsentwurf.",
+    "5": "Planen Sie auf einem Zeitstrahl die Auftragsbearbeitung ab Reklamationseingang. Kennzeichnen Sie Sofortmaßnahmen und offene Prüfungen.",
+    "6": "Entwickeln Sie eine Kriterienliste für Folgeaufträge: Liquidität, Ausfallrisiko und Kundenakzeptanz bei der Zahlung sowie Stundenbedarf, Kosten, Qualität und Flexibilität beim Personal.",
+    "8": "Begründen Sie in einer kurzen Empfehlung die Zahlungsoption für Folgeaufträge anhand Ihrer Rechnung und der Sicht beider Unternehmen. Nennen Sie nötige Kundenzusagen.",
+    "9": "Entwerfen Sie eine Reklamationslösung mit Termin der Nacherfüllung, Umgang mit beschädigter Ware und zurückgehaltenem Betrag, offener Kostenforderung und drei internen Vorbeugemaßnahmen.",
+    "10": "Begründen Sie die Personalwahl mit Stundenbedarf, Auslastungsrisiko und nötigen Änderungen am Arbeitsvertrag.",
+    "11": "Erstellen Sie die Auftragsakte „Erster Großauftrag“ mit den geprüften Entscheidungen, internen Rechtsbelegen und einer versandfertigen Kundenmail.",
+    "12": "Überprüfen Sie eine fremde Auftragsakte auf wirksamen Vertrag, begründete Zahlungsempfehlung, fristgerechte Mängelbearbeitung nach § 377 HGB und passenden Personaleinsatz. Kennzeichnen Sie kritische Abweichungen und korrigieren Sie Ihre Akte.",
+    "13": "Reflektieren Sie in drei Sätzen einen Knackpunkt der Vertragsprüfung, eine angemessene Kundenreaktion und die Folge verbindlicher Folgeaufträge für den Personaleinsatz."
+  },
+  "BRC-LG05-LS04": {
+    "1": "Erstellen Sie mit M4/M5 vor dem Fachbegriffscheck ein Kurzglossar. Notieren Sie zu jedem fett gedruckten Begriff eine Bedeutung und ein Beispiel aus M1–M3.",
+    "2": "Skizzieren Sie mit M1 den Material- und Informationsfluss samt Störungsursache. Tragen Sie die verbleibende Fehlmenge und ihren Anteil ein.",
+    "3": "Unterscheiden Sie die Kundenvorgaben in einer Liste nach Transparenz und Resilienz.",
+    "4": "Planen Sie die Tischvorlage mit Gliederung, Vergleichskriterien und Rollenbeiträgen aus Einkauf, Produktion, Logistik und Vertrieb.",
+    "5": "Berechnen Sie in einer Vergleichstabelle die Mehrkosten je kg und die Abweichung vom 98-%-Ziel für B/C aus M4. Ergänzen Sie aus M5 Kosten beider Digitalpakete für ein und drei Jahre sowie die absolute und relative Verkürzung der Erkennungszeit.",
+    "6": "Empfehlen Sie ein Zielbild mit Beschaffungsoption und digitalen Maßnahmen. Begründen Sie die Wahl mit Ihrer Vergleichstabelle.",
+    "7": "Dokumentieren Sie das akzeptierte Risiko und den Schwellenwert für eine Eskalation.",
+    "10": "Holen Sie von einer anderen Geschäftsführungsgruppe ein kurzes Feedback zur Entscheidungsreife der Vorlage ein.",
+    "11": "Überprüfen Sie die Tischvorlage anhand des Feedbacks auf Quellenklarheit, Umsetzbarkeit und Vollständigkeit."
+  },
+  "BRC-LG05-LS05": {
+    "1": "Berechnen Sie mit M2 den Bruttobedarf, den verfügbaren Bestand und den Nettobedarf in FTE je Bereich. Zeigen Sie die Formel, prüfen Sie die Gesamtsumme und deuten Sie das Vorzeichen.",
+    "2": "Ordnen Sie die Kompetenzen aus M3 in einer Tabelle danach, was zum Start vorliegen muss und was sich entwickeln lässt.",
+    "3": "Beurteilen Sie den Arbeitsmarkthinweis mit M4 in zwei Sätzen: Für welche BioCasa-Tätigkeiten taugt der Vergleich, wo endet seine Aussagekraft? Lesen Sie vor dem Fachbegriffscheck die Begriffsabschnitte in M5–M8.",
+    "4": "Planen Sie die Beschlussvorlage als Übersicht mit Beiträgen von Recruiting, Fachbereichen, Finanzen und Personalentwicklung.",
+    "5": "Erstellen Sie eine Auswahlmatrix mit einheitlicher Skala, Gewichten und Meilensteinen bis 01.08.2027.",
+    "6": "Prüfen Sie die Auswahlkriterien auf Tätigkeitsbezug. Markieren Sie ungeeignete Kriterien.",
+    "7": "Ordnen Sie mit M5–M8 jedem Bedarf einen internen, externen oder kombinierten Beschaffungsweg zu.",
+    "8": "Begründen Sie die Auswahl für die WMS-Koordination aus M6 anhand Ihrer Matrix. Halten Sie die Folgen für Einarbeitung, Qualifizierung und mögliche Folgevakanzen fest.",
+    "9": "Berechnen Sie mit M5–M8 Personalvollkosten pro Jahr, einmalige Recruiting- und Qualifizierungskosten sowie die Budgetreserve. Prüfen Sie im Wochenplan die gemeinsamen Schulungstage mit LS10 und kennzeichnen Sie Annahmen bis zum Abgleich. Zählen Sie Folgevakanzen einmal.",
+    "11": "Ergänzen Sie die Vorlage um die Personalbedarfsrechnung, die Kandidatenbewertung und einen Beschlusssatz mit Budget und Termin.",
+    "12": "Überprüfen Sie die Vorlage aus Sicht von Fachbereich, HR, Finanzen und Beschäftigten. Halten Sie je Perspektive einen Befund zu Einsatzfähigkeit, Fairness, Budget oder Entwicklung fest.",
+    "14": "Reflektieren Sie an einer Kompetenz aus M3, wann Personalentwicklung gegenüber einer externen Besetzung sinnvoll ist."
+  },
+  "BRC-LG05-LS06": {
+    "1": "Berechnen Sie mit M1 Rücklaufquote und Zustimmungsanteile mit Nenner und einer Nachkommastelle. Vergleichen Sie die zwei häufigsten Anliegen in Prozentpunkten und markieren Sie den zentralen Interessenkonflikt aus M1/M2.",
+    "2": "Vergleichen Sie die Modelle in M3 in einer Tabelle. Kennzeichnen Sie gesetzliche Mindestgrenzen und Mitbestimmungsfragen mit M4.",
+    "3": "Ordnen Sie Maßnahmen aus M1/M3 mithilfe von M5 den Hygienefaktoren oder Motivatoren zu. Halten Sie mögliche intrinsische, extrinsische und unerwünschte Anreize in getrennten Spalten fest.",
+    "4": "Formulieren Sie eine vorläufige These zur Leitfrage und eine offene Prüffrage.",
+    "6": "Gliedern Sie Ihre Argumente zur Leitfrage mit M6/M7. Stellen Sie die Gegenposition vor Ihre stärksten Argumente.",
+    "7": "Berechnen Sie aus M6 die jährlichen Mehrkosten von C gegenüber A und B in Euro und Prozent. Halten Sie fest, welcher belegbare Nutzen diese Mehrkosten rechtfertigen würde.",
+    "8": "Gewichten Sie die Argumente nach rechtlichen und betrieblichen Mindestanforderungen, Motivation, Gesundheit, Fairness und Kosten.",
+    "9": "Begründen Sie aus Ihrer Gewichtung eine Einführung, Ablehnung oder Einführung unter klaren Bedingungen.",
+    "10": "Verfassen Sie die Erörterung nach M8 mit Fallbelegen und angewandten Rechtsregeln.",
+    "11": "Geben Sie einer anderen Person Feedback zur Argumentation. Prüfen Sie Aufbau, Gegenposition, Material- und Rechtsbezug sowie Urteil."
+  },
+  "BRC-LG05-LS07": {
+    "1": "Berechnen Sie mit M2 die Zustimmungsanteile an 55 Antwortenden auf eine Nachkommastelle. Vergleichen Sie zwei Befunde in Prozentpunkten und kennzeichnen Sie Mehrfachnennungen.",
+    "2": "Arbeiten Sie aus M1/M2 Kulturstärken, Führungsprobleme und Gründerpositionen in Stichpunkten heraus.",
+    "3": "Ordnen Sie mit M3 den vier Fällen aus M4 jeweils ein passendes Führungsverhalten zu. Begründen Sie Ihre Zuordnung knapp.",
+    "4": "Erstellen Sie vor dem Fachbegriffscheck ein Kurzglossar zu After-Action-Review, Community of Practice und entwicklungsorientiertem Feedback aus M5. Nennen Sie jeweils den Zweck für BioCasa.",
+    "5": "Formulieren Sie zwei konkurrierende Thesen zum künftigen Führungsstil.",
+    "11": "Belegen Sie Ihre These mit mindestens einem berechneten Befund aus M2 und allen vier Fällen aus M4. Vertiefen Sie bei zwei Fällen den Modellbezug.",
+    "12": "Beurteilen Sie das Papier einer anderen Gruppe aus Sicht einer künftigen Teamleitung. Geben Sie einen konkreten Hinweis für die Umsetzung.",
+    "14": "Formulieren Sie eine persönliche Führungsregel mit einer begründeten Ausnahme."
+  },
+  "BRC-LG05-LS08": {
+    "1": "Erstellen Sie eine Engpassdiagnose aus M1–M3 mit Warteanteil, Restzeit und nötiger absoluter sowie prozentualer Verkürzung auf 3,5 Tage. Prüfen Sie, ob der Abbau der Wartezeit dafür reicht. Lesen Sie vor dem Fachbegriffscheck die Begriffserklärungen in M4.",
+    "2": "Entwickeln Sie Kriterien für den Organisationsvergleich: Geschwindigkeit, Fachstandard, klare Verantwortung, Skalierbarkeit, digitale Durchgängigkeit, Belastung und Risiko.",
+    "3": "Planen Sie die Blueprint-Ebenen mit Zuständigkeiten für Vertrieb, Produktion, Logistik/IT und Finanzen/Personal.",
+    "4": "Vergleichen Sie die drei Optionen aus M4 mit Ihren Kriterien in einer Tabelle. Nutzen Sie die Fallangaben aus M5.",
+    "5": "Begründen Sie Ihre Empfehlung für eine Organisationsform oder eine Kombination.",
+    "7": "Erstellen Sie Blueprint und Managementkommentar nach M6. Kennzeichnen Sie Weisung, Prozessverantwortung, Information und Projektbeziehung in der Legende.",
+    "9": "Testen Sie den Soll-Prozess mit einem normalen, einem eiligen und einem qualitätskritischen Auftrag. Halten Sie je Auftrag einen Befund fest.",
+    "10": "Überprüfen Sie anhand des Tests Wartezeiten, Doppelzuständigkeiten, Kontrolle und Überlastung. Markieren Sie den wichtigsten Korrekturbedarf.",
+    "11": "Nennen Sie je ein Beispiel, wo Ihre Reorganisation Verantwortung klärt und wo sie zusätzliche Abstimmung braucht."
+  },
+  "BRC-LG05-LS09": {
+    "1": "Erstellen Sie aus M1/M2/M4 eine Übersicht mit betroffenen Gruppen, Änderungen, Vorteilen, Belastungen und Datenrisiken.",
+    "2": "Ordnen Sie jedem Sachverhalt mithilfe von M3 eine Beteiligungsform zu. Kennzeichnen Sie gesicherte Rechte, offene Rechtsfragen und verhandelbare Ziele.",
+    "3": "Vergleichen Sie in einer Tabelle betriebliche Grenzen aus M5 und Interessen des Betriebsrats. Markieren Sie Spielräume für Verhandlungen.",
+    "5": "Planen Sie für Ihr Themenfeld eine Zuständigkeit und die nötigen Übergaben zu anderen Themen.",
+    "6": "Priorisieren Sie die Forderungen. Ordnen Sie sie den Zeitpunkten vor Pilotstart, im Pilot und langfristig zu.",
+    "9": "Erstellen Sie den Forderungskatalog nach M6. Halten Sie je Forderung Befund, Ziel, Forderung, Rechtsbezug und Kontrolle fest.",
+    "11": "Überprüfen Sie nach der Simulation jede Forderung auf Fakten, Rechtsbezug, Umsetzbarkeit und Verhandlungsspielraum. Markieren Sie Korrekturbedarf."
+  },
+  "BRC-LG05-LS10": {
+    "1": "Erstellen Sie eine Widerstandsdiagnose mit M1–M3: Anteile der drei Gruppen an 60 Antworten auf eine Nachkommastelle, Widerstandsursachen und unrealistische Erwartungen.",
+    "2": "Erfassen Sie mit M3–M6 in einer Übersicht Leitplanken, betroffene Gruppen mit Einfluss sowie Zeit- und Kapazitätsgrenzen.",
+    "3": "Ordnen Sie den früheren Veränderungsproblemen aus M8 jeweils eine mögliche Ursache zu.",
+    "6": "Planen Sie Zuständigkeiten und Übergaben für Projektleitung, Führung, HR, IT, Betriebsrat und Change Agents. Kennzeichnen Sie, wo Rückmeldungen in die nächsten Entscheidungen einfließen.",
+    "7": "Berechnen Sie mit M5 die Schulungsstunden je Woche, IT-Personentage für Vorbereitung und sechs Pilotmonate sowie freigestellte FTE. Ziehen Sie für die Wochenreserve die Schulungstage aus LS05 und LS10 von 18 ab. Kennzeichnen Sie Annahmen zur LS05-Belegung bis zum Abgleich als vorläufig.",
+    "8": "Ordnen Sie die Maßnahmen nach Startvoraussetzung, Pilotphase und Verstetigung.",
+    "10": "Erstellen Sie den Maßnahmenplan nach M7 mit einem Fallbefund und einer erwarteten Wirkung je Maßnahme.",
+    "11": "Planen Sie für mindestens vier Anspruchsgruppen je eine passende Kommunikations- oder Beteiligungsmaßnahme.",
+    "13": "Überprüfen Sie im Lenkungskreis Ressourcen, Wechselwirkungen, Beteiligung, Datenverantwortung und Messbarkeit. Halten Sie den wichtigsten Korrekturbedarf fest.",
+    "15": "Beschreiben Sie einen Widerstand aus dem Fall mit Ursache und betroffener Gruppe.",
+    "16": "Erläutern Sie an diesem Beispiel die Wirkung Ihrer Maßnahme und einen messbaren Hinweis auf Verbesserung."
+  }
+}

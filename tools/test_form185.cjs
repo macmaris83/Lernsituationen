@@ -16,7 +16,7 @@ for(const p of catalog.filter(p=>p.typ==='Lernsituation'||['VORLAGE-TRADIERT','V
    const report=JSON.parse(fs.readFileSync(path.join(root,'tools/fixtures/task-slimming-report.json'),'utf8'));
    const change=report.packages.find(item=>item.id===p.id);
    assert.ok(change,p.id+': changed task groups require an explicit migration report');
-   assert.deepEqual(change.beforeMeta.tasks,before.tasks,p.id+': grouping starts at the checked-in task metadata');
+   assert.deepEqual((change.editorialBeforeMeta||change.beforeMeta).tasks,before.tasks,p.id+': grouping starts at the checked-in task metadata');
    assert.deepEqual(change.afterMeta.tasks,after.tasks,p.id+': grouping produces exactly the reported task metadata');
    assert.deepEqual(change.afterMeta.migration,after.migration,p.id+': retain the reported AND migration rules');
   }
