@@ -1,0 +1,32 @@
+
+.orientation-competence-layout{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:20px;align-items:center}.orientation-competence-chart svg{width:100%;height:auto}.orientation-competence-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.orientation-competence-list .card{margin:0}.orientation-priority{margin:12px 0}.orientation-competence-list h3{font-size:1rem}.source-help blockquote{margin:0}.source-document .paper table{width:100%;table-layout:auto;overflow-wrap:anywhere}.source-document .paper th,.source-document .paper td{vertical-align:top}.model-originals img{width:100%;height:auto;object-fit:contain}.model-originals figure{margin:16px 0;break-inside:avoid}.assignment-time{display:flex;align-items:center;gap:5px;color:#58717e;font-size:.8rem}.assignment-time svg{width:16px;height:16px}.assignment-social span{white-space:normal}body.task-focus .source-help,body.task-focus .phase-source-intro{display:none}body.material-reading .source-document .paper{min-height:0}body:not([data-teacher]) .mode-badge{display:none!important}@media(max-width:700px){.orientation-competence-layout,.orientation-competence-list{grid-template-columns:minmax(0,1fr)}.orientation-competence-chart{max-width:360px;margin:auto}.source-document .paper{padding:16px!important}}@media print{.orientation-competence-layout{display:block}.orientation-competence-chart{max-width:80mm}.source-document .paper{padding:0!important}.model-originals img{max-height:245mm;object-fit:contain}.source-document table tr{break-inside:avoid}}
+
+@media print{.print-chapter section.card:has(>h2 + blockquote),.print-chapter .source-help,.print-chapter blockquote:has(a[href*="ais-chat.schule"]){break-inside:avoid!important}.print-chapter .source-help,.print-chapter blockquote:has(a[href*="ais-chat.schule"]){break-before:avoid}.print-chapter .task-card,.print-chapter p:has(+blockquote){break-after:avoid}.print-chapter .source-help{font-size:9pt;line-height:1.3;padding:8px!important;margin:6px 0!important}.print-chapter .source-help p{margin:4px 0}}
+
+.source-star{display:inline-block;position:relative;width:15px;height:15px;font-size:0;vertical-align:-2px}.source-star svg{width:15px;height:15px;fill:#d69a00}@media(max-width:600px){.source-document .paper .table-scroll{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}.source-document .paper .table-scroll table{min-width:560px;overflow-wrap:normal}}@media print{.source-document .paper .table-scroll{overflow:visible!important}.source-document .paper .table-scroll table{min-width:0!important}}
+
+/* Originalfotos: Vorlagenposition, vollständiges 16:9-Motiv. */
+figure.image-slot.inline-picture{aspect-ratio:16/9}.image-slot.inline-picture img{object-fit:contain}.source-competency-intro{color:#58717e;font-size:.9rem}.product-explanation{line-height:1.55}@media print{.image-slot.inline-picture img{height:100%;object-fit:contain}.source-competency-intro{font-size:9pt}}
+
+.footer-utils{flex-wrap:wrap;align-items:center}.footer-utils [data-document-pdf],.footer-utils [data-editor-link]{display:inline-flex;align-items:center;gap:6px}.footer-action-icon{width:20px;height:20px;flex:none;vertical-align:middle;color:#59636d}
+
+.phase-progress{margin:8px 0 14px;color:#526b79;font-size:.85rem}.page-turn>[data-situation-continue]{justify-self:end}
+
+[data-situation-quiz] .quiz-feedback[data-result="wrong"],[data-situation-quiz] .quiz-feedback[data-result="empty"]{background:#eef8fd;border-left:3px solid #009bd9}@media print{[data-situation-quiz]{display:block!important;break-before:page;padding:10px;border:1px solid #c8dce7;border-radius:10px;box-shadow:none;backdrop-filter:none}[data-situation-quiz]>details{break-inside:avoid;margin:10px 0}[data-situation-quiz]>details>summary{font-size:10pt;padding:5px 0}[data-situation-quiz] h2{font-size:13pt}[data-situation-quiz] .quiz-panel{padding:4px 0}[data-situation-quiz] legend{display:none}[data-situation-quiz] .quiz-answer{font-size:9pt;padding:4px 6px;margin:4px 0;line-height:1.35}[data-situation-quiz] .quiz-actions,[data-situation-quiz] .quiz-hint,[data-situation-quiz] .quiz-progress,[data-situation-quiz] script{display:none!important}}
+
+.situation-completion-notice{background:#f3f8e7;border-color:#afca0b}.situation-completion-notice p{margin:6px 0 0}
+
+
+.orientation-competence-layout{grid-template-columns:minmax(0,420px) minmax(0,1fr);align-items:start}
+.orientation-competence-chart.radar-readable{position:relative;aspect-ratio:360/340;width:100%;max-width:420px;margin:0;padding:0;align-self:start;break-inside:avoid}
+.orientation-competence-chart.radar-readable svg{display:block;width:100%!important;height:100%!important;max-width:none!important;margin:0!important}
+.radar-readable .radar-label{position:absolute;display:block;color:#173a63;font-size:1rem;line-height:1.2;font-weight:500;text-align:center;hyphens:none;overflow-wrap:normal;word-break:normal}
+.radar-readable .radar-label span{display:block}
+.radar-readable .radar-label-f{top:1%;left:0;width:100%}
+.radar-readable .radar-label-p{top:24%;right:0;width:max(28%,5.75rem)}
+.radar-readable .radar-label-s{top:79%;right:5%;width:40%}
+.radar-readable .radar-label-m{top:79%;left:5%;width:40%}
+.radar-readable .radar-label-d{top:24%;left:0;width:max(28%,5.75rem)}
+@media(max-width:900px){.orientation-competence-layout{grid-template-columns:minmax(0,1fr)}.orientation-competence-chart.radar-readable{justify-self:center;margin-inline:auto}}
+@media print{.orientation-competence-layout{display:block}.orientation-competence-chart.radar-readable{width:80mm;max-width:100%;margin:0 auto 4mm}.radar-readable .radar-label{font-size:10.5pt}.orientation-competence-list{break-before:auto}}
+/* End readable competency radar v1 */

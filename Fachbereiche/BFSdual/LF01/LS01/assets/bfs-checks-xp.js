@@ -79,7 +79,8 @@
       const first=state.checkFirst?.[i] ?? state.check?.[i];
       return sum + share(60,corrections.length,i)*(first===right?1:.6);
     },0);
-    ui.render({points:Math.round(points*100)/100,maxPoints:100});
+    window.BFS_CURRENT_GRADE = {points:Math.round(points*100)/100,maxPoints:100};
+    ui.render(window.BFS_CURRENT_GRADE);
     for (const card of roots()) {
       const id=card.dataset.situationQuestion;
       const response=persisted[id];

@@ -19,6 +19,15 @@ PHASES = ['informieren', 'planen', 'entscheiden', 'durchfuehren', 'bewerten', 'r
 REMOVED = re.compile(r'(?:^|[-_/])W(?:eg)?[2-5](?=[._/-]|$)', re.I)
 VOID = {'area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'}
 
+def legacy_w1_packages(catalog):
+    """Select the legacy W1 schema; manifest-only packages use native checks."""
+    return [
+        package for package in catalog['packages']
+        if (package['typ'] == 'Lernsituation' or package['id'] == 'VORLAGE-TRADIERT')
+        and package.get('manifestOnly') is not True
+    ]
+
+
 def payload(path):
     return json.loads(path.read_text(encoding='utf-8').split('=', 1)[1].strip().rstrip(';'))
 
@@ -114,7 +123,7 @@ def main():
     parser.add_argument('--fixture',type=Path)
     args=parser.parse_args();root=args.root.resolve()
     fixture=args.fixture or root/'tools/fixtures/traditional-path-baseline.json'
-    packages=[p for p in json.loads((root/'master-katalog.json').read_text())['packages'] if p['typ']=='Lernsituation' or p['id']=='VORLAGE-TRADIERT']
+    packages=legacy_w1_packages(json.loads((root/'master-katalog.json').read_text()))
     actual={p['id']:capture(root,p) for p in packages}
     if args.snapshot:
         if fixture.exists():raise SystemExit('Refusing to overwrite the existing preservation fixture.')

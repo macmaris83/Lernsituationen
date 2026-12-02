@@ -122,6 +122,22 @@
           <file href="pdf/GoodNotes-LS-3.1-bewerten-A.pdf" />
       <file href="pdf/GoodNotes-LS-3.1-bewerten-B.pdf" />
       <file href="pdf/GoodNotes-LS-3.1-bewerten-C.pdf" />
+          <file href="assets/form20-adapter.css" />
+      <file href="assets/form20-footer-version.css" />
+      <file href="assets/form20-lesson.css" />
+      <file href="assets/form20-material-views.css" />
+      <file href="assets/form20-phases.css" />
+      <file href="assets/form20-print.css" />
+      <file href="assets/form20-progress.css" />
+      <file href="assets/form20-review-layout.css" />
+      <file href="assets/form20-situation.css" />
+      <file href="assets/form20-styles.css" />
+      <file href="assets/form20-teacher-view.css" />
+      <file href="assets/form20-terms.css" />
+      <file href="assets/form20.js" />
+          <file href="assets/form20-check.js" />
+          <file href="assets/form20-materials.css" />
+          <file href="Paketversion.json" />
     </resource>
   </resources>
 </manifest>
