@@ -1,4 +1,4 @@
-# Identität und Nation · Version 1.8.7
+# Identität und Nation · Version 1.8.16
 
 Der fortlaufende SCORM-1.2-Master dieser Lernsituation liegt in `Lernpaket/`.
 Die Jugendredaktion „Zeitstimmen“ entwickelt einen Podcast zu Identität, Nation
@@ -6,7 +6,7 @@ und Zugehörigkeit. Die sechs Aufgabenphasen enthalten jeweils zwei Aufgaben;
 Materialien M1–M6 unterstützen die fachliche Arbeit.
 
 Die aktuelle Schüler-ZIP wird über den Master-Katalog erzeugt:
-`Downloads/GESCHICHTE-IDN/Identitaet_und_Nation_v1.8.7_SCORM12.zip`.
+`Downloads/GESCHICHTE-IDN/Identitaet_und_Nation_v1.8.16_SCORM12.zip`.
 Sie wird als eigene SCORM-Aktivität in Moodle importiert. Bereits hochgeladene
 Moodle-Kopien werden durch GitHub-Änderungen nicht automatisch ersetzt.
 
