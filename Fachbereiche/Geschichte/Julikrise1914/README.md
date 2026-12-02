@@ -1,4 +1,4 @@
-# Julikrise 1914 · Vom Mythos zum Krieg · Version 1.8.3
+# Julikrise 1914 · Vom Mythos zum Krieg · Version 1.8.15
 
 Sechs eigenständige SCORM-1.2-Master: Deutsches Reich, Frankreich, Großbritannien, Österreich-Ungarn, Russland und Presse. Die internen Lernstandskennungen bleiben erhalten.
 
