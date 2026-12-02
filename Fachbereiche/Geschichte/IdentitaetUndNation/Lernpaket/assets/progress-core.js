@@ -71,7 +71,26 @@ function singlePathHTML(source,parser){
  for(const select of template.querySelectorAll('[data-student-mode],[data-teacher-mode]'))for(const option of [...select.options])if(Number(option.value)!==1){option.remove();changed=true;}
  return changed?template.innerHTML:source;
 }
-function metadataFrom(data,parser){for(const page of Object.keys(data.pages))data.pages[page]=singlePathHTML(data.pages[page],parser);const tasks={};for(const phase of phases){const doc=parser.parseFromString('<div>'+data.pages[phase+'.html']+'</div>','text/html');decorate(doc.body,phase);for(const a of doc.querySelectorAll('.assignment-frame')){const k=a.dataset.taskId;tasks[k]={phase,mode:Number(a.closest('[data-mode-panel]').dataset.modePanel),signature:a.dataset.taskSignature};}data.pages[phase+'.html']=doc.body.firstElementChild.innerHTML;}
+function metadataFrom(data,parser){
+ for(const page of Object.keys(data.pages))data.pages[page]=singlePathHTML(data.pages[page],parser);
+ const tasks={};
+ for(const phase of phases){
+  const page=phase+'.html';
+  const doc=parser.parseFromString('<div>'+data.pages[page]+'</div>','text/html');
+  const original=parser.parseFromString(window.SOZPAED?.pages?.[page]||'','text/html');
+  const originalTasks=new Map([...original.querySelectorAll('[data-mode-panel="1"] .assignment-frame')].map(task=>[task.dataset.taskId,task]));
+  decorate(doc.body,phase);
+  for(const a of doc.querySelectorAll('.assignment-frame')){
+   const k=a.dataset.taskId;
+   const previous=originalTasks.get(k);
+   // Editorial revisions can retain the saved signature for the same task.
+   if(previous?.dataset.taskSignature&&text(previous.querySelector('.assignment-body'))===text(a.querySelector('.assignment-body'))){
+    a.dataset.taskSignature=previous.dataset.taskSignature;
+   }
+   tasks[k]={phase,mode:Number(a.closest('[data-mode-panel]').dataset.modePanel),signature:a.dataset.taskSignature};
+  }
+  data.pages[page]=doc.body.firstElementChild.innerHTML;
+ }
  numberData(data,parser);const modes=availableModes({tasks});if(modes.length!==1||modes[0]!==1)throw Error('Der tradierte Lernweg fehlt.');for(const phase of phases)for(const mode of modes)if(!Object.values(tasks).some(t=>t.phase===phase&&t.mode===mode))throw Error('Aufträge fehlen in '+phase+', Lernweg '+mode+'.');
  const doc=parser.parseFromString('<div>'+data.pages['handlungssituation.html']+'</div>','text/html');const payload=doc.querySelector('[data-situation-quiz] script[type="application/json"]');const qs=payload?JSON.parse(payload.textContent):[];if(!qs.length)throw Error('Der Kurztest der Handlungssituation fehlt.');const quiz=qs.map(q=>({id:q.id,correct:q.correct,options:q.options.map(a=>a.value)}));
  const index=parser.parseFromString('<div>'+data.pages['index.html']+'</div>','text/html');if(!index.querySelector('[data-orientation-completion]')){const el=index.createElement('section');el.className='orientation-completion no-print';el.dataset.orientationCompletion='';el.setAttribute('contenteditable','false');el.innerHTML='<label><input type="checkbox" data-orientation-complete>Orientierung gelesen</label><p class="progress-counter" data-progress-status role="status"></p>';index.body.firstElementChild.appendChild(el);}index.querySelectorAll('[data-orientation-complete]').forEach(e=>{e.removeAttribute('checked');e.setAttribute('disabled','');e.checked=false;});data.pages['index.html']=index.body.firstElementChild.innerHTML;index.querySelectorAll('[data-orientation-completion]').forEach(e=>e.remove());

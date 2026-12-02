@@ -6,9 +6,9 @@
   </metadata>
   <organizations default="ORG">
     <organization identifier="ORG" structure="hierarchical">
-      <title>Vom Mythos zum Krieg · Oesterreich Ungarn</title>
+      <title>Vom Mythos zum Krieg · Oesterreich Ungarn · 2.0</title>
       <item identifier="ITEM" identifierref="SCO" isvisible="true">
-        <title>Vom Mythos zum Krieg · Oesterreich Ungarn</title>
+        <title>Vom Mythos zum Krieg · Oesterreich Ungarn · 2.0</title>
       </item>
     </organization>
   </organizations>

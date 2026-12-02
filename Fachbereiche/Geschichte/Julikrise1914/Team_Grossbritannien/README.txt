@@ -1,4 +1,4 @@
-Vom Mythos zum Krieg – Großbritannien
+Vom Mythos zum Krieg – Großbritannien · Version 2.0
 SCORM 1.2, Gestaltung nach GitHub-Version 1.8.
 Start in Moodle: scorm.html. Lehrkräfte öffnen den Editor. Originaltexte und historischer Vergleich erst nach dem Planspiel.
 
