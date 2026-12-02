@@ -1,67 +1,52 @@
 {
   "0:1:1": {
     "lines": 26,
-    "reason": "Kernaussagen aus drei Materialien als knappe Analysenotizen. Zusätzlich Platz für die nun ausdrücklich beauftragten Begriffserklärungen vor dem MC-Check.",
-    "area": "lines"
+    "area": "lines",
+    "reason": "Kernaussagen aus drei Materialien als knappe Analysenotizen. Zusätzlich Platz für die nun ausdrücklich beauftragten Begriffserklärungen vor dem MC-Check."
   },
   "0:1:2": {
     "lines": 24,
-    "reason": "Material- und Informationsfluss skizzieren, Ursache/Folgen erklären sowie zwei Rechnungen mit Einheiten darstellen.",
-    "area": "grid"
+    "area": "grid",
+    "reason": "Material- und Informationsfluss skizzieren, Ursache/Folgen erklären sowie zwei Rechnungen mit Einheiten darstellen."
   },
   "0:1:3": {
     "lines": 10,
-    "reason": "Kundenvorgaben bündeln und Transparenz von Resilienz mit Fallbezug unterscheiden.",
-    "area": "lines"
+    "area": "lines",
+    "reason": "Kundenvorgaben bündeln und Transparenz von Resilienz mit Fallbezug unterscheiden."
   },
   "1:1:1": {
     "lines": 18,
-    "reason": "Gliederung, Kriterien und vier voneinander abhängige Rollenbeiträge mit Abstimmung notieren.",
-    "area": "grid"
+    "area": "grid",
+    "reason": "Gliederung, Kriterien und vier voneinander abhängige Rollenbeiträge mit Abstimmung notieren."
   },
   "2:1:1": {
     "lines": 30,
-    "reason": "Zwei Preisaufschläge, drei Serviceabweichungen, vier Paketkosten und zwei Zeitgewinnrechnungen samt Vergleich dokumentieren.",
-    "area": "grid"
+    "area": "grid",
+    "reason": "Zwei Preisaufschläge, drei Serviceabweichungen, vier Paketkosten und zwei Zeitgewinnrechnungen samt Vergleich dokumentieren."
   },
   "2:1:2": {
-    "lines": 12,
-    "reason": "Zielbild und digitale Maßnahmen begründet auswählen.",
-    "area": "lines"
-  },
-  "2:1:3": {
-    "lines": 6,
-    "reason": "Akzeptiertes Restrisiko und konkreten Eskalationsschwellenwert festhalten.",
-    "area": "lines"
+    "lines": 18,
+    "area": "lines",
+    "reason": "Zielbild und digitale Maßnahmen begründet auswählen. Akzeptiertes Restrisiko und konkreten Eskalationsschwellenwert festhalten."
   },
   "3:1:1": {
-    "lines": 40,
-    "reason": "Komprimierte Tischvorlage mit Kopf, Lage, Optionen, Entscheidung und Umsetzung nach der Methodenkarte.",
-    "area": "lines"
-  },
-  "3:1:2": {
-    "lines": 10,
-    "reason": "Konkrete Verantwortlichkeiten und mindestens zwei Kennzahlen mit Zielbezug festhalten.",
-    "area": "grid"
+    "lines": 50,
+    "area": "grid",
+    "reason": "Komprimierte Tischvorlage mit Kopf, Lage, Optionen, Entscheidung und Umsetzung nach der Methodenkarte. Konkrete Verantwortlichkeiten und mindestens zwei Kennzahlen mit Zielbezug festhalten."
   },
   "4:1:1": {
-    "lines": 6,
-    "reason": "Wesentliche Rückmeldungen der anderen Geschäftsführungsgruppe notieren.",
-    "area": "lines"
-  },
-  "4:1:2": {
-    "lines": 10,
-    "reason": "Fünf Prüfkriterien mit Befund und nötiger Korrektur dokumentieren.",
-    "area": "lines"
+    "lines": 16,
+    "area": "lines",
+    "reason": "Wesentliche Rückmeldungen der anderen Geschäftsführungsgruppe notieren. Fünf Prüfkriterien mit Befund und nötiger Korrektur dokumentieren."
   },
   "5:1:1": {
     "lines": 4,
-    "reason": "Zwei vollständige Sätze zum Unterschied zwischen Transparenz und Resilienz.",
-    "area": "lines"
+    "area": "lines",
+    "reason": "Zwei vollständige Sätze zum Unterschied zwischen Transparenz und Resilienz."
   },
   "5:1:2": {
     "lines": 2,
-    "reason": "Kurze persönliche Notiz zum ansonsten in Moodle ausgeführten Abschluss.",
-    "area": "lines"
+    "area": "lines",
+    "reason": "Kurze persönliche Notiz zum ansonsten in Moodle ausgeführten Abschluss."
   }
 }
