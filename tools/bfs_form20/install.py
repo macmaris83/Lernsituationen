@@ -11,7 +11,7 @@ from build import declare, locations
 
 STYLES = ('styles','phases','review-layout','progress','situation','material-views','footer-version','print','teacher-view','materials')
 
-def apply(folder):
+def apply_presentation_assets(folder):
     new = {}
     manifest = ET.parse(folder/'imsmanifest.xml')
     pages = [folder/p for p in {n.get('href') for n in manifest.findall('.//{*}file')}
@@ -54,7 +54,22 @@ def apply(folder):
     if marker in original and 'window.BFS_CURRENT_GRADE' not in original:
         xp.write_text(original.replace(marker,'    window.BFS_CURRENT_GRADE = {points:Math.round(points*100)/100,maxPoints:100};\n    ui.render(window.BFS_CURRENT_GRADE);',1))
     declare(folder,[*new, *(['Paketversion.json'] if (folder/'Paketversion.json').exists() else [])])
-    print(folder.relative_to(ROOT),len(pages),flush=True)
+    print(folder.relative_to(ROOT) if folder.is_relative_to(ROOT) else folder, len(pages), flush=True)
+
+
+def apply(folder):
+    import chrome
+    import illustrations
+    import material_menu
+    import task_focus
+    import terms_position
+
+    apply_presentation_assets(folder)
+    illustrations.apply(folder)
+    material_menu.apply(folder)
+    chrome.apply(folder)
+    declare(folder, task_focus.apply(folder))
+    terms_position.apply(folder)
 
 
 if __name__=='__main__':

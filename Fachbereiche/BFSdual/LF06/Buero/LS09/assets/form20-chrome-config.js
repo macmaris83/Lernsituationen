@@ -1,0 +1,1 @@
+window.BFS_FORM20_PHASE_TASKS={};

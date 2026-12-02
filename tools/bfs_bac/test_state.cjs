@@ -7,7 +7,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
 
-const phases = ['index', 'handlungssituation', 'begriffstraining', 'informieren', 'planen',
+const phases = ['index', 'handlungssituation', 'informieren', 'begriffstraining', 'planen',
   'entscheiden', 'durchfuehren', 'bewerten', 'reflektieren'];
 
 function lms() {

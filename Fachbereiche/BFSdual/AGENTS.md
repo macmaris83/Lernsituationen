@@ -10,12 +10,13 @@ In **Bewerten** beurteilen die Lernenden eine zufällig zugeteilte anonyme Einre
 
 Führe für jede LS eine eigene Markdown-Datei mit den zugehörigen Materialien, Aufgabenzeiten, Fachbegriffen und dem Lehrkräftenschlüssel. Weise jedem eigenständigen Arbeitsauftrag eine eindeutige Kennung und eine positive Dauer in Minuten zu. Addiere bei A/B/C nur den gewählten Weg. Prüfe die Minuten je LS, die Summe im Lernfeld und die Zeitübergabe an den Gong anhand der gemeinsamen Vorlage.
 
-## Bedienung nach der BRC-Vorlage LG01 · LS03
+## Form und Bedienung der SCORM-Pakete
 
-Für die veröffentlichten BFS-dual-Lernsituationen gilt die hochgeladene Fassung „Einen Business-Plan erstellen“ als technische Blaupause. Die Fachtexte und die Wahl der BFS-dual-Pakete A/B/C bleiben erhalten. Die nachstehenden Festlegungen haben bei abweichenden älteren Beispielen in der Markdown-Vorlage Vorrang.
+Die bereitgestellte SCORM-Vorlage bestimmt die Form der veröffentlichten BFS-dual-Pakete. Verwendet die acht Stationen mit einheitlicher Navigation, Textkarten, Aufgabenfokus und Fußleiste. Die Fachtexte, Lernpakete A/B/C sowie die ursprünglichen Belege und Bilder stammen aus der jeweiligen BFS-dual-Lernsituation.
 
-- Die Orientierung zeigt die zentrale Fachkompetenz und das Kompetenznetz mit den Gewichten der Lernsituation. Die Gewichte beschreiben die Bedeutung der Kompetenzen für den Auftrag.
-- Auf den Fall folgen drei bis vier geschlossene Fragen. Der Fachbegriffscheck folgt auf diese Fragen. Die Glossarlupe führt von einem Fachbegriff zum passenden Eintrag und zurück zur Textstelle.
-- Fall und Arbeitsaufträge haben einen einzigen Materialzugriff über dem Inhalt. Der gewählte Arbeitsauftrag öffnet sich im Fokus mit seiner Aufgabenzeit, Pause und zuschaltbarem Gong.
-- Auf die Lernpaketwahl folgen die Durchführung und vier zum gewählten Produkt passende Prüfaktivitäten. Die Fremdbeurteilung erfolgt über den Peer-Check. Die Reflexion verweist unmittelbar auf die Moodle-Aktivität Feedback.
-- Die technische Umsetzung liegt in `tools/bfs_bac/`. Bei weiteren Exporten die identischen Fortschrittskennungen, Lehrkrafttexte, Editor-Felder und Moodle-Verknüpfungen mitprüfen.
+- Zeigt die zentrale Fachkompetenz vor dem Kompetenznetz. Bindet die Bilder von Orientierung und Handlungssituation in die jeweilige Textkarte ein, mit Textumlauf und vollständigem Motiv.
+- Auf den Fall folgen die geschlossenen Fallfragen. Der Fachbegriffscheck gehört an den Übergang von **Informieren** zu **Planen**. Die primäre Schaltfläche steht am Ende von **Informieren**. Über die Phasenübersicht bleibt der Check zur Nacharbeit erreichbar. Die Glossarlupe führt zum passenden Begriff und an die Textstelle zurück.
+- Die Materialleiste und die Materialübersicht enthalten die zugehörigen Unterlagen. Markdown-Quellen bleiben im Bearbeitungsbestand. Übungen werden beim passenden Auftrag oder in der vorgesehenen Moodle-Aktivität verlinkt.
+- Die Minuten werden vorab je Auftrag festgelegt. Beim Öffnen des Aufgabenfokus startet die dazugehörige Uhr. Pause und zuschaltbarer Gong stehen beim Bearbeiten zur Verfügung.
+- Auf die Lernpaketwahl folgen Durchführung und vier zum gewählten Produkt passende Prüfaktivitäten. Die Fremdbeurteilung erfolgt über den Peer-Check. Reflektieren verweist auf die Moodle-Aktivität Feedback.
+- Die Formanpassung und der Einbau liegen in `tools/bfs_form20/`. Prüft bei jedem Export die Fortschrittskennungen, Lehrkrafttexte, Editor-Felder und Moodle-Verknüpfungen.

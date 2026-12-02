@@ -30,7 +30,7 @@
     block.className="card phase-materials material-access bfs-material-access";
     block.dataset.bfsMaterialMenu="";
     const summary=document.createElement("summary"); summary.textContent="Materialzugriff";
-    const nav=document.createElement("nav"); nav.className="material-grid"; nav.setAttribute("aria-label","Materialien und Übungen");
+    const nav=document.createElement("nav"); nav.className="material-grid"; nav.setAttribute("aria-label","Materialien");
     records.forEach((rec,index)=>{
       const a=document.createElement("a");
       a.className="material-link"; a.dataset.bfsMref=String(index);

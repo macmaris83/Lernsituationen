@@ -137,6 +137,15 @@
           <file href="assets/form20-check.js" />
           <file href="assets/form20-materials.css" />
           <file href="Paketversion.json" />
+      <file href="assets/form20-illustrations.css" />
+    <file href="assets/bfs-terms-position.css"/>
+    <file href="assets/bfs-terms-position.js"/>
+    <file href="assets/bfs-terms-position-data.js"/>
+    <file href="assets/form20-chrome-config.js" />
+    <file href="assets/form20-chrome.js" />
+    <file href="assets/form20-chrome.css" />
+          <file href="assets/form20-task-focus.css" />
+      <file href="assets/form20-task-focus.js" />
     </resource>
   </resources>
 </manifest>

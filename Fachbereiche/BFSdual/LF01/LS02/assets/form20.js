@@ -98,7 +98,7 @@
     const root = document.createElement('div');
     root.id = 'begriffscheck-app';
     if (office) root.className = 'bfs-term-inline';
-    if (office) source.after(root);
+    if (office) {document.body.dataset.bfsOfficeCheck='';source.after(root);}
     else {
       document.body.dataset.bfsTerms = '';
       document.body.append(root);
@@ -148,8 +148,8 @@
       link.id = (entry.link.id || entry.id) + '-karte';
       const target = new URL(link.href);
       const from = new URL(target.searchParams.get('from') || location.href,location.href);
-      if (from.hash !== '#handlungssituation') from.hash = link.id;
-      else from.searchParams.set('glossarStelle',link.id);
+      if (!office) from.hash = link.id;
+      else {from.hash='#fachbegriffscheck';from.searchParams.set('glossarStelle',link.id);}
       target.searchParams.set('from',from.pathname.split('/').pop()+from.search+from.hash);
       link.href = target;
       link.hidden = false;
@@ -168,7 +168,8 @@
     }
     window.BFS_MOUNT_TERMS(root,{id,title,terms:entries},{
       isHosted:true,readOnly:readonly, mode:'moodle',logo:'<img class="bbs1-header-logo" alt="BBS 1 Aurich" src="' + logo.href + '">',
-      getReturnPage:() => 'handlungssituation.html',
+      getReturnPage:() => window.BFS_TERM_ROUTE.origin(),
+      validateReturnPage:page => window.BFS_TERM_ROUTE.allowed(page),
       load,save,reset:() => {
         if (office) source.querySelector('button[type=button]')?.click();
         else {
@@ -184,6 +185,7 @@
         return option ? {correct:option.input.value === entry.right,certainty:'unsure',selected:entry.optionId(option),selectedText:option.text,source:'first'} : null;
       }),
       navigate(page) {
+        if(window.BFS_TERM_ROUTE)return window.BFS_TERM_ROUTE.navigate(page);
         const next = new URL(location.href);
         if (office) {
           next.hash = page.replace(/\.html$/,'');

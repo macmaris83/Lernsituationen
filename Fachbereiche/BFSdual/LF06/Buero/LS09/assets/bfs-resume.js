@@ -85,7 +85,7 @@
     if (!own(old,'id') && (Object.keys(old).sort().join(',') !== 'done,q0,q8,seen,v')) fail();
     if (!object(old.v) || !object(old.q0) || !object(old.q8) || !Array.isArray(old.seen) || typeof old.done !== 'boolean') fail();
     if (old.seen.some(p=>!pages.includes(p))) fail();
-    if (Object.keys(old.v).some(k=>!['grund','plan','paket','abgabe','feedback','check0','check1','check2','check3','check4','check5','case1','case2','case3','case4'].includes(k))) fail();
+    if (Object.keys(old.v).some(k=>!['orientationRead','grund','plan','paket','abgabe','feedback','check0','check1','check2','check3','check4','check5','case1','case2','case3','case4','task_informieren','task_planen','task_entscheiden','task_durchfuehren','task_bewerten'].includes(k))) fail();
     if (Object.values(old.v).some(v=>typeof v !== 'string' && typeof v !== 'boolean')) fail();
     for (const quiz of [old.q0,old.q8]) {
       if (own(quiz,'a') && (!object(quiz.a) || !Object.values(quiz.a).every(choices => Array.isArray(choices) && choices.every(Number.isInteger)))) fail();

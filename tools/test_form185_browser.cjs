@@ -22,7 +22,10 @@ async function testBfs(page, base, item) {
   await page.goto(base + 'handlungssituation.html' + preview);
   assert.equal(await page.locator('details[data-bfs-material-menu]').count(),1);
   assert.ok(await page.locator('[data-situation-question]').count() >= 3);
-  assert.ok(await page.locator('#fachbegriffscheck a').count());
+  assert.equal(await page.locator('#fachbegriffscheck.bfs-term-entry').count(),0);
+  await page.goto(base + 'informieren.html' + preview);
+  const next = page.locator('.page-turn a[href*="begriffstraining.html"]');
+  assert.equal(await next.count(), 1, item.id + ': Fachbegriffscheck follows Informieren');
   await page.goto(base + 'begriffstraining.html' + preview);
   const check = page.locator('#begriffscheck-app');
   await check.locator('[data-action=start]').click();

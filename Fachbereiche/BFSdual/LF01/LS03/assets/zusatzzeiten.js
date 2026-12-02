@@ -55,18 +55,21 @@
     function chime(task) {
       if (!task.sound.checked || audio?.state !== "running") return;
       try {
+        const now = audio.currentTime;
         for (const delay of [0, 0.38, 0.76]) {
-          const time = audio.currentTime + delay;
-          const tone = audio.createOscillator();
-          const volume = audio.createGain();
-          tone.frequency.value = 880;
-          volume.gain.setValueAtTime(0.001, time);
-          volume.gain.exponentialRampToValueAtTime(0.12, time + 0.025);
-          volume.gain.exponentialRampToValueAtTime(0.001, time + 0.30);
-          tone.connect(volume);
-          volume.connect(audio.destination);
-          tone.start(time);
-          tone.stop(time + 0.32);
+          const time = now + delay;
+          for (const frequency of [880, 1320]) {
+            const tone = audio.createOscillator();
+            const volume = audio.createGain();
+            tone.frequency.value = frequency;
+            volume.gain.setValueAtTime(.001, time);
+            volume.gain.linearRampToValueAtTime(frequency === 880 ? .11 : .055, time + .015);
+            volume.gain.exponentialRampToValueAtTime(.001, time + .32);
+            tone.connect(volume);
+            volume.connect(audio.destination);
+            tone.start(time);
+            tone.stop(time + .34);
+          }
         }
       } catch {
         // A failed sound never interrupts the task.

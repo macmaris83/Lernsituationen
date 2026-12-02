@@ -119,6 +119,7 @@ window.BFS_MOUNT_TERMS = (root, TEST_CONFIG, PACKAGE) => {
   }
   function returnPage() {
     const candidate = PACKAGE?.getReturnPage?.() || PACKAGE?.returnPage;
+    if(PACKAGE?.validateReturnPage?.(candidate))return candidate;
     return ['index.html','handlungssituation.html','informieren.html','planen.html','entscheiden.html','durchfuehren.html','bewerten.html','reflektieren.html'].includes(candidate) ? candidate : 'informieren.html';
   }
   function navigateToLearningPage(page) {
@@ -420,7 +421,7 @@ window.BFS_MOUNT_TERMS = (root, TEST_CONFIG, PACKAGE) => {
     const currentGrade = PACKAGE?.getGrade?.();
     const pointGain = currentGrade && displayedGrade !== null && storageAvailable ? Math.max(0,currentGrade.points-displayedGrade) : 0;
     if(currentGrade)displayedGrade=currentGrade.points;
-    root.innerHTML = `${reminder()}${!storageAvailable && PACKAGE?.isHosted ? '<p class="b-save-error" role="alert">' + esc(storageLabel()) + '</p>' : ''}<div class="b-shell b-app">${header()}<div class="b-layout"><main class="b-main">${state.stage === 'summary' ? summary() : state.stage === 'plan' ? plan() : question()}<nav class="b-pause-navigation" aria-label="Zur vorherigen Lernphase">${button('pause', 'zurück', 'b-secondary b-btn-ghost')}${canOpenPhases() ? button('continue', 'Weiter zu Informieren →', 'b-primary b-btn-primary') : ''}</nav></main>${sidebar()}</div><footer class="b-footer"><span>Begriffe verstehen · Sicherheit einschätzen · gezielt weiterlernen</span><span>${esc(storageLabel())}</span><span class="footer-editor-version"><a href="lehrkraft.html" data-editor-link=""><svg class="footer-action-icon editor-action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9.6 3-.5 2.1-1.5.9-2.1-.7-2.4 4.2 1.6 1.4v1.9l-1.6 1.4 2.4 4.2 2.1-.7 1.5.9.5 2.1h4.8l.5-2.1 1.5-.9 2.1.7 2.4-4.2-1.6-1.4v-1.9l1.6-1.4-2.4-4.2-2.1.7-1.5-.9-.5-2.1z"/><circle cx="12" cy="12" r="3"/></svg><span class="editor-label">Editor</span></a></span></footer></div>`;
+    root.innerHTML = `${reminder()}${!storageAvailable && PACKAGE?.isHosted ? '<p class="b-save-error" role="alert">' + esc(storageLabel()) + '</p>' : ''}<div class="b-shell b-app">${header()}<div class="b-layout"><main class="b-main">${state.stage === 'summary' ? summary() : state.stage === 'plan' ? plan() : question()}<nav class="b-pause-navigation" aria-label="Zur vorherigen Lernphase">${button('pause', 'zurück', 'b-secondary b-btn-ghost')}${canOpenPhases() ? button('continue', 'Weiter zu Planen →', 'b-primary b-btn-primary') : ''}</nav></main>${sidebar()}</div><footer class="b-footer"><span>Begriffe verstehen · Sicherheit einschätzen · gezielt weiterlernen</span><span>${esc(storageLabel())}</span><span class="footer-editor-version"><a href="lehrkraft.html" data-editor-link=""><svg class="footer-action-icon editor-action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9.6 3-.5 2.1-1.5.9-2.1-.7-2.4 4.2 1.6 1.4v1.9l-1.6 1.4 2.4 4.2 2.1-.7 1.5.9.5 2.1h4.8l.5-2.1 1.5-.9 2.1.7 2.4-4.2-1.6-1.4v-1.9l1.6-1.4-2.4-4.2-2.1.7-1.5-.9-.5-2.1z"/><circle cx="12" cy="12" r="3"/></svg><span class="editor-label">Editor</span></a></span></footer></div>`;
     if (typeof lucide !== 'undefined') lucide.createIcons({attrs: {width: 20, height: 20, 'stroke-width': 2}});
     PACKAGE.afterRender(current()?.i);
     if(pointGain>0)window.SOZ_POINTS_UI?.award(root.querySelector('.b-feedback .point-badge'),pointGain);
@@ -462,7 +463,7 @@ window.BFS_MOUNT_TERMS = (root, TEST_CONFIG, PACKAGE) => {
         else if (state.checkFinished) {state.stage = 'summary'; render(); showCurrentCard();}
         break;
       case 'plan': openPhase(3); break;
-      case 'continue': navigateToLearningPage('informieren.html'); break;
+      case 'continue': navigateToLearningPage('planen.html'); break;
       case 'phase': openPhase(Number(control.dataset.phase)); break;
       case 'next-phase': if (state.stage === 'plan') openPhase(state.phaseIndex + 1); break;
     }

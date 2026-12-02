@@ -1,0 +1,38 @@
+@media screen {
+  body.task-focus .phase-workbook-import,body.task-focus .bfs-phase-export,
+  body.task-focus [data-form20-workbook] {display:none!important}
+  .form20-office-task>details.bac-task {border:0;border-radius:0;margin:0;background:transparent}
+  .form20-office-task .task-summary {color:#173a63}
+  .form20-office-task .task-focus-panel {padding:0 20px 18px}
+  .form20-office-task .task-focus-panel > .assignment-body {
+    border:0;background:transparent;box-shadow:none;padding:0;margin:0;max-width:none
+  }
+  .form20-office-task .task-focus-panel > .assignment-body > :is(h1,h2):first-child {font-size:1.1rem;line-height:1.65}
+  .form20-office-task .task-accordion[open]>.task-summary {padding:13px 16px}
+  .form20-office-task .bac-task-panel .focus-task-footer {display:grid;gap:12px;margin-top:18px}
+  .form20-office-task .bac-task-panel .focus-back-actions button {color:#173a63}
+  .form20-office-task .bac-task-panel .focus-next {color:white}
+  .bac-timer.focus-timer {display:block;margin:0}
+  .bac-timer.focus-timer .focus-timer-note {display:block}
+  .focus-timer [role=timer] {white-space:nowrap;font-variant-numeric:tabular-nums}
+  .focus-timer .focus-timer-row>button {white-space:nowrap}
+  .form20-office-task .assignment-time svg {width:17px;height:17px;vertical-align:middle}
+  .form20-office-task .task-original-preview>.assignment-time {display:flex;align-items:center;gap:5px;margin-top:12px}
+  .form20-office-task .task-summary {background:transparent}
+  .form20-office-task .task-summary::after {display:none}
+  .assignment-frame .task-summary .focus-goodnotes-logo {display:block!important}
+  .task-point-value>[data-bfs-xp] {margin:0}
+  body.task-focus .task-focus-panel>[data-phase-points] {position:static;width:auto}
+  @media(max-width:600px) {
+    .form20-office-task .task-focus-panel {padding:0 12px 14px}
+    .form20-office-task .bac-task-panel .focus-task-footer {gap:6px}
+  }
+}
+@media screen {
+  body.gb-learning .task-accordion:not([open])>.task-summary::after {content:none}
+  body[data-phase-layout] .assignment-frame:has(>.task-accordion:not([open]))>.task-original-preview {padding-top:50px!important}
+  body.task-focus .main :is(.lesson-content,#page)>details[data-bfs-material-menu] {margin:0 0 12px!important;padding:8px 12px!important;position:sticky;top:0;z-index:90}
+  .bac-timer.focus-timer .focus-timer-row>[role=timer] {font-size:1.6rem}
+  .bac-timer.focus-timer label.focus-sound {gap:5px}
+  .bac-timer.focus-timer .focus-timer-note {font-size:.72rem;line-height:1.4;margin-top:4px}
+}

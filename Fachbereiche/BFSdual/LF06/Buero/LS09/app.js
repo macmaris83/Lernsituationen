@@ -1,5 +1,6 @@
 
 'use strict';
+const checkRoute='fachbegriffscheck';
 const D=window.LESSON, ids=['index','handlungssituation','informieren','planen','entscheiden','durchfuehren','bewerten','reflektieren'];
 const $=s=>document.querySelector(s);
 const editor=window.BFS_EDITOR?.current;
@@ -50,7 +51,7 @@ qs.forEach((q,i)=>{let f=document.createElement('fieldset');f.innerHTML='<legend
   const link=document.createElement('a');
   link.className='office-term-glossar';
   link.textContent='Begriff nachschlagen';
-  const from='index.html?glossarStelle='+f.id+'#handlungssituation';
+  const from='index.html?glossarStelle='+f.id+'#fachbegriffscheck';
   link.href='ls-glossar.html?from='+encodeURIComponent(from)+'#'+q.glossary;
   f.append(link);
 }form.append(f)});
@@ -59,7 +60,11 @@ else if(st.submitted){let r=document.createElement('h3');r.textContent='Ergebnis
 else{let b=document.createElement('button');b.type='button';b.className='primary';b.textContent='Wissens-Check abgeben';b.disabled=readonly||state.done;b.onclick=()=>{if(confirm('Wissens-Check verbindlich abgeben?'))submitQuiz()};form.append(b)}
 }
 function submitQuiz(){let st=state.q8;if(st.submitted||readonly)return;st.score=D.quiz8.reduce((sum,q,i)=>{let a=st.a?.[i]||[];return sum+2*Math.max(0,a.reduce((s,j)=>s+(q.k.includes(j)?1/q.k.length:q.k.length===1?0:-1/q.k.length),0))},0);st.submitted=true;save();if(page==='bewerten')quiz(8)}
-function render(){page=ids.includes(location.hash.slice(1))?location.hash.slice(1):'index';if(!state.seen.includes(page)&&!readonly)state.seen.push(page);$('#page').innerHTML=D.pages[page];window.BFS_EDITOR?.apply($('#page'));document.querySelectorAll('nav.navigation a[href^="#"]').forEach(a=>{let id=a.getAttribute('href').slice(1);if(id===page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');let c=a.querySelector('.station-check');if(c)c.hidden=!state.seen.includes(id)});$('#bar').style.width=state.seen.length/8*100+'%';$('#progress').textContent=state.seen.length+' von 8 Stationen besucht'+(state.done?' · abgeschlossen':'');$('#prev').disabled=page===ids[0];$('#next').disabled=page===ids[7];$('#prev').onclick=()=>location.hash=ids[ids.indexOf(page)-1];$('#next').onclick=()=>location.hash=ids[ids.indexOf(page)+1];if(page==='bewerten'){document.querySelectorAll('[data-bac-review-path]').forEach(panel=>{panel.hidden=panel.dataset.bacReviewPath!==state.v.paket;});}if(page==='durchfuehren'){let k=state.v.paket;$('#chosen').textContent=k?'Gewähltes Lernpaket: '+k:'Bitte wählen Sie in der Phase Entscheiden ein Lernpaket.';if(k)$('#chosen-material').innerHTML=D.materials[k]||''}bind();bindOfficeCaseQuestions();quiz(0);quiz(8);if($('#finish')){$('#finish').disabled=readonly||state.done;$('#finish').onclick=()=>{let missing=[];if(!state.v.paket||!state.v.grund?.trim())missing.push('Lernpaket und Begründung');if(!state.v.abgabe)missing.push('Abgabebestätigung');if(!D.quiz0.every((q,i)=>state.q0.a?.[i]?.[0]===q.k[0]))missing.push('Fachbegriffs-Check');if(missing.length){$('#finish-msg').textContent='Noch offen: '+missing.join(', ');return}state.done=true;save();render();$('#finish-msg').textContent='Lernpaket abgeschlossen.'}}save()}
+window.BFS_OFFICE_TERM_STATUS=()=>({
+  completed:state.done, answers:D.quiz0.map((q,i)=>state.q0.a?.[i]?.[0] ?? null),
+  right:D.quiz0.map(q=>q.k[0])
+});
+function render(){page=(location.hash.slice(1)===checkRoute || ids.includes(location.hash.slice(1)))?location.hash.slice(1):'index';if(ids.includes(page)&&!state.seen.includes(page)&&!readonly)state.seen.push(page);$('#page').innerHTML=D.pages[page];window.BFS_EDITOR?.apply($('#page'));document.querySelectorAll('nav.navigation a[href^="#"]').forEach(a=>{let id=a.getAttribute('href').slice(1);if(id===page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');let c=a.querySelector('.station-check');if(c)c.hidden=!state.seen.includes(id)});$('#bar').style.width=state.seen.length/8*100+'%';$('#progress').textContent=state.seen.length+' von 8 Stationen besucht'+(state.done?' · abgeschlossen':'');$('#prev').disabled=page===ids[0];$('#next').disabled=page===ids[7];$('#prev').onclick=()=>location.hash=page==='planen'?checkRoute:page===checkRoute?'informieren':ids[ids.indexOf(page)-1];$('#next').onclick=()=>location.hash=page==='informieren'?checkRoute:page===checkRoute?'planen':ids[ids.indexOf(page)+1];if(page==='bewerten'){document.querySelectorAll('[data-bac-review-path]').forEach(panel=>{panel.hidden=panel.dataset.bacReviewPath!==state.v.paket;});}if(page==='durchfuehren'){let k=state.v.paket;$('#chosen').textContent=k?'Gewähltes Lernpaket: '+k:'Bitte wählen Sie in der Phase Entscheiden ein Lernpaket.';if(k)$('#chosen-material').innerHTML=D.materials[k]||''}bind();bindOfficeCaseQuestions();quiz(0);quiz(8);if($('#finish')){$('#finish').disabled=readonly||state.done;$('#finish').onclick=()=>{let missing=[];if(!state.v.paket||!state.v.grund?.trim())missing.push('Lernpaket und Begründung');if(!state.v.abgabe)missing.push('Abgabebestätigung');if(!D.quiz0.every((q,i)=>state.q0.a?.[i]?.[0]===q.k[0]))missing.push('Fachbegriffs-Check');if(missing.length){$('#finish-msg').textContent='Noch offen: '+missing.join(', ');return}state.done=true;save();render();$('#finish-msg').textContent='Lernpaket abgeschlossen.'}}save()}
 $('#status').textContent=practiceMessage || (active?'Moodle-Verbindung aktiv.':'Lokale Vorschau: Fortschritt wird nur in diesem Browser gespeichert.');
 function returnToGlossarySource() {
   const target=new URLSearchParams(location.search).get('glossarStelle');
@@ -69,6 +74,16 @@ function returnToGlossarySource() {
   if (material) material.open=true;
   requestAnimationFrame(()=>{anchor.focus({preventScroll:true});anchor.scrollIntoView({block:'center'});});
 }
+// Task acknowledgements use the normal suspend-data transaction.
+window.BFS_OFFICE_TASK={
+  get: phase => Boolean(state.done || state.v['task_'+phase]),
+  locked: () => readonly || state.done,
+  set: (phase, checked) => {
+    if (readonly || state.done || !['informieren','planen','entscheiden','durchfuehren','bewerten'].includes(phase)) return;
+    if (checked) state.v['task_'+phase]=true; else delete state.v['task_'+phase];
+    save();
+  }
+};
 window.BFS_OFFICE_PATH=()=>state.v.paket;
 window.BFS_OFFICE_XP=()=>{
  const completedOldCheck=state.done && D.quiz0.length>6 &&
@@ -79,7 +94,7 @@ window.BFS_OFFICE_XP=()=>{
  const done=['paket','grund','check0','check1','check2','check3','check4','check5','abgabe'].filter(k=>state.v[k]).length;
  return {points:Math.round((60*qOK/Math.max(1,correct.length)+(38.08*(done-Number(Boolean(state.v.paket)))/8 + (state.v.paket?1.92:0)))*100)/100,maxPoints:100,correct};
 };
-if(active&&!practiceMessage&&!location.hash){let loc=api.LMSGetValue('cmi.core.lesson_location');if(ids.includes(loc))location.hash=loc}
+if(active&&!practiceMessage&&!location.hash){let loc=api.LMSGetValue('cmi.core.lesson_location');if(loc===checkRoute || ids.includes(loc))location.hash=loc}
 window.addEventListener('hashchange',()=>{render();window.scrollTo(0,0)});window.addEventListener('pagehide',()=>{save();if(active){api.LMSFinish('');active=false}});setInterval(()=>{let st=state.q8;if(st.start&&!st.submitted){let sec=Math.max(0,2700-Math.floor((Date.now()-st.start)/1000));if($('#clock'))$('#clock').textContent='Restzeit: '+Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0');if(sec===0)submitQuiz()}},1000);render();returnToGlossarySource();
 
 // Büro-Lernsituation: Die vier Leseantworten nutzen denselben Speicher wie der Arbeitsplan.
@@ -113,3 +128,18 @@ function bindOfficeCaseQuestions() {
     }
   }
 }
+
+// Completion colors reflect evidence already recorded by the office SCORM.
+window.BFS_OFFICE_CHROME_STATE = () => ({
+  index: Boolean(state.v.orientationRead),
+  handlungssituation: ['case1','case2','case3','case4'].every((key,index) => {
+    const right = Array.from(D.pages.handlungssituation.matchAll(/data-right="(\d+)"/g))[index]?.[1];
+    return right !== undefined && String(state.v[key]) === right;
+  }),
+  informieren: Boolean(state.done),
+  planen: Boolean(state.v.plan?.trim()),
+  entscheiden: Boolean(state.v.paket && state.v.grund?.trim()),
+  durchfuehren: Boolean(state.v.abgabe),
+  bewerten: Boolean(state.v.abgabe && ['check0','check1','check2','check3','check4','check5'].every(key => state.v[key])),
+  reflektieren: Boolean(state.done)
+});

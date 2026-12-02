@@ -2,19 +2,6 @@
   .gb-learning .gb-footerline:has([data-progress-bar]), .station-check,
   .main > .progress-track:has(>#bar), .main > #progress,
   [data-bac-quiet], [data-bac-suppressed] { display:none!important }
-  body[data-phase-layout] .assignment-frame:has(>.task-accordion:not([open])) {
-    display:block!important; min-height:0; padding:0!important;
-  }
-  body[data-phase-layout] .assignment-frame > .task-accordion:not([open]) {
-    display:block; width:100%; padding:0;
-  }
-  body[data-phase-layout] .task-accordion:not([open]) > .task-summary {
-    position:static; display:flex; align-items:center; width:100%; min-height:46px;
-    gap:.85rem; padding:.7rem 2.8rem .7rem .85rem; box-sizing:border-box; cursor:pointer;
-  }
-  .task-accordion:not([open]) .focus-symbol-strip {width:auto}
-  .task-accordion:not([open]) .bac-task-title {display:inline; text-align:left;font-weight:650}
-  .task-accordion[open] .bac-task-title, .assignment-frame > .task-original-preview {display:none!important}
   .bac-task {border:1px solid #bdd2df;border-radius:.65rem;background:#fff;margin:.65rem 0}
   .bac-task[open] {border:2px solid #008bc4;border-left-width:5px}
   .bac-task > summary {cursor:pointer;color:#173a63;font-weight:650;padding:.8rem 1rem;min-height:44px;box-sizing:border-box}

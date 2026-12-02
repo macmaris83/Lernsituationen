@@ -86,7 +86,7 @@
       const response=persisted[id];
       const choice=typeof response==='string' && response.startsWith('mc:') ? Number(response.split(':')[2]) : -1;
       const correct=state.done.includes(id);
-      for (const input of card.querySelectorAll('input')) {
+      for (const input of card.querySelectorAll('input[type=radio]')) {
         input.checked=Number(input.value)===choice;
         input.disabled=correct || api.readOnly;
       }
@@ -101,7 +101,16 @@
       }
       const completion=card.querySelector('[data-completion-label]');
       if (completion && idx>=0) {
-        badge(completion,taskPoints(card.dataset.taskId,card.dataset.path || state.path || 'A'),completed(card.dataset.taskId),'XP für diesen Arbeitsauftrag');
+        for (const [parent,attribute] of [[card,'data-task-points'],[card.querySelector('.task-focus-panel'),'data-focus-points']]) {
+          if (!parent) continue;
+          let anchor=parent.querySelector(':scope > ['+attribute+']');
+          if (!anchor) {
+            anchor=document.createElement('span');anchor.className='task-point-value no-print';anchor.setAttribute(attribute,'');
+            const body=parent.querySelector(':scope > .assignment-body');
+            parent.insertBefore(anchor,body||null);
+          }
+          badge(anchor,taskPoints(card.dataset.taskId,card.dataset.path || state.path || 'A'),completed(card.dataset.taskId),'XP für diesen Arbeitsauftrag');
+        }
       }
     }
     for (const [i,card] of [...document.querySelectorAll('fieldset[data-edit-check]')].entries()) {

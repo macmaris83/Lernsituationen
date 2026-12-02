@@ -23,7 +23,7 @@
     const marker = document.createComment('Materialzugriff der Phase');
     menu.before(marker);
     function relocate() {
-      const panel = host.querySelector(officePanel) || (document.body.classList.contains('task-focus') && host.querySelector(regularPanel));
+      const panel = host.querySelector(officePanel);
       if (panel && menu.parentNode !== panel) panel.prepend(menu);
       else if (!panel && menu.previousSibling !== marker) marker.after(menu);
     }
@@ -83,7 +83,7 @@
         if(menu.isConnected)menu.remove();
         return;
       }
-      const target=page.querySelector(officePanel) || page;
+      const target=route()==='handlungssituation' && page.querySelector(officePanel) || page;
       if(menu.parentNode!==target || target.firstElementChild!==menu)target.prepend(menu);
       for(const a of nav.children)destination(a);
     }

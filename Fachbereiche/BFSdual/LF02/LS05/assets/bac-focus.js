@@ -48,9 +48,10 @@
   function ring() {
     if (audio?.state !== 'running') return;
     try {
+      const now = audio.currentTime;
       for (const delay of [0, .38, .76]) {
         [880, 1320].forEach((frequency, i) => {
-          const start = audio.currentTime + delay;
+          const start = now + delay;
           const tone = audio.createOscillator(), gain = audio.createGain();
           tone.frequency.value = frequency;
           gain.gain.setValueAtTime(.001, start);
@@ -87,7 +88,11 @@
     }
     function draw() {
       time.textContent = String(Math.floor(remaining / 60)).padStart(2, '0') + ':' + String(remaining % 60).padStart(2, '0');
-      time.style.color = remaining === 0 ? '#9c231e' : remaining > total / 2 ? '#436000' : '#1e3040';
+      const fraction = 1 - remaining / total;
+      const from = fraction <= .5 ? [175,202,11] : [17,17,17];
+      const to = fraction <= .5 ? [17,17,17] : [180,35,24];
+      const mix = fraction <= .5 ? fraction * 2 : (fraction - .5) * 2;
+      time.style.color = 'rgb(' + from.map((v,i) => Math.round(v + (to[i]-v)*mix)).join(',') + ')';
       pause.hidden = !remaining;
       pause.textContent = handle !== null ? 'Pause' : 'Fortsetzen';
       message.textContent = remaining ? 'Die Zeit ist eine Orientierung. Du kannst pausieren und nach Ablauf weiterarbeiten.' : 'Orientierungszeit erreicht. Du kannst weiterarbeiten.';
@@ -132,13 +137,6 @@
     for (const card of nativeCards) {
       const details = card.querySelector(':scope > .task-accordion');
       if (!details) continue;
-      const summary = details.querySelector(':scope > summary');
-      const title = card.querySelector('.assignment-body .assignment-title')?.textContent.trim();
-      summary.append(node('span', 'bac-task-title', title || ('Aufgabe ' + card.dataset.taskNumber)));
-      // The form master creates a full visual copy. Its inputs must never be
-      // active: the editable original lives in the task panel.
-      const clone = card.querySelector(':scope > .task-original-preview');
-      if (clone) { clone.hidden = true; clone.inert = true; }
       details.addEventListener('toggle', update);
     }
     window.addEventListener('bfs-progress', update);
@@ -184,6 +182,7 @@
   function wrap(original, id, title, minutes) {
     const details = node('details', 'bac-task');
     details.dataset.taskId = id;
+    details.dataset.taskMinutes = minutes;
     const summary = node('summary', '', title);
     const panel = node('div', 'bac-task-panel'); panel.dataset.bacPanel = ''; panel.tabIndex = -1;
     panel.setAttribute('role', 'region'); panel.setAttribute('aria-label', 'Aufgabenfokus');
@@ -237,7 +236,7 @@
         if (question.closest('.bac-task')) return;
         const timer = question.querySelector('.assignment-time[data-task-minutes]');
         wrap(question, question.dataset.situationQuestion || question.dataset.bfsOfficeCase,
-          'Fallfrage ' + (i + 1), timer?.dataset.taskMinutes);
+          'Fallfrage ' + (i + 1), timer?.dataset.taskMinutes || question.dataset.taskMinutes || 2);
       });
     }
     if (schema === 'office' && phases.has(route) && route !== 'reflektieren') {
