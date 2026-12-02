@@ -25,14 +25,9 @@
     "reason": "Themenverantwortung, notwendige Übergaben, Abstimmungstermine und fachliche Abhängigkeiten dokumentieren."
   },
   "2:1:1": {
-    "lines": 14,
-    "area": "lines",
-    "reason": "Mehrere Forderungen in eine Rangfolge bringen und die Priorität jeweils kurz begründen."
-  },
-  "2:1:2": {
-    "lines": 18,
+    "lines": 32,
     "area": "grid",
-    "reason": "Forderungen drei Zeithorizonten zuordnen und die jeweilige Voraussetzung konkret benennen."
+    "reason": "Mehrere Forderungen in eine Rangfolge bringen und die Priorität jeweils kurz begründen. Forderungen drei Zeithorizonten zuordnen und die jeweilige Voraussetzung konkret benennen."
   },
   "2:1:3": {
     "lines": 10,
@@ -45,14 +40,9 @@
     "reason": "Forderungskatalog mit Adressatin sowie etwa sieben Themenfeldern; je Forderung Ist, Soll, Regelung, Begründung und Kontrolle."
   },
   "4:1:1": {
-    "lines": 8,
-    "area": "lines",
-    "reason": "Mündliche Simulation; zentrale Gegenargumente und Reaktionen als kurze Ergebnisnotiz sichern."
-  },
-  "4:1:2": {
-    "lines": 20,
+    "lines": 28,
     "area": "grid",
-    "reason": "Mehrere Forderungen anhand von fünf Prüfkriterien prüfen und konkreten Änderungsbedarf festhalten."
+    "reason": "Mündliche Simulation; zentrale Gegenargumente und Reaktionen als kurze Ergebnisnotiz sichern. Mehrere Forderungen anhand von fünf Prüfkriterien prüfen und konkreten Änderungsbedarf festhalten."
   },
   "5:1:1": {
     "lines": 6,

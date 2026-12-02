@@ -50,14 +50,9 @@
     "reason": "Ausformulierte Erörterung mit Einleitung, mehreren belegten Pro-/Kontra-Argumenten, Rechts-/Theorieanwendung, Abwägung und Schluss."
   },
   "4:1:1": {
-    "lines": 14,
+    "lines": 28,
     "area": "lines",
-    "reason": "Sechs Reviewkriterien sowie Lehrkrafthinweise und daraus abgeleitete Änderungen dokumentieren."
-  },
-  "4:1:2": {
-    "lines": 14,
-    "area": "lines",
-    "reason": "Zu ersetzende oder ergänzende Textpassagen für die Endfassung ausformulieren; keine vollständige Zweitabschrift."
+    "reason": "Sechs Reviewkriterien sowie Lehrkrafthinweise und daraus abgeleitete Änderungen dokumentieren. Zu ersetzende oder ergänzende Textpassagen für die Endfassung ausformulieren; keine vollständige Zweitabschrift."
   },
   "5:1:1": {
     "lines": 8,

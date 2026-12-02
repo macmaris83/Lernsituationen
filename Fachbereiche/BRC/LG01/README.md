@@ -2,8 +2,9 @@
 
 Die Reihe setzt den bereitgestellten narrativen Reihenplan mit der zuletzt
 freigegebenen Oberfläche und SCORM-Technik um. Sechs Lernsituationen umfassen
-zusammen **74 Unterrichtsstunden**. Jede enthält **fünf alternative Lernwege**;
-die Wege werden zeitlich nicht addiert.
+zusammen **74 Unterrichtsstunden**. Die aktuellen Schülerpakete verwenden den
+tradierten Lernweg W1. Version 2.0 enthält je Phase höchstens vier kurze
+Arbeitsaufträge mit konkreten Ergebnissen.
 
 | LS | Lernsituation | Umfang | SCORM-Paket |
 |---|---|---:|---|
@@ -20,12 +21,8 @@ als eigene SCORM-Aktivität hochladen.
 
 ## Lernweg und Unterricht
 
-W1 ist stark geführt, W2 begleitet, W3 teiloffen, W4 selbstgesteuert mit
-Checkpoints und W5 Löppt. Die Kennfarben folgen dem Reihenplan; Hausfarben und
-Bedienelemente bleiben im freigegebenen BBS-Design. Die Lehrkraft wählt den Weg im
-bestehenden Lehrkräftemodus. Für die Verteilung einen konfigurierten SCORM-Export
-erstellen; die Schüleransicht zeigt keine alternativen Lernwege oder Wegauswahl.
-Jedes Paket startet standardmäßig mit W1.
+W1 ist der tradierte, stark geführte Lernweg. Die Lehrkraft kann die
+Aufgaben im Editor für den Unterricht anpassen und als SCORM-Paket exportieren.
 
 Die Handlungssituation und ihre fallbezogenen Kurzprüfungen führen in die
 Aufgabenphasen. Die fünf Kurzprüfungen pro LS enthalten jeweils sechs
@@ -39,19 +36,14 @@ Materials erreichbar.
 
 ## Arbeitshefte, Druck und Bearbeitung
 
-Jede der sechs Aufgabenphasen bietet ausschließlich ihre eigenen
-GoodNotes-Arbeitsheftseiten im aktuellen Lernweg. Je Paket sind 30 Teil-Arbeitshefte
-und fünf zusammengeführte Arbeitshefte enthalten. Der Schülerzugang bietet keine
-vollständige GoodNotes-Datei in Orientierung oder Handlungssituation an.
+Jede Aufgabenphase bietet ihre eigenen GoodNotes-Seiten. Je Paket gibt es sechs
+Phasen-PDFs und ein zusammengeführtes Arbeitsheft.
 
-Das PDF-Symbol steht ausschließlich unten rechts neben dem Lehrkräftezugang.
-Die Gesamtdruck-PDF enthält Orientierung, Handlungssituation, die W1-Aufgaben und
-sämtliche Materialien. Die vollständigen Arbeitshefte für W2–W5 liegen getrennt
-im Paket. Die aktuelle Druckansicht berücksichtigt den ausgewählten Weg und
-gespeicherte Seitenänderungen. Nach redaktionellen Änderungen die aktuelle
-Druckansicht nutzen; die vorab erzeugten PDF-Arbeitshefte enthalten die
-ursprüngliche Quellfassung. Die sichtbaren Aufgaben und der Akkordeon-Fokus werden
-aus denselben gespeicherten Seiteninhalten erzeugt.
+Das Druckersymbol unten rechts öffnet die aktuelle Druckansicht. Die
+Gesamtdruck-PDF enthält Orientierung, Handlungssituation, die Aufgaben und
+sämtliche Materialien. Die mitgelieferten PDFs verwenden die Aufgaben der
+Version 2.0. Individuell gespeicherte Editoränderungen erscheinen in der
+aktuellen Druckansicht.
 
 Aufgaben, Fallgeschichte, Materialtexte, Tabellen, Quellen und fachliche Sicherung
 stammen vollständig aus dem [Reihenplan](quellen/Reihenplan.md).
