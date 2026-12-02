@@ -33,16 +33,6 @@ def apply(folder):
         if 'assets/form20-task-focus.js' not in source:
             source = source.replace('</head>', '<link rel="stylesheet" href="assets/form20-task-focus.css"></head>', 1)
             source = source.replace('</body>', '<script defer src="assets/form20-task-focus.js"></script></body>', 1)
-        if page.name == 'handlungssituation.html':
-            # Eight LF06 pages omitted the case-question timers that were already authored.
-            md = folder / 'Lernsituation.md'
-            minutes = dict(re.findall(r'data-task-id="([^"]+)"\s+data-task-minutes="([1-9]\d*)"', md.read_text())) if md.exists() else {}
-            def time(match):
-                tag = match.group(0)
-                if 'data-task-minutes=' in tag:
-                    return tag
-                return tag[:-1] + f' data-task-minutes="{minutes[match[1]]}">' if match[1] in minutes else tag
-            source = re.sub(r'<fieldset\b[^>]*\bdata-situation-question="([^"]+)"[^>]*>', time, source)
         _write(page, source)
     bac = assets / 'bac-focus.js'
     js = bac.read_text()
@@ -50,7 +40,7 @@ def apply(folder):
     end = js.find("      details.addEventListener('toggle', update);", start)
     if start >= 0 and end >= 0:
         js = js[:start] + js[end:]
-    js = _replace(js, 'timer?.dataset.taskMinutes);', 'timer?.dataset.taskMinutes || question.dataset.taskMinutes || 2);')
+    js = re.sub(r"    if \(route === 'handlungssituation'\) \{\n.*?\n    \}\n", '', js, count=1, flags=re.S)
     if 'details.dataset.taskMinutes = minutes;' not in js:
         js = _replace(js, "details.dataset.taskId = id;", "details.dataset.taskId = id;\n    details.dataset.taskMinutes = minutes;")
     # Use the same green -> black -> red countdown as the phase timer.
@@ -68,7 +58,8 @@ def apply(folder):
     # The reference keeps phase materials above a work assignment while focused.
     material = assets / 'bac-materials.js'
     js = material.read_text().replace("host.querySelector(officePanel) || (document.body.classList.contains('task-focus') && host.querySelector(regularPanel))", "host.querySelector(officePanel)")
-    js = js.replace("const target=page.querySelector(officePanel) || page;", "const target=route()==='handlungssituation' && page.querySelector(officePanel) || page;")
+    js = re.sub(r"const target=(?:route\(\)==='handlungssituation' && )?page.querySelector\(officePanel\) \|\| page;", 'const target=page;', js)
+    js = js.replace('    menu.open = true;\n', '')
     _write(material, js)
     css = assets / 'bac-focus.css'
     src = css.read_text()
@@ -85,7 +76,7 @@ def apply(folder):
         src = src[:start] + src[end:]
         src = re.sub(r'@media\(max-width:660px\)\{.*?\n\}', '', src, flags=re.S)
     _write(css, src)
-    # Case questions with a pre-existing, independent timer use the same bell.
+    # Keep the older timer adapter compatible with existing phase metadata.
     extra = assets / 'zusatzzeiten.js'
     if extra.exists():
         src = extra.read_text()

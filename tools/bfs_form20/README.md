@@ -1,6 +1,6 @@
 # BFS dual · Form und Bedienung 2.0
 
-`python tools/bfs_form20/install.py` übernimmt die gemeinsame Präsentation in die vorhandenen BFS-dual-Master. Das Skript setzt Textkarten, Materialmenüs, Phasennavigation und Aufgabenfokus auf. Es bindet den Fachbegriffscheck zuletzt ein, damit der Übergang Informieren → Fachbegriffscheck → Planen erhalten bleibt. Die Minuten stammen aus den jeweiligen Aufgaben. Der Timer startet beim Öffnen, der Gong ist zuschaltbar.
+`python tools/bfs_form20/install.py` übernimmt die gemeinsame Präsentation in die vorhandenen BFS-dual-Master. Der Materialzugriff ist anfangs eingeklappt. Direkt unter dem Fall stehen die Prüffragen als eigene Akkordeons ohne Timer. Die Uhr startet ab Informieren beim Öffnen des Auftrags. In BFS dual markiert die Wahl von A, B oder C den Auswahlauftrag direkt als erledigt.
 
 `python tools/bfs_form20/print_view.py` übernimmt die Abbildungen und die Reihenfolge in die Druckansichten und erzeugt die Gesamtdokumente neu. Die Originalbelege und die Phasen-PDFs sind eigenständige Dateien. Übungen stehen bei ihren Arbeitsaufträgen, redaktionelle Quellen im Lehrkraftbereich.
 

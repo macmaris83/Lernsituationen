@@ -196,6 +196,11 @@
   const pathRadios = [...document.querySelectorAll('[name="lernweg"]')];
   const finishButtons = [...document.querySelectorAll('[data-finish]')];
   const requirements = window.GB_REQUIREMENTS || {common: []};
+  const savedChoice = session.read();
+  if (requirements.choice && validPath(savedChoice.path) && !savedChoice.done.includes(requirements.choice)) {
+    session.change(s => { s.done.push(requirements.choice); });
+  }
+
   const phases = window.BFS_LF06_PHASES;
   const termCheckDone = state => window.BFS_XP.terms.every(({answer,key}, i) =>
     state.check?.[i] === Number(window.BFS_EDITOR?.current.checks[key]?.correct ?? answer));
@@ -328,13 +333,19 @@
     el.addEventListener('input', () => {
       session.change(s => {
         s.responses[el.dataset.response] = el.value.slice(0, 240);
-        if (!el.value.trim()) s.done = s.done.filter(id => id !== el.dataset.response);
+        if (!el.value.trim() && el.dataset.response !== requirements.choice) s.done = s.done.filter(id => id !== el.dataset.response);
       }, true);
       render();
     });
     el.addEventListener('change', () => session.flush());
   });
+  const choiceMark = doneBoxes.find(el => el.dataset.done === requirements.choice);
+  if (choiceMark) {
+    choiceMark.setAttribute('aria-readonly', 'true');
+    choiceMark.addEventListener('click', event => event.preventDefault());
+  }
   doneBoxes.forEach(el => el.addEventListener('change', () => {
+    if (el === choiceMark) return;
     session.change(s => {
       const ids = new Set(s.done);
       if (el.checked) ids.add(el.dataset.done); else ids.delete(el.dataset.done);
@@ -342,7 +353,10 @@
     });
   }));
   pathRadios.forEach(el => el.addEventListener('change', () => {
-    if (el.checked && validPath(el.value)) session.change(s => { s.path = el.value; });
+    if (el.checked && validPath(el.value)) session.change(s => {
+      s.path = el.value;
+      if (requirements.choice) s.done = [...new Set([...s.done, requirements.choice])];
+    });
   }));
   finishButtons.forEach(el => el.addEventListener('click', () => { if (progress(session.read()).ready) session.complete(); }));
   const unsubscribe = session.subscribe(render);

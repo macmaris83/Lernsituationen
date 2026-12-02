@@ -47,6 +47,45 @@
     }
     return copy;
   }
+  const command = /(^|[.!?;:]\s+|,\s+|\bund\s+|\boder\s+)(abgeben|abgleichen|ableiten|antworten|ausfüllen|auswählen|auswerten|baut|bearbeit(?:e|en|et)|beantwort(?:e|en|et)|begründe[n]?|begründet|benenn(?:e|en|t)|beleg(?:e|en|t)|berechn(?:e|en|et)|beschreib(?:e|en|t)|beschrift(?:e|en|et)|bestimm(?:e|en|t)|beurteil(?:e|en|t)|bewert(?:e|en|et)|dokumentier(?:e|en|t)|entscheid(?:e|en|et)|entnimm|entnehmt|entnehmen|entwirf|entwerf(?:en|t)|entwickl(?:e|et)|entwickel(?:n|t)|ergänz(?:e|en|t)|erklär(?:e|en|t)|erläuter(?:e|n|t)|ermittl(?:e|et)|ermitteln|erprob(?:e|en|t)|erschließ(?:e|en|t)|erstell(?:e|en|t)|fass(?:e|en|t)|find(?:e|en|et)|formulier(?:e|en|t)|füll(?:e|en|t)|führ(?:e|en|t)|geb(?:en|t)|gestalt(?:e|en|et)|gib|halt(?:e|en|et)|helf(?:en|t)|hört|identifizier(?:e|en|t)|klärt|klär(?:e|en)|kombinier(?:e|en|t)|kontrollier(?:e|en|t)|lad(?:e|en|et)|leg(?:e|en|t)|leit(?:e|en|et)|les(?:en|t)|lies|list(?:e|en|et)|lös(?:e|en|t)|markier(?:e|en|t)|nennt|nenn(?:e|en)|notier(?:e|en|t)|nutz(?:e|en|t)|öffn(?:e|en|et)|ordn(?:e|en|et)|pitcht|plan(?:e|en|t)|präsentier(?:e|en|t)|prüf(?:e|en|t)|rechn(?:e|en|et)|reflektier(?:e|en|t)|reich(?:e|en|t)|recherchier(?:e|en|t)|sammel(?:e|n|t)|schätz(?:e|en|t)|schau(?:e|en|t)|schreib(?:e|en|t)|sicht(?:e|en|et)|sieh|sieht|skizzier(?:e|en|t)|sortier(?:e|en|t)|stell(?:e|en|t)|stimm(?:e|en|t)|streich(?:e|en|t)|such(?:e|en|t)|test(?:e|en|et)|trag(?:e|en|t)|tragt|trenn(?:e|en|t)|üb(?:e|en|t)|überarbeit(?:e|en|et)|überleg(?:e|en|t)|überprüf(?:e|en|t)|übertrag(?:e|en|t)|untersuch(?:e|en|t)|verbind(?:e|en|et)|verbesser(?:e|n|t)|verdicht(?:e|en|et)|vergleich(?:e|en|t)|verfass(?:e|en|t)|verwend(?:e|en|et)|vervollständig(?:e|en|t)|vollzieh(?:e|en|t)|wähl(?:e|en|t)|wert(?:e|en|et)|zeichn(?:e|en|et)|zeig(?:e|en|t)|zieh(?:e|en|t)|ändert|änder(?:e|n))(?=$|[\s,.;:!?()])/gi;
+  function operators(scope) {
+    const blocks=scope.querySelectorAll(':is(.assignment-body,.task-original-preview,.pdf-task,.situation-prose,[data-bfs-work-phase]) :is(p,li)');
+    for (const block of blocks) {
+      if (block.closest('table,.assignment-note,.pdf-notes,.bfs-link-placeholder,[data-assessment-widget]') || block.querySelector('p,li')) continue;
+      const walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
+      const nodes=[];while (walker.nextNode()) nodes.push(walker.currentNode);
+      const instruction=nodes.map(node=>node.data).join('');
+      const marks=[];
+      const particles={füll:'aus',führ:'durch',lad:'hoch',reich:'ein',stell:'dar',fass:'zusammen',ordn:'zu',leg:'fest',trag:'ein',leit:'ab',geh:'ein'};
+      const matches=[...instruction.matchAll(command)];
+      for (const [i, match] of matches.entries()) {
+        const start=match.index+match[1].length;
+        const end=start+match[2].length;
+        marks.push({start,end});
+        const root=Object.keys(particles).find(verb=>match[2].toLowerCase().startsWith(verb));
+        if (!root) continue;
+        const remainder=instruction.slice(end,matches[i+1]?.index ?? instruction.length).split(/[.!?;:]/,1)[0].trimEnd();
+        const particle=particles[root];
+        if (remainder.toLowerCase().endsWith(' '+particle)) marks.push({start:end+remainder.length-particle.length,end:end+remainder.length});
+      }
+      let offset=0;
+      for (const node of nodes) {
+        const value=node.data, start=offset;
+        offset+=value.length;
+        if (node.parentElement.closest('.bfs-operator,button,label,[data-quiz-submit]')) continue;
+        const local=marks.filter(mark=>mark.start<offset && mark.end>start);
+        if (!local.length) continue;
+        let last=0;
+        const fragment=document.createDocumentFragment();
+        for (const mark of local) {
+          const index=Math.max(0,mark.start-start), end=Math.min(value.length,mark.end-start);
+          fragment.append(value.slice(last,index),el('strong','bfs-operator',value.slice(index,end)));
+          last=end;
+        }
+        fragment.append(value.slice(last));node.replaceWith(fragment);
+      }
+    }
+  }
   function officeCard(details, phase, competence) {
     const panel=details.querySelector(':scope > [data-bac-panel]'), content=panel?.querySelector(':scope > section.card');
     if (!content || details.closest('.form20-office-task')) return;
@@ -88,7 +127,8 @@
     const grade=window.BFS_OFFICE_TASK;
     function doneView() {
       done.checked=grade.get(phase);done.disabled=grade.locked() || (phase==='entscheiden' && !window.BFS_OFFICE_PATH?.());
-      next.disabled=done.disabled || !done.checked;frame.classList.toggle('focus-card-complete',done.checked);doneMark.hidden=!done.checked;
+      next.disabled=!done.checked || (phase!=='entscheiden' && done.disabled);frame.classList.toggle('focus-card-complete',done.checked);doneMark.hidden=!done.checked;
+      if (phase==='entscheiden') done.disabled=true;
     }
     done.addEventListener('change',()=>{grade.set(phase,done.checked);doneView();});
     content.addEventListener('change',doneView);doneView();
@@ -114,6 +154,8 @@
         });
       });
       document.querySelectorAll('.bac-timer,.bfsdual-zusatzzeit[data-bac-timer]').forEach(timerView);
+      operators(document);
+      window.addEventListener('bfs-progress',()=>window.SOZ_TASK_FOCUS?.refresh());
       return;
     }
     const home=el('template');home.innerHTML=window.LESSON.pages.index;
@@ -140,6 +182,7 @@
         officeCard(details,phase,competence);
         symbols(details.querySelector('.focus-symbol-strip'));
       }
+      operators(page);
       page.querySelectorAll('.bac-timer').forEach(timerView);focusView();
     }
     new MutationObserver(sync).observe(page,{childList:true});

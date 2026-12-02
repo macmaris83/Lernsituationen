@@ -37,7 +37,13 @@ body #page .material-access[data-bfs-material-menu]{
   background:#f3f8e7!important;border-radius:12px;padding:6px 12px;margin:12px 0
 }
 body .material-access[data-bfs-material-menu]>.material-grid{display:flex;flex-wrap:wrap;gap:6px;max-height:none;overflow:visible}
+body details[data-bfs-material-menu]:not([open]) > .material-grid{display:none!important}
 body .material-access[data-bfs-material-menu] .material-link{min-height:32px;padding:6px 9px;font-size:.82rem;line-height:1.4;gap:5px}
+.quiz-check:has(>.case-check-row){background:#f5faff;border:1px solid #bce7fc;border-radius:15px;padding:14px;margin:20px 0}
+.quiz-check>.case-check-row>summary{background:#edf8ff;color:#173a63}
+.quiz-check>.case-check-row.quiz-is-complete>summary{background:#f3f8e7;border-color:#dcebb0}
+.quiz-check>.case-check-row .quiz-answer{display:flex}
+.quiz-check>.case-check-row .quiz-feedback[data-result=wrong]{background:#edf7fc;border-left:3px solid #70badd;color:#173a63}
 body.material-reading #page{margin:0}
 body .orientation-competence-layout{grid-template-columns:minmax(0,420px) minmax(0,1fr);align-items:start}
 body .orientation-competence-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}

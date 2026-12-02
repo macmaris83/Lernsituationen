@@ -40,6 +40,8 @@ def classify(folder,href):
     if url.scheme or url.netloc:return 'material'
     target=posixpath.normpath(unquote(url.path))
     file=PurePosixPath(target)
+    if file.name in ('fachsicherung.html','orientierung.html','materialien.html'):
+        return 'teacher'
     if file.suffix.lower() in {'.md','.markdown'}:return 'source'
     if file.name in ('ls-glossar.html','glossar.pdf','fachwoerter.html'):return 'glossary'
     for role,files in ROLES.get((folder.parent.name,folder.name),{}).items():
@@ -160,7 +162,8 @@ def apply(folder):
     phases=defaultdict(list);sources=[]
     navs(folder,retained,sources)
     shared=folder/'assets/bfs-material-access.js'
-    write(shared,shared.read_text().replace('Materialien und Übungen','Materialien'))
+    write(shared,re.sub(r'    const directory=document.createElement\("a"\);\n.*?\n    nav.append\(directory\); block.append',
+                        '    block.append',shared.read_text().replace('Materialien und Übungen','Materialien'),flags=re.S))
     if (folder/'materialien.html').exists():
         material_cards(folder,sources,phases)
         strip_source_downloads(folder,sources)

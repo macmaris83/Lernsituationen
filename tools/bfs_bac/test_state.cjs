@@ -36,7 +36,7 @@ function attr(tag, name) {
 function control(dataset, value = '') {
   const node = new EventTarget();
   Object.assign(node, {dataset, value, checked: false, disabled: false, hidden: false,
-    style: {setProperty() {}, removeProperty() {}}, hasAttribute: name => name === 'data-gb-hidden' && 'gbHidden' in dataset});
+    style: {setProperty() {}, removeProperty() {}}, setAttribute() {}, hasAttribute: name => name === 'data-gb-hidden' && 'gbHidden' in dataset});
   return node;
 }
 
@@ -130,7 +130,7 @@ function exercise(pkg, code) {
       assert.ok(chooser?.disabled, 'An explicit package choice is required');
       change(page.choices.find(node => node.value === code));
       assert.equal(gb.getPath(), code);
-      assert.ok(!gb.snapshot().done.includes(requirements.choice), 'Choice and marking task completion are separate actions');
+      assert.ok(gb.snapshot().done.includes(requirements.choice), 'Choosing the BFS-dual package completes the selection task');
     }
     const required = new Set([...requirements.common, ...requirements[code]]);
     for (const box of page.checks) {

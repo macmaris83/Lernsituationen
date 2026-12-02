@@ -5,14 +5,14 @@ section.card:has(> figure.image-slot.inline-picture){display:flow-root}
 }
 @media screen and (max-width:720px){section.extra-task.card:is(.relevance,.situation-prose){padding:18px}}
 section.card > figure.image-slot.inline-picture{
-  float:left;width:42%;max-width:340px;aspect-ratio:16/9;box-sizing:border-box;
-  margin:0 16px 8px 0;padding:0;border:1px dashed #acc9d7;border-radius:12px;
-  overflow:hidden;background:linear-gradient(135deg,#f2f8fb,#e8f1f6);position:relative
+  float:left;width:42%;max-width:340px;box-sizing:border-box;
+  margin:0 16px 8px 0;padding:0;border:0;border-radius:0;
+  background:none;box-shadow:none;position:relative
 }
 section.card > figure.inline-picture[data-image-slot$="-2"]{clear:left}
-section.card > figure.image-slot.inline-picture > a{display:block;width:100%;height:100%;color:inherit}
+section.card > figure.image-slot.inline-picture > a{display:block;width:100%;color:inherit}
 section.card > figure.image-slot.inline-picture a:focus-visible{outline:3px solid #006993;outline-offset:-4px}
-section.card > figure.image-slot.inline-picture img{display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;background:transparent;margin:0;border:0;border-radius:0}
+section.card > figure.image-slot.inline-picture img{display:block;width:100%;height:auto;max-width:100%;max-height:none;object-fit:contain;background:transparent;margin:0;border:0;border-radius:0}
 /* Keep authored descriptions accessible with the complete original. A focused or hovered
    full-size link also shows the original caption without changing the wrap geometry. */
 section.card > figure.image-slot.inline-picture figcaption{
@@ -26,6 +26,6 @@ section.card:has(>.inline-picture)>:is(h2,h3):first-of-type{margin-top:0}
 @media print{
   section.card:has(>figure.inline-picture){break-inside:auto!important}
   section.card > figure.image-slot.inline-picture{display:block!important;float:left;width:42%;max-width:70mm;margin:0 4mm 2mm 0;break-inside:avoid}
-  section.card > figure.image-slot.inline-picture img{height:100%!important;width:100%!important;max-height:none!important;object-fit:contain}
+  section.card > figure.image-slot.inline-picture img{height:auto!important;width:100%!important;max-height:70mm!important;object-fit:contain}
   section.card > figure.image-slot.inline-picture figcaption{clip-path:inset(100%)}
 }

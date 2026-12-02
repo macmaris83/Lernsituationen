@@ -38,9 +38,7 @@
       if(new URL(a.href).pathname===here.pathname) a.setAttribute("aria-current","page");
       nav.append(a);
     });
-    const directory=document.createElement("a");
-    directory.className="material-link bfs-directory"; directory.href=packageURL("materialien.html");directory.textContent="Materialübersicht";
-    nav.append(directory); block.append(summary,nav);
+    block.append(summary,nav);
     return block;
   }
   function taskInFocus() {

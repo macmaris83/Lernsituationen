@@ -46,7 +46,6 @@
     const menu = document.createElement('details');
     menu.className = 'card phase-materials material-access bfs-material-access';
     menu.dataset.bfsMaterialMenu = '';
-    menu.open = true;
     const summary = document.createElement('summary');
     summary.textContent = 'Materialzugriff';
     const nav = document.createElement('nav');
@@ -83,7 +82,7 @@
         if(menu.isConnected)menu.remove();
         return;
       }
-      const target=route()==='handlungssituation' && page.querySelector(officePanel) || page;
+      const target=page;
       if(menu.parentNode!==target || target.firstElementChild!==menu)target.prepend(menu);
       for(const a of nav.children)destination(a);
     }

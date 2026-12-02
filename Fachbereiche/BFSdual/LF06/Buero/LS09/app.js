@@ -64,7 +64,7 @@ window.BFS_OFFICE_TERM_STATUS=()=>({
   completed:state.done, answers:D.quiz0.map((q,i)=>state.q0.a?.[i]?.[0] ?? null),
   right:D.quiz0.map(q=>q.k[0])
 });
-function render(){page=(location.hash.slice(1)===checkRoute || ids.includes(location.hash.slice(1)))?location.hash.slice(1):'index';if(ids.includes(page)&&!state.seen.includes(page)&&!readonly)state.seen.push(page);$('#page').innerHTML=D.pages[page];window.BFS_EDITOR?.apply($('#page'));document.querySelectorAll('nav.navigation a[href^="#"]').forEach(a=>{let id=a.getAttribute('href').slice(1);if(id===page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');let c=a.querySelector('.station-check');if(c)c.hidden=!state.seen.includes(id)});$('#bar').style.width=state.seen.length/8*100+'%';$('#progress').textContent=state.seen.length+' von 8 Stationen besucht'+(state.done?' · abgeschlossen':'');$('#prev').disabled=page===ids[0];$('#next').disabled=page===ids[7];$('#prev').onclick=()=>location.hash=page==='planen'?checkRoute:page===checkRoute?'informieren':ids[ids.indexOf(page)-1];$('#next').onclick=()=>location.hash=page==='informieren'?checkRoute:page===checkRoute?'planen':ids[ids.indexOf(page)+1];if(page==='bewerten'){document.querySelectorAll('[data-bac-review-path]').forEach(panel=>{panel.hidden=panel.dataset.bacReviewPath!==state.v.paket;});}if(page==='durchfuehren'){let k=state.v.paket;$('#chosen').textContent=k?'Gewähltes Lernpaket: '+k:'Bitte wählen Sie in der Phase Entscheiden ein Lernpaket.';if(k)$('#chosen-material').innerHTML=D.materials[k]||''}bind();bindOfficeCaseQuestions();quiz(0);quiz(8);if($('#finish')){$('#finish').disabled=readonly||state.done;$('#finish').onclick=()=>{let missing=[];if(!state.v.paket||!state.v.grund?.trim())missing.push('Lernpaket und Begründung');if(!state.v.abgabe)missing.push('Abgabebestätigung');if(!D.quiz0.every((q,i)=>state.q0.a?.[i]?.[0]===q.k[0]))missing.push('Fachbegriffs-Check');if(missing.length){$('#finish-msg').textContent='Noch offen: '+missing.join(', ');return}state.done=true;save();render();$('#finish-msg').textContent='Lernpaket abgeschlossen.'}}save()}
+function render(){page=(location.hash.slice(1)===checkRoute || ids.includes(location.hash.slice(1)))?location.hash.slice(1):'index';if(ids.includes(page)&&!state.seen.includes(page)&&!readonly)state.seen.push(page);$('#page').innerHTML=D.pages[page];window.BFS_EDITOR?.apply($('#page'));document.querySelectorAll('nav.navigation a[href^="#"]').forEach(a=>{let id=a.getAttribute('href').slice(1);if(id===page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');let c=a.querySelector('.station-check');if(c)c.hidden=!state.seen.includes(id)});$('#bar').style.width=state.seen.length/8*100+'%';$('#progress').textContent=state.seen.length+' von 8 Stationen besucht'+(state.done?' · abgeschlossen':'');$('#prev').disabled=page===ids[0];$('#next').disabled=page===ids[7];$('#prev').onclick=()=>location.hash=page==='planen'?checkRoute:page===checkRoute?'informieren':ids[ids.indexOf(page)-1];$('#next').onclick=()=>location.hash=page==='informieren'?checkRoute:page===checkRoute?'planen':ids[ids.indexOf(page)+1];if(page==='bewerten'){document.querySelectorAll('[data-bac-review-path]').forEach(panel=>{panel.hidden=panel.dataset.bacReviewPath!==state.v.paket;});}if(page==='durchfuehren'){let k=state.v.paket;$('#chosen').textContent=k?'Gewähltes Lernpaket: '+k:'Bitte wählen Sie in der Phase Entscheiden ein Lernpaket.';if(k)$('#chosen-material').innerHTML=D.materials[k]||''}bind();bindOfficeCaseQuestions();quiz(0);quiz(8);if($('#finish')){$('#finish').disabled=readonly||state.done;$('#finish').onclick=()=>{let missing=[];if(!state.v.paket)missing.push('Lernpaket');if(!state.v.abgabe)missing.push('Abgabebestätigung');if(!D.quiz0.every((q,i)=>state.q0.a?.[i]?.[0]===q.k[0]))missing.push('Fachbegriffs-Check');if(missing.length){$('#finish-msg').textContent='Noch offen: '+missing.join(', ');return}state.done=true;save();render();$('#finish-msg').textContent='Lernpaket abgeschlossen.'}}save()}
 $('#status').textContent=practiceMessage || (active?'Moodle-Verbindung aktiv.':'Lokale Vorschau: Fortschritt wird nur in diesem Browser gespeichert.');
 function returnToGlossarySource() {
   const target=new URLSearchParams(location.search).get('glossarStelle');
@@ -76,7 +76,7 @@ function returnToGlossarySource() {
 }
 // Task acknowledgements use the normal suspend-data transaction.
 window.BFS_OFFICE_TASK={
-  get: phase => Boolean(state.done || state.v['task_'+phase]),
+  get: phase => Boolean(state.done || (phase==='entscheiden' ? ['A','B','C'].includes(state.v.paket) : state.v['task_'+phase])),
   locked: () => readonly || state.done,
   set: (phase, checked) => {
     if (readonly || state.done || !['informieren','planen','entscheiden','durchfuehren','bewerten'].includes(phase)) return;
@@ -138,7 +138,7 @@ window.BFS_OFFICE_CHROME_STATE = () => ({
   }),
   informieren: Boolean(state.done),
   planen: Boolean(state.v.plan?.trim()),
-  entscheiden: Boolean(state.v.paket && state.v.grund?.trim()),
+  entscheiden: ['A','B','C'].includes(state.v.paket),
   durchfuehren: Boolean(state.v.abgabe),
   bewerten: Boolean(state.v.abgabe && ['check0','check1','check2','check3','check4','check5'].every(key => state.v[key])),
   reflektieren: Boolean(state.done)

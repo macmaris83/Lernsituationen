@@ -20,8 +20,14 @@ async function testBfs(page, base, item) {
   assert.equal(await chart.locator('[data-level]').count(), 6);
 
   await page.goto(base + 'handlungssituation.html' + preview);
-  assert.equal(await page.locator('details[data-bfs-material-menu]').count(),1);
+  const menu = page.locator('details[data-bfs-material-menu]');
+  assert.equal(await menu.count(),1);
+  assert.equal(await menu.evaluate(details => details.open),false);
   assert.ok(await page.locator('[data-situation-question]').count() >= 3);
+  const question = page.locator('.quiz-check .case-check-row').first();
+  await question.locator('summary').click();
+  assert.equal(await question.locator('[data-quiz-submit]').isVisible(),true);
+  assert.equal(await page.locator('[role="timer"],body.task-focus,body.bac-extra-focus').count(),0);
   assert.equal(await page.locator('#fachbegriffscheck.bfs-term-entry').count(),0);
   await page.goto(base + 'informieren.html' + preview);
   const next = page.locator('.page-turn a[href*="begriffstraining.html"]');

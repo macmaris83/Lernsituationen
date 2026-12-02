@@ -60,6 +60,7 @@ def apply_presentation_assets(folder):
 def apply(folder):
     import chrome
     import illustrations
+    import learner_view
     import material_menu
     import task_focus
     import terms_position
@@ -70,6 +71,7 @@ def apply(folder):
     chrome.apply(folder)
     declare(folder, task_focus.apply(folder))
     terms_position.apply(folder)
+    learner_view.apply(folder)
 
 
 if __name__=='__main__':

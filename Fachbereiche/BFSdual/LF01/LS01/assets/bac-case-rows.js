@@ -1,4 +1,3 @@
-window.BAC_CASE_TOPICS = ["Ziel des Treffens", "Jans Informationsbedarf", "Rolle der Region", "Ergebnis für Jan"];
 (() => {
   'use strict';
   const selector = 'fieldset[data-situation-question],fieldset[data-bfs-office-case]';
@@ -23,44 +22,36 @@ window.BAC_CASE_TOPICS = ["Ziel des Treffens", "Jans Informationsbedarf", "Rolle
     if (!view) return;
     const saved = record(field);
     const savedRight = saved.submitted && saved.value === field.dataset.right;
-    const response = !saved.locked && view.practice ? view.practice : saved;
+    const response = saved;
     const result = response.submitted ? response.value === field.dataset.right ? 'correct' : 'wrong' : '';
     for (const radio of view.inputs) {
       radio.checked = radio.value === response.value;
-      radio.disabled = saved.locked || (savedRight && !view.practice);
+      radio.disabled = saved.locked || savedRight;
     }
-    view.check.disabled = saved.locked || (savedRight && !view.practice);
-    view.retry.disabled = saved.locked;
+    view.check.disabled = saved.locked || saved.submitted;
     const message = field.querySelector('[data-situation-feedback]');
     const note = result ? (result === 'correct' ? 'Richtig. ' : 'Die Antwort passt noch nicht. ') + (field.dataset.explain || '') : view.hint;
     if (message.textContent !== note) message.textContent = note;
     message.dataset.result = result;
-    const details = field.closest('details.bac-task');
-    const summary = details?.querySelector(':scope > summary');
-    if (!summary) return;
-    if (!view.status) {
-      const topic = window.BAC_CASE_TOPICS?.[view.index];
-      if (topic && summary.firstChild?.nodeType === Node.TEXT_NODE) summary.firstChild.nodeValue = (view.index + 1) + '. ' + topic;
-      view.status = document.createElement('span');
-      view.status.setAttribute('data-bac-case-status','');
-      summary.append(view.status);
-    }
-    const marker = result === 'correct' ? '✓ Richtig gelöst' : result === 'wrong' ? '↻ Erneut prüfen' : '';
-    if (view.status.textContent !== marker) view.status.textContent = marker;
-    view.status.dataset.result = result;
+    message.hidden = !note;
+    view.row.classList.toggle('quiz-is-complete', result === 'correct');
+    view.summary.setAttribute('aria-label', view.summary.textContent + (savedRight ? ' · Richtig gelöst' : ' · Noch nicht gelöst'));
+    const group = view.row.parentElement;
+    const correct = group.querySelectorAll(':scope > .quiz-is-complete').length;
+    const total = group.querySelectorAll(':scope > details').length;
+    group.querySelector('.quiz-progress').textContent = `${correct} von ${total} Prüffragen richtig.`;
   }
 
-  function install(field, index) {
+  function install(field) {
     if (views.has(field)) { update(field); return; }
+    const row = field.closest('details.case-check-row');
     const actions = document.createElement('div');
-    actions.className = 'bac-case-actions';
+    actions.className = 'quiz-actions';
     const check = document.createElement('button');
     check.type = 'button'; check.textContent = 'Antwort prüfen'; check.setAttribute('data-quiz-submit','');
-    const retry = document.createElement('button');
-    retry.type = 'button'; retry.textContent = 'Noch einmal'; retry.setAttribute('data-quiz-reset','');
-    actions.append(check, retry);
+    actions.append(check);
     field.querySelector('[data-situation-feedback]').before(actions);
-    const view = {index, check, retry, inputs:[...field.querySelectorAll('input[type=radio]')], hint:'', practice:null};
+    const view = {row, summary:row.querySelector('summary'), check, inputs:[...field.querySelectorAll('input[type=radio]')], hint:''};
     views.set(field,view);
     // Native change handlers remain the sole writers of submitted answers and points.
     let submitting = false;
@@ -71,8 +62,7 @@ window.BAC_CASE_TOPICS = ["Ziel des Treffens", "Jans Informationsbedarf", "Rolle
       const saved = record(field);
       if (saved.locked) return;
       view.hint = '';
-      if (view.practice) view.practice = {submitted:false,value:input.value};
-      else saved.stage(input.value);
+      saved.stage(input.value);
       update(field);
     },true);
     check.addEventListener('click', () => {
@@ -80,22 +70,10 @@ window.BAC_CASE_TOPICS = ["Ziel des Treffens", "Jans Informationsbedarf", "Rolle
       if (!input) { view.hint = 'Wähle zuerst eine Antwort aus.'; update(field); view.inputs[0]?.focus(); return; }
       if (record(field).locked) return;
       view.hint = '';
-      if (view.practice) view.practice = {submitted:true,value:input.value};
-      else {
-        submitting = true;
-        try { input.dispatchEvent(new Event('change', {bubbles:true})); }
-        finally { submitting = false; }
-      }
+      submitting = true;
+      try { input.dispatchEvent(new Event('change', {bubbles:true})); }
+      finally { submitting = false; }
       update(field);
-    });
-    retry.addEventListener('click', () => {
-      const saved = record(field);
-      if (saved.locked) return;
-      view.hint = '';
-      if (saved.submitted && saved.value === field.dataset.right) view.practice = {submitted:false,value:''};
-      else saved.stage(-1);
-      update(field);
-      view.inputs[0]?.focus();
     });
     update(field);
   }
@@ -103,11 +81,31 @@ window.BAC_CASE_TOPICS = ["Ziel des Treffens", "Jans Informationsbedarf", "Rolle
   function refresh() {
     const fields = [...document.querySelectorAll(selector)];
     if (!fields.length) return;
-    const first = fields[0].closest('details.bac-task') || fields[0];
-    const group = first.parentElement;
-    if (![...group.querySelectorAll(':scope > h2')].some(h => /Kurz prüfen\s*·\s*Handlungssituation/i.test(h.textContent))) {
+    if (!fields[0].closest('.quiz-check')) {
+      const group = document.createElement('section');
+      group.className = 'quiz-check';
+      group.setAttribute('aria-label','Prüffragen zur Handlungssituation');
       const heading = document.createElement('h2');
-      heading.textContent = 'Kurz prüfen · Handlungssituation'; first.before(heading);
+      heading.textContent = 'Prüffragen zur Handlungssituation';
+      const progress = document.createElement('p');
+      progress.className = 'quiz-progress';
+      progress.setAttribute('aria-live','polite');
+      group.append(heading,progress);
+      const oldHeading = fields[0].previousElementSibling;
+      if (oldHeading?.matches('h2') && /^Kurz prüfen/.test(oldHeading.textContent)) oldHeading.remove();
+      fields[0].before(group);
+      fields.forEach((field, index) => {
+        const row = document.createElement('details');
+        row.className = 'case-check-row';
+        const summary = document.createElement('summary');
+        const legend = field.querySelector('legend');
+        summary.textContent = `${index+1}. ${legend.textContent.trim().replace(/^Aufgabe\s+\d+\s*·\s*/, '')}`;
+        const panel = document.createElement('div');
+        panel.className = 'quiz-panel';
+        field.querySelectorAll('label').forEach(answer => answer.classList.add('quiz-answer'));
+        field.querySelector('[data-situation-feedback]').classList.add('quiz-feedback');
+        panel.append(field);row.append(summary,panel);progress.before(row);
+      });
     }
     fields.forEach(install);
   }

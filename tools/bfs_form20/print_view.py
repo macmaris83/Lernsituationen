@@ -16,10 +16,24 @@ from playwright.sync_api import sync_playwright
 from install import ROOT, locations
 
 TERM_HEADING = re.compile(r'^Fachbegriffs?[- ]?(?:check|training)', re.I)
-STYLE = """@media print{
+STYLE = """@page{size:A4 portrait;margin:15mm 14mm 16mm}
+@media print{
+.pdf-document main{width:100%;max-width:none;margin:0;padding:0}
+.pdf-chapter[data-bfs-print-phase]{break-before:page;margin-top:0;padding-top:4mm}
 .pdf-chapter>h2{border-bottom:2px solid #afca0b;padding-bottom:2mm}
-.pdf-chapter .image-slot.inline-picture{display:block;max-width:42%;max-height:none;break-inside:avoid}
-.pdf-chapter .image-slot.inline-picture img{width:100%;height:auto;max-height:70mm;object-fit:contain}
+.pdf-chapter :is(h1,h2,h3,h4,legend){break-after:avoid}
+.pdf-chapter :is(p,li){orphans:3;widows:3}
+.pdf-chapter p:has(+ p > math[display="block"]){break-after:avoid}
+.pdf-chapter p:has(> math[display="block"]){break-inside:avoid;padding-block:2mm}
+.pdf-chapter .image-slot.inline-picture{display:block;max-width:42%;max-height:none;border:0;background:none;break-inside:avoid}
+.pdf-chapter .image-slot.inline-picture img{width:100%;height:auto;max-height:70mm;object-fit:contain;border:0}
+.pdf-chapter fieldset{min-width:0;break-inside:avoid}
+.pdf-chapter .pdf-task{break-inside:auto}
+.pdf-chapter :is(.pdf-notes,.pdf-squares){break-inside:avoid}
+.pdf-chapter :is(.task-operator,.source-document){min-width:0;max-width:100%}
+.pdf-chapter :is(.source-document,table){overflow-wrap:anywhere}
+.pdf-chapter thead{display:table-header-group}
+.pdf-chapter tr{break-inside:avoid}
 }
 .pdf-chapter .form20-inline-image-text{display:flow-root}
 @media screen and (max-width:600px){.pdf-chapter .image-slot.inline-picture{max-width:100%}}"""
@@ -54,6 +68,10 @@ def arrange(folder):
     chapters = document.xpath('//main/section[contains(concat(" ",@class," ")," pdf-chapter ")]')
     main = chapters[0].getparent()
     case = next(c for c in chapters if heading(c).startswith('Handlungssituation'))
+    for timer in case.xpath('.//*[contains(concat(" ",normalize-space(@class)," ")," assignment-time ")]'):
+        timer.drop_tree()
+    for field in case.xpath('.//fieldset[@data-task-minutes]'):
+        field.attrib.pop('data-task-minutes')
     inform = next(c for c in chapters if heading(c).startswith('Informieren'))
     terms = next((c for c in chapters if TERM_HEADING.match(heading(c))),None)
     if terms is None:
@@ -63,6 +81,11 @@ def arrange(folder):
         etree.SubElement(terms,'h2').text='Fachbegriffscheck'
         terms.append(block[0])
     inform.addnext(terms)
+    for chapter in [*chapters, terms]:
+        if heading(chapter).startswith(('Handlungssituation','Informieren','Fachbegriffscheck','Planen','Entscheiden','Durchführen','Bewerten','Reflektieren')):
+            chapter.set('data-bfs-print-phase','')
+        if heading(chapter).startswith(('Informieren','Planen','Entscheiden','Durchführen','Bewerten','Reflektieren')):
+            chapter.set('data-bfs-work-phase','')
 
     chapter_index = next((c for c in chapters if heading(c) in ('Materialien und Übungen','Materialien')),None)
     appendices = {chapter.get('id'):chapter for chapter in chapters if chapter.get('id') in ('pdf-uebungen','pdf-begriffe')}
@@ -87,14 +110,18 @@ def arrange(folder):
                     index=etree.SubElement(group,'ul')
                 etree.SubElement(index,'li').append(deepcopy(link))
                 remove_download_link(link)
-            elif role=='source':
-                remove_download_link(link)
+            elif role in ('source','teacher'):
+                card=next((node for node in link.iterancestors('article')),None)
+                (card if card is not None else link).drop_tree()
 
     for section in chapters:
         name=section.get('id','')
         if not name.startswith('pdf-material-'): continue
         target='material/'+name.removeprefix('pdf-material-')+'.html'
         role=classify(folder,target)
+        if role=='teacher':
+            section.drop_tree()
+            continue
         if role in ('glossary','informieren','durchfuehren'):
             group=appendix(role)
             end=group
@@ -108,9 +135,15 @@ def arrange(folder):
             if path(link.get('href')).endswith(('.md','.markdown')):
                 remove_download_link(link)
 
+    for link in main.xpath('.//a[@href]'):
+        if classify(folder,link.get('href'))=='teacher':
+            remove_download_link(link)
+
     head=document.find('head')
-    if not head.xpath('./style[@id="form20-print-arrangement"]'):
-        etree.SubElement(head,'style',id='form20-print-arrangement').text=STYLE
+    style=head.find('./style[@id="form20-print-arrangement"]')
+    if style is None:
+        style=etree.SubElement(head,'style',id='form20-print-arrangement')
+    style.text=STYLE
     markup=html.tostring(document.getroot(),encoding='unicode')
     source.write_text('<!doctype html>\n'+re.sub(r'(?m)^[ \t]+$','',markup)+'\n')
 
@@ -136,12 +169,17 @@ def render_printouts(folders):
                 page.emulate_media(media='print')
                 page.evaluate('Promise.all([...document.images].map(image=>image.decode().catch(()=>{})))')
                 page.evaluate("document.querySelectorAll('a[href]').forEach(link=>{if(link.origin===location.origin)link.removeAttribute('href')})")
-                result=page.pdf(prefer_css_page_size=True,print_background=True)
+                result=page.pdf(format='A4',prefer_css_page_size=True,print_background=True)
             finally: browser.close()
         with fitz.open(stream=result,filetype='pdf') as pdf:
             empty=[p.number for p in pdf if not p.get_text().strip() and not p.get_images() and not p.get_drawings()]
             if empty: pdf.delete_pages(empty)
             assert len(pdf)>0 and all(abs(p.rect.width-595)<3 and abs(p.rect.height-842)<3 for p in pdf),dest
+            # Chromium rounds CSS millimetres to printer points. Set the exact
+            # A4 media box while keeping the layout and its safety margins.
+            a4=fitz.Rect(0,0,210*72/25.4,297*72/25.4)
+            for sheet in pdf:
+                sheet.set_mediabox(a4)
             dest.write_bytes(pdf.tobytes(garbage=3,deflate=True))
             print(folder.relative_to(ROOT),len(pdf),flush=True)
 

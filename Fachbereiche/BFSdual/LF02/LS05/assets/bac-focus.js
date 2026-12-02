@@ -230,15 +230,6 @@
     const host = schema === 'office' ? document.querySelector('#page') : document.querySelector('.lesson-content');
     if (!host) return;
     const route = schema === 'office' ? location.hash.slice(1) : document.body.dataset.page?.replace(/\.html$/, '');
-    if (route === 'handlungssituation') {
-      const questions = [...host.querySelectorAll('[data-situation-question], [data-bfs-office-case]')];
-      questions.forEach((question, i) => {
-        if (question.closest('.bac-task')) return;
-        const timer = question.querySelector('.assignment-time[data-task-minutes]');
-        wrap(question, question.dataset.situationQuestion || question.dataset.bfsOfficeCase,
-          'Fallfrage ' + (i + 1), timer?.dataset.taskMinutes || question.dataset.taskMinutes || 2);
-      });
-    }
     if (schema === 'office' && phases.has(route) && route !== 'reflektieren') {
       const card = host.querySelector(':scope > section.card');
       const title = card?.querySelector(':scope > h1,:scope > h2')?.textContent.trim();

@@ -22,15 +22,27 @@
   .form20-office-task .task-summary::after {display:none}
   .assignment-frame .task-summary .focus-goodnotes-logo {display:block!important}
   .task-point-value>[data-bfs-xp] {margin:0}
-  body.task-focus .task-focus-panel>[data-phase-points] {position:static;width:auto}
+  body.task-focus .task-focus-panel>[data-phase-points] {position:static;width:auto;margin:0 0 6px}
+  body.task-focus .focus-toolbar>[data-phase-points] {position:static;width:auto;margin:0 0 5px}
+  body.task-focus .focus-toolbar .points-battery {min-width:110px;width:152px;min-height:24px}
+  body.task-focus .task-focus-panel > .focus-task-heading {margin-top:0;align-items:start}
   @media(max-width:600px) {
     .form20-office-task .task-focus-panel {padding:0 12px 14px}
     .form20-office-task .bac-task-panel .focus-task-footer {gap:6px}
   }
 }
+@media print {
+  :is(.pdf-task,[data-bfs-work-phase]) :is(h3,h4,b,strong){font-weight:400}
+  :is(.pdf-task,[data-bfs-work-phase]) .bfs-operator{font-weight:700!important}
+}
 @media screen {
   body.gb-learning .task-accordion:not([open])>.task-summary::after {content:none}
-  body[data-phase-layout] .assignment-frame:has(>.task-accordion:not([open]))>.task-original-preview {padding-top:50px!important}
+  body[data-phase-layout] .assignment-frame:has(>.task-accordion:not([open]))>.task-original-preview {padding-top:14px!important}
+  body[data-phase-layout] .assignment-frame .task-original-preview::before {height:24px}
+  body[data-phase-layout] .assignment-frame .task-original-preview > :first-child {margin-block-start:0}
+  .assignment-frame :is(.task-original-preview,.assignment-body) :is(h1,h2,h3,h4,b,strong),
+  .pdf-task :is(h2,h3,h4,b,strong), [data-bfs-work-phase] .card :is(h2,h3,h4,b,strong) {font-weight:400}
+  :is(.assignment-frame,.pdf-task,[data-bfs-work-phase]) .bfs-operator {font-weight:700!important}
   body.task-focus .main :is(.lesson-content,#page)>details[data-bfs-material-menu] {margin:0 0 12px!important;padding:8px 12px!important;position:sticky;top:0;z-index:90}
   .bac-timer.focus-timer .focus-timer-row>[role=timer] {font-size:1.6rem}
   .bac-timer.focus-timer label.focus-sound {gap:5px}
