@@ -1,9 +1,0 @@
-.teacher-view-bar{position:sticky;top:0;z-index:110;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.5rem .9rem;padding:.6rem .8rem;background:#e5f5fd;color:#173a63;border-bottom:1px solid #88cbe8;font:14px/1.4 "Segoe UI",Arial,sans-serif;box-sizing:border-box}
-.teacher-view-bar button{min-height:40px;margin:0;padding:.35rem .7rem;font:inherit;border:1px solid #5597b7;border-radius:.5rem;background:white;color:#173a63;cursor:pointer}
-.teacher-view-bar button:focus-visible{outline:3px solid #173a63;outline-offset:2px}
-.teacher-view-active{scroll-padding-top:85px}
-body.teacher-view-active .lesson-content>details.material-access:not([open]),body.teacher-view-active .material-topbar{top:var(--teacher-view-height,54px)!important}
-@media(max-width:600px){.teacher-view-bar{justify-content:flex-start;font-size:12px}.teacher-view-bar strong{flex-basis:100%}}
-@media print{.teacher-view-bar{display:none!important}}
-
-body.teacher-view-active #begriffscheck-app .b-pause-navigation{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}

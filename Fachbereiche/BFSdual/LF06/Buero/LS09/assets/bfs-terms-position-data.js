@@ -1,1 +1,0 @@
-window.BFS_TERM_OPTIONS={"terms":[{"answer":4},{"answer":5},{"answer":4},{"answer":3},{"answer":3},{"answer":5},{"answer":0},{"answer":2},{"answer":1},{"answer":0},{"answer":1}],"office":true,"files":["index.html"]};
