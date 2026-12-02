@@ -6,9 +6,9 @@
   </metadata>
   <organizations default="ORG">
     <organization identifier="ORG" structure="hierarchical">
-      <title>Julikrise 1914 · Die Europäische Presse</title>
+      <title>Julikrise 1914 · Die Europäische Presse · 2.0</title>
       <item identifier="ITEM" identifierref="RES_Presse" isvisible="true">
-        <title>Julikrise 1914 · Die Europäische Presse</title>
+        <title>Julikrise 1914 · Die Europäische Presse · 2.0</title>
       </item>
     </organization>
   </organizations>

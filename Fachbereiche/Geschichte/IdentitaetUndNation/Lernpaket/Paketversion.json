@@ -1,9 +1,9 @@
 {
-  "version": "1.8.15",
+  "version": "2.0",
   "title": "Identität und Nation",
-  "updated": "2026-11-11",
+  "updated": "2026-12-02",
   "revision": "IDN-188",
-  "changes": "Ausschließlich tradierter Lernweg 1. Alternative Aufgaben, Lernwege und PDF-Dateien entfernt; W1-Aufgaben, Kennungen, PDFs und vorhandene Lernstände erhalten.",
+  "changes": "Arbeitsaufträge in allen sechs Phasen gestrafft. Gesamtdruck und GoodNotes-Phasenblätter aktualisiert. Aufgabenkennungen und Lernstände bleiben erhalten.",
   "taskPolicy": {
     "preferred": 2,
     "maximumPerPhase": 4,

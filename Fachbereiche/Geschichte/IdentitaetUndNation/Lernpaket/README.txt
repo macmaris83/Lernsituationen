@@ -1,4 +1,4 @@
-Identität und Nation · Version 1.8.8
+Identität und Nation · Version 2.0
 
 Moodle: Aktivität „Lernpaket (SCORM)“ anlegen und die SCORM-ZIP unverändert hochladen. SCORM 1.2; Startdatei scorm.html. Das Paket bleibt intern navigierbar und benötigt keine Moodle-Aktivitäts-IDs.
 

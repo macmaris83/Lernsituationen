@@ -53,13 +53,13 @@ Jede ZIP einzeln als SCORM-Aktivität in Moodle importieren. Vorhandene Moodle-K
 | BRC | Organisation und Reorganisation gestalten | 1.8.13 | [ZIP](BRC-LG05-LS08/BRC_LG05_LS08_v1.8.13_SCORM12.zip) |
 | BRC | Interessenvertretung beurteilen | 1.8.13 | [ZIP](BRC-LG05-LS09/BRC_LG05_LS09_v1.8.13_SCORM12.zip) |
 | BRC | Changeprozesse gestalten | 1.8.13 | [ZIP](BRC-LG05-LS10/BRC_LG05_LS10_v1.8.13_SCORM12.zip) |
-| Geschichte | Vom Mythos zum Krieg · Deutsches Reich | 1.8.14 | [ZIP](GESCHICHTE-J1914-Deutsches_Reich/Julikrise_1914_Deutsches_Reich_v1.8.14_SCORM12.zip) |
-| Geschichte | Vom Mythos zum Krieg · Frankreich | 1.8.14 | [ZIP](GESCHICHTE-J1914-Frankreich/Julikrise_1914_Frankreich_v1.8.14_SCORM12.zip) |
-| Geschichte | Vom Mythos zum Krieg · Großbritannien | 1.8.14 | [ZIP](GESCHICHTE-J1914-Grossbritannien/Julikrise_1914_Grossbritannien_v1.8.14_SCORM12.zip) |
-| Geschichte | Vom Mythos zum Krieg · Österreich-Ungarn | 1.8.14 | [ZIP](GESCHICHTE-J1914-Oesterreich_Ungarn/Julikrise_1914_Oesterreich_Ungarn_v1.8.14_SCORM12.zip) |
-| Geschichte | Vom Mythos zum Krieg · Europäische Presse | 1.8.14 | [ZIP](GESCHICHTE-J1914-Presse/Julikrise_1914_Presse_v1.8.14_SCORM12.zip) |
-| Geschichte | Vom Mythos zum Krieg · Russland | 1.8.14 | [ZIP](GESCHICHTE-J1914-Russland/Julikrise_1914_Russland_v1.8.14_SCORM12.zip) |
-| Geschichte | Identität und Nation | 1.8.15 | [ZIP](GESCHICHTE-IDN/Identitaet_und_Nation_v1.8.15_SCORM12.zip) |
+| Geschichte | Vom Mythos zum Krieg · Deutsches Reich | 2.0 | [ZIP](GESCHICHTE-J1914-Deutsches_Reich/Julikrise_1914_Deutsches_Reich_v2.0_SCORM12.zip) |
+| Geschichte | Vom Mythos zum Krieg · Frankreich | 2.0 | [ZIP](GESCHICHTE-J1914-Frankreich/Julikrise_1914_Frankreich_v2.0_SCORM12.zip) |
+| Geschichte | Vom Mythos zum Krieg · Großbritannien | 2.0 | [ZIP](GESCHICHTE-J1914-Grossbritannien/Julikrise_1914_Grossbritannien_v2.0_SCORM12.zip) |
+| Geschichte | Vom Mythos zum Krieg · Österreich-Ungarn | 2.0 | [ZIP](GESCHICHTE-J1914-Oesterreich_Ungarn/Julikrise_1914_Oesterreich_Ungarn_v2.0_SCORM12.zip) |
+| Geschichte | Vom Mythos zum Krieg · Europäische Presse | 2.0 | [ZIP](GESCHICHTE-J1914-Presse/Julikrise_1914_Presse_v2.0_SCORM12.zip) |
+| Geschichte | Vom Mythos zum Krieg · Russland | 2.0 | [ZIP](GESCHICHTE-J1914-Russland/Julikrise_1914_Russland_v2.0_SCORM12.zip) |
+| Geschichte | Identität und Nation | 2.0 | [ZIP](GESCHICHTE-IDN/Identitaet_und_Nation_v2.0_SCORM12.zip) |
 | Vorlagen | LS-Master im BRC-Design | 1.8.13 | [ZIP](LS-MASTER/LS_Master_BRC_v1.8.13_SCORM12.zip) |
 | BFS Dual · LF01 | LS 1.1 · Unternehmen erkunden, vergleichen und präsentieren | 1.1 | [ZIP](BFSDUAL-LERNPFAD-LF01-LS1_1/BFSdual_LF01_Lernpfad_LS1_1_v1.1_SCORM12.zip) |
 | BFS Dual · LF01 | LS 1.3 · Betriebliche Strukturen und Zuständigkeiten verstehen | 1.1 | [ZIP](BFSDUAL-LERNPFAD-LF01-LS1_3/BFSdual_LF01_Lernpfad_LS1_3_v1.1_SCORM12.zip) |
