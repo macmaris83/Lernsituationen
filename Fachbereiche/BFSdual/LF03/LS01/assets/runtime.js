@@ -123,9 +123,15 @@
       saving = setTimeout(flush, 350);
       return true;
     }
-    function complete() {
+    function complete(score) {
       if (state.completed && !dirty) return true;
       if (finished || readOnly) return false;
+      if (api && Number.isFinite(score) && !practiceMessage) {
+        try {
+          set('cmi.core.score.min', '0'); set('cmi.core.score.max', '100');
+          set('cmi.core.score.raw', String(score));
+        } catch (cause) { error = cause.message; notify(); return false; }
+      }
       state.completed = true;
       dirty = true;
       if (flush()) return true;
@@ -187,16 +193,37 @@
     session.change(s => { s.done.push(requirements.choice); });
   }
 
+  const termsCorrect = state => (window.BFS_XP?.terms || []).filter(({answer,key}, index) =>
+    state.check?.[index] === Number(window.BFS_EDITOR?.current.checks?.[key]?.correct ?? answer)).length;
   function progress(state) {
     const ids = [...new Set([...(requirements.common || []), ...(requirements[state.path] || [])])];
     const missingResponses = (requirements.responses || []).some(id => !state.responses[id]?.trim());
     const checked = ids.filter(id => state.done.includes(id)).length;
-    return {total: ids.length, checked, ready: ids.length > 0 && validPath(state.path) && checked === ids.length && !missingResponses};
+    return {total: ids.length, checked, ready: ids.length > 0 && validPath(state.path) && checked === ids.length && !missingResponses && !state.termSkipped && termsCorrect(state) === checkCount};
   }
   window.GB = {
     refreshUI: render,
     getPath: () => session.read().path,
     snapshot: () => session.read(),
+    setTermSkip(skipped) {
+      if (Boolean(session.read().termSkipped) === skipped) return true;
+      return session.change(state => { if (skipped) state.termSkipped = true; else delete state.termSkipped; });
+    },
+    results() {
+      const state = session.read(), work = progress(state);
+      const questions = requirements.responses || [];
+      const firstTry = questions.filter(id => String(state.responses[id] || '').startsWith('mc:1:')).length;
+      const casesCorrect = questions.filter(id => state.done.includes(id)).length;
+      const terms = window.BFS_XP?.terms || [];
+      const result = terms.map(({answer,key}, i) => {
+        const right = Number(window.BFS_EDITOR?.current.checks?.[key]?.correct ?? answer);
+        return {answer:state.check?.[i], first:state.checkFirst?.[i], right};
+      });
+      const caseRetries=questions.flatMap((id,index)=>state.done.includes(id) && String(state.responses[id] || '').startsWith('mc:0:')?[index]:[]);
+      return {complete:state.completed, path:state.path, work, casesCorrect, firstTry, caseRetries, casesTotal:questions.length,
+        terms:result, pendingTerms:Boolean(state.termSkipped), saved:session.message,
+        score:window.BFS_LF06_GRADE?.(state)?.points ?? window.BFS_CURRENT_GRADE?.points ?? 0};
+    },
     stageSituation(id, choice) {
       if (!(requirements.responses || []).includes(id) || !Number.isInteger(choice) || choice < -1 || choice > 5) return false;
       return session.change(state => {
@@ -259,7 +286,7 @@
     document.querySelectorAll('[data-path]').forEach(el => { toggleSection(el, state.path === el.dataset.path); });
     document.querySelectorAll('[data-current-path]').forEach(el => { el.textContent = state.path ? `Lernpaket ${state.path}` : 'Lernpaket wählen'; });
     finishButtons.forEach(el => {
-      el.disabled = state.completed || !ready || session.locked;
+      el.disabled = state.completed || session.locked;
       el.textContent = state.completed ? 'Lernpaket abgeschlossen' : 'Lernpaket abschließen';
     });
     document.querySelectorAll('[data-finish-hint]').forEach(el => {
@@ -299,7 +326,10 @@
       if (requirements.choice) s.done = [...new Set([...s.done, requirements.choice])];
     });
   }));
-  finishButtons.forEach(el => el.addEventListener('click', () => { if (progress(session.read()).ready) session.complete(); }));
+  finishButtons.forEach(el => el.addEventListener('click', () => {
+    if (progress(session.read()).ready) session.complete(window.GB.results().score);
+    window.dispatchEvent(new Event('bfs-result'));
+  }));
   const unsubscribe = session.subscribe(render);
   window.addEventListener('pagehide', () => { session.flush(); unsubscribe(); }, {once: true});
   session.change(s => { s.page = page; });

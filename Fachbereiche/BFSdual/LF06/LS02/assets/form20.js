@@ -102,6 +102,7 @@
       document.body.dataset.bfsTerms = '';
       document.body.append(root);
     }
+    const practice = document.querySelector('[data-bfs-check-practice]');
     const id = document.body.dataset.lsId || location.pathname;
     const key = 'bfs-form20-terms:' + location.pathname + ':' + id;
     const readonly = Boolean(window.GB?.readOnly) || cards.every(card => [...card.querySelectorAll('input')].every(input => input.disabled));
@@ -163,6 +164,13 @@
           }
         }
       },
+      skipCheck() {
+        const saved = office ? window.BFS_OFFICE_SET_TERM_SKIP?.(true) : window.GB?.setTermSkip(true);
+        if (saved) window.BFS_TERM_ROUTE.navigate('planen.html');
+      },
+      finishCheck() {
+        return office ? window.BFS_OFFICE_SET_TERM_SKIP?.(false) : window.GB?.setTermSkip(false);
+      },
       initialResults:() => entries.map(entry => {
         const option = selected(entry);
         return option ? {correct:option.input.value === entry.right,certainty:'unsure',selected:entry.optionId(option),selectedText:option.text,source:'first'} : null;
@@ -180,7 +188,10 @@
         }
         return true;
       },
-      afterRender:icons,
+      afterRender() {
+        icons();
+        if (practice && !root.contains(practice)) (root.querySelector('.b-card') || root).append(practice);
+      },
       pointsMarkup(points,earned,title) {
         const profile = window.SOZ_POINTS_UI;
         if (profile?.markup) return profile.markup(points,earned,title);

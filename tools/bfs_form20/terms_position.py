@@ -109,6 +109,8 @@ def adapt_renderer(folder):
         text=text.replace('    const candidate = PACKAGE?.getReturnPage?.() || PACKAGE?.returnPage;', '''    const candidate = PACKAGE?.getReturnPage?.() || PACKAGE?.returnPage;
     if(PACKAGE?.validateReturnPage?.(candidate))return candidate;''')
     text=text.replace("case 'continue': navigateToLearningPage('informieren.html');", "case 'continue': navigateToLearningPage('planen.html');")
+    text=text.replace("button('end', 'Zur Auswertung', 'b-secondary b-btn-ghost')", "button('skip-check', 'Fachbegriffscheck überspringen', 'b-primary b-btn-primary bfs-skip-check')")
+    text=text.replace("button('leave-practice', state.practiceReturn?.stage === 'plan' ? `Zurück zu ${stations[state.practiceReturn.phaseIndex][0]}` : 'Zurück zur Auswertung', 'b-secondary b-btn-ghost')", "button('skip-check', 'Fachbegriffscheck überspringen', 'b-primary b-btn-primary bfs-skip-check')")
     text=text.replace("button('continue', 'Weiter zu Informieren →'", "button('continue', 'Weiter zu Planen →'")
     update(renderer,text)
 

@@ -713,13 +713,13 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF01/LS01",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BFSDUAL-LF01-LS01/BFSDUAL_LF01_LS01_v2.0.3_SCORM12.zip",
-      "masterSha256": "5cc2a0387b1ddf4850b9f0caa1a9f7e2b5e854cba48f5bd15f5138ad2504518b",
-      "archiveSha256": "0749fd2bc7a498b7a9de6cdfe830960661e6d8cd002554973116f172b23a2a46",
-      "files": 161
+      "archive": "Downloads/BFSDUAL-LF01-LS01/BFSDUAL_LF01_LS01_v2.0.4_SCORM12.zip",
+      "masterSha256": "6bc4007d63eae3e144ea862105e688629e9e9be041c6595d2a4811bfeedee726",
+      "archiveSha256": "4f331919315fa2f6c003ca1ba7a6b9a008ae8e086b9ab2b1edc2a1b59c2729c9",
+      "files": 163
     },
     {
       "id": "BFSDUAL-LF01-LS03",
@@ -727,13 +727,13 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF01/LS03",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BFSDUAL-LF01-LS03/BFSDUAL_LF01_LS03_v2.0.3_SCORM12.zip",
-      "masterSha256": "baa9890e48951c30edccf33f9339fe25e2ca867b7fd89acefaa0861a0de63d41",
-      "archiveSha256": "32522be4e968d7177c4714437776859c02435695317cf44d03e43cf94cf24474",
-      "files": 157
+      "archive": "Downloads/BFSDUAL-LF01-LS03/BFSDUAL_LF01_LS03_v2.0.4_SCORM12.zip",
+      "masterSha256": "06a635b67e01f9eb17136f0a227d9541fd9b97f38bb6e5c303a0012ec69ee783",
+      "archiveSha256": "fc05cadbc974cf8a1fa3a357f1a41150f72ae872d02e8710fa0f0d0ad3a49575",
+      "files": 159
     },
     {
       "id": "BFSDUAL-LF02-LS01",
@@ -741,13 +741,13 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF02/LS01",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BFSDUAL-LF02-LS01/BFSDUAL_LF02_LS01_v2.0.3_SCORM12.zip",
-      "masterSha256": "da106ee256a57d34e5aa3de7955279918fe45b33557fbe8516a64eb7c8724e54",
-      "archiveSha256": "7064fd7e7a0b7d6827c09bdf395866ac6fede9f8573d03cb234958615f86376f",
-      "files": 150
+      "archive": "Downloads/BFSDUAL-LF02-LS01/BFSDUAL_LF02_LS01_v2.0.4_SCORM12.zip",
+      "masterSha256": "a54580678fa471d8942d477b754d3299480690a6ad474cd70c32965a15545a17",
+      "archiveSha256": "fbec176ba7226518cac4e8ca071f973dc73a79c718673c38ebe6b05ce2bd0194",
+      "files": 152
     },
     {
       "id": "BFSDUAL-LF02-LS02",
@@ -755,13 +755,13 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF02/LS02",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BFSDUAL-LF02-LS02/BFSDUAL_LF02_LS02_v2.0.3_SCORM12.zip",
-      "masterSha256": "7feb22909ffea195e153174a3e4ae47912c8dad44249bdaddc0ec480c3814ba7",
-      "archiveSha256": "21df564ed815460cd1aaf526f03da6b63d27e73bc9a62e22f098533b852c507d",
-      "files": 147
+      "archive": "Downloads/BFSDUAL-LF02-LS02/BFSDUAL_LF02_LS02_v2.0.4_SCORM12.zip",
+      "masterSha256": "59142b2c93545ebb261fa145b325891ac178847df037cd57a5312a74e1ba19c0",
+      "archiveSha256": "49e5b5557ce4733c60bae4dc7eeec75462da3f7117ad0cb8fd7d9895b0190616",
+      "files": 149
     },
     {
       "id": "BFSDUAL-LF02-LS03",
@@ -769,13 +769,13 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF02/LS03",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BFSDUAL-LF02-LS03/BFSDUAL_LF02_LS03_v2.0.3_SCORM12.zip",
-      "masterSha256": "9482ee0594d1cc18b7807dc19643b267616280d6b8116426433d9d321a888120",
-      "archiveSha256": "d7e010d5ce4665488beea7791bf92fb59d155f87d0c7751db9b597985f29da3d",
-      "files": 137
+      "archive": "Downloads/BFSDUAL-LF02-LS03/BFSDUAL_LF02_LS03_v2.0.4_SCORM12.zip",
+      "masterSha256": "0980eaddec56f8a20ea8e5e6e63e500d1fb2c3e02eec203a70922bfc02e16b26",
+      "archiveSha256": "ebc994be9e0a9687d1731447b3f6931490fb00532822405e2d1f93ed9f009ce5",
+      "files": 139
     },
     {
       "id": "BFSDUAL-LF02-LS04",
@@ -783,13 +783,13 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF02/LS04",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BFSDUAL-LF02-LS04/BFSDUAL_LF02_LS04_v2.0.3_SCORM12.zip",
-      "masterSha256": "5f85160d0c2f98d8225e5dcd5938b910b0b296b2d3e236bf257df0e2c02554f6",
-      "archiveSha256": "2ca88f5e0f2e088bd3d6d7bab9e64735d5a9b9f34470df2c260ff790e426e4e0",
-      "files": 158
+      "archive": "Downloads/BFSDUAL-LF02-LS04/BFSDUAL_LF02_LS04_v2.0.4_SCORM12.zip",
+      "masterSha256": "737beb6610af4874cd525fe38b1d97cf5fe974aedb7c79342e6c0f351d08e4c9",
+      "archiveSha256": "d03a5b94e3164e0c901fd3c3b5d587b804ae0d6d1e0c70d4dd3b62eec5de3350",
+      "files": 160
     },
     {
       "id": "BFSDUAL-LF02-LS05",
@@ -797,13 +797,13 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF02/LS05",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BFSDUAL-LF02-LS05/BFSDUAL_LF02_LS05_v2.0.3_SCORM12.zip",
-      "masterSha256": "4d018049a55769d44cc6d6c80c99068aff79752852caf88a2dd043f3689f8293",
-      "archiveSha256": "53317848c4f854441e8cb569b02b985fd1b48f30c393f41ad699aefb91c96642",
-      "files": 139
+      "archive": "Downloads/BFSDUAL-LF02-LS05/BFSDUAL_LF02_LS05_v2.0.4_SCORM12.zip",
+      "masterSha256": "f1e6ca0bf232661782eb641198dc839bc5bb4135bb0f3a1ddedfc1595ef6d4d1",
+      "archiveSha256": "6b1d53f5c53bd53f081e9cc1481d5980c8b6c50826d1f664f25385bf9fe57d19",
+      "files": 141
     },
     {
       "id": "BFSDUAL-LF03-LS01",
@@ -811,13 +811,13 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF03/LS01",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BFSDUAL-LF03-LS01/BFSDUAL_LF03_LS01_v2.0.3_SCORM12.zip",
-      "masterSha256": "1df2081ff7f06a35ea57910d44a7ae6ce8541d4b31bc00e6699f706c40f940a7",
-      "archiveSha256": "247d92548eb584919303f46795953f7362acad8d3257fa700bbb9a7181e46ef8",
-      "files": 138
+      "archive": "Downloads/BFSDUAL-LF03-LS01/BFSDUAL_LF03_LS01_v2.0.4_SCORM12.zip",
+      "masterSha256": "1dd41c6987bcbc9e24754a45b4c066db6a0ff802dac95598e985fcb943a96976",
+      "archiveSha256": "1a6e759c2295fcfd22a1d1079ff795f6f254239b278c3a1e4377696da4877a5a",
+      "files": 140
     },
     {
       "id": "BFSDUAL-LF03-LS02",
@@ -825,13 +825,13 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF03/LS02",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BFSDUAL-LF03-LS02/BFSDUAL_LF03_LS02_v2.0.3_SCORM12.zip",
-      "masterSha256": "e37f120a75d646cf9bbab2824441ac5378df104af7e866b660b043ed5f0c8d64",
-      "archiveSha256": "61d32bcafd506fef8b3b28806b125b0249f517c5595bf43bfc9a486a1c43d715",
-      "files": 138
+      "archive": "Downloads/BFSDUAL-LF03-LS02/BFSDUAL_LF03_LS02_v2.0.4_SCORM12.zip",
+      "masterSha256": "1dece2abeeb8e84ee730ff97586e11dc1a1147ee4105cadd2e74d2e6f672dad4",
+      "archiveSha256": "4469bf7c26505c396a4b5bd2331269384f1dccf96e6df7c5c86c0a2428d4e295",
+      "files": 140
     },
     {
       "id": "BFSDUAL-LF03-LS03",
@@ -839,13 +839,13 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF03/LS03",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BFSDUAL-LF03-LS03/BFSDUAL_LF03_LS03_v2.0.3_SCORM12.zip",
-      "masterSha256": "dbd176e664dc582a2f33e9ff11c03299156e6d0035b5d3ec8f5f180c2a7233c1",
-      "archiveSha256": "b8fbb510eac1fce4f790b93b6ddf4f540030f210cef9d545f08e48e66be590e9",
-      "files": 141
+      "archive": "Downloads/BFSDUAL-LF03-LS03/BFSDUAL_LF03_LS03_v2.0.4_SCORM12.zip",
+      "masterSha256": "5dbfb018f000d5da1e510fdb6a04e849591b0a130f4e2bea0c68558cbb97317e",
+      "archiveSha256": "ad696a5a5371cb72de62eb773eac303b646bab3122840774cf9eee47d7d28722",
+      "files": 143
     },
     {
       "id": "BFSDUAL-LF02-LS06A",
@@ -853,13 +853,13 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF02/LS06A",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BFSDUAL-LF02-LS06A/BFSDUAL_LF02_LS06A_v2.0.3_SCORM12.zip",
-      "masterSha256": "28e525bb4520862ddfa5c1ea1e43983935a816606f7069886f0d5ffd162574a9",
-      "archiveSha256": "465c414edbe97cb4df8426bfeac36589c851ffa37816f27cebf43c5ad3a50823",
-      "files": 288
+      "archive": "Downloads/BFSDUAL-LF02-LS06A/BFSDUAL_LF02_LS06A_v2.0.4_SCORM12.zip",
+      "masterSha256": "25eb3acfe96fb8082f17ddb2568a861505d23939fff8e84d27026d96db32257a",
+      "archiveSha256": "992f3128e0f0b79c0861fe6fd973783f0cadda217718dba8fd8efa9a129ed600",
+      "files": 290
     },
     {
       "id": "BFSDUAL-LF02-LS06B",
@@ -867,13 +867,13 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF02/LS06B",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BFSDUAL-LF02-LS06B/BFSDUAL_LF02_LS06B_v2.0.3_SCORM12.zip",
-      "masterSha256": "20cf88f76dc1140778844325cc5874a010b041b60bfe61451c705e56108fc36a",
-      "archiveSha256": "8dc67ad145ee52d360d80901ede265e31009f2cbad6c6cb1b3f5abbaed7ba735",
-      "files": 159
+      "archive": "Downloads/BFSDUAL-LF02-LS06B/BFSDUAL_LF02_LS06B_v2.0.4_SCORM12.zip",
+      "masterSha256": "da177df6709ddbc26672517f90204d86ee18234b99caf5c614ac76814d4ddc09",
+      "archiveSha256": "3ba5fe0b66003755d81e890a73eb13f63b1716c66ad27397145f3e010e84f83a",
+      "files": 161
     },
     {
       "id": "BFSDUAL-LF06-LS01",
@@ -881,13 +881,13 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF06/LS01",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BFSDUAL-LF06-LS01/BFSDUAL_LF06_LS01_v2.0.3_SCORM12.zip",
-      "masterSha256": "fdc82b397c60ca70a54692527b8ebea32cb09e78d4e6739fbeebb612fa9193cb",
-      "archiveSha256": "3de564afec211e4a8801ec2297909304613b49006b01e339a6ca0cdd0270d81d",
-      "files": 140
+      "archive": "Downloads/BFSDUAL-LF06-LS01/BFSDUAL_LF06_LS01_v2.0.4_SCORM12.zip",
+      "masterSha256": "f18e5fb02e2659a57c715f1ff1c6b8a100d5c81d0edb9cc191fa48fef32583d1",
+      "archiveSha256": "dfcb180e300f5f279823d0f3dca87be73205d7563c934a1925044eac26e5f931",
+      "files": 142
     },
     {
       "id": "BFSDUAL-LF06-LS02",
@@ -895,13 +895,13 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF06/LS02",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BFSDUAL-LF06-LS02/BFSDUAL_LF06_LS02_v2.0.3_SCORM12.zip",
-      "masterSha256": "60ed94ceb050d7151301470e68143f8eaddeb19c8657c2149a8d00cb7bb8bcc5",
-      "archiveSha256": "5bee3279cec04f9e30793ae73950cfd0e7e97509e691c72fea8fc9451738cd45",
-      "files": 141
+      "archive": "Downloads/BFSDUAL-LF06-LS02/BFSDUAL_LF06_LS02_v2.0.4_SCORM12.zip",
+      "masterSha256": "130f14651dc505304d04985ea9f6aafecae6b419b046a779bdef661502d10878",
+      "archiveSha256": "13d48380178026059ffec1de655c4d0dc0a1586d88e838b2f06ff35eb767f6a6",
+      "files": 143
     },
     {
       "id": "BFSDUAL-LF06-LS03",
@@ -909,13 +909,13 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF06/LS03",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BFSDUAL-LF06-LS03/BFSDUAL_LF06_LS03_v2.0.3_SCORM12.zip",
-      "masterSha256": "4f32f5b7b187e2780f4e0ace72a691c2ac27706e8a10c191011b20a2ee0e6186",
-      "archiveSha256": "6a8a71e16f46ea0a55b319aa70740a67b89dc74bf0da3ff24c455f0509964e03",
-      "files": 139
+      "archive": "Downloads/BFSDUAL-LF06-LS03/BFSDUAL_LF06_LS03_v2.0.4_SCORM12.zip",
+      "masterSha256": "7c8f9b52a3693946a46c7890db160b0ed88ee3d5b69a4dfb6b6d1c6fcfb0a275",
+      "archiveSha256": "e89c0dfb2689efebb451dae2f1a039949804c7854ebc87b6ada2bc388c148227",
+      "files": 141
     },
     {
       "id": "BFSDUAL-LF06-LS04",
@@ -923,13 +923,13 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF06/LS04",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BFSDUAL-LF06-LS04/BFSDUAL_LF06_LS04_v2.0.3_SCORM12.zip",
-      "masterSha256": "c74d6956ab426e9582a4706a2779b6eb2717b5bb56bf19642a236926463f54a7",
-      "archiveSha256": "36496189bdb96fb552fde5f938f6556496622e02cb0b49747763c688598edc69",
-      "files": 139
+      "archive": "Downloads/BFSDUAL-LF06-LS04/BFSDUAL_LF06_LS04_v2.0.4_SCORM12.zip",
+      "masterSha256": "37547263d035373f85c7a04ea58f1736b3ed7c270fb11c81dd9e820a1f333d9a",
+      "archiveSha256": "0a82e4fdf7ca574192168d795e9b3011a389e30a6e0adf907e47b15a4d4a5b77",
+      "files": 141
     },
     {
       "id": "BFSDUAL-LF06-LS05",
@@ -937,13 +937,13 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF06/LS05",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BFSDUAL-LF06-LS05/BFSDUAL_LF06_LS05_v2.0.3_SCORM12.zip",
-      "masterSha256": "7fb921ee9079d22df5aff8b268eff68b10f6ef569b1510b65bc9cb437f1578e9",
-      "archiveSha256": "1eefb00231655ded8805c53f209657832ca1a90e103651cec2a43163fb4b33c2",
-      "files": 140
+      "archive": "Downloads/BFSDUAL-LF06-LS05/BFSDUAL_LF06_LS05_v2.0.4_SCORM12.zip",
+      "masterSha256": "b08a80ba4f6ee93d3b3acf80e9da74fc41d429a2a1b15332a65e205572cd5888",
+      "archiveSha256": "5e240070eacd1c2f92c174189ae8042397faa172e52e1a5711b881ea4e8118e2",
+      "files": 142
     },
     {
       "id": "BFSDUAL-LF06-LS06",
@@ -951,13 +951,13 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF06/LS06",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BFSDUAL-LF06-LS06/BFSDUAL_LF06_LS06_v2.0.3_SCORM12.zip",
-      "masterSha256": "27699987ebe7e797cd5872a9371100851eb690881202ac3c2f8f44c174f82e8d",
-      "archiveSha256": "7fb928e47f51e5e9fbdf22e7a0293f9a4c9dfcc93a1344093db3e1183bb5b1d6",
-      "files": 140
+      "archive": "Downloads/BFSDUAL-LF06-LS06/BFSDUAL_LF06_LS06_v2.0.4_SCORM12.zip",
+      "masterSha256": "24979cae326d5d33391551f10485bccb19e158102378222433b30a26135933e6",
+      "archiveSha256": "196a75fc826f4a370d16a47bbe61bec0200423a87d710fd168dedce050bd4054",
+      "files": 142
     },
     {
       "id": "BFSDUAL-LF06-LS07",
@@ -965,13 +965,13 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF06/LS07",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BFSDUAL-LF06-LS07/BFSDUAL_LF06_LS07_v2.0.3_SCORM12.zip",
-      "masterSha256": "0c057dc7a8dd7c367cc3ed60b2bf2d5ea8dc74e102450aadf3f4e6c637b79a10",
-      "archiveSha256": "82831f2a4c920a18d535fa55f36823c46e1f1346b79af379ab4e316f6db39a27",
-      "files": 139
+      "archive": "Downloads/BFSDUAL-LF06-LS07/BFSDUAL_LF06_LS07_v2.0.4_SCORM12.zip",
+      "masterSha256": "8f8d738c0910993bee7b91c56979a582ce181b762df0f70b6e4201c05ad3938e",
+      "archiveSha256": "5da945cfdc8239172ffdee81da0ff7bb3658598c69061a84f727f380b059370c",
+      "files": 141
     },
     {
       "id": "BFSDUAL-LF06-LS08",
@@ -979,13 +979,13 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF06/LS08",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BFSDUAL-LF06-LS08/BFSDUAL_LF06_LS08_v2.0.3_SCORM12.zip",
-      "masterSha256": "f2986e190e8d3ecbb92a319e359e3ccfb70314c84e828ecd5e0db03fa7021f28",
-      "archiveSha256": "d966b4322b26369c3946f74b4c9cfed1f70cac7f8684eeae5f2417df2ad1ef33",
-      "files": 138
+      "archive": "Downloads/BFSDUAL-LF06-LS08/BFSDUAL_LF06_LS08_v2.0.4_SCORM12.zip",
+      "masterSha256": "dd92b5ec91a9cb1132c7031868700b1006fdd5af5fea9f2eab433268bcc14ea4",
+      "archiveSha256": "a62c960a0f76e60cd30701a02b8226944caba7f90ce7f138732baf4cd9a7df0c",
+      "files": 140
     },
     {
       "id": "BFSDUAL-LF01-LS02",
@@ -993,13 +993,13 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF01/LS02",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BFSDUAL-LF01-LS02/BFSDUAL_LF01_LS02_v2.0.3_SCORM12.zip",
-      "masterSha256": "837a93306f7a0626c2785859294c54d7f61392a6e3851d7a7e1c90c37e8021fc",
-      "archiveSha256": "d4b50f4f42d62743f60447b472c765fd8b43bfbcb5d0486b0a503502bfe08d34",
-      "files": 149
+      "archive": "Downloads/BFSDUAL-LF01-LS02/BFSDUAL_LF01_LS02_v2.0.4_SCORM12.zip",
+      "masterSha256": "417d2f8ec4f9e3013fc657bb859c9772a25347f5310e43665a6baead7d520c92",
+      "archiveSha256": "b95c05132e37d319a8327592970457d821267b841ce6aa233c4a6bbd9d6dc7a8",
+      "files": 151
     },
     {
       "id": "BFSDUAL-LF02-LS07",
@@ -1007,13 +1007,13 @@
       "bereich": "BFS dual",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BFSdual/LF02/LS07",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/BFSDUAL-LF02-LS07/BFSDUAL_LF02_LS07_v2.0.3_SCORM12.zip",
-      "masterSha256": "e95a96ec658976599acc59089d6ddca0664fb0bf8f4841140adb9e0ae71a579d",
-      "archiveSha256": "b1ca61e222fb1392345d0b11645907efdd3ab6132b427089a3c5aaf21312a763",
-      "files": 181
+      "archive": "Downloads/BFSDUAL-LF02-LS07/BFSDUAL_LF02_LS07_v2.0.4_SCORM12.zip",
+      "masterSha256": "ae07bef28bd86972889441a6cbebe5dc52fe742b9bf60540498879c8133a1d34",
+      "archiveSha256": "13ccf0df36aa063e6ccaeaa14e636ab4a9dbdb772bc5b88fc457335d11727001",
+      "files": 183
     }
   ]
 }

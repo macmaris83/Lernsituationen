@@ -39,7 +39,21 @@ try {
   if(cause instanceof window.BFS_RESUME.StateIssue)practiceMessage=window.BFS_RESUME.practiceNotice(cause,Boolean(api));
   else {readonly=true;practiceMessage='Der gespeicherte Lernstand ist nicht verfügbar. Öffne die Moodle-Aktivität erneut.';}
 }
-function save(){window.dispatchEvent(new Event('bfs-office-progress'));if(readonly||practiceMessage)return;try{if(active){let raw=JSON.stringify(state);if(raw.length>4096){$('#status').textContent='SCORM-Speichergrenze erreicht. Bitte kürzen Sie Freitextantworten.';return}let ok=set('cmi.suspend_data',raw);set('cmi.core.lesson_location',page);if(state.done)set('cmi.core.lesson_status','completed');let committed=api.LMSCommit('')==='true';if(!ok||!committed)$('#status').textContent='Moodle hat den Speicherstand nicht bestätigt.'}else localStorage.setItem(storage,JSON.stringify(state))}catch(e){$('#status').textContent='Speichern fehlgeschlagen.'}}
+function save(){return saveOfficeProgress()}
+function saveOfficeProgress(){
+  window.dispatchEvent(new Event('bfs-office-progress'));
+  if(readonly || practiceMessage) return false;
+  try {
+    const raw=JSON.stringify(state);
+    if(!active){localStorage.setItem(storage,raw);return true;}
+    if(raw.length>4096) throw Error('SCORM-Speichergrenze erreicht. Bitte kürzen Sie Freitextantworten.');
+    const values=[['cmi.suspend_data',raw],['cmi.core.lesson_location',page]];
+    if(state.done) values.push(['cmi.core.score.min','0'],['cmi.core.score.max','100'],
+       ['cmi.core.score.raw',String(BFS_OFFICE_XP().points)],['cmi.core.lesson_status','completed']);
+    if(!values.every(([key,value])=>set(key,value)) || api.LMSCommit('')!=='true') throw Error('Moodle hat den Speicherstand nicht bestätigt.');
+    return true;
+  } catch(error) {$('#status').textContent=error.message;return false;}
+}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function bind(){document.querySelectorAll('[data-save]').forEach(el=>{let k=el.dataset.save;if(el.type==='checkbox')el.checked=!!state.v[k];else el.value=state.v[k]||'';if(el.tagName==='TEXTAREA')el.maxLength=450;el.disabled=readonly||state.done;el.addEventListener('change',()=>{state.v[k]=el.type==='checkbox'?el.checked:el.value;save()})})}
 function quiz(n){let box=$('#quiz'+n);if(!box)return;let qs=D['quiz'+n],st=state['q'+n],form=document.createElement('form');box.replaceChildren(form);
@@ -64,7 +78,21 @@ window.BFS_OFFICE_TERM_STATUS=()=>({
   completed:state.done, answers:D.quiz0.map((q,i)=>state.q0.a?.[i]?.[0] ?? null),
   right:D.quiz0.map(q=>q.k[0])
 });
-function render(){page=(location.hash.slice(1)===checkRoute || ids.includes(location.hash.slice(1)))?location.hash.slice(1):'index';if(ids.includes(page)&&!state.seen.includes(page)&&!readonly)state.seen.push(page);$('#page').innerHTML=D.pages[page];window.BFS_EDITOR?.apply($('#page'));document.querySelectorAll('nav.navigation a[href^="#"]').forEach(a=>{let id=a.getAttribute('href').slice(1);if(id===page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');let c=a.querySelector('.station-check');if(c)c.hidden=!state.seen.includes(id)});$('#bar').style.width=state.seen.length/8*100+'%';$('#progress').textContent=state.seen.length+' von 8 Stationen besucht'+(state.done?' · abgeschlossen':'');$('#prev').disabled=page===ids[0];$('#next').disabled=page===ids[7];$('#prev').onclick=()=>location.hash=page==='planen'?checkRoute:page===checkRoute?'informieren':ids[ids.indexOf(page)-1];$('#next').onclick=()=>location.hash=page==='informieren'?checkRoute:page===checkRoute?'planen':ids[ids.indexOf(page)+1];if(page==='bewerten'){document.querySelectorAll('[data-bac-review-path]').forEach(panel=>{panel.hidden=panel.dataset.bacReviewPath!==state.v.paket;});}if(page==='durchfuehren'){let k=state.v.paket;$('#chosen').textContent=k?'Gewähltes Lernpaket: '+k:'Bitte wählen Sie in der Phase Entscheiden ein Lernpaket.';if(k)$('#chosen-material').innerHTML=D.materials[k]||''}bind();bindOfficeCaseQuestions();quiz(0);quiz(8);if($('#finish')){$('#finish').disabled=readonly||state.done;$('#finish').onclick=()=>{let missing=[];if(!state.v.paket)missing.push('Lernpaket');if(!state.v.abgabe)missing.push('Abgabebestätigung');if(!D.quiz0.every((q,i)=>state.q0.a?.[i]?.[0]===q.k[0]))missing.push('Fachbegriffs-Check');if(missing.length){$('#finish-msg').textContent='Noch offen: '+missing.join(', ');return}state.done=true;save();render();$('#finish-msg').textContent='Lernpaket abgeschlossen.'}}save()}
+window.BFS_OFFICE_SET_TERM_SKIP=skipped=>{
+ if (readonly || state.done) return false;
+ if (skipped) state.v.termSkipped=true; else delete state.v.termSkipped;
+ return save();
+};
+window.BFS_OFFICE_RESULTS=()=>{
+ const defaults=BFS_OFFICE_CHROME_STATE(), phases=['handlungssituation','informieren','planen','entscheiden','durchfuehren','bewerten'];
+ const done=phases.filter(phase=>defaults[phase] || state.v['task_'+phase]).length;
+ const right=[...D.pages.handlungssituation.matchAll(/data-right="(\d+)"/g)];
+ const casesCorrect=right.filter((item,i)=>state.v['case'+(i+1)]===item[1]).length;
+ return {complete:state.done,path:state.v.paket,work:{checked:done,total:phases.length},casesCorrect,casesTotal:right.length,
+  terms:D.quiz0.map((q,i)=>({answer:state.q0.a?.[i]?.[0],right:q.k[0]})),pendingTerms:Boolean(state.v.termSkipped),score:BFS_OFFICE_XP().points,
+  saved:$('#status').textContent};
+};
+function render(){page=(location.hash.slice(1)===checkRoute || ids.includes(location.hash.slice(1)))?location.hash.slice(1):'index';if(ids.includes(page)&&!state.seen.includes(page)&&!readonly)state.seen.push(page);$('#page').innerHTML=D.pages[page];window.BFS_EDITOR?.apply($('#page'));document.querySelectorAll('nav.navigation a[href^="#"]').forEach(a=>{let id=a.getAttribute('href').slice(1);if(id===page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');let c=a.querySelector('.station-check');if(c)c.hidden=!state.seen.includes(id)});$('#bar').style.width=state.seen.length/8*100+'%';$('#progress').textContent=state.seen.length+' von 8 Stationen besucht'+(state.done?' · abgeschlossen':'');$('#prev').disabled=page===ids[0];$('#next').disabled=page===ids[7];$('#prev').onclick=()=>location.hash=page==='planen'?checkRoute:page===checkRoute?'informieren':ids[ids.indexOf(page)-1];$('#next').onclick=()=>location.hash=page==='informieren'?checkRoute:page===checkRoute?'planen':ids[ids.indexOf(page)+1];if(page==='bewerten'){document.querySelectorAll('[data-bac-review-path]').forEach(panel=>{panel.hidden=panel.dataset.bacReviewPath!==state.v.paket;});}if(page==='durchfuehren'){let k=state.v.paket;$('#chosen').textContent=k?'Gewähltes Lernpaket: '+k:'Bitte wählen Sie in der Phase Entscheiden ein Lernpaket.';if(k)$('#chosen-material').innerHTML=D.materials[k]||''}bind();bindOfficeCaseQuestions();quiz(0);quiz(8);if($('#finish')){$('#finish').disabled=readonly||state.done;$('#finish').onclick=()=>{let missing=[];if(!state.v.paket)missing.push('Lernpaket');if(!state.v.abgabe)missing.push('Abgabebestätigung');if(state.v.termSkipped||!D.quiz0.every((q,i)=>state.q0.a?.[i]?.[0]===q.k[0]))missing.push('Fachbegriffs-Check');if(missing.length){$('#finish-msg').textContent='Noch offen: '+missing.join(', ');window.dispatchEvent(new Event('bfs-result'));return}state.done=true;if(!save()){state.done=false;$('#finish-msg').textContent=$('#status').textContent;window.dispatchEvent(new Event('bfs-result'));return}render();$('#finish-msg').textContent='Lernpaket abgeschlossen.';window.dispatchEvent(new Event('bfs-result'))}}save()}
 $('#status').textContent=practiceMessage || (active?'Moodle-Verbindung aktiv.':'Lokale Vorschau: Fortschritt wird nur in diesem Browser gespeichert.');
 function returnToGlossarySource() {
   const target=new URLSearchParams(location.search).get('glossarStelle');

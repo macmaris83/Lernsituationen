@@ -230,8 +230,8 @@
     const host = schema === 'office' ? document.querySelector('#page') : document.querySelector('.lesson-content');
     if (!host) return;
     const route = schema === 'office' ? location.hash.slice(1) : document.body.dataset.page?.replace(/\.html$/, '');
-    if (schema === 'office' && phases.has(route) && route !== 'reflektieren') {
-      const card = host.querySelector(':scope > section.card');
+    if (schema === 'office' && phases.has(route)) {
+      const card = host.querySelector(':scope > section.card:not(#auswertung)');
       const title = card?.querySelector(':scope > h1,:scope > h2')?.textContent.trim();
       if (card && title) {
         const minutes = title.match(/(\d+(?:[.,]\d+)?)\s*Min/i)?.[1]?.replace(',', '.');

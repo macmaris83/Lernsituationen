@@ -86,11 +86,28 @@
       }
     }
   }
+  function paragraphs(scope) {
+    const blocks=scope.querySelectorAll(':is(.assignment-body,.task-original-preview,.pdf-task) p');
+    for (const paragraph of blocks) {
+      if (paragraph.closest('.assignment-note,.pdf-notes,[data-assessment-widget],table')) continue;
+      for (const command of [...paragraph.querySelectorAll('.bfs-operator')].reverse()) {
+        if (!/^[A-ZÄÖÜ]/.test(command.textContent) || !paragraph.contains(command)) continue;
+        const preceding=document.createRange();
+        preceding.selectNodeContents(paragraph);preceding.setEndBefore(command);
+        if (!/[.!?;]\s*$/.test(preceding.toString())) continue;
+        const rest=document.createRange();
+        rest.selectNodeContents(paragraph);rest.setStartBefore(command);
+        const next=paragraph.cloneNode(false);
+        for (const attr of next.getAttributeNames()) if (attr==='id' || attr.startsWith('data-edit')) next.removeAttribute(attr);
+        next.append(rest.extractContents());paragraph.after(next);
+      }
+    }
+  }
   function officeCard(details, phase, competence) {
     const panel=details.querySelector(':scope > [data-bac-panel]'), content=panel?.querySelector(':scope > section.card');
     if (!content || details.closest('.form20-office-task')) return;
     const title=content.querySelector(':scope > h1,:scope > h2');
-    const number=['informieren','planen','entscheiden','durchfuehren','bewerten'].indexOf(phase)+1;
+    const number=['informieren','planen','entscheiden','durchfuehren','bewerten','reflektieren'].indexOf(phase)+1;
     const frame=el('article','assignment-frame form20-office-task');
     frame.dataset.taskId=details.dataset.taskId;frame.dataset.taskMinutes=details.dataset.taskMinutes;
     frame.dataset.taskNumber=String(number);
@@ -155,6 +172,7 @@
       });
       document.querySelectorAll('.bac-timer,.bfsdual-zusatzzeit[data-bac-timer]').forEach(timerView);
       operators(document);
+      paragraphs(document);
       window.addEventListener('bfs-progress',()=>window.SOZ_TASK_FOCUS?.refresh());
       return;
     }
@@ -183,6 +201,7 @@
         symbols(details.querySelector('.focus-symbol-strip'));
       }
       operators(page);
+      paragraphs(page);
       page.querySelectorAll('.bac-timer').forEach(timerView);focusView();
     }
     new MutationObserver(sync).observe(page,{childList:true});

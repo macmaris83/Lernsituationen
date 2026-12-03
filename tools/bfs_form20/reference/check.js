@@ -14,6 +14,7 @@ window.BFS_MOUNT_TERMS = (root, TEST_CONFIG, PACKAGE) => {
   const schoolLogo = PACKAGE.logo;
   // Replaced by the assembler with {termId: [definitionVariant, ...]}.
   const definitionVariants = Object.fromEntries(TEST_CONFIG.terms.map(term => [term.id, term.variants]));
+  const answerVariants = new Map(TEST_CONFIG.terms.flatMap(term => [[term.id,term.variants],...term.distractors.map(option=>[option.id,option.variants])]));
   const LETTERS = 'ABCDEF';
   const ANSWER_COUNT = 6;
   const STORAGE_KEY = 'bfs-fachbegriffscheck:v3:' + TEST_CONFIG.id + ':' + TEST_CONFIG.signature;
@@ -144,14 +145,17 @@ window.BFS_MOUNT_TERMS = (root, TEST_CONFIG, PACKAGE) => {
   function cleanAnswer(answer) {
     if (!answer || typeof answer.correct !== 'boolean' || !['sure', 'unsure'].includes(answer.certainty) || typeof answer.selected !== 'string') return null;
     return {correct: answer.correct, certainty: answer.certainty, selected: answer.selected.slice(0, 100),
-      selectedText: typeof answer.selectedText === 'string' ? answer.selectedText.slice(0, 1600) : '',
+      selectedText: answerVariants.get(answer.selected)?.[0] || (typeof answer.selectedText === 'string' ? answer.selectedText.slice(0, 1600) : ''),
       source: ['first', 'retry', 'practice'].includes(answer.source) ? answer.source : 'first',
       at: Number.isFinite(answer.at) ? answer.at : 0, uid: typeof answer.uid === 'string' ? answer.uid.slice(0, 100) : ''};
   }
   function cleanEntry(entry) {
     if (!entry || !validIndex(entry.i) || typeof entry.uid !== 'string' || !Array.isArray(entry.options) || entry.options.length !== optionCount(entry.i)) return null;
     if (!entry.options.every(option => Array.isArray(option) && typeof option[0] === 'string' && typeof option[1] === 'string') || new Set(entry.options.map(o => o[0])).size !== entry.options.length || !entry.options.some(o => o[0] === cards[entry.i].id)) return null;
-    let options = entry.options.map(o => [o[0].slice(0, 100), o[1].slice(0, 1600), o[0] === cards[entry.i].id]);
+    let options = entry.options.map(o => {
+      const current=answerVariants.get(o[0]);
+      return current ? [o[0].slice(0, 100),current[(entry.variantIndex || 0) % current.length],o[0] === cards[entry.i].id] : null;
+    }).filter(Boolean);
     if (options.length !== optionCount(entry.i)) {
       const selected = entry.answered && entry.answer?.selected;
       const oldChoice = options.find(o => o[0] === selected && !o[2]);
@@ -237,6 +241,7 @@ window.BFS_MOUNT_TERMS = (root, TEST_CONFIG, PACKAGE) => {
   }
   function end(reason) {
     if (state.stage !== 'check') return;
+    if (complete() && PACKAGE?.finishCheck) PACKAGE.finishCheck();
     state.stage = 'summary'; state.checkFinished = true; state.endedBy = reason;
     const nextIndex = firstPendingIndex(); if (nextIndex >= 0) state.cursor = nextIndex;
     state.feedback = null; state.selected = null; state.certainty = null; render(); showCurrentCard();
@@ -259,6 +264,7 @@ window.BFS_MOUNT_TERMS = (root, TEST_CONFIG, PACKAGE) => {
   }
   function leavePractice(toSummary = false) {
     if (state.stage !== 'practice') return;
+    if (complete() && PACKAGE?.finishCheck) PACKAGE.finishCheck();
     state.practiceDraft = {uid: current().uid, selected: state.selected, certainty: state.certainty, feedback: state.feedback};
     const destination = state.practiceReturn || {stage: 'summary', phaseIndex: state.phaseIndex};
     state.phaseIndex = validPhase(destination.phaseIndex) ? destination.phaseIndex : 3;
@@ -448,6 +454,7 @@ window.BFS_MOUNT_TERMS = (root, TEST_CONFIG, PACKAGE) => {
       case 'next': if (state.feedback) next(); break;
       case 'skip': skip(); break;
       case 'end': end('Check pausiert'); break;
+      case 'skip-check': PACKAGE?.skipCheck?.(); break;
       case 'save-retry': render(); break;
       case 'reset': if (!PACKAGE?.readOnly && (!state.started || complete())) reset(); break;
       case 'practice': beginPractice(); break;

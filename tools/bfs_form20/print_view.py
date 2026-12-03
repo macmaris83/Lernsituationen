@@ -61,6 +61,7 @@ def arrange(folder):
     """Move intact lesson and exercise contents only. Print controls stay connected."""
     import illustrations
     import appearance
+    from finish_view import PEER_NOTE, PEER_TITLES, drop_links
     from material_menu import classify
 
     source = folder/'druckansicht.html'
@@ -83,6 +84,25 @@ def arrange(folder):
         etree.SubElement(terms,'h2').text='Fachbegriffscheck'
         terms.append(block[0])
     inform.addnext(terms)
+    for chapter in chapters:
+        if heading(chapter).startswith('Peer-Check') or chapter.xpath('./h1[starts-with(normalize-space(.),"Peer-Check")]'):
+            chapter.drop_tree()
+            continue
+        for exercise in chapter.xpath('.//article[contains(@class,"pdf-task")]'):
+            title=exercise.xpath('string(.//h3[1])').strip()
+            if title in PEER_TITLES or title=='Üben und vertiefen':
+                exercise.drop_tree()
+        for slot in chapter.xpath('.//*[@data-edit-moodle="peer"]'):
+            if heading(chapter).startswith('Bewerten'):
+                for sibling in list(slot.itersiblings(preceding=True)):
+                    if sibling.tag not in ('p','ul','h2'):
+                        break
+                    if sibling.tag=='h2' and 'Fachliche Prüfkriterien' not in sibling.text_content():
+                        break
+                    sibling.drop_tree()
+                slot.addnext(html.fragment_fromstring('<p class="bfs-peer-next">'+PEER_NOTE+'</p>'))
+            slot.drop_tree()
+    drop_links(document.getroot())
     for chapter in [*chapters, terms]:
         if heading(chapter).startswith(('Handlungssituation','Informieren','Fachbegriffscheck','Planen','Entscheiden','Durchführen','Bewerten','Reflektieren')):
             chapter.set('data-bfs-print-phase','')
@@ -140,6 +160,11 @@ def arrange(folder):
     for link in main.xpath('.//a[@href]'):
         if classify(folder,link.get('href'))=='teacher':
             remove_download_link(link)
+    exercises=main.xpath('./*[@id="pdf-uebungen" or @data-print-appendix="pdf-uebungen"]')
+    anchor=terms
+    for exercise in exercises:
+        anchor.addnext(exercise)
+        anchor=exercise
 
     head=document.find('head')
     style=head.find('./style[@id="form20-print-arrangement"]')
@@ -152,6 +177,33 @@ def arrange(folder):
 
 class QuietHandler(SimpleHTTPRequestHandler):
     def log_message(self,*args): pass
+
+
+def render_review(page, folder):
+    chapters=page.locator('main > .pdf-chapter')
+    review=chapters.filter(has_text=re.compile(r'^\s*Bewerten')).first
+    markup=review.evaluate('e=>e.outerHTML')
+    header=page.locator('.pdf-heading').first.evaluate('e=>e.outerHTML')
+    for path in sorted((folder/'pdf').glob('GoodNotes-*-bewerten*.pdf')):
+        code=path.stem.rsplit('-',1)[-1]
+        page.evaluate('''([header, markup, code])=>{
+            const main=document.querySelector('main');
+            main.innerHTML=header+markup;
+            const chapter=main.querySelector('.pdf-chapter');
+            chapter.removeAttribute('data-bfs-print-phase');
+            for(const section of chapter.querySelectorAll('[data-pdf-path]')){
+                if(code && section.dataset.pdfPath!==code) section.remove();
+            }
+            for(const li of chapter.querySelectorAll('.bac-print-review li')){
+                if(li.querySelector('.pdf-line,.pdf-squares'))continue;
+                const note=document.createElement('div');note.className='pdf-notes';
+                note.innerHTML='<div class="pdf-line"></div><div class="pdf-line"></div>';li.append(note);
+            }
+        }''',[header,markup,code if code in ('A','B','C') else ''])
+        data=page.pdf(format='A4',prefer_css_page_size=True,print_background=True)
+        with fitz.open(stream=data,filetype='pdf') as pdf:
+            assert len(pdf)>0 and all(abs(p.rect.width-595)<3 and abs(p.rect.height-842)<3 and p.get_text().strip() for p in pdf),path
+            path.write_bytes(data)
 
 
 def render_printouts(folders):
@@ -172,6 +224,8 @@ def render_printouts(folders):
                 page.evaluate('Promise.all([...document.images].map(image=>image.decode().catch(()=>{})))')
                 page.evaluate("document.querySelectorAll('a[href]').forEach(link=>{if(link.origin===location.origin)link.removeAttribute('href')})")
                 result=page.pdf(format='A4',prefer_css_page_size=True,print_background=True)
+                if (folder/'assets/bfs-finish.js').exists():
+                    render_review(page,folder)
             finally: browser.close()
         with fitz.open(stream=result,filetype='pdf') as pdf:
             empty=[p.number for p in pdf if not p.get_text().strip() and not p.get_images() and not p.get_drawings()]

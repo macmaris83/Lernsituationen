@@ -5,7 +5,7 @@ import shutil
 
 HERE = Path(__file__).parent
 FILES = ("assets/form20-task-focus.css", "assets/form20-task-focus.js")
-PHASES = ("handlungssituation", "informieren", "planen", "entscheiden", "durchfuehren", "bewerten")
+PHASES = ("handlungssituation", "informieren", "planen", "entscheiden", "durchfuehren", "bewerten", "reflektieren")
 
 
 def _replace(source, old, new):
@@ -41,6 +41,7 @@ def apply(folder):
     if start >= 0 and end >= 0:
         js = js[:start] + js[end:]
     js = re.sub(r"    if \(route === 'handlungssituation'\) \{\n.*?\n    \}\n", '', js, count=1, flags=re.S)
+    js = js.replace("host.querySelector(':scope > section.card')", "host.querySelector(':scope > section.card:not(#auswertung)')")
     if 'details.dataset.taskMinutes = minutes;' not in js:
         js = _replace(js, "details.dataset.taskId = id;", "details.dataset.taskId = id;\n    details.dataset.taskMinutes = minutes;")
     # Use the same green -> black -> red countdown as the phase timer.

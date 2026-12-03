@@ -67,7 +67,7 @@
     const navigation = document.querySelector('.navigation, .b-phase-overview');
     const heading = navigation?.querySelector('.nav-heading .eyebrow');
     if (heading && heading.textContent !== 'Phasenübersicht') heading.textContent = 'Phasenübersicht';
-    const target = focus?.querySelector('.focus-toolbar') || focus || (/^m\d+\.html$/.test(page) ? document.querySelector('.main') : navigation);
+    const target = focus?.querySelector('.focus-toolbar') || focus || (/^m\d+\.html$/.test(page) ? document.querySelector('.main') : (navigation?.querySelector('.nav-heading') || navigation));
     if (!target) return null;
     let row = document.querySelector('[data-phase-points]');
     if (!row) {

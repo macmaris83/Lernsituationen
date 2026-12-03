@@ -100,7 +100,7 @@ function exercise(pkg, code) {
   if (initial.redirect) {
     assert.ok(!initial.window.GB, 'The LF06 phase gate redirects before exposing the final action');
   } else {
-    assert.ok(initial.finish.disabled);
+    assert.ok(!initial.finish.disabled, 'The learner can open an incomplete results screen');
     initial.finish.dispatchEvent(new Event('click'));
     assert.notEqual(api.committed['cmi.core.lesson_status'], 'completed');
   }
@@ -123,6 +123,7 @@ function exercise(pkg, code) {
     }
     if (route === 'begriffstraining') {
       assert.equal(gb.saveCheck(page.window.BFS_XP.terms.map(term => term.answer)), true);
+      assert.equal(gb.setTermSkip(true), true);
     }
     if (route === 'entscheiden') {
       assert.deepEqual(page.choices.map(node => node.value).sort(), ['A','B','C']);
@@ -149,6 +150,9 @@ function exercise(pkg, code) {
       }
       assert.ok(!page.finish.disabled);
       assert.equal(page.grade().points, 100, 'All correct first attempts earn 100 XP');
+      page.finish.dispatchEvent(new Event('click'));
+      assert.notEqual(api.committed['cmi.core.lesson_status'], 'completed', 'A skipped checkpoint cannot complete the SCO');
+      assert.equal(gb.setTermSkip(false), true);
       api.rejectCommit = true;
       page.finish.dispatchEvent(new Event('click'));
       assert.ok(!gb.snapshot().completed);

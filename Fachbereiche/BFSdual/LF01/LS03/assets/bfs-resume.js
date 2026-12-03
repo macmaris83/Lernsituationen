@@ -73,6 +73,7 @@
     if (requireChoices(old.check,count)) target.check = old.check.slice();
     if (requireChoices(old.checkFirst,count)) target.checkFirst = old.checkFirst.slice();
     target.completed = old.completed === true;
+    if (old.termSkipped === true) target.termSkipped = true;
     return target;
   }
   function office(raw, target, id, pages) {

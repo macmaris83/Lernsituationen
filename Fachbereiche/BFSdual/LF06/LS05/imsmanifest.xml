@@ -109,7 +109,6 @@
       <file href="pdf/GoodNotes-LS-6.5-informieren.pdf" />
       <file href="pdf/GoodNotes-LS-6.5-planen.pdf" />
       <file href="pdf/GoodNotes-LS-6.5-reflektieren.pdf" />
-      <file href="peer-check.html" />
       <file href="planen.html" />
       <file href="reflektieren.html" />
       <file href="scorm.html" />
@@ -153,6 +152,9 @@
           <file href="assets/translator-icon.webp" />
       <file href="assets/translator.css" />
       <file href="assets/translator.js" />
+          <file href="assets/bfs-final-labels.js" />
+      <file href="assets/bfs-finish.css" />
+      <file href="assets/bfs-finish.js" />
     </resource>
   </resources>
 </manifest>
