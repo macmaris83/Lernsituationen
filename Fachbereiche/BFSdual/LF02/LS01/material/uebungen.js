@@ -18,7 +18,7 @@
         const isCorrect = value === Number(card.dataset.answer);
         feedback.textContent = value === null ? '' : (isCorrect ? 'Richtig. ' : 'Prüfe deine Wahl noch einmal. ') + card.dataset.feedback;
         feedback.dataset.result = value === null ? '' : isCorrect ? 'correct' : 'retry';
-        link.hidden = value === null;
+        if (link) link.hidden = value === null;
       }
 
       function countAnswers() {

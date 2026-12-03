@@ -34,6 +34,7 @@
 @media print {
   :is(.pdf-task,[data-bfs-work-phase]) :is(h3,h4,b,strong){font-weight:400}
   :is(.pdf-task,[data-bfs-work-phase]) .bfs-operator{font-weight:700!important}
+  .pdf-task > h3:first-of-type {display:none}
 }
 @media screen {
   body.gb-learning .task-accordion:not([open])>.task-summary::after {content:none}
@@ -43,6 +44,12 @@
   .assignment-frame :is(.task-original-preview,.assignment-body) :is(h1,h2,h3,h4,b,strong),
   .pdf-task :is(h2,h3,h4,b,strong), [data-bfs-work-phase] .card :is(h2,h3,h4,b,strong) {font-weight:400}
   :is(.assignment-frame,.pdf-task,[data-bfs-work-phase]) .bfs-operator {font-weight:700!important}
+  .assignment-frame :is(.task-original-preview,.assignment-body) > h3:first-of-type {display:none}
+  .form20-office-task .task-focus-panel > .assignment-body > h1:first-child {display:none}
+  .task-focus-panel > [data-focus-points] {display:none}
+  .focus-task-footer > [data-focus-points] {justify-self:center;grid-column:2;grid-row:2}
+  .focus-task-footer {row-gap:2px!important}
+  .focus-next {justify-self:end}
   body.task-focus .main :is(.lesson-content,#page)>details[data-bfs-material-menu] {margin:0 0 12px!important;padding:8px 12px!important;position:sticky;top:0;z-index:90}
   .bac-timer.focus-timer .focus-timer-row>[role=timer] {font-size:1.6rem}
   .bac-timer.focus-timer label.focus-sound {gap:5px}

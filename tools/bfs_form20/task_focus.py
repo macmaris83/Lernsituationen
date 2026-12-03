@@ -130,7 +130,7 @@ window.BFS_OFFICE_TASK={
         src = _replace(src, "for (const input of card.querySelectorAll('input'))", "for (const input of card.querySelectorAll('input[type=radio]'))")
         old = "badge(completion,taskPoints(card.dataset.taskId,card.dataset.path || state.path || 'A'),completed(card.dataset.taskId),'XP für diesen Arbeitsauftrag');"
         if 'data-focus-points' not in src:
-            src = _replace(src, old, """for (const [parent,attribute] of [[card,'data-task-points'],[card.querySelector('.task-focus-panel'),'data-focus-points']]) {
+            src = _replace(src, old, """for (const [parent,attribute] of [[card,'data-task-points'],[card.querySelector('.focus-task-footer'),'data-focus-points']]) {
           if (!parent) continue;
           let anchor=parent.querySelector(':scope > ['+attribute+']');
           if (!anchor) {
@@ -140,5 +140,6 @@ window.BFS_OFFICE_TASK={
           }
           badge(anchor,taskPoints(card.dataset.taskId,card.dataset.path || state.path || 'A'),completed(card.dataset.taskId),'XP für diesen Arbeitsauftrag');
         }""")
+        src = src.replace("[card.querySelector('.task-focus-panel'),'data-focus-points']", "[card.querySelector('.focus-task-footer'),'data-focus-points']")
         _write(f, src)
     return list(FILES)

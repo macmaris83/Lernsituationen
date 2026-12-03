@@ -98,7 +98,8 @@
         const row = document.createElement('details');
         row.className = 'case-check-row';
         const summary = document.createElement('summary');
-        const legend = field.querySelector('legend');
+        const legend = field.querySelector('legend').cloneNode(true);
+        legend.querySelectorAll('[data-bfs-xp],.task-point-value,.point-badge').forEach(badge => badge.remove());
         summary.textContent = `${index+1}. ${legend.textContent.trim().replace(/^Aufgabe\s+\d+\s*·\s*/, '')}`;
         const panel = document.createElement('div');
         panel.className = 'quiz-panel';

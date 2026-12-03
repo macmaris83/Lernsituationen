@@ -87,8 +87,7 @@
       const optionId = option => option.input.value === right ? id : id + '-antwort-' + option.input.value;
       return {id, term, options, optionId, right, variants:options.filter(option => option.input.value === right).map(option => option.text),
         distractors:options.filter(option => option.input.value !== right).map(option => ({id:optionId(option),variants:[option.text]})),
-        explanation:card.dataset.explain || card.dataset.feedback || window.LESSON?.quiz0[index]?.f || feedback?.textContent.trim() || '',
-        link:card.querySelector('a[href*="ls-glossar.html"]')};
+        explanation:card.dataset.explain || card.dataset.feedback || window.LESSON?.quiz0[index]?.f || feedback?.textContent.trim() || ''};
     });
     if (entries.some(entry => !entry.variants.length)) return;
     const context = source.closest('main');
@@ -140,22 +139,6 @@
       try {sessionStorage.setItem(key,JSON.stringify(envelope));} catch {}
       return true;
     }
-    function afterRender(index) {
-      const entry = entries[index];
-      const section = root.querySelector('#b-question-form');
-      if (!section || !entry?.link) return;
-      const link = entry.link.cloneNode(true);
-      link.id = (entry.link.id || entry.id) + '-karte';
-      const target = new URL(link.href);
-      const from = new URL(target.searchParams.get('from') || location.href,location.href);
-      if (from.hash !== '#handlungssituation') from.hash = link.id;
-      else from.searchParams.set('glossarStelle',link.id);
-      target.searchParams.set('from',from.pathname.split('/').pop()+from.search+from.hash);
-      link.href = target;
-      link.hidden = false;
-      link.classList.add('bfs-glossary-link');
-      section.append(link);
-    }
     function icons() {
       const sources = [...document.querySelectorAll('.navigation .station-icon svg')];
       const nodes = [...root.querySelectorAll('.b-phase-node [data-lucide]')];
@@ -195,7 +178,7 @@
         }
         return true;
       },
-      afterRender(index) {afterRender(index);icons();},
+      afterRender:icons,
       pointsMarkup(points,earned,title) {
         const profile = window.SOZ_POINTS_UI;
         if (profile?.markup) return profile.markup(points,earned,title);

@@ -219,7 +219,7 @@
     get readOnly() { return session.locked; },
     getCheck: () => session.read().check,
     saveCheck(value) {
-      if (!Array.isArray(value) || value.length !== checkCount || !value.every(x => x === null || [0, 1, 2].includes(x))) return false;
+      if (!Array.isArray(value) || value.length !== checkCount || !value.every(x => x === null || (Number.isInteger(x) && x >= 0 && x < 6))) return false;
       return session.change(s => {
         s.checkFirst ||= Array(checkCount).fill(null);
         value.forEach((choice, i) => { if (s.checkFirst[i] == null) s.checkFirst[i]=choice; });

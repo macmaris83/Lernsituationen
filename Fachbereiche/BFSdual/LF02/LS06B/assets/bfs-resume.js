@@ -39,7 +39,7 @@
     if (['id', 'l'].some(key => own(state,key) && state[key] !== id)) fail('foreign');
   }
   function requireChoices(value, count) {
-    return Array.isArray(value) && value.length === count && value.every(n => n === null || [0,1,2].includes(n));
+    return Array.isArray(value) && value.length === count && value.every(n => n === null || (Number.isInteger(n) && n >= 0 && n < 6));
   }
   function lesson(raw, target, requirements, count, safePage) {
     const old = decode(raw);

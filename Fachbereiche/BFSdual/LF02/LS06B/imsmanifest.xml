@@ -168,6 +168,10 @@
     <file href="assets/form20-chrome.css" />
           <file href="assets/form20-task-focus.css" />
       <file href="assets/form20-task-focus.js" />
+          <file href="assets/global-bike-standort.jpg" />
+      <file href="assets/translator-icon.webp" />
+      <file href="assets/translator.css" />
+      <file href="assets/translator.js" />
     </resource>
   </resources>
 </manifest>

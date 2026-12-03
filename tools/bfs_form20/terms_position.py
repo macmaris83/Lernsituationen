@@ -100,7 +100,6 @@ def adapt_renderer(folder):
     text=adapter.read_text().replace("getReturnPage:() => 'handlungssituation.html',", """getReturnPage:() => window.BFS_TERM_ROUTE.origin(),
       validateReturnPage:page => window.BFS_TERM_ROUTE.allowed(page),""")
     text=text.replace("      navigate(page) {\n        const next", "      navigate(page) {\n        if(window.BFS_TERM_ROUTE)return window.BFS_TERM_ROUTE.navigate(page);\n        const next")
-    text=text.replace("if (from.hash !== '#handlungssituation')", "if (!office)").replace("else from.searchParams.set('glossarStelle',link.id);","else {from.hash='#fachbegriffscheck';from.searchParams.set('glossarStelle',link.id);}")
     # Reuse the native office source, mount the complete check as its own screen.
     text=text.replace("if (office) source.after(root);","if (office) {document.body.dataset.bfsOfficeCheck='';source.after(root);}")
     update(adapter,text)

@@ -60,10 +60,12 @@ def remove_download_link(link):
 def arrange(folder):
     """Move intact lesson and exercise contents only. Print controls stay connected."""
     import illustrations
+    import appearance
     from material_menu import classify
 
     source = folder/'druckansicht.html'
     illustrations.apply_print(folder)
+    appearance.update_print(folder)
     document = html.parse(source)
     chapters = document.xpath('//main/section[contains(concat(" ",@class," ")," pdf-chapter ")]')
     main = chapters[0].getparent()

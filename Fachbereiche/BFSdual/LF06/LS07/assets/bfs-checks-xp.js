@@ -101,7 +101,7 @@
       }
       const completion=card.querySelector('[data-completion-label]');
       if (completion && idx>=0) {
-        for (const [parent,attribute] of [[card,'data-task-points'],[card.querySelector('.task-focus-panel'),'data-focus-points']]) {
+        for (const [parent,attribute] of [[card,'data-task-points'],[card.querySelector('.focus-task-footer'),'data-focus-points']]) {
           if (!parent) continue;
           let anchor=parent.querySelector(':scope > ['+attribute+']');
           if (!anchor) {

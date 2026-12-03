@@ -59,10 +59,12 @@ def apply_presentation_assets(folder):
 
 def apply(folder):
     import chrome
+    import appearance
     import illustrations
     import learner_view
     import material_menu
     import task_focus
+    import terms_content
     import terms_position
 
     apply_presentation_assets(folder)
@@ -72,6 +74,8 @@ def apply(folder):
     declare(folder, task_focus.apply(folder))
     terms_position.apply(folder)
     learner_view.apply(folder)
+    declare(folder, appearance.apply(folder))
+    terms_content.apply(folder, illustrations.key(folder))
 
 
 if __name__=='__main__':

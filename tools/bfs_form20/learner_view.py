@@ -14,7 +14,6 @@ def remove_weights(text):
     text = re.sub(r'<small\b[^>]*>\s*Gewichtung\s+\d+\s*/\s*6\s*</small>', '', text)
     text = re.sub(r'<div class="bac-net-note">(?:(?!</div>).)*?\bGewichtung\b(?:(?!</div>).)*?</div>', '', text, flags=re.S)
     text = re.sub(r'<desc id="bac-net-values">.*?</desc>', '', text)
-    text = re.sub(r'<polygon data-bac-weights="[^"]*"[^>]*(?:/>|></polygon>)(?:<circle\b[^>]*(?:/>|></circle>))*', '', text)
     return text.replace('aria-labelledby="bac-net-title bac-net-values"', 'aria-labelledby="bac-net-title"')
 
 
@@ -73,7 +72,7 @@ def office_view(folder):
     prefix, value = data.read_text().split('=', 1)
     lesson = json.loads(value.rstrip('; \r\n'))
     for phase, markup in lesson['pages'].items():
-        if phase == 'index': markup = remove_weights(markup)
+        if phase == 'index': markup = strip_case_times(remove_weights(markup))
         if phase == 'handlungssituation': markup = strip_case_times(markup)
         lesson['pages'][phase] = learner_html(markup)
     data.write_text(prefix + '=' + json.dumps(lesson,ensure_ascii=False,separators=(',',':')) + ';\n')
@@ -105,7 +104,7 @@ def apply(folder):
         updated = content if page.name == 'druckansicht.html' else learner_html(content)
         if page.name in ('index.html','druckansicht.html'):
             updated = remove_weights(updated)
-        if page.name == 'handlungssituation.html':
+        if page.name in ('handlungssituation.html','index.html'):
             updated = strip_case_times(updated)
         if page.name == 'druckansicht.html' and 'form20-task-focus.js' not in updated:
             updated = updated.replace('</head>', '<link rel="stylesheet" href="assets/form20-task-focus.css"><script defer src="assets/form20-task-focus.js"></script></head>', 1)

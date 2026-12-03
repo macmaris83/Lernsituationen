@@ -17,3 +17,4 @@ body[data-bfs-office-check] #page > section:has(#quiz0) > :is(h1,h2,p) {display:
 body[data-bfs-office-check] :is(.brand-header, main > .navigation, main > .bottom-nav, main > #progress, main > #status, main > .progress-track, main > aside, main > [data-phase-exports]) {display:none!important}
 body[data-bfs-office-check] #page > section:has(#quiz0){background:transparent; padding:0; border:0; box-shadow:none}
 body[data-bfs-office-check] #begriffscheck-app.bfs-term-inline{max-width:none; width:100%}
+#begriffscheck-app .b-actions :is(.b-primary,.point-action){margin-inline-start:auto;flex-grow:0}
