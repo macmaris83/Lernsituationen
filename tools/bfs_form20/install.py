@@ -61,6 +61,7 @@ def apply(folder):
     import chrome
     import appearance
     import finish_view
+    import path_guidance
     import illustrations
     import learner_view
     import material_menu
@@ -80,6 +81,7 @@ def apply(folder):
     terms_content.apply(folder, illustrations.key(folder))
     positive_answers.apply(folder, illustrations.key(folder)=='BUERO')
     declare(folder, finish_view.apply(folder, illustrations.key(folder)=='BUERO'))
+    path_guidance.apply(folder, office_package=illustrations.key(folder)=='BUERO')
 
 
 if __name__=='__main__':

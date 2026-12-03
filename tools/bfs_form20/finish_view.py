@@ -10,8 +10,10 @@ from paths import _review
 HERE = Path(__file__).parent
 PHASES = ('handlungssituation','informieren','planen','entscheiden','durchfuehren','bewerten','reflektieren')
 PEER_TITLES = ('Das Produkt für den Peer-Check bereitstellen','Ein fremdes Produkt prüfen','Die empfangene Rückmeldung nutzen')
-PEER_NOTE = 'Absolviere als Nächstes den Peer-Check in der Moodle-Aktivität dieses Kurses.'
+PEER_NOTE = ' den verpflichtenden Peer-Check als nächste Aktivität in deinem Moodle-Kurs.'
+PEER_FALLBACK = 'Öffne in der Moodle-Kursübersicht die Aktivität „Peer-Check“ (Gegenseitige Beurteilung).'
 FILES = ('assets/bfs-finish.js','assets/bfs-finish.css','assets/bfs-final-labels.js')
+EXTENSION_LOGO = 'assets/global-bike-zeichen.svg'
 
 
 def classes(name):
@@ -27,6 +29,71 @@ def read(path):
     return html.parse(path).getroot()
 
 
+def add_extension_logo(folder):
+    found = False
+    keys, texts = set(), set()
+    for name in ('handlungssituation.html','entscheiden.html','druckansicht.html'):
+        path=folder/name
+        if not path.exists():
+            continue
+        doc=read(path)
+        changed=False
+        for node in doc.xpath('//p'):
+            key=node.get('data-edit-text')
+            words=' '.join(node.text_content().split())
+            kind=(node.get('class') or '').split()
+            if 'bfs-phase-extension' not in kind and not (name=='druckansicht.html' and (key in keys or words in texts)):
+                continue
+            if key:
+                keys.add(key)
+            texts.add(words)
+            found=True
+            if node.xpath(f'./img[{classes("bfs-extension-logo")}]'):
+                continue
+            if 'bfs-phase-extension' not in kind:
+                node.set('class',' '.join([*kind,'bfs-phase-extension']))
+            mark=etree.Element('img',{'class':'bfs-extension-logo','src':EXTENSION_LOGO,'alt':'Global Bike','width':'56','height':'56'})
+            mark.tail=node.text
+            node.text=None
+            node.insert(0,mark)
+            changed=True
+        if changed:
+            if name=='druckansicht.html' and not doc.xpath('//link[@href="assets/bfs-finish.css"]'):
+                etree.SubElement(doc.find('head'),'link',{'rel':'stylesheet','href':'assets/bfs-finish.css'})
+            serialize(doc,path)
+    if not found:
+        return ()
+    template=HERE.parents[1]/'Vorlagen/Lernpfaduebung/assets/global-bike.svg'
+    shutil.copyfile(template,folder/EXTENSION_LOGO)
+    return (EXTENSION_LOGO,)
+
+
+def peer_card(slot=None):
+    card=etree.Element('article',{'class':'bfs-peer-card'})
+    etree.SubElement(card,'h3').text='Peer-Check in Moodle absolvieren'
+    paragraph=etree.SubElement(card,'p')
+    operator=etree.SubElement(paragraph,'strong',{'class':'bfs-operator'})
+    operator.text='Absolviere'
+    operator.tail=PEER_NOTE
+    if slot is not None:
+        slot.set('class','bfs-peer-link')
+        slot.find('span').text=PEER_FALLBACK
+        link=slot.find('a')
+        link.text='Peer-Check in Moodle öffnen'
+        link.set('class','button primary')
+        card.append(slot)
+    else:
+        etree.SubElement(card,'p').text=PEER_FALLBACK
+    return card
+
+
+def add_peer_card(phase):
+    for slot in phase.xpath(f'.//*[@data-edit-moodle="peer" and not(ancestor::*[{classes("bfs-peer-card")}])]'):
+        marker=etree.Element('div')
+        slot.addprevious(marker)
+        marker.getparent().replace(marker,peer_card(slot))
+
+
 def remove_peer(phase, folder):
     removed=[]
     for frame in phase.xpath(f'.//article[{classes("assignment-frame")}]'):
@@ -36,18 +103,14 @@ def remove_peer(phase, folder):
             frame.drop_tree()
     slots=phase.xpath('.//*[@data-edit-moodle="peer"]')
     for slot in slots:
+        if 'bfs-peer-link' in (slot.get('class') or '').split():
+            continue
         for sibling in list(slot.itersiblings(preceding=True)):
             if sibling.tag not in ('p','ul','h2'):
                 break
             if sibling.tag=='h2' and 'Fachliche Prüfkriterien' not in sibling.text_content():
                 break
             sibling.drop_tree()
-        placeholder=slot.xpath('./span')
-        if placeholder:
-            placeholder[0].text=PEER_NOTE
-        link=slot.find('a')
-        if link is not None:
-            link.text='Peer-Check in Moodle öffnen'
     reviews=phase.xpath('.//*[@data-bac-review]')
     if not reviews and slots:
         review=html.fragment_fromstring(_review(folder,office=(folder/'app.js').exists()))
@@ -56,6 +119,7 @@ def remove_peer(phase, folder):
     for review in reviews:
         for paragraph in review.xpath('.//p[contains(.,"Für den Peer-Check eine Fundstelle")]'):
             paragraph.text=(paragraph.text or '').split(' Für den Peer-Check',1)[0].strip()
+    add_peer_card(phase)
     return removed
 
 
@@ -170,7 +234,7 @@ def regular(folder):
         if name in ('handlungssituation','entscheiden'):
             for note in doc.xpath(f'//*[{classes("lesson-content")}]/p[not(@data-finish-hint)]'):
                 if note.text_content().strip() and not note.xpath('.//a[contains(@href,"peer-check")]'):
-                    note.set('class',((note.get('class') or '')+' bfs-phase-extension').strip())
+                    note.set('class',' '.join(dict.fromkeys([*(note.get('class') or '').split(),'bfs-phase-extension'])))
                     has_work=True
         if doc.xpath('//a[contains(@href,"peer-check")]'):
             drop_links(doc)
@@ -301,11 +365,32 @@ function saveOfficeProgress(){
     return text
 
 
+def connect_scorm_statistics(folder, office_package):
+    script=folder/('app.js' if office_package else 'assets/runtime.js')
+    source=script.read_text()
+    if 'BFS_READ_SCORM_STATS' in source:
+        return
+    if office_package:
+        marker="  saved:$('#status').textContent};"
+        replacement="  scorm:active && !practiceMessage ? window.BFS_READ_SCORM_STATS?.(api) : null,\n"+marker
+        assert source.count(marker)==1,script
+        source=source.replace(marker,replacement,1)
+    else:
+        marker='      read: () => clone(state), change, flush, complete,'
+        assert source.count(marker)==1,script
+        source=source.replace(marker,marker+'\n      statistics: () => initialized && !finished && !practiceMessage ? window.BFS_READ_SCORM_STATS?.(api) : null,',1)
+        marker='terms:result, pendingTerms:Boolean(state.termSkipped), saved:session.message,'
+        assert source.count(marker)==1,script
+        source=source.replace(marker,marker+' scorm:session.statistics(),',1)
+    script.write_text(source)
+
+
 def apply(folder, office_package):
     if office_package:
         office(folder)
     else:
         regular(folder)
+    connect_scorm_statistics(folder,office_package)
     remove_files(folder)
     points=folder/'assets/points-ui.js'
     points.write_text(points.read_text().replace("document.querySelector('.main') : navigation", "document.querySelector('.main') : (navigation?.querySelector('.nav-heading') || navigation)"))
@@ -329,4 +414,4 @@ def apply(folder, office_package):
         prefix='../' if f.parent.name=='material' else ''
         snippet=f'<link rel="stylesheet" href="{prefix}{FILES[1]}"><script src="{prefix}{FILES[2]}" defer></script><script src="{prefix}{FILES[0]}" defer></script>'
         f.write_text(re.sub(r'</head\s*>',snippet+'</head>',raw,count=1,flags=re.I))
-    return FILES
+    return (*FILES,*add_extension_logo(folder))

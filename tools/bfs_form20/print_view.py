@@ -57,11 +57,25 @@ def remove_download_link(link):
         link.drop_tree()
 
 
+def add_print_peer_card(document):
+    from finish_view import classes, peer_card
+
+    for chapter in document.xpath(f'//main/section[{classes("pdf-chapter")}]'):
+        if not heading(chapter).startswith('Bewerten'):
+            continue
+        for note in chapter.xpath(f'.//*[{classes("bfs-peer-next")} or {classes("bfs-peer-card")}]'):
+            note.drop_tree()
+        chapter.append(peer_card())
+        head=document.find('head')
+        if not head.xpath('./link[@href="assets/bfs-finish.css"]'):
+            etree.SubElement(head,'link',{'rel':'stylesheet','href':'assets/bfs-finish.css'})
+
+
 def arrange(folder):
     """Move intact lesson and exercise contents only. Print controls stay connected."""
     import illustrations
     import appearance
-    from finish_view import PEER_NOTE, PEER_TITLES, drop_links
+    from finish_view import PEER_TITLES, drop_links
     from material_menu import classify
 
     source = folder/'druckansicht.html'
@@ -100,9 +114,9 @@ def arrange(folder):
                     if sibling.tag=='h2' and 'Fachliche Prüfkriterien' not in sibling.text_content():
                         break
                     sibling.drop_tree()
-                slot.addnext(html.fragment_fromstring('<p class="bfs-peer-next">'+PEER_NOTE+'</p>'))
             slot.drop_tree()
     drop_links(document.getroot())
+    add_print_peer_card(document)
     for chapter in [*chapters, terms]:
         if heading(chapter).startswith(('Handlungssituation','Informieren','Fachbegriffscheck','Planen','Entscheiden','Durchführen','Bewerten','Reflektieren')):
             chapter.set('data-bfs-print-phase','')
@@ -206,7 +220,7 @@ def render_review(page, folder):
             path.write_bytes(data)
 
 
-def render_printouts(folders):
+def render_printouts(folders, *, review=True):
     server=ThreadingHTTPServer(('127.0.0.1',0),partial(QuietHandler,directory=ROOT))
     server.request_queue_size=64
     Thread(target=server.serve_forever,daemon=True).start()
@@ -224,7 +238,7 @@ def render_printouts(folders):
                 page.evaluate('Promise.all([...document.images].map(image=>image.decode().catch(()=>{})))')
                 page.evaluate("document.querySelectorAll('a[href]').forEach(link=>{if(link.origin===location.origin)link.removeAttribute('href')})")
                 result=page.pdf(format='A4',prefer_css_page_size=True,print_background=True)
-                if (folder/'assets/bfs-finish.js').exists():
+                if review and (folder/'assets/bfs-finish.js').exists():
                     render_review(page,folder)
             finally: browser.close()
         with fitz.open(stream=result,filetype='pdf') as pdf:

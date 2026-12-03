@@ -1,3 +1,5 @@
+.bfs-subtask{position:relative;padding-inline-start:2.7rem}
+.bfs-subtask-number{position:absolute;inset-inline-start:0;color:#173a63;font-size:.88em;font-weight:650;font-variant-numeric:tabular-nums}
 @media screen {
   body.task-focus .phase-workbook-import,body.task-focus .bfs-phase-export,
   body.task-focus [data-form20-workbook] {display:none!important}
@@ -24,7 +26,6 @@
   .task-point-value>[data-bfs-xp] {margin:0}
   body.task-focus .task-focus-panel>[data-phase-points] {position:static;width:auto;margin:0 0 6px}
   body.task-focus .focus-toolbar>[data-phase-points] {position:static;width:auto;margin:0 0 5px}
-  body.task-focus .focus-toolbar .points-battery {min-width:110px;width:152px;min-height:24px}
   body.task-focus .task-focus-panel > .focus-task-heading {margin-top:0;align-items:start}
   @media(max-width:600px) {
     .form20-office-task .task-focus-panel {padding:0 12px 14px}

@@ -148,6 +148,7 @@
     document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flush(); });
     return {
       read: () => clone(state), change, flush, complete,
+      statistics: () => initialized && !finished && !practiceMessage ? window.BFS_READ_SCORM_STATS?.(api) : null,
       subscribe(fn) { observers.add(fn); return () => observers.delete(fn); },
       get locked() { return readOnly || state.completed || finished; },
       get error() { return error || practiceMessage; },
@@ -221,7 +222,7 @@
       });
       const caseRetries=questions.flatMap((id,index)=>state.done.includes(id) && String(state.responses[id] || '').startsWith('mc:0:')?[index]:[]);
       return {complete:state.completed, path:state.path, work, casesCorrect, firstTry, caseRetries, casesTotal:questions.length,
-        terms:result, pendingTerms:Boolean(state.termSkipped), saved:session.message,
+        terms:result, pendingTerms:Boolean(state.termSkipped), saved:session.message, scorm:session.statistics(),
         score:window.BFS_LF06_GRADE?.(state)?.points ?? window.BFS_CURRENT_GRADE?.points ?? 0};
     },
     stageSituation(id, choice) {
