@@ -1,10 +1,9 @@
-"""Keep the original course workbooks and add the chosen product's review sheet."""
+"""Keep the original course workbooks and their phase downloads."""
 from copy import deepcopy
 from html import escape
 import json
 import re
-from pathlib import Path
-from urllib.parse import parse_qs, unquote, urlsplit
+from urllib.parse import urlsplit
 
 import fitz
 from lxml import etree, html
@@ -23,25 +22,6 @@ def fragment(markup):
 
 def serialize(element):
     return html.tostring(element, encoding='unicode', with_tail=False)
-
-
-def review(folder, code, lined=False):
-    items = []
-    for title, prompt, target in paths.review_steps(folder, code):
-        parts = urlsplit(target)
-        filename = unquote(parts.path)
-        if filename and not parts.scheme and not (folder/filename).is_file():
-            raise ValueError(f'{folder}: Prüfmaterial nicht gefunden: {target}')
-        if parts.fragment in ('informieren','handlungssituation') and not parts.path:
-            source_label = 'Handlungssituation' if parts.fragment=='handlungssituation' else 'Informationsmaterial'
-        else:
-            source_label = parse_qs(parts.query).get('bfsMaterial',[Path(filename).stem.upper()])[0]
-        lines = '<div class="pdf-notes"><div class="pdf-line"></div><div class="pdf-line"></div></div>' if lined else ''
-        items.append(f'<li><strong>{escape(title)}</strong><p>{escape(prompt)}</p><small>Grundlage: {escape(source_label)}</small>{lines}</li>')
-    if len(items) != 4:
-        raise ValueError(f'{folder}: vier Prüfschritte für Lernpaket {code} erforderlich')
-    return (f'<section class="bac-print-review" data-pdf-path="{code}">'
-            f'<h3>Lernpaket {code} · Das eigene Ergebnis prüfen</h3><ol>' + ''.join(items) + '</ol></section>')
 
 
 def content(folder, route):
@@ -66,10 +46,8 @@ def fresh_document(folder):
         if notes: notes[0].addprevious(extra)
         else: card.append(extra)
     assessment = next(c for c in chapters if 'Bewerten' in c.text_content().strip()[:70])
-    for old in assessment.xpath('./section[@class="bac-print-review"]'):
+    for old in assessment.xpath('.//*[contains(concat(" ",normalize-space(@class)," ")," bac-print-review ")]'):
         old.drop_tree()
-    for code in 'ABC':
-        assessment.append(html.fromstring(review(folder,code)))
     for old in orientation.xpath('.//*[@data-bac-organisation]'):
         old.drop_tree()
     competence = content(folder, 'index').xpath('//*[@data-bac-organisation]')[0]
@@ -83,11 +61,11 @@ def fresh_document(folder):
     if not head.xpath('style[@id="bac-print-moodle-links"]'):
         etree.SubElement(head,'style',id='bac-print-moodle-links').text=(
             '@media print{.bfs-link-placeholder,[data-edit-moodle]:not(:has(a[href]:not([hidden]))){display:none!important}}')
-    if not head.xpath('style[@id="bac-print-review-style"]'):
-        etree.SubElement(head,'style',id='bac-print-review-style').text = (
-            '.bac-print-review li{margin-bottom:2mm;break-inside:avoid}'
-            '@media print{[data-bac-organisation]{break-inside:auto!important}'
-            '[data-bac-organisation] svg{max-height:88mm}}')
+    print_style=head.xpath('style[@id="bac-print-organisation-style" or @id="bac-print-review-style"]')
+    style=print_style[0] if print_style else etree.SubElement(head,'style')
+    style.set('id','bac-print-organisation-style')
+    style.text = ('@media print{[data-bac-organisation]{break-inside:auto!important}'
+                  '[data-bac-organisation] svg{max-height:88mm}}')
     if office:
         # Bring over the original case questions and glossary quiz in reading order.
         for prior in case.xpath('./section[contains(@class,"bfs-office-case-questions")]'):
@@ -123,7 +101,7 @@ def fresh_document(folder):
     for element in feedback.xpath('.//input|.//textarea|.//button'):
         element.drop_tree()
     page.write_text('<!doctype html>\n'+serialize(tree.getroot())+'\n')
-    return serialize(feedback), production
+    return serialize(feedback), production, assessment
 
 
 def wire_download(folder):
@@ -189,7 +167,7 @@ def build(folder, browser, url, documents_only=False):
     number=base.stem.removeprefix('Gesamtdokument-LS-')
     office=(folder/'app.js').exists()
     name='Büro mit Zukunft' if office else html.parse(folder/'index.html').xpath('//h1')[0].text_content().strip()
-    feedback,production=fresh_document(folder)
+    feedback,production,assessment=fresh_document(folder)
     wire_download(folder)
     data=print_page(browser,url+'/druckansicht.html')
     check(data)
@@ -197,13 +175,28 @@ def build(folder, browser, url, documents_only=False):
     def sheet(contents,phase):
         scratch=pdf/'_bac-print.html'
         header=f'<header class="pdf-heading"><div class="pdf-brand">BBS 1 Aurich · BFS dual · LS {number}</div><h1>{escape(name)}</h1><h2>{phase}</h2></header>'
-        scratch.write_text('<!doctype html><html lang="de"><meta charset="utf-8"><base href="../"><link rel="stylesheet" href="assets/pdf-document.css"><style>.bac-print-review li{break-inside:avoid;margin:2mm 0}.bac-print-review .pdf-notes{margin:1mm 0 0}.bac-print-review .pdf-line{height:5mm}.bac-print-review p{margin:1mm 0}.bac-print-review ol{padding-left:6mm}.bac-print-review small{font-size:9pt}</style><body><main>'+header+contents+'</main></body></html>')
+        scratch.write_text('<!doctype html><html lang="de"><meta charset="utf-8"><base href="../"><link rel="stylesheet" href="assets/pdf-document.css"><body><main>'+header+contents+'</main></body></html>')
         try:
             result=print_page(browser,url+'/pdf/'+scratch.name)
             check(result)
             return result
         finally:scratch.unlink(missing_ok=True)
     (pdf/f'GoodNotes-LS-{number}-reflektieren.pdf').write_bytes(sheet(feedback,'Moodle-Feedback'))
+    assessment_sheet=deepcopy(assessment)
+    for header in assessment_sheet.xpath('./h1|./h2'): header.drop_tree()
+    common=sheet(serialize(assessment_sheet),'Bewerten')
+    assessment_name=f'GoodNotes-LS-{number}-bewerten'
+    (pdf/(assessment_name+'.pdf')).write_bytes(common)
+    has_paths=bool(assessment_sheet.xpath('.//*[@data-pdf-path]'))
+    for code in 'ABC':
+        if has_paths:
+            selected=deepcopy(assessment_sheet)
+            for block in selected.xpath('.//*[@data-pdf-path and @data-pdf-path!=$code]',code=code):
+                block.drop_tree()
+            phase_pdf=sheet(serialize(selected),'Bewerten')
+        else:
+            phase_pdf=common
+        (pdf/(assessment_name+'-'+code+'.pdf')).write_bytes(phase_pdf)
     if documents_only:
         return
     for code in 'ABC':
@@ -215,8 +208,3 @@ def build(folder, browser, url, documents_only=False):
             selected.append(html.fromstring('<div class="pdf-notes"><p>Notizen</p>'+8*'<div class="pdf-line"></div>'+'</div>'))
         data=sheet(serialize(selected),'Durchführen · Lernweg '+code)
         (pdf/f'GoodNotes-LS-{number}-durchfuehren-{code}.pdf').write_bytes(data)
-        namebase=f'GoodNotes-LS-{number}-bewerten'
-        extra=sheet(review(folder,code,lined=True),'Bewerten')
-        with fitz.open(pdf/(namebase+'.pdf')) as old, fitz.open(stream=extra,filetype='pdf') as addition:
-            old.insert_pdf(addition)
-            old.save(pdf/(namebase+'-'+code+'.pdf'),garbage=3,deflate=True)

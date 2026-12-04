@@ -77,20 +77,11 @@ def update_execution(doc, folder, *, printed=False):
             else:body.append(guide)
 
 
-def update_review(doc, folder, *, printed=False):
-    groups=doc.xpath(f'//section[{classes("bac-print-review")}][@data-pdf-path]' if printed else '//section[@data-bac-review-path]')
-    for group in groups:
-        code=group.get('data-pdf-path' if printed else 'data-bac-review-path')
-        if not group.xpath(f'./*[{classes("bfs-path-guide")}]'):
-            group.insert(1,note(folder,code,checks=False))
-
-
 def office(folder):
     data=folder/'data.js'
     prefix,raw=data.read_text().split('=',1)
     lesson=json.loads(raw.strip().rstrip(';'))
     choice=html.fragment_fromstring(lesson['pages']['entscheiden'],create_parent='div')
-    delivery=html.fragment_fromstring(lesson['pages']['bewerten'],create_parent='div')
     for code,card in zip('ABC',choice.xpath(f'.//article[{classes("package-task")}]'),strict=True):
         if not card.xpath(f'./*[{classes("bfs-path-guide")}]'):
             card.append(note(folder,code,checks=False))
@@ -98,9 +89,7 @@ def office(folder):
         if not output.xpath(f'.//*[{classes("bfs-path-guide")}]'):
             output.append(note(folder,code))
         lesson['materials'][code]=inner(output)
-    update_review(delivery,folder)
     lesson['pages']['entscheiden']=inner(choice)
-    lesson['pages']['bewerten']=inner(delivery)
     data.write_text(prefix+'='+json.dumps(lesson,ensure_ascii=False,separators=(',',':'))+';\n')
 
 
@@ -117,15 +106,13 @@ def apply(folder, *, office_package):
         for card in doc.xpath('//*[@data-bfs-choice]'):
             update_choice(card,folder)
         serialize(doc,path)
-        for phase,update in (('durchfuehren',update_execution),('bewerten',update_review)):
-            path=folder/(phase+'.html')
-            doc=read(path)
-            update(doc,folder)
-            serialize(doc,path)
+        path=folder/'durchfuehren.html'
+        doc=read(path)
+        update_execution(doc,folder)
+        serialize(doc,path)
     print_path=folder/'druckansicht.html'
     doc=read(print_path)
     for region in doc.xpath(f'//article[{classes("pdf-task")}][.//fieldset[{classes("gb-choice")}]]'):
         update_choice(region,folder,printed=True)
     update_execution(doc,folder,printed=True)
-    update_review(doc,folder,printed=True)
     serialize(doc,print_path)

@@ -5,8 +5,6 @@ import re
 import shutil
 
 from lxml import etree, html
-from paths import _review
-
 HERE = Path(__file__).parent
 PHASES = ('handlungssituation','informieren','planen','entscheiden','durchfuehren','bewerten','reflektieren')
 PEER_TITLES = ('Das Produkt für den Peer-Check bereitstellen','Ein fremdes Produkt prüfen','Die empfangene Rückmeldung nutzen')
@@ -94,7 +92,12 @@ def add_peer_card(phase):
         marker.getparent().replace(marker,peer_card(slot))
 
 
-def remove_peer(phase, folder):
+def remove_self_review(phase):
+    for block in phase.xpath('.//*[@data-bac-review or @data-bac-review-style]'):
+        block.drop_tree()
+
+
+def prepare_peer(phase):
     removed=[]
     for frame in phase.xpath(f'.//article[{classes("assignment-frame")}]'):
         heading=frame.xpath('string(.//h3[1])').strip()
@@ -111,14 +114,7 @@ def remove_peer(phase, folder):
             if sibling.tag=='h2' and 'Fachliche Prüfkriterien' not in sibling.text_content():
                 break
             sibling.drop_tree()
-    reviews=phase.xpath('.//*[@data-bac-review]')
-    if not reviews and slots:
-        review=html.fragment_fromstring(_review(folder,office=(folder/'app.js').exists()))
-        slots[0].addprevious(review)
-        reviews=[review]
-    for review in reviews:
-        for paragraph in review.xpath('.//p[contains(.,"Für den Peer-Check eine Fundstelle")]'):
-            paragraph.text=(paragraph.text or '').split(' Für den Peer-Check',1)[0].strip()
+    remove_self_review(phase)
     add_peer_card(phase)
     return removed
 
@@ -215,7 +211,7 @@ def regular(folder):
             feedback_frame(doc)
             has_work=True
         if name=='bewerten':
-            retired.extend(remove_peer(doc,folder))
+            retired.extend(prepare_peer(doc))
             has_work=True
         moved=doc.xpath(f'//details[{classes("form20-exercises")}]|//article[contains(@data-task-id,"-FLEX")]')
         if moved:
@@ -300,7 +296,7 @@ def office(folder):
     lesson=json.loads(body.strip().rstrip(';'))
     pages=lesson['pages']
     review=html.fragment_fromstring(pages['bewerten'],create_parent='div')
-    remove_peer(review,folder)
+    prepare_peer(review)
     for p in review.xpath(f'.//*[{classes("bac-review-intro")}]'):
         p.text=re.split(r'Für den Peer-Check',p.text or '')[0].rstrip()
     pages['bewerten']=''.join(html.tostring(n,encoding='unicode') for n in review)

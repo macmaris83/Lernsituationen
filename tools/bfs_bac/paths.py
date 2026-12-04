@@ -1,15 +1,14 @@
-"""Case-specific independent product checks and the separate Moodle feedback handoff.
+"""Case-specific guidance for Durchführen and the Moodle feedback handoff.
 
 review_steps(folder, code) returns four (heading, instruction, original material href)
 triples for the chosen package. evidence(folder, code) gives the companion instruction
-for Durchführen. The same data feeds browser, PDF and GoodNotes output.
+for Durchführen.
 """
 from functools import lru_cache
 from html import escape
 import json
 from pathlib import Path
 import re
-from urllib.parse import parse_qs, urlsplit
 
 HERE = Path(__file__).resolve().parent
 CODES = "ABC"
@@ -17,6 +16,8 @@ ARTICLE = re.compile(r"<article\b[^>]*>.*?</article>", re.S)
 TASK_MINUTES = re.compile(r'<span\b[^>]*class="assignment-time"')
 COMMON = re.compile(r'"common"\s*:\s*\[([^\]]*)\]')
 REVIEW_BLOCK = re.compile(r'<div class="bac-review" data-bac-review=""[^>]*>.*?</div>', re.S)
+REVIEW_STYLE = re.compile(r'<style data-bac-review-style(?:="")?>.*?</style>', re.S)
+OFFICE_REVIEW_SWITCH = "if(page==='bewerten'){document.querySelectorAll('[data-bac-review-path]').forEach(panel=>{panel.hidden=panel.dataset.bacReviewPath!==state.v.paket;});}"
 EVIDENCE_BLOCK = re.compile(r'<p data-bac-evidence="[ABC]"[^>]*>.*?</p>', re.S)
 OFFICE = "LF06/Buero/LS09"
 
@@ -59,26 +60,6 @@ def _evidence(folder, code):
             f'<span data-edit-text="{page}::bac-{code}-evidence">{escape(evidence(folder, code))}</span></p>')
 
 
-def _review(folder, *, office=False):
-    blocks = ['<div class="bac-review" data-bac-review="" data-assessment-widget="">']
-    phase = '#entscheiden' if office else 'entscheiden.html'
-    page = 'index.html#bewerten' if office else 'bewerten.html'
-    blocks.append(f'<p data-bac-review-choice="">Für die vier Prüfschritte zuerst in <a href="{phase}">Entscheiden</a> ein Lernpaket wählen.</p>')
-    for code in CODES:
-        blocks.extend([f'<section data-bac-review-path="{code}" data-path="{code}" hidden>',
-                       f'<h4>Lernpaket {code} · Das Arbeitsergebnis selbst prüfen</h4>',
-                       '<p>Vier kurze Proben am eigenen Produkt durchführen. Für den Peer-Check eine Fundstelle und die daraus abgeleitete Änderung oder begründete Bestätigung bereithalten.</p><ol>'])
-        for i, (title, action, href) in enumerate(review_steps(folder, code), 1):
-            target = urlsplit(href)
-            material = parse_qs(target.query).get('bfsMaterial', [Path(target.path).stem.upper()])[0]
-            key = f'{page}::bac-{code}-{i}'
-            blocks.append(f'<li data-bac-step=""><strong data-edit-text="{key}-title">{escape(title)}</strong>'
-                          f'<p><span data-edit-text="{key}-task">{escape(action)}</span> '
-                          f'<a href="{escape(href, quote=True)}" data-edit-link="{key}-material">Material {escape(material)}</a></p></li>')
-        blocks.append('</ol></section>')
-    return ''.join(blocks) + '</div>'
-
-
 def _before_minutes(markup, content):
     where = TASK_MINUTES.search(markup)
     if not where:
@@ -115,17 +96,7 @@ def _phase_files(folder):
 
     review_file = folder / 'bewerten.html'
     review = review_file.read_text()
-    if REVIEW_BLOCK.search(review):
-        updated = REVIEW_BLOCK.sub(lambda _: _review(folder), review, count=1)
-        _write(review_file, review, _style(updated))
-    else:
-        first = next((m for m in ARTICLE.finditer(review) if 'data-task-id=' in m.group().split('>', 1)[0]), None)
-        if first is None:
-            raise ValueError(f"Missing peer-check task in {folder}")
-        updated = review[:first.start()] + _before_minutes(first.group(), _review(folder)) + review[first.end():]
-        # The master hides inactive data-path elements and respects the original persisted choice.
-        updated = _style(updated)
-        _write(review_file, review, updated)
+    _write(review_file, review, REVIEW_STYLE.sub('', REVIEW_BLOCK.sub('', review)))
 
     end_file = folder / 'reflektieren.html'
     end = end_file.read_text()
@@ -163,21 +134,6 @@ def _phase_files(folder):
     _write(runtime_file, runtime, updated)
 
 
-STYLE = ('<style data-bac-review-style>'
-         '.bac-review:has([data-bac-review-path]:not([hidden]))>[data-bac-review-choice]{display:none}'
-         '.bac-review [data-bac-step]+[data-bac-step]{margin-top:.65rem}'
-         '.bac-review [data-bac-step]>p{margin:.15rem 0 .4rem}'
-         '</style>')
-
-
-def _style(source):
-    if 'data-bac-review-style' in source:
-        return source
-    if source.count('</head>') != 1:
-        raise ValueError("Expected one document head")
-    return source.replace('</head>', STYLE + '</head>', 1)
-
-
 def _office_files(folder):
     data_file = folder / 'data.js'
     raw = data_file.read_text()
@@ -186,14 +142,7 @@ def _office_files(folder):
     data, _ = decoder.raw_decode(raw, start)
     pages = data['pages']
     changes = {'pages': {}, 'materials': {}}
-    if REVIEW_BLOCK.search(pages['bewerten']):
-        changes['pages']['bewerten'] = REVIEW_BLOCK.sub(lambda _: _review(folder, office=True), pages['bewerten'], count=1)
-    else:
-        heading = re.search(r'<h2\b[^>]*>.*?</h2>', pages['bewerten'], flags=re.S)
-        if heading is None:
-            raise ValueError("Missing office review heading")
-        original = pages['bewerten']
-        changes['pages']['bewerten'] = original[:heading.end()] + _review(folder, office=True) + original[heading.end():]
+    changes['pages']['bewerten'] = REVIEW_BLOCK.sub('', pages['bewerten'])
     for code in CODES:
         original = data['materials'][code]
         content = _evidence(folder, code)
@@ -227,13 +176,7 @@ def _office_files(folder):
 
     app_file = folder / 'app.js'
     app = app_file.read_text()
-    patched = app
-    if 'data-bac-review-path' not in patched:
-        # render() calls the editor and then the normal state binder. Select from the same persisted choice.
-        token = 'if(page===\'durchfuehren\'){let k=state.v.paket;'
-        if patched.count(token) != 1:
-            raise ValueError("Unknown office rendering entry")
-        patched = patched.replace(token, "if(page==='bewerten'){document.querySelectorAll('[data-bac-review-path]').forEach(panel=>{panel.hidden=panel.dataset.bacReviewPath!==state.v.paket;});}"+token)
+    patched = app.replace(OFFICE_REVIEW_SWITCH, '')
     patched = patched.replace("if(!state.v.feedback)missing.push('Feedback');", "")
     before = "'check4','check5','abgabe','feedback'].filter(k=>state.v[k]).length"
     if before in patched:
@@ -244,7 +187,7 @@ def _office_files(folder):
     _write(app_file, app, patched)
     index = folder / 'index.html'
     original = index.read_text()
-    _write(index, original, _style(original))
+    _write(index, original, REVIEW_STYLE.sub('', original))
 
 
 def apply(folder):

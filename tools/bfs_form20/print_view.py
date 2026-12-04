@@ -57,6 +57,16 @@ def remove_download_link(link):
         link.drop_tree()
 
 
+def remove_print_self_review(document):
+    from finish_view import classes
+
+    for section in document.xpath(f'//section[@data-pdf-path][{classes("bac-print-review")}]'):
+        section.drop_tree()
+    for style in document.xpath('//head/style[@id="bac-print-review-style"]'):
+        style.text=re.sub(r'\.bac-print-review li\{[^}]*\}', '', style.text or '')
+        style.set('id','bac-print-organisation-style')
+
+
 def add_print_peer_card(document):
     from finish_view import classes, peer_card
 
@@ -116,6 +126,7 @@ def arrange(folder):
                     sibling.drop_tree()
             slot.drop_tree()
     drop_links(document.getroot())
+    remove_print_self_review(document)
     add_print_peer_card(document)
     for chapter in [*chapters, terms]:
         if heading(chapter).startswith(('Handlungssituation','Informieren','Fachbegriffscheck','Planen','Entscheiden','Durchführen','Bewerten','Reflektieren')):
@@ -207,11 +218,6 @@ def render_review(page, folder):
             chapter.removeAttribute('data-bfs-print-phase');
             for(const section of chapter.querySelectorAll('[data-pdf-path]')){
                 if(code && section.dataset.pdfPath!==code) section.remove();
-            }
-            for(const li of chapter.querySelectorAll('.bac-print-review li')){
-                if(li.querySelector('.pdf-line,.pdf-squares'))continue;
-                const note=document.createElement('div');note.className='pdf-notes';
-                note.innerHTML='<div class="pdf-line"></div><div class="pdf-line"></div>';li.append(note);
             }
         }''',[header,markup,code if code in ('A','B','C') else ''])
         data=page.pdf(format='A4',prefer_css_page_size=True,print_background=True)
