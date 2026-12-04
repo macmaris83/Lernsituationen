@@ -9,6 +9,43 @@ const server=http.createServer((req,res)=>{
  res.setHeader('Content-Type',({'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.pdf':'application/pdf'})[path.extname(file)]||'application/octet-stream');
  fs.createReadStream(file).pipe(res);
 });
+async function testBfs(page, base, item) {
+  const preview = '?bfs-vorschau=1';
+  await page.goto(base + 'index.html' + preview);
+  const title = page.locator('.lesson-content h1').first();
+  assert.ok((await title.innerText()).trim(), item.id + ': title is present');
+  const chart = page.locator('svg[data-bac-net]');
+  await chart.waitFor();
+  assert.equal(await chart.getAttribute('viewBox'), '0 0 360 340');
+  assert.equal(await chart.locator('[data-level]').count(), 6);
+
+  await page.goto(base + 'handlungssituation.html' + preview);
+  const menu = page.locator('details[data-bfs-material-menu]');
+  assert.equal(await menu.count(),1);
+  assert.equal(await menu.evaluate(details => details.open),false);
+  assert.ok(await page.locator('[data-situation-question]').count() >= 3);
+  const question = page.locator('.quiz-check .case-check-row').first();
+  await question.locator('summary').click();
+  assert.equal(await question.locator('[data-quiz-submit]').isVisible(),true);
+  assert.equal(await page.locator('[role="timer"],body.task-focus,body.bac-extra-focus').count(),0);
+  assert.equal(await page.locator('#fachbegriffscheck.bfs-term-entry').count(),0);
+  await page.goto(base + 'informieren.html' + preview);
+  const next = page.locator('.page-turn a[href*="begriffstraining.html"]');
+  assert.equal(await next.count(), 1, item.id + ': Fachbegriffscheck follows Informieren');
+  await page.goto(base + 'begriffstraining.html' + preview);
+  const check = page.locator('#begriffscheck-app');
+  await check.locator('[data-action=start]').click();
+  const submit = check.getByRole('button',{name:'Antwort prüfen',exact:true});
+  assert.equal(await submit.isEnabled(), false);
+  await check.locator('.b-option').first().click();
+  assert.equal(await submit.isEnabled(), false);
+  await check.locator('.b-confidence-option').first().click();
+  await submit.click();
+  await check.locator('.b-feedback').waitFor();
+  await check.locator('[data-action=next]').click();
+  await page.reload();
+  await check.locator('.b-term').waitFor();
+}
 (async()=>{
  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
  const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
@@ -19,6 +56,12 @@ const server=http.createServer((req,res)=>{
    page.on('pageerror',e=>errors.push(e.message));
    const base='http://127.0.0.1:'+server.address().port+'/'+item.master+'/';
    await page.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
+   if(item.id.startsWith('BFSDUAL-')){
+    await testBfs(page,base,item);
+    assert.deepEqual(errors,[],item.id+': no browser errors');
+    await context.close();
+    continue;
+   }
    await page.goto(base+'index.html');
    await page.waitForFunction(()=>window.SOZ_READY===true);
    if(['BRC-LG01-LS04','BRC-LG01-LS05'].includes(item.id)){

@@ -1,0 +1,11 @@
+.bfs-path-locked{opacity:.58;cursor:not-allowed!important}
+.bfs-path-locked:is(:hover,:focus-visible){text-decoration:none}
+.gb-learning .assignment-body .gb-choice{margin:.6rem 0 1rem}
+.gb-learning .task-focus-panel .gb-pathcard{font-size:.96rem}
+.bfs-choice-status{margin:.35rem 0;font-size:.9rem;color:#35596b}
+
+body.gb-learning .task-original-preview [data-bfs-choice-ui]{display:none!important}
+
+@media print{
+ .bfs-choice-status, [data-office-pilot], .ais-help-dialog{display:none!important}
+}

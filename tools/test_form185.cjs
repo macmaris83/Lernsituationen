@@ -2,6 +2,11 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
 const root=path.resolve(__dirname,'..');
 const catalog=JSON.parse(fs.readFileSync(path.join(root,'master-katalog.json'))).packages;
 for(const p of catalog.filter(p=>p.typ==='Lernsituation'||['VORLAGE-TRADIERT','VORLAGE-FUENF-LERNWEGE'].includes(p.id))){
+ if(p.typ==='Lernsituation'&&p.id.startsWith('BFSDUAL-')){
+  require('./bfs_bac/test_state.cjs')(path.join(root,p.master));
+  console.log('PASS',p.id,'native BFS SCORM: three paths, 100 XP, explicit completion, retry and reopen');
+  continue;
+ }
  const result=cp.spawnSync(process.execPath,[path.join(__dirname,'test_idn_completion.cjs')],{env:{...process.env,LS_TEST_MASTER:p.master},encoding:'utf8'});
  assert.equal(result.status,0,p.id+'\n'+result.stderr+'\n'+result.stdout);
  const current=fs.readFileSync(path.join(root,p.master,'progress-meta.js'),'utf8');

@@ -155,8 +155,6 @@ Füllt eine Zeile pro Fachbegriff aus. Wählt Begriffe, die für das Verständni
 
 ## Bewerten
 
-**Prüft** euer [Handlungsprodukt] mit den Fragen unter der Aufgabe. **Verbessert** eine Stelle, wenn das nötig ist.
-
 **Fachbuchverweis.** [Später ergänzen]
 
 **Bewertet** eine andere Arbeit in Moodle unter [Peer-Feedback]({{MOODLE_PEER_FEEDBACK_URL}}).
@@ -233,7 +231,7 @@ Füllt eine Zeile pro Fachbegriff aus. Wählt Begriffe, die für das Verständni
 
 ### Übergabe an den HTML-Export
 
-- Erzeugt pro LS einen eigenen Satz von Seiten. Die acht Stationen reichen von Orientierung bis Reflektieren. Dazu kommen der eigenständige Fachbegriffscheck, die tatsächlich aufgeführten Materialien und das LS-Glossar. Den Produktauftrag mit Kriterien zeigt ihr bei Durchführen und Bewerten. Die Lösungsspalten der Karten und Lehrkräftenschlüssel werden ausschließlich bei der Erzeugung bzw. in der Lehrkräftefassung verwendet. Gebt die freien Leseantworten sinngemäß frei. Eine automatische Prüfung auf exakte Zeichenfolgen wäre für diese Aufgaben ungeeignet.
+- Erzeugt pro LS einen eigenen Satz von Seiten. Die acht Stationen reichen von Orientierung bis Reflektieren. Dazu kommen der eigenständige Fachbegriffscheck, die tatsächlich aufgeführten Materialien und das LS-Glossar. Den Produktauftrag mit Kriterien zeigt ihr bei Durchführen. In Bewerten steht die Aufgabenkarte für den Peer-Check in Moodle. Die Lösungsspalten der Karten und Lehrkräftenschlüssel werden ausschließlich bei der Erzeugung bzw. in der Lehrkräftefassung verwendet. Gebt die freien Leseantworten sinngemäß frei. Eine automatische Prüfung auf exakte Zeichenfolgen wäre für diese Aufgaben ungeeignet.
 - Gebt dem Glossar stabile Abschnitts-IDs. Beim Export ersetzt ihr den Markdown-Link im Fachbegriff durch einen HTML-Link mit derselben Sprungmarke. Wenn die Quelle ein Glossar im selben Dokument enthält, nehmt genau den als LS-Glossar ausgezeichneten Abschnitt für die Zusatzseite. Merkt euch die konkrete Textstelle und den Materialnamen für den Rücksprung. Zeigt Wahlmöglichkeiten als lesbare Karten und breite Ausfülltabellen mit klaren Zeilen- und Spaltenüberschriften.
 - Setzt unbefüllte Fachbuchfelder als neutralen Text. Fehlt die echte URL einer Moodle-Aktivität, zeigt eine verständliche Information ohne anklickbaren Platzhalter. Die Unterrichtsfassung erhält für beide Aktivitäten je LS ihre eigene Kurs-URL. Aufgabenzeit und Gong werden an der einzelnen Aufgabe geprüft. Ein Lehrkräftenschlüssel erscheint weder im Lernendenmenü noch im öffentlichen Lösungs-HTML eines Lernendenpakets.
 
