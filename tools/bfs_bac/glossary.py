@@ -1,6 +1,6 @@
 """Install contextual glossary lenses while retaining the existing glossary and editor IDs."""
 from pathlib import Path
-from lxml import html
+from lxml import etree, html
 import json
 import re
 import os
@@ -10,11 +10,57 @@ from urllib.parse import unquote, urlsplit, urlencode
 HERE = Path(__file__).resolve().parent
 PAGES = {'index','handlungssituation','informieren','planen','entscheiden','durchfuehren','bewerten','reflektieren','begriffstraining'}
 ADDITIONAL = ('bac-glossary.css','bac-glossary.js')
+CONTENT = HERE/'glossary_content.json'
 
 
 def put(path, raw):
     if not path.exists() or path.read_text() != raw:
         path.write_text(raw)
+
+
+def expand_entries(folder, entries):
+    """Update learner-facing definitions while retaining deep links and editor targets."""
+    folder=Path(folder)
+    source=folder/'ls-glossar.html'
+    document=html.document_fromstring(source.read_text())
+    empty=document.xpath('//*[@data-glossary-empty]')
+    if empty:
+        empty[0].text='Öffne einen verlinkten Begriff in der Lernsituation oder im Lernmaterial.'
+    cards=document.xpath('//*[@data-glossary-deck]/section[@id]')
+    expected={card.get('id') for card in cards}
+    if not expected or len(cards)!=len(expected) or expected!=set(entries):
+        raise ValueError(f'{source}: fehlende oder unbekannte Begriffe: {sorted(expected ^ set(entries))}')
+    for card in cards:
+        slug=card.get('id')
+        details=entries[slug]
+        explanation=details['explanation'].strip()
+        sample=details['example'].strip()
+        if not explanation or not sample:
+            raise ValueError(f'{source}: Erklärung oder Beispiel fehlt für {slug}')
+        definition=card.find('p')
+        definition.text=explanation
+        example=card.find('./div[@class="glossary-example"]')
+        if example is None:
+            old=card.findall('p')[1]
+            example=etree.Element('div',{'class':'glossary-example'})
+            definition.addnext(example)
+            etree.SubElement(example,'strong').text='Beispiel'
+            if old.find('a') is not None:
+                # Material links and their original context must still agree.
+                old.set('class','glossary-material-example')
+                label=old.find('strong')
+                if label is not None and label.text=='Beispiel.' and not label.get('data-edit-text'):
+                    label.text='Im Material.'
+                etree.SubElement(example,'p',{'data-edit-text':f'ls-glossar.html::example-{slug}'})
+            else:
+                example.append(old)
+        example.find('p').text=sample
+    head=document.find('head')
+    stylesheet=f'assets/{ADDITIONAL[0]}'
+    if head.find(f'./link[@href="{stylesheet}"]') is None:
+        etree.SubElement(head,'link',{'rel':'stylesheet','href':stylesheet})
+    put(source,html.tostring(document,encoding='unicode',doctype='<!doctype html>')+'\n')
+    put(folder/stylesheet,(HERE/'glossary.css').read_text())
 
 
 def fix_study_links(raw):
@@ -45,6 +91,12 @@ def apply(folder):
                '<p data-edit-text="ls-glossar.html::raumakustik-3">Im gemeinsamen Büro können schallabsorbierende Flächen und ein eigener Bereich für Telefonate die Rechnungsprüfung erleichtern.</p></section>')
         raw=raw.replace(marker,'</section>'+extra+'</div></main>')
         put(glossary,raw)
+    if CONTENT.exists():
+        from paths import _key
+        entries=json.loads(CONTENT.read_text()).get(_key(folder))
+        if entries is not None:
+            expand_entries(folder,entries)
+            raw=glossary.read_text()
     terms=[(e.get('id'),e.xpath('string(h2)').strip()) for e in html.fromstring(raw).xpath('//*[@data-glossary-deck]/section[h2][@id]')]
     assert terms and all(name for slug,name in terms)
     put(folder/'assets'/ADDITIONAL[0],(HERE/'glossary.css').read_text())

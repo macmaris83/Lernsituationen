@@ -28,15 +28,32 @@
     metric.append(node('dt',label),node('dd',value));
     return metric;
   }
+  function chart(label, current, total, display = fraction(current,total)) {
+    const metric = bar(label,display);
+    metric.classList.add('bfs-result-chart');
+    if (Number.isFinite(current) && Number.isFinite(total) && total>0) {
+      const meter = node('meter');
+      meter.min=0;
+      meter.max=total;
+      meter.value=current;
+      meter.setAttribute('aria-label',label);
+      meter.setAttribute('aria-valuetext',display);
+      metric.lastElementChild.append(meter);
+    }
+    return metric;
+  }
   function moodleStats(stat) {
     const section = node('section',null,'bfs-result-scorm');
     section.append(node('h3','In Moodle erfasst'));
     const metrics = node('dl',null,'bfs-result-grid');
     if (Object.hasOwn(statuses,stat.status)) metrics.append(bar('SCORM-Status',statuses[stat.status]));
     if (stat.raw && Number.isFinite(Number(stat.raw))) {
-      const max = stat.max && Number(stat.max)>0 && Number.isFinite(Number(stat.max))
-        ? ` / ${numberFormat.format(Number(stat.max))}` : '';
-      metrics.append(bar('Gespeicherte Punktzahl',`${numberFormat.format(Number(stat.raw))}${max}`));
+      const score=Number(stat.raw), max=Number(stat.max);
+      const hasMax=Number.isFinite(max) && max>0;
+      const display=hasMax ? `${numberFormat.format(score)} / ${numberFormat.format(max)}` : numberFormat.format(score);
+      metrics.append(hasMax && score>=0 && score<=max
+        ? chart('Gespeicherte Punktzahl',score,max,display)
+        : bar('Gespeicherte Punktzahl',display));
     }
     const duration = /^(\d+):([0-5]\d):([0-5]\d)(?:\.\d+)?$/.exec(stat.time);
     if (duration) {
@@ -65,11 +82,13 @@
     const status=stat.complete?'Abgeschlossen':'Offen';
     const metrics=node('dl',null,'bfs-result-grid');
     const score = Math.round(stat.score*100)/100;
-    metrics.append(bar('Abschlussstatus',status),bar('Punktestand',`${numberFormat.format(score)} / 100 XP`),
-      bar('Gewähltes Lernpaket',stat.path?`Lernpaket ${stat.path}`:'Auswahl offen'),
-      bar('Pflichtschritte',fraction(stat.work.checked,stat.work.total)),
-      bar('Fallfragen richtig',fraction(stat.casesCorrect,stat.casesTotal)),
-      bar('Fachbegriffe richtig',fraction(correct,stat.terms.length)));
+    metrics.append(bar('Abschlussstatus',status),bar('Gewähltes Lernpaket',stat.path?`Lernpaket ${stat.path}`:'Auswahl offen'));
+    const charts=node('dl',null,'bfs-result-charts');
+    const xp=chart('Punktestand',score,100,`${numberFormat.format(score)} / 100 XP`);
+    xp.classList.add('bfs-result-chart-xp');
+    charts.append(xp,chart('Pflichtschritte',stat.work.checked,stat.work.total),
+      chart('Fallfragen richtig',stat.casesCorrect,stat.casesTotal),
+      chart('Fachbegriffe richtig',correct,stat.terms.length));
     const first = Number.isInteger(stat.firstTry) ? `Bei ${fraction(stat.firstTry,stat.casesTotal)} Fallfragen hat die erste geprüfte Antwort gepasst.` : '';
     const strengths = statutoryStrengths(stat, correct, corrected, first);
     const weaknesses = node('section',null,'bfs-result-details');
@@ -83,7 +102,7 @@
     const revisions=(stat.caseRetries || []).map(index=>caseNames[index]).filter(Boolean);
     if (revisions.length) weaknesses.append(node('p','Fallfragen, die du nach einer Rückmeldung korrigiert hast'),list(revisions));
     const scorm = stat.scorm && moodleStats(stat.scorm);
-    result.replaceChildren(node('h2',title),metrics);
+    result.replaceChildren(node('h2',title),metrics,charts);
     if (scorm) result.append(scorm);
     result.append(strengths,weaknesses);
     if (!stat.complete) {

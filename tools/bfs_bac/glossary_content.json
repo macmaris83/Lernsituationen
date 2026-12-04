@@ -1,0 +1,1304 @@
+{
+  "LF01/LS01": {
+    "adressatengerechtigkeit": {
+      "example": "Für Jans Gespräch markierst du die zwei wichtigsten Angaben. Du formulierst sie so, dass die Geschäftspartner sie beim ersten Zuhören verstehen.",
+      "explanation": "Eine Darstellung ist adressatengerecht, wenn sie zu den Menschen passt, die sie lesen oder hören. Überlege, was diese Personen schon wissen und welche Angaben sie brauchen. Wähle dafür verständliche Wörter und eine passende Form. Erkläre Fachbegriffe, die für die Zielgruppe neu sein können."
+    },
+    "betrieb": {
+      "example": "Eine Fahrradwerkstatt in Ostfriesland nimmt Fahrräder an und repariert sie. Die Werkstatt ist der Betrieb, den Jan betrachtet.",
+      "explanation": "Ein Betrieb ist eine organisierte Einheit, in der Menschen zusammenarbeiten. Sie stellen etwas her, kaufen und verkaufen Waren oder bieten Leistungen an. Ein Unternehmen kann einen Betrieb haben oder mehrere Betriebe führen. Beim Vergleich kommt es darauf an, was der jeweilige Betrieb leistet."
+    },
+    "betriebsart": {
+      "example": "Ein Fahrradladen verkauft vor allem Räder und repariert gelegentlich einen platten Reifen. Dann steht die Betriebsart Handel im Vordergrund.",
+      "explanation": "Die Betriebsart zeigt, was ein Betrieb hauptsächlich macht. Er kann zum Beispiel Waren herstellen, fertige Waren weiterverkaufen oder eine Dienstleistung anbieten. Bietet ein Betrieb mehrere Dinge an, zählt für die Einordnung der wirtschaftliche Schwerpunkt. Das ist die Tätigkeit, die für den Betrieb am wichtigsten ist."
+    },
+    "betriebsprofil": {
+      "example": "Jan bekommt einen kurzen Steckbrief zu einer Werkstatt. Er sieht darin, welche Reparaturen sie anbietet und woher die Information stammt.",
+      "explanation": "Ein Betriebsprofil stellt die wichtigsten Informationen über einen Betrieb übersichtlich zusammen. Es kann seinen Namen, den Ort, die Haupttätigkeit und das Angebot enthalten. Welche Angaben wichtig sind, hängt davon ab, wofür jemand das Profil braucht. Quellen machen die Angaben überprüfbar."
+    },
+    "branche": {
+      "example": "Fahrradhersteller, Fahrradläden und Fahrradwerkstätten gehören zur Fahrradbranche. Beim Netzwerktreffen können Betriebe aus allen drei Bereichen zusammenkommen.",
+      "explanation": "Eine Branche fasst Unternehmen zu einem Bereich der Wirtschaft zusammen. Die Unternehmen haben ähnliche Produkte oder bieten Leistungen rund um ein ähnliches Thema an. Innerhalb einer Branche können sie verschiedene Betriebsarten haben. Manche stellen etwas her, andere verkaufen oder reparieren es."
+    },
+    "dienstleistung": {
+      "example": "Ein Fachhändler stellt die Schaltung an einem Fahrrad ein. Die Kundin bezahlt für die Arbeit der Werkstatt.",
+      "explanation": "Eine Dienstleistung ist eine Tätigkeit, die jemand für andere ausführt. Beispiele sind Beratung, Transport und Reparatur. Wer eine Dienstleistung kauft, bezahlt für die ausgeführte Arbeit. Bei dieser Arbeit können auch Gegenstände oder Ersatzteile gebraucht werden."
+    },
+    "dienstleistungsbetrieb": {
+      "example": "Eine Werkstatt verdient ihr Geld vor allem damit, Bremsen einzustellen und Fahrräder zu warten. Ersatzteile setzt sie bei Bedarf ein.",
+      "explanation": "Ein Dienstleistungsbetrieb bietet vor allem eine Tätigkeit für andere an. Er repariert zum Beispiel etwas, berät Menschen oder bringt Waren an einen Ort. Der wirtschaftliche Schwerpunkt liegt in dieser Tätigkeit. Dabei kann der Betrieb auch Material einsetzen oder Teile verkaufen."
+    },
+    "geschaeftspartner": {
+      "example": "Ein Fahrradladen in Ostfriesland könnte Zubehör von Global Bike beziehen. Jan möchte beim Treffen herausfinden, ob der Laden an einer Zusammenarbeit interessiert ist.",
+      "explanation": "Ein Geschäftspartner ist eine Person oder eine Organisation, mit der ein Unternehmen geschäftlich zusammenarbeitet. Beide Seiten leisten oder vereinbaren etwas. Eine Seite liefert zum Beispiel Waren und die andere bezahlt dafür. Auch ein Betrieb, der für das Unternehmen Reparaturen übernimmt, kann ein Geschäftspartner sein."
+    },
+    "handelsbetrieb": {
+      "example": "Ein Fachgeschäft kauft fertige Fahrradhelme von einem Anbieter. Es nimmt die Helme in sein Sortiment auf und verkauft sie weiter.",
+      "explanation": "Ein Handelsbetrieb kauft fertige Waren und verkauft sie weiter. Er stellt die Waren in der Regel nicht selbst her und verkauft sie meist ohne wesentliche Änderungen. Er sorgt zum Beispiel dafür, dass Kundinnen und Kunden verschiedene Waren an einem Ort auswählen können."
+    },
+    "industriebetrieb": {
+      "example": "Ein Werk baut aus Rahmen, Rädern und weiteren Teilen viele Fahrräder derselben Serie. Die Arbeit ist in wiederkehrende Schritte eingeteilt.",
+      "explanation": "Ein Industriebetrieb stellt Waren industriell her oder gewinnt Rohstoffe. Bei der Herstellung erledigen Maschinen und Mitarbeitende oft dieselben Schritte für viele gleiche Produkte. So können größere Mengen entstehen. Die Herstellung oder Gewinnung steht im Mittelpunkt der Arbeit."
+    },
+    "informationsquelle": {
+      "example": "Du findest die Werkstattleistungen auf der Unterseite „Service“ eines Fahrradladens. Du notierst die Adresse dieser Unterseite und das Datum.",
+      "explanation": "Eine Informationsquelle liefert dir eine Angabe. Das kann eine Website, ein Dokument oder ein Gespräch sein. Halte den Namen der Quelle und die genaue Fundstelle fest. So kann eine andere Person nachvollziehen, wo die Angabe steht und ob sie zum Vergleich passt."
+    },
+    "recherche": {
+      "example": "Du willst wissen, ob ein Betrieb Fahrräder herstellt. Auf seiner Website suchst du nach Informationen zur Produktion und notierst die gefundene Seite.",
+      "explanation": "Bei einer Recherche suchst du gezielt nach Informationen zu einer Frage. Du klärst zuerst, was du wissen willst. Dann suchst du passende Quellen und prüfst, ob sie deine Frage beantworten. Du hältst fest, woher die Angaben stammen und wann du sie gefunden hast."
+    },
+    "sachgut": {
+      "example": "Ein Fahrradhelm ist ein Sachgut. Der Laden kann ihn bei Global Bike bestellen, im Regal lagern und an Kunden verkaufen.",
+      "explanation": "Ein Sachgut ist ein Gegenstand, den man anfassen kann und der einen Nutzen hat. Man kann ihn zum Beispiel kaufen, lagern oder transportieren. In einem Fahrradladen sind viele Dinge im Regal Sachgüter. Dazu gehören auch kleine Teile oder Zubehör."
+    },
+    "standort": {
+      "example": "Hamburg ist ein Standort von Global Bike. Ostfriesland ist in der Aufgabe die Region, in der das Unternehmen neue Kunden und Partner sucht.",
+      "explanation": "Ein Standort ist ein konkreter Ort, an dem ein Unternehmen arbeitet. Dort kann es zum Beispiel etwas herstellen, Waren lagern oder Kunden beraten. Ein Unternehmen kann mehrere Standorte haben. Sein Verkaufsgebiet kann auch Orte umfassen, an denen es keinen eigenen Standort hat."
+    },
+    "unternehmen": {
+      "example": "Global Bike Deutschland GmbH ist ein Unternehmen. Es arbeitet an den Standorten Heidelberg und Hamburg.",
+      "explanation": "Ein Unternehmen bietet Waren oder Leistungen an und handelt unter einem eigenen Namen. Es kann zum Beispiel Verträge schließen. Zu einem Unternehmen können mehrere Betriebe gehören. Dann führt das Unternehmen die Arbeit an verschiedenen Orten oder in verschiedenen Bereichen zusammen."
+    },
+    "vergleichskriterium": {
+      "example": "Du vergleichst alle vier Betriebe nach ihrem Angebot. Für jeden hältst du fest, welche Waren oder Leistungen er anbietet.",
+      "explanation": "Ein Vergleichskriterium ist ein Merkmal, das du bei allen verglichenen Betrieben untersuchst. So kannst du Gemeinsamkeiten und Unterschiede erkennen. Das Merkmal sollte klar beschrieben sein. Fehlt bei einem Betrieb eine Angabe dazu, machst du diese Lücke im Vergleich sichtbar."
+    },
+    "zielgruppe": {
+      "example": "Beim Netzwerktreffen sind mögliche Geschäftspartner die Zielgruppe. Sie möchten schnell erfahren, welche Angebote von Global Bike zu ihrem eigenen Betrieb passen.",
+      "explanation": "Eine Zielgruppe besteht aus den Menschen oder Organisationen, für die ein Angebot oder eine Information gedacht ist. Verschiedene Gruppen brauchen unterschiedliche Informationen. Welche Gruppe du erreichen willst, hilft dir deshalb bei der Auswahl der Inhalte, der Wörter und der Form."
+    }
+  },
+  "LF01/LS02": {
+    "abwaegung": {
+      "example": "Du vergleichst Sammeltermine und Einzellieferungen nach Kosten, Umwelt und Arbeitszeiten. Danach erklärst du, welcher Vorteil für die Entscheidung am wichtigsten ist.",
+      "explanation": "Bei einer Abwägung stellst du die Vorteile und Nachteile mehrerer Möglichkeiten gegenüber. Du prüfst, welche Ziele jede Möglichkeit unterstützt und welche sie erschwert. Du entscheidest, welche Gründe in der Situation am stärksten zählen. Auch Nachteile der bevorzugten Lösung gehören zum Ergebnis."
+    },
+    "anspruchsgruppe": {
+      "example": "Die Händler wünschen sich verlässliche Liefertermine. Das Lagerpersonal wünscht sich planbare Arbeitszeiten. Beide Gruppen sind von der Versandentscheidung betroffen.",
+      "explanation": "Eine Anspruchsgruppe ist eine Personengruppe oder Organisation, die von Entscheidungen eines Unternehmens betroffen ist oder diese beeinflussen kann. Dazu können Beschäftigte, Kunden oder Lieferanten gehören. Die Gruppe kann Erwartungen an das Unternehmen haben. Diese Erwartungen sind für eine Entscheidung unterschiedlich wichtig."
+    },
+    "handlungsempfehlung": {
+      "example": "Du empfiehlst Jan feste Versandtage und eine Ausnahme für dringende Bestellungen. Dazu erklärst du, wann sich die Ausnahme lohnen könnte.",
+      "explanation": "Eine Handlungsempfehlung sagt, was das Unternehmen als Nächstes tun sollte. Sie nennt einen konkreten Vorschlag und erklärt die wichtigsten Gründe dafür. Sie kann auch eine Bedingung, einen Nachteil oder eine offene Frage nennen. So kann die Leitung den Vorschlag nachvollziehen und darüber entscheiden."
+    },
+    "handlungsoption": {
+      "example": "Global Bike könnte nach jeder Bestellung versenden oder mehrere Bestellungen bis zu einem festen Sammeltermin bündeln. Das sind zwei mögliche Wege.",
+      "explanation": "Eine Handlungsoption ist ein möglicher Weg, um ein Problem zu lösen oder ein Ziel zu erreichen. Für jede Option beschreibst du, was das Unternehmen tun würde. Dann kannst du die Möglichkeiten anhand derselben Kriterien vergleichen. Eine Handlungsoption ist zunächst ein Vorschlag."
+    },
+    "interesse": {
+      "example": "Ein Händler hat keine Fahrradhelme mehr auf Lager. Er hat ein Interesse daran, schnell neue Helme für den Verkauf zu bekommen.",
+      "explanation": "Ein Interesse ist das, was einer Person oder Gruppe in einer Situation wichtig ist. Es kann ein Wunsch, ein Bedarf oder eine Erwartung sein. Verschiedene Beteiligte können bei derselben Entscheidung unterschiedliche Interessen haben. Für eine gute Lösung hilft es, diese Interessen zu kennen."
+    },
+    "interessenkonflikt": {
+      "example": "Ein Händler wünscht sich noch am selben Abend eine Lieferung. Das Lagerpersonal möchte seine vorher vereinbarte Schicht pünktlich beenden.",
+      "explanation": "Ein Interessenkonflikt liegt vor, wenn sich wichtige Anliegen von Beteiligten gegenseitig behindern. In dieser Situation kann das Unternehmen die Wünsche nicht gleichzeitig oder nicht vollständig erfüllen. Es kann dann nach einem Ausgleich suchen. Dafür muss es verstehen, warum den Beteiligten ihre Anliegen wichtig sind."
+    },
+    "massnahme": {
+      "example": "Global Bike führt als Maßnahme einen festen Versandtag ein. Mehrere Bestellungen können dann gemeinsam vom Lager in Hamburg losfahren.",
+      "explanation": "Eine Maßnahme beschreibt, was ein Unternehmen konkret tut, um einem Ziel näherzukommen. Das Unternehmen kann dafür zum Beispiel Arbeitsabläufe ändern oder einen Termin einführen. Ob die Maßnahme wirkt, prüft es am Ergebnis. Für dasselbe Ziel sind oft mehrere Maßnahmen möglich."
+    },
+    "oekologische-ziele": {
+      "example": "Torsten Schulze prüft, ob Sammellieferungen weniger Fahrten nötig machen. Er betrachtet, was das für den Kraftstoffverbrauch bedeuten könnte.",
+      "explanation": "Ökologische Ziele richten sich auf den Schutz der Umwelt. Ein Betrieb kann zum Beispiel weniger Energie oder Material verbrauchen, Abfall vermeiden oder weniger klimaschädliche Gase verursachen. Wie gut er ein solches Ziel erreicht, hängt von den tatsächlichen Folgen seiner Maßnahmen ab."
+    },
+    "oekonomische-ziele": {
+      "example": "Paul Kühn schaut, ob Global Bike die Transporte dauerhaft bezahlen kann. Er vergleicht die Versandkosten bei Einzellieferungen und Sammelterminen.",
+      "explanation": "Ökonomische Ziele betreffen den wirtschaftlichen Erfolg eines Unternehmens. Es möchte zum Beispiel Kosten senken, genug Einnahmen erzielen oder Geld für künftige Ausgaben zur Verfügung haben. Ein solches Ziel hilft bei Entscheidungen darüber, wofür das Unternehmen Geld ausgibt und wie es langfristig bestehen kann."
+    },
+    "soziale-ziele": {
+      "example": "Lea Porbst schaut, ob ein Liefermodell planbare Arbeitszeiten im Lager ermöglicht. Sie berücksichtigt dabei auch kurzfristige Bestellungen.",
+      "explanation": "Soziale Ziele betreffen das Wohlergehen und die Lebens- oder Arbeitsbedingungen von Menschen. Ein Unternehmen kann zum Beispiel für sichere Arbeitsplätze, planbare Schichten oder faire Behandlung sorgen wollen. Bei einer betrieblichen Entscheidung lohnt es sich zu prüfen, welche Menschen davon betroffen sind."
+    },
+    "unternehmensziel": {
+      "example": "Global Bike möchte regionale Händler zuverlässig beliefern. Ein mögliches Ziel wäre, Lieferungen innerhalb einer vorher vereinbarten Frist zuzustellen.",
+      "explanation": "Ein Unternehmensziel beschreibt, welches Ergebnis ein Unternehmen in Zukunft erreichen will. Es gibt eine Richtung vor und hilft bei Entscheidungen. Ist ein Ziel genau formuliert, lässt sich später prüfen, ob das Unternehmen es erreicht hat. Dazu braucht es passende Kriterien."
+    },
+    "zielerreichung": {
+      "example": "Nach einem Test prüft Global Bike, wie viele Fahrten für die Lieferungen nötig waren. Das Unternehmen vergleicht die Zahl mit dem Ziel.",
+      "explanation": "Zielerreichung zeigt, in welchem Umfang ein gewünschtes Ergebnis eingetreten ist. Dazu vergleichst du das tatsächliche Ergebnis mit dem Ziel. Du brauchst Angaben, mit denen dieser Vergleich möglich ist. Eine Maßnahme kann durchgeführt sein, auch wenn sie das Ziel nur zum Teil erreicht hat."
+    },
+    "zielgewichtung": {
+      "example": "Ist das Zubehör bei einem Händler dringend nötig, kann die Lieferzeit in dieser Entscheidung mehr zählen als die Zahl der Fahrten.",
+      "explanation": "Bei der Zielgewichtung legst du fest, wie wichtig einzelne Ziele für eine bestimmte Entscheidung sind. Manche Ziele können stärker zählen als andere. Begründe diese Reihenfolge mit der Situation. Bei einer späteren Entscheidung kann sich die Bedeutung derselben Ziele wieder ändern."
+    },
+    "zielharmonie": {
+      "example": "Wenn ein gemeinsamer Transport mehrere Fahrten ersetzt, können die Versandkosten und der Kraftstoffverbrauch sinken. Beide Ziele unterstützen sich in diesem Fall.",
+      "explanation": "Bei einer Zielharmonie hilft das Verfolgen eines Ziels auch dabei, ein anderes Ziel zu erreichen. Eine Maßnahme kann dann einen Vorteil für beide Ziele bringen. Du musst für die konkrete Situation zeigen, wie dieser Vorteil entsteht. Die Ziele können dabei aus verschiedenen Bereichen stammen."
+    },
+    "zielkonflikt": {
+      "example": "Schnelle Einzellieferungen können die Lieferzeit verkürzen. Wenn dafür mehr Fahrzeuge fahren müssen, wird es zugleich schwieriger, die Transportkosten zu senken.",
+      "explanation": "Bei einem Zielkonflikt kann eine Entscheidung einem Ziel helfen und ein anderes Ziel schwerer erreichbar machen. Beide Ziele können für das Unternehmen wichtig sein. Deshalb prüft es, welche Folgen die möglichen Entscheidungen haben und welcher Nachteil bei der gewählten Lösung bestehen bleibt."
+    },
+    "zielneutralitaet": {
+      "example": "Die Warnwesten für das Lager werden ersetzt. Wenn dadurch die vereinbarten Liefertermine unverändert bleiben, wirkt diese Sicherheitsmaßnahme nicht auf das Ziel Lieferpünktlichkeit.",
+      "explanation": "Zielneutralität bedeutet, dass es in der betrachteten Situation keine Wirkung von einem Ziel auf ein anderes gibt. Der Fortschritt beim ersten Ziel erleichtert oder erschwert das andere Ziel also nicht. Diese Einschätzung braucht eine Begründung. Fehlende Angaben allein zeigen noch keine Zielneutralität."
+    }
+  },
+  "LF01/LS03": {
+    "ablauforganisation": {
+      "example": "Erst prüft das Lager die verfügbare Menge. Dann gibt es die Zahl an den Verkauf, der die Antwort an den Fachhändler vorbereitet.",
+      "explanation": "Die Ablauforganisation beschreibt, wie die Arbeit im Unternehmen abläuft. Sie legt fest, welche Arbeitsschritte nacheinander oder gleichzeitig stattfinden und wer sie ausführt. Dazu kann auch gehören, wann und wo ein Schritt erledigt wird. So können unterschiedliche Stellen ihre Arbeit aufeinander abstimmen."
+    },
+    "abteilung": {
+      "example": "In einem Beispiel sind mehrere Stellen für Verkauf und Marketing derselben Leitung zugeordnet. Damit können sie zusammengehörende Anfragen gemeinsam bearbeiten.",
+      "explanation": "In einer Abteilung arbeiten mehrere Stellen unter einer gemeinsamen Leitung. Ihre Aufgaben gehören zusammen. Die Leitung kann dadurch die Arbeit zwischen den Stellen abstimmen. Welche Stellen zu einer Abteilung gehören, lässt sich in der Regel im Organigramm erkennen."
+    },
+    "aufbauorganisation": {
+      "example": "Jan schaut nach, welche Stelle zum Lager gehört und wer für die kaufmännische Bearbeitung der Anfrage zuständig ist.",
+      "explanation": "Die Aufbauorganisation zeigt, wie ein Unternehmen gegliedert ist. Sie beschreibt, welche Stellen und Abteilungen es gibt, wofür sie zuständig sind und wer wem zugeordnet ist. Sie hilft dabei, die richtige Ansprechperson für eine Aufgabe zu finden. Ein Organigramm kann Teile davon sichtbar machen."
+    },
+    "aufgabe": {
+      "example": "Das Lager klärt, wie viele Mountainbikes in Hamburg verfügbar sind. Der Verkauf braucht diese Angabe für die Antwort an den Fachhändler.",
+      "explanation": "Eine Aufgabe beschreibt, welche Arbeit erledigt werden soll. Sie kann auch das erwartete Ergebnis nennen. Eine Stelle übernimmt zum Beispiel die Aufgabe, eine Information zu prüfen und zurückzumelden. Welche Entscheidungen sie dabei treffen darf, ergibt sich aus ihrer Befugnis."
+    },
+    "befugnis": {
+      "example": "Lina kann Versandkosten für die Anfrage prüfen. Vor einer verbindlichen Zusage an den Fachhändler muss klar sein, wer sie freigibt.",
+      "explanation": "Eine Befugnis beschreibt, was eine Person im Betrieb tun oder entscheiden darf. Sie ist oft auf bestimmte Aufgaben oder Beträge begrenzt. Wer eine Information vorbereiten darf, hat dadurch noch keine Erlaubnis für jede Zusage. Bei unklaren Befugnissen klärst du, wer entscheiden darf."
+    },
+    "berichtsweg": {
+      "example": "Nachdem Lina Peters die Versandkosten geprüft hat, kann sie Emma Fuchs das Ergebnis und eine noch offene Frage melden.",
+      "explanation": "Über den Berichtsweg erhält eine übergeordnete Stelle Informationen von einer ihr zugeordneten Stelle. Es kann um ein Ergebnis, den Stand einer Aufgabe oder eine Schwierigkeit gehen. Die Leitung kann mit dem Bericht eine Entscheidung treffen oder die nächsten Schritte planen."
+    },
+    "hierarchie": {
+      "example": "Im Organigramm ist eine Stelle einer Bereichsleitung zugeordnet. Für diese Aufgabe führt der Anweisungsweg von der Leitung zu der zugeordneten Stelle.",
+      "explanation": "Die Hierarchie zeigt, wie Stellen im Unternehmen über- und untergeordnet sind. Eine Leitung steht im Organigramm meist über den Stellen, die ihr zugeordnet sind. Die Anordnung hilft zu verstehen, von welcher Stelle eine Anweisung kommen kann und wohin ein Bericht geht."
+    },
+    "organigramm": {
+      "example": "Jan sucht im Organigramm nach der zuständigen Stelle im Lager. Die genauen Rechte für eine Preiszusage klärt er mit den Beteiligten.",
+      "explanation": "Ein Organigramm stellt den Aufbau eines Unternehmens als Bild dar. Kästchen zeigen zum Beispiel Abteilungen oder Stellen. Linien zeigen, wie sie einander zugeordnet sind. Das Bild hilft bei der Suche nach der richtigen Stelle. Einzelne Befugnisse oder Arbeitsabläufe brauchen oft zusätzliche Informationen."
+    },
+    "schnittstelle": {
+      "example": "Das Lager meldet die verfügbare Menge an den Verkauf. Der Verkauf braucht diese Angabe, bevor er dem Fachhändler antworten kann.",
+      "explanation": "Eine Schnittstelle ist ein Punkt, an dem zwei oder mehr Stellen zusammenarbeiten. Eine Stelle gibt dort Informationen oder ein Arbeitsergebnis weiter, das eine andere Stelle braucht. Wenn klar ist, wer was und bis wann weitergibt, gehen weniger Informationen verloren."
+    },
+    "stabsstelle": {
+      "example": "Der Umweltbeauftragte kann Jan erklären, welche Versandart die Umwelt weniger belastet. Die zuständige Leitung entscheidet über das Angebot an den Händler.",
+      "explanation": "Eine Stabsstelle unterstützt eine Leitung mit besonderem Fachwissen oder bei bestimmten Aufgaben. Sie kann fachlich beraten und Empfehlungen geben. Mit dieser Rolle allein bekommt sie kein allgemeines Recht, den Mitarbeitenden anderer Abteilungen Anweisungen zu geben. Wer entscheidet, richtet sich nach den festgelegten Befugnissen."
+    },
+    "stelle": {
+      "example": "Wenn eine neue Person die Stelle im Versand übernimmt, bleibt die Prüfung der Versandmöglichkeiten weiterhin Teil dieser Stelle.",
+      "explanation": "Eine Stelle ist die kleinste Einheit in der Organisation eines Unternehmens. Zu ihr gehören festgelegte Aufgaben und Befugnisse. Sie ist unabhängig von der Person, die sie gerade besetzt. Wenn die Person wechselt, bleiben die Aufgaben der Stelle zunächst bestehen."
+    },
+    "verantwortung": {
+      "example": "Die zuständige Stelle im Lager sorgt dafür, dass der Bestand korrekt geprüft und das Ergebnis an die kaufmännische Stelle gemeldet wird.",
+      "explanation": "Wer Verantwortung hat, muss für die Erfüllung einer Aufgabe und das Ergebnis einstehen. Die Person achtet zum Beispiel darauf, dass Zahlen stimmen und Informationen rechtzeitig weitergegeben werden. Für diese Arbeit braucht sie die nötigen Befugnisse. Aufgabe, Befugnis und Verantwortung sollen zusammenpassen."
+    },
+    "weisungsweg": {
+      "example": "Emma Fuchs kann Lina Peters im Rahmen ihrer Befugnisse anweisen, die Frage zu den Versandkosten für die Händleranfrage zu bearbeiten.",
+      "explanation": "Ein Weisungsweg zeigt, von welcher Stelle eine verbindliche Anweisung kommt und an welche Stelle sie geht. Die anweisende Stelle muss dazu berechtigt sein. Im Regelfall geht die Weisung von einer übergeordneten an eine untergeordnete Stelle. Die empfangende Stelle setzt die Anweisung um."
+    },
+    "zustaendigkeit": {
+      "example": "Eine kaufmännische Stelle prüft die Versandkosten. Ob sie dem Fachhändler den endgültigen Preis zusagen darf, klärt Jan gesondert.",
+      "explanation": "Zuständigkeit legt fest, welche Stelle sich um eine Aufgabe kümmert. Sie zeigt, an wen du dich mit einem Anliegen wenden kannst. Die zuständige Stelle darf nur im Rahmen ihrer Befugnisse entscheiden. Deshalb kann eine Stelle eine Anfrage bearbeiten und eine verbindliche Zusage vorher abstimmen müssen."
+    }
+  },
+  "LF02/LS01": {
+    "absatzformatierung": {
+      "example": "Im Brief an Alster Cycling kannst du nach dem Haupttext einen festen Abstand einstellen. So hebt sich der Schluss klar vom Haupttext ab.",
+      "explanation": "Ein Absatz ist ein Textblock zwischen zwei Absatzmarken. In Word stellst du für einen Absatz ein, wo seine Zeilen anfangen, wie sie ausgerichtet sind und wie viel Platz darüber und darunter bleibt. Die Einstellungen wirken auf den ganzen Absatz."
+    },
+    "aktives-zuhoeren": {
+      "example": "Nach dem Telefonat fragt Emil, ob er Alster Cycling richtig verstanden hat. Die Firma möchte zuerst Informationen zum silbernen Deluxe Touringbike.",
+      "explanation": "Beim aktiven Zuhören schenkst du der anderen Person deine Aufmerksamkeit und lässt sie ausreden. Danach fasst du eine wichtige Aussage in eigenen Worten zusammen oder fragst nach. Die andere Person kann dann bestätigen oder ergänzen, was du verstanden hast."
+    },
+    "alternativfrage": {
+      "example": "„Möchten Sie die Unterlagen per E-Mail oder per Post?“ Alster Cycling kann einen der beiden Wege nennen.",
+      "explanation": "Eine Alternativfrage nennt mehrere mögliche Antworten direkt in der Frage. Die andere Person entscheidet sich für eine der Möglichkeiten. Diese Frage hilft zum Beispiel, einen Lieferweg oder Kontaktweg auszuwählen, wenn das grundsätzliche Anliegen schon klar ist."
+    },
+    "ansprechperson": {
+      "example": "Emil fragt Alster Cycling, wer dort für den Einkauf zuständig ist. So kann er den Brief an die passende Person richten.",
+      "explanation": "Die Ansprechperson ist für ein bestimmtes Anliegen zuständig. An sie richtest du Fragen oder Nachrichten zu diesem Thema. In einem Betrieb können für Einkauf, Lieferung und Rechnungen verschiedene Personen zuständig sein. Kläre vor einer Rückmeldung, wer sie erhalten soll."
+    },
+    "betreff": {
+      "example": "„Ihre Anfrage zum silbernen Deluxe Touringbike“ sagt Alster Cycling gleich, worauf sich die Antwort von Global Bike bezieht.",
+      "explanation": "Der Betreff steht über dem eigentlichen Text eines Briefs oder einer E-Mail. Er nennt das Thema kurz und konkret. Wer ein Schreiben erhält, kann es mithilfe der Betreffzeile schnell zuordnen und später wiederfinden."
+    },
+    "datenaktualitaet": {
+      "example": "Alster Cycling meldet einen Wechsel im Einkauf. Emil prüft, welche Person jetzt zuständig ist, bevor er die Rückmeldung verschickt.",
+      "explanation": "Daten sind aktuell, wenn sie noch stimmen. Ein Name, eine Telefonnummer oder eine Zuständigkeit kann sich ändern. Prüfe deshalb bei konkreten Hinweisen den vorhandenen Eintrag. Berechtigte Mitarbeitende können bestätigte Änderungen in der Kundendatei festhalten."
+    },
+    "datenminimierung": {
+      "example": "Emil hält für die Rückmeldung den Namen der Ansprechperson und die geschäftliche Kontaktadresse fest. Das Geburtsdatum braucht er dafür nicht.",
+      "explanation": "Datenminimierung bedeutet, dass du nur die personenbezogenen Angaben erhebst und nutzt, die du für eine konkrete Aufgabe brauchst. Welche Angaben nötig sind, hängt vom Zweck ab. Für einen Rückruf können andere Angaben nötig sein als für einen Brief."
+    },
+    "debitor": {
+      "example": "Im Auszug für Alster Cycling ist die Debitorennummer 11### teilweise verdeckt. Mit der vollständigen Nummer kann die Buchhaltung das richtige Kundenkonto finden.",
+      "explanation": "In der Buchhaltung ist ein Debitor meist ein Kunde, der für eine Lieferung oder Leistung noch Geld zahlen muss. Ein Unternehmen führt dafür ein Debitorenkonto, also ein Kundenkonto in der Buchhaltung. Dort lassen sich Rechnungen und eingegangene Zahlungen zuordnen."
+    },
+    "din-5008": {
+      "example": "Im Brief an Alster Cycling finden die Empfänger Anschrift, Datum und Betreff schnell, weil Emil sie an den vorgesehenen Stellen anordnet.",
+      "explanation": "Die DIN 5008 enthält Regeln zum Schreiben und Gestalten von Texten. Sie hilft dabei, Informationen in Geschäftsbriefen übersichtlich anzuordnen. Die Regeln behandeln etwa die Anschrift, das Datum und die Betreffzeile. Viele Betriebe nutzen sie für einen einheitlichen Aufbau."
+    },
+    "docx": {
+      "example": "Emil speichert den Brief als DOCX-Datei. Eine Kollegin kann anschließend die Anschrift ändern und den Absatzabstand nach Bedarf anpassen.",
+      "explanation": "DOCX ist ein Dateiformat für Textdokumente, das Programme wie Microsoft Word öffnen und bearbeiten können. Eine Datei mit der Endung .docx speichert den Text und seine Gestaltung. Dazu gehören etwa Schriftgrößen, Überschriften, Abstände und Tabellen."
+    },
+    "druckvorschau": {
+      "example": "Emil prüft in der Druckvorschau, ob Empfängeranschrift, Betreff und Unterschrift im Brief an Alster Cycling auf die geplante Seite passen.",
+      "explanation": "Die Druckvorschau zeigt am Bildschirm, wie ein Dokument auf Papier aussehen soll. Du siehst dabei die ganze Seite mit Rändern und Seitenumbrüchen. So kannst du vor dem Druck erkennen, ob Text abgeschnitten ist oder auf einer neuen Seite beginnt."
+    },
+    "dsgvo": {
+      "example": "Emil nutzt die geschäftlichen Kontaktdaten der zuständigen Person für die Rückmeldung. In der Auftragsbearbeitung können die dafür zuständigen Personen den Vorgang einsehen.",
+      "explanation": "DSGVO steht für Datenschutz-Grundverordnung. Diese Regeln der Europäischen Union schützen Daten, die sich auf Personen beziehen. Betriebe brauchen einen zulässigen Grund für die Verarbeitung. Sie müssen außerdem wissen, wofür und wie lange sie die Daten brauchen und wer darauf zugreifen darf."
+    },
+    "geschlossene-frage": {
+      "example": "Mit „Geht es um das silberne Deluxe Touringbike?“ prüft Emil nach dem Telefonat, ob er das richtige Modell notiert hat.",
+      "explanation": "Eine geschlossene Frage fragt nach einer bestimmten Information. Die Antwort ist meist kurz, etwa Ja, Nein, eine Zahl oder ein Datum. So kannst du zum Beispiel eine einzelne Angabe bestätigen. Für eine ausführliche Beschreibung eignet sich eine offene Frage."
+    },
+    "grussformel": {
+      "example": "Emil beendet den Brief an Alster Cycling mit „Mit freundlichen Grüßen“. In der nächsten Zeile schreibt er seinen Namen.",
+      "explanation": "Die Grußformel ist der höfliche Abschluss eines Briefs oder einer E-Mail. Sie steht nach dem letzten Absatz und vor dem Namen. Im Deutschen folgt auf eine übliche Grußformel wie „Mit freundlichen Grüßen“ kein Komma."
+    },
+    "kommunikationsmedium": {
+      "example": "Emil klärt eine offene Modellfrage telefonisch. Die bestätigten Angaben fasst er danach schriftlich zusammen, damit Global Bike sie später nachlesen kann.",
+      "explanation": "Ein Kommunikationsmedium ist das Mittel, mit dem du eine Nachricht übermittelst. Du kannst zum Beispiel telefonieren, eine E-Mail schreiben oder einen Brief senden. Am Telefon sind Rückfragen direkt möglich. E-Mail und Brief halten den Wortlaut schriftlich fest."
+    },
+    "kundenstammdaten": {
+      "example": "Der Auszug zu Alster Cycling zeigt den Firmennamen und eine teilweise verdeckte Debitorennummer. Emil prüft, ob der geschäftliche Kontakt noch stimmt.",
+      "explanation": "Kundenstammdaten sind grundlegende Angaben, die ein Betrieb bei mehreren Vorgängen mit demselben Kunden nutzt. Dazu können der Firmenname, die Geschäftsanschrift und eine Kundennummer gehören. Einzelne Bestellungen oder Zahlungen gehören zum jeweiligen Vorgang. Die Stammdaten werden bei Bedarf aktualisiert."
+    },
+    "offene-frage": {
+      "example": "„Welche Informationen brauchen Sie zum silbernen Deluxe Touringbike?“ So erfährt Emil, was für die Sortimentsplanung von Alster Cycling wichtig ist.",
+      "explanation": "Eine offene Frage lädt zu einer ausführlichen Antwort ein. Sie beginnt oft mit einem Fragewort wie Was, Wie oder Wofür. Die Person antwortet frei und kann auch Einzelheiten nennen, nach denen du noch gar nicht gefragt hast."
+    },
+    "personenbezogene-daten": {
+      "example": "In der Adresse der Einkaufsabteilung kann der Vor- und Nachname einer Person stehen. Dann lässt die geschäftliche Adresse Rückschlüsse auf diese Person zu.",
+      "explanation": "Personenbezogene Daten sind Angaben, die sich einer bestimmten Person zuordnen lassen. Dazu können ein Name, eine Telefonnummer oder eine persönliche geschäftliche E-Mail-Adresse gehören. Eine Angabe kann auch dann personenbezogen sein, wenn erst zusammen mit weiteren Informationen klar wird, wer gemeint ist."
+    },
+    "rueckfrage": {
+      "example": "Alster Cycling möchte sein Sortiment erweitern. Emil fragt nach, welche Informationen der Händler dafür zum silbernen Deluxe Touringbike braucht.",
+      "explanation": "Mit einer Rückfrage klärst du eine Aussage, die noch ungenau oder schwer zu verstehen ist. Du greifst etwas aus dem bisherigen Gespräch auf und fragst genau danach. So kann die andere Person eine fehlende Angabe ergänzen oder ein Missverständnis ausräumen."
+    },
+    "schriftliche-nachvollziehbarkeit": {
+      "example": "Emil hält nach dem Telefonat Modell, Anliegen und offene Fragen fest. Eine Kollegin kann die Anfrage anhand dieser Notiz übernehmen.",
+      "explanation": "Informationen sind schriftlich nachvollziehbar, wenn du später nachlesen kannst, was besprochen und vereinbart wurde. Eine kurze Notiz oder E-Mail kann festhalten, wer etwas wann mitgeteilt hat. Sie kann auch zeigen, welche Punkte noch offen sind und wer sie bearbeitet."
+    },
+    "sparte": {
+      "example": "Im Stammdatenauszug von Alster Cycling stehen die Kürzel ZU und BI in der Spalte „Sparte“. Beide werden getrennt aufgeführt.",
+      "explanation": "Eine Sparte fasst ähnliche Waren oder Leistungen in einem Geschäftsbereich zusammen. Ein Betrieb kann damit zum Beispiel Fahrräder und Zubehör getrennt führen. In einem Verkaufsprogramm kennzeichnet häufig ein kurzer Code, zu welcher Sparte ein Eintrag gehört."
+    },
+    "tabstopp": {
+      "example": "Emil setzt einen Tabstopp für Kundennummer und Datum. Die Angaben beginnen dadurch in beiden Zeilen an derselben Position.",
+      "explanation": "Ein Tabstopp legt eine feste Stelle in einer Textzeile fest. Wenn du die Tabulatortaste drückst, springt die Schreibmarke an den nächsten Tabstopp. So können Wörter oder Zahlen in mehreren Zeilen an derselben Stelle beginnen."
+    },
+    "verkaufsorganisation": {
+      "example": "Im Auszug für Alster Cycling steht DN01 in der Spalte „Verkaufsorganisation“. Emil kann den Eintrag damit im System richtig zuordnen.",
+      "explanation": "Eine Verkaufsorganisation ist eine Einheit im Vertrieb eines Unternehmens. Sie ist für bestimmte Verkaufsvorgänge zuständig, etwa in einer Region oder für einen Teil der Kundschaft. In einem Warenwirtschaftssystem hat sie oft ein Kürzel, mit dem Vorgänge zugeordnet werden."
+    },
+    "vertraulichkeit": {
+      "example": "Emil legt die Notiz mit den Kontaktdaten im vorgesehenen internen Bereich ab. Das zuständige Team kann sie zur Bearbeitung nutzen.",
+      "explanation": "Vertraulichkeit bedeutet, dass nur berechtigte Personen bestimmte Informationen einsehen oder erhalten dürfen. Der Betrieb schützt diese Informationen zum Beispiel durch passende Zugriffsrechte. Beim Weiterleiten von Unterlagen prüfst du, ob die empfangende Person die Informationen für ihre Aufgabe braucht."
+    },
+    "vertriebsweg": {
+      "example": "Alster Cycling kauft als Händler bei Global Bike. In beiden Zeilen seines Auszugs ist GH als Vertriebsweg eingetragen.",
+      "explanation": "Der Vertriebsweg zeigt, über welche Art von Verkauf Waren zur Kundschaft gelangen. Ein Unternehmen kann direkt an Privatpersonen oder über Händler verkaufen. In einem Warenwirtschaftssystem steht für jeden Vertriebsweg oft ein kurzer Code."
+    },
+    "zweckbindung": {
+      "example": "Alster Cycling gibt Emil eine geschäftliche E-Mail-Adresse für die Rückmeldung. Eine Nutzung der Adresse für einen Werbeverteiler müsste Global Bike gesondert prüfen.",
+      "explanation": "Zweckbindung bedeutet, dass ein Betrieb personenbezogene Daten für einen vorher festgelegten und zulässigen Zweck verarbeitet. Möchte er die Angaben später für etwas anderes nutzen, muss er prüfen, ob das erlaubt ist. Der ursprüngliche Zweck bestimmt also, wofür die Angaben zuerst gedacht sind."
+    }
+  },
+  "LF02/LS02": {
+    "b2b": {
+      "example": "Global Bike berät einen Fahrradfachhändler aus Ostfriesland. Der Händler kauft die Räder für sein Geschäft und verkauft sie an seine Kundschaft weiter.",
+      "explanation": "B2B steht für „Business to Business“. Dabei verkaufen Unternehmen Waren oder Leistungen an andere Unternehmen. In solchen Gesprächen geht es oft auch um Einkaufsmenge, Wiederverkauf und Kosten für den Betrieb. Ein typisches Beispiel ist der Verkauf an einen Fachhändler."
+    },
+    "bedarf": {
+      "example": "Ein Händler legt im Gespräch fest, welche Fahrradart er für sein Sortiment braucht und welchen Betrag er für die erste Bestellung einplanen kann.",
+      "explanation": "Aus einem Bedürfnis wird Bedarf, wenn der Wunsch konkreter wird und das Geld dafür vorhanden ist. Eine Person oder ein Unternehmen kann dann sagen, was ungefähr gekauft werden soll. In der Beratung helfen Fragen zu Eigenschaften, Menge und Budget."
+    },
+    "beduerfnis": {
+      "example": "Ein ostfriesischer Händler möchte sein Sortiment für die Freizeitkundschaft erweitern. Bestimmte Fahrradmodelle und Stückzahlen hat er noch nicht ausgewählt.",
+      "explanation": "Ein Bedürfnis ist ein Wunsch oder das Gefühl, dass etwas fehlt. Daraus kann der Wunsch nach einem Produkt entstehen. Zu Beginn ist oft noch offen, welches Produkt den Wunsch erfüllt und wie viel die Person dafür ausgeben kann."
+    },
+    "einwand": {
+      "example": "Der Händler findet die erste Bestellung zu teuer. Du klärst, ob es um den Preis pro Rad oder die Summe für die gesamte Bestellung geht.",
+      "explanation": "Ein Einwand ist ein Grund, warum die Kundschaft bei einer Empfehlung noch zögert. Es kann dabei um den Preis, ein Merkmal oder die Lieferzeit gehen. Frage zuerst nach dem genauen Grund. Dann kannst du mit passenden Informationen antworten oder einen nächsten Schritt vereinbaren."
+    },
+    "fragetrichter": {
+      "example": "Du fragst zuerst nach der Kundschaft des Händlers, dann nach dem Budget. Am Schluss prüfst du, ob du den geplanten Einsatz richtig verstanden hast.",
+      "explanation": "Bei einem Fragetrichter beginnst du mit einer offenen Frage, damit die Kundschaft ihr Anliegen schildern kann. Danach fragst du gezielt nach einzelnen Punkten. Zum Schluss lässt du dein Verständnis bestätigen. Wie bei einem Trichter wird das Gespräch Schritt für Schritt genauer."
+    },
+    "kapitalbindung": {
+      "example": "Ein Händler überlegt, gleich viele Räder zu bestellen. Je mehr Geld er dafür ausgibt, desto weniger bleibt vorerst für andere Modelle.",
+      "explanation": "Kapitalbindung bedeutet, dass ein Betrieb einen Teil seines Geldes bereits für etwas eingesetzt hat. Bei eingekauften Rädern steckt das Geld zum Beispiel in der Ware. Bis die Räder verkauft und bezahlt sind, steht dieses Geld für andere Einkäufe zunächst nicht zur Verfügung."
+    },
+    "kundennutzen": {
+      "example": "Wenn ein Händler Räder für längere Freizeittouren sucht, erklärst du, wie ein laut Produktblatt vorhandener Gepäckträger seiner Kundschaft auf solchen Touren hilft.",
+      "explanation": "Der Kundennutzen erklärt, welchen konkreten Vorteil ein Produkt für die Kundschaft hat. Derselbe Vorteil kann für verschiedene Personen unterschiedlich wichtig sein. In der Beratung verbindest du deshalb eine belegte Eigenschaft mit einem Wunsch aus dem Gespräch."
+    },
+    "muss-anforderung": {
+      "example": "Braucht der Händler ein Rad mit bestimmter Ausstattung, prüfst du im Produktblatt, ob das Merkmal belegt ist. Erst dann empfiehlst du das Modell dafür.",
+      "explanation": "Eine Muss-Anforderung ist eine Bedingung, die ein Produkt unbedingt erfüllen soll. Wenn sie fehlt, ist das Produkt für die Kundschaft zunächst ungeeignet. Kläre im Gespräch, welche Bedingungen zwingend sind und welche Eigenschaften sich die Person zusätzlich wünscht."
+    },
+    "nachfrage": {
+      "example": "Ein Händler fragt Global Bike nach einer konkreten Anzahl Fahrräder und nennt den Preis, den er dafür ausgeben kann.",
+      "explanation": "Nachfrage entsteht, wenn jemand mit seinem Bedarf am Markt auftritt und bereit ist, ein Produkt zu einem bestimmten Preis zu kaufen. Dafür muss ein Kauf noch nicht abgeschlossen sein. Ein Betrieb kann Nachfrage zum Beispiel an konkreten Kaufwünschen erkennen."
+    },
+    "paraphrase": {
+      "example": "Du sagst zum Händler: „Die Räder sollen für Freizeitfahrten geeignet sein und in Ihr festes Budget passen. Habe ich Sie richtig verstanden?“",
+      "explanation": "Eine Paraphrase gibt eine Aussage mit eigenen Worten wieder. Dabei bleibt die Bedeutung erhalten. Im Kundengespräch kannst du damit prüfen, ob du das Anliegen richtig verstanden hast. Die andere Person kann anschließend zustimmen oder eine Angabe ergänzen."
+    },
+    "probeabschluss": {
+      "example": "„Wenn wir die gewünschte Ausstattung bestätigen können, würde diese Zusammenstellung grundsätzlich zu Ihrem Sortiment passen?“ So klärst du, ob sich die weitere Prüfung lohnt.",
+      "explanation": "Beim Probeabschluss fragst du, ob eine vorgeschlagene Lösung unter bestimmten Bedingungen grundsätzlich passt. So erfährst du, was vor einer Entscheidung noch zu klären ist. Die Frage hilft, den nächsten Schritt abzusprechen, bevor die Kundschaft sich endgültig entscheidet."
+    },
+    "produktmerkmal": {
+      "example": "Im Produktblatt steht, in welcher Farbe ein Rad angeboten wird. Diese Angabe kannst du dem Händler nennen und mit dem Blatt belegen.",
+      "explanation": "Ein Produktmerkmal beschreibt eine konkrete Eigenschaft eines Produkts. Beim Fahrrad sind das zum Beispiel die Farbe, die Rahmenhöhe oder die Art der Bremse. Für eine verlässliche Beratung belegst du die Angabe mit einer Quelle wie einem Produktblatt."
+    },
+    "restbudget": {
+      "example": "Angenommen, der Händler hat 6.000 Euro eingeplant und die Räder kosten zusammen 5.400 Euro. Dann bleiben ihm 600 Euro Restbudget.",
+      "explanation": "Das Restbudget ist der Betrag, der nach einer geplanten Ausgabe vom verfügbaren Budget übrig bleibt. Für eine Bestellung rechnest du zuerst für jedes Modell Stückzahl mal Stückpreis und addierst die Beträge. Diese Summe ziehst du vom verfügbaren Budget ab."
+    }
+  },
+  "LF02/LS03": {
+    "beschraenkte-geschaeftsfaehigkeit": {
+      "example": "Möchte eine 15-Jährige ein Fahrrad auf Rechnung kaufen, prüft Jan die Zustimmung der gesetzlichen Vertretung. Mit der Bestellung übernimmt sie eine Zahlungspflicht.",
+      "explanation": "Minderjährige ab sieben Jahren sind bis zur Volljährigkeit beschränkt geschäftsfähig. Sie brauchen für viele Verträge die Zustimmung ihrer gesetzlichen Vertretung. Ein Geschäft kann unter bestimmten Bedingungen auch ohne einzelne Zustimmung wirksam sein, beispielsweise bei einem Geschenk ohne rechtliche Pflichten."
+    },
+    "einwilligung": {
+      "example": "Die Eltern stimmen vorher zu, dass ihre 15-jährige Tochter ein bestimmtes Rad auf Rechnung kaufen darf. Jan kann diese Einwilligung bei seiner Prüfung berücksichtigen.",
+      "explanation": "Bei der Einwilligung erteilt die zuständige Person ihre Zustimmung schon vor dem Geschäft. Bei Minderjährigen sind das meist die Eltern als gesetzliche Vertretung. Prüfe beim Verkauf, ob die Zustimmung den geplanten Kauf abdeckt, etwa auch den Kauf auf Rechnung."
+    },
+    "genehmigung": {
+      "example": "Die Eltern erfahren erst am Tag nach der Bestellung vom Rechnungskauf. Stimmen sie diesem Vertrag danach zu, handelt es sich um eine Genehmigung.",
+      "explanation": "Eine Genehmigung ist die Zustimmung nach einem Geschäft. Hat eine minderjährige Person einen Vertrag ohne die notwendige vorherige Zustimmung geschlossen, kann die gesetzliche Vertretung ihn anschließend genehmigen. Damit wird ein bis dahin schwebend unwirksamer Vertrag wirksam."
+    },
+    "geschaeftsfaehigkeit": {
+      "example": "Jan prüft beim Fahrradkauf durch eine 15-Jährige, wer für sie zustimmen darf und ob der Kauf im konkreten Fall schon wirksam ist.",
+      "explanation": "Die Geschäftsfähigkeit beschreibt, ob eine Person selbst wirksame Verträge und andere Rechtsgeschäfte abschließen kann. In Deutschland richtet sich die Prüfung unter anderem nach dem Alter. Bei Minderjährigen schaut der Betrieb zusätzlich darauf, welche Pflichten entstehen und ob eine Zustimmung nötig ist."
+    },
+    "geschaeftsunfaehigkeit": {
+      "example": "Wenn ein sechsjähriges Kind bei Jan ein Fahrradschloss kaufen will, wird der Vertrag durch seine eigene Erklärung auch bei einem kleinen Preis nicht wirksam.",
+      "explanation": "Geschäftsunfähige Personen können keine wirksame Willenserklärung abgeben. Kinder unter sieben Jahren sind geschäftsunfähig. Das Gesetz nennt weitere Fälle, in denen eine Person ihren Willen auf Dauer nicht frei bestimmen kann. Eine gesetzliche Vertretung kann in solchen Fällen für die Person handeln."
+    },
+    "lediglich-rechtlicher-vorteil": {
+      "example": "Schenkt ein Verwandter einem Jugendlichen ein Fahrrad ohne Verpflichtungen, kann das lediglich rechtlich vorteilhaft sein. Bei einem Kauf schuldet der Jugendliche dagegen den Preis.",
+      "explanation": "Ein Geschäft ist für eine minderjährige Person lediglich rechtlich vorteilhaft, wenn sie daraus rechtlich keine Pflichten und keine sonstigen rechtlichen Nachteile hat. Es geht darum, was sie rechtlich erhält oder schuldet. Ein besonders niedriger Preis macht einen Kauf noch nicht lediglich rechtlich vorteilhaft."
+    },
+    "nichtigkeit": {
+      "example": "Ein sechsjähriges Kind bestellt bei Global Bike ein Rad. Wenn die gesetzliche Vertretung es kaufen möchte, muss sie dafür selbst eine wirksame Erklärung abgeben.",
+      "explanation": "Eine nichtige Erklärung oder ein nichtiges Geschäft hat von Anfang an keine beabsichtigte rechtliche Wirkung. Das ist zum Beispiel bei der Willenserklärung einer geschäftsunfähigen Person der Fall. Für einen Kauf muss dann eine neue wirksame Erklärung abgegeben werden."
+    },
+    "rechtsfaehigkeit": {
+      "example": "Ein Kleinkind kann ein Fahrrad geschenkt bekommen und Eigentümer des Rads werden. Beim Kauf an der Kasse müsste eine gesetzliche Vertretung für das Kind handeln.",
+      "explanation": "Wer rechtsfähig ist, kann Rechte und Pflichten haben. Menschen sind ab der Geburt rechtsfähig. Sie können zum Beispiel Eigentum haben. Die Frage, ob sie selbst einen Vertrag abschließen können, hängt zusätzlich von ihrer Geschäftsfähigkeit ab."
+    },
+    "schwebende-unwirksamkeit": {
+      "example": "Jan erfasst einen Rechnungskauf durch einen 15-Jährigen zur Prüfung. Bis zur Genehmigung der gesetzlichen Vertretung behandelt er den Vertrag als noch unwirksam.",
+      "explanation": "Ein Vertrag ist schwebend unwirksam, wenn er vorerst keine Wirkung hat und seine Wirksamkeit noch von einer Genehmigung abhängt. Bei einer minderjährigen Person kann das passieren, wenn die notwendige Einwilligung fehlt. Genehmigt die gesetzliche Vertretung den Vertrag, wird er wirksam."
+    },
+    "taschengeldparagraph": {
+      "example": "Bei einem Fahrradkauf in Raten fragt Jan, wie viel schon bezahlt ist und woher das Geld stammt. Eine Anzahlung allein reicht hier nicht.",
+      "explanation": "Der Taschengeldparagraph ist § 110 des Bürgerlichen Gesetzbuchs. Ein Kauf kann damit wirksam sein, wenn die minderjährige Person vollständig bezahlt. Das Geld muss ihre gesetzliche Vertretung für den Kauf oder zur freien Verfügung gegeben haben. Andere Personen dürfen das Geld mit Zustimmung der gesetzlichen Vertretung geben."
+    },
+    "volljaehrigkeit": {
+      "example": "Ist eine Kundin bereits 18, muss Jan ihre Eltern wegen des Rechnungskaufs in der Regel nicht fragen. Die Zahlungspflicht übernimmt sie selbst.",
+      "explanation": "Mit dem 18. Geburtstag ist eine Person in Deutschland volljährig. Sie kann dann in der Regel selbst Verträge abschließen. Beim Fahrradkauf auf Rechnung entfällt damit normalerweise die Prüfung, ob eine Zustimmung wegen Minderjährigkeit nötig ist."
+    },
+    "willenserklaerung": {
+      "example": "Sagt jemand im Geschäft „Ich kaufe dieses Rad zu diesem Preis“, bringt die Person ihren Kaufwillen zum Ausdruck. Jan prüft, ob sie wirksam handeln kann.",
+      "explanation": "Mit einer Willenserklärung zeigt eine Person, dass sie eine rechtliche Wirkung erreichen will. Sie kann ihre Entscheidung mündlich, schriftlich oder durch eindeutiges Verhalten zeigen. Für einen Kaufvertrag ist wichtig, dass die Erklärungen von Käufer und Verkäufer zusammenpassen."
+    }
+  },
+  "LF02/LS04": {
+    "abweichende-bestellung": {
+      "example": "Würde Alster Cycling statt der angebotenen 20 Räder verbindlich nur 15 bestellen, müsste Emil diese Abweichung bei der Prüfung der Vertragslage berücksichtigen.",
+      "explanation": "Eine Bestellung weicht vom Angebot ab, wenn der Kunde eine Änderung an einer angebotenen Bedingung verlangt. Das kann etwa die Stückzahl, die Ausstattung oder den Preis betreffen. Ist die Änderung verbindlich gemeint, ist die Antwort in der Regel ein neuer Antrag."
+    },
+    "annahme": {
+      "example": "Alster Cycling antwortet innerhalb der Frist, dass es die 20 Räder zu den angebotenen Bedingungen bestellt. Diese Erklärung kann das Angebot annehmen.",
+      "explanation": "Eine Annahme ist die Zustimmung zu einem Vertragsangebot ohne Änderungen. Sie muss rechtzeitig erfolgen, solange das Angebot gilt. Kommt eine wirksame Annahme zum Angebot hinzu, entsteht ein Vertrag. Eine Antwort mit neuen verbindlichen Bedingungen ist ein neuer Vorschlag."
+    },
+    "annahmefrist": {
+      "example": "Das Angebot für Alster Cycling nennt 14 Kalendertage ab Angebotsdatum. Emil prüft anhand dieser Frist, ob die Antwort rechtzeitig eingegangen ist.",
+      "explanation": "Die Annahmefrist gibt an, wie lange die andere Seite ein Angebot wirksam annehmen kann. Sie kann im Angebot als Datum oder als bestimmter Zeitraum festgelegt sein. Geht die Zustimmung erst nach Ablauf der Frist zu, gilt sie in der Regel als neuer Antrag."
+    },
+    "antrag": {
+      "example": "Im Angebot an Alster Cycling legt Global Bike das Modell, die 20 Räder und den Preis fest. So kann der Händler unverändert zustimmen.",
+      "explanation": "Ein Antrag ist ein verbindlicher Vorschlag für einen Vertrag. Er enthält die wesentlichen Angaben, damit die andere Seite ihn mit einem einfachen Ja annehmen kann. Beim Fahrradverkauf sind das zum Beispiel die beteiligten Firmen, die Ware, die Stückzahl und der Preis."
+    },
+    "bruttoangebotspreis": {
+      "example": "Wenn Global Bike beispielhaft 1.000 Euro netto plus 190 Euro Umsatzsteuer anbietet, beträgt der Bruttoangebotspreis 1.190 Euro.",
+      "explanation": "Der Bruttoangebotspreis ist der Angebotspreis mit Umsatzsteuer. Er ergibt sich aus dem Nettopreis und der darauf berechneten Steuer. Der Bruttobetrag zeigt, wie viel die Kundschaft laut Angebot insgesamt zahlen soll, bevor ein mögliches Skonto berücksichtigt wird."
+    },
+    "deklaratorische-auftragsbestaetigung": {
+      "example": "Hat Alster Cycling das Angebot rechtzeitig und unverändert angenommen, kann Emil die Vereinbarung schriftlich dokumentieren. Der Vertrag ist zu diesem Zeitpunkt bereits zustande gekommen.",
+      "explanation": "Eine deklaratorische Auftragsbestätigung hält fest, was bereits wirksam vereinbart ist. Der Vertrag besteht also schon, bevor diese Bestätigung verschickt wird. Die Nachricht hilft beiden Firmen, Angaben wie Modell, Preis und Lieferung später zu überprüfen."
+    },
+    "eigentumsverschaffung": {
+      "example": "Emil unterscheidet, wer die gelieferten Räder im Lager hat und wem sie rechtlich gehören. Bei einem Eigentumsvorbehalt sind beide Antworten bis zur Zahlung verschieden.",
+      "explanation": "Eigentum bedeutet, dass die Ware einer Person oder einem Unternehmen rechtlich gehört. Eigentumsverschaffung ist die Übertragung dieses Rechts auf den Käufer. Bei Waren geschieht das normalerweise durch Einigung und Übergabe. Ein vereinbarter Eigentumsvorbehalt kann die Übertragung bis zur Zahlung hinausschieben."
+    },
+    "eingangsbestaetigung": {
+      "example": "„Ihre Bestellung ist eingegangen. Wir prüfen die Lieferbedingungen.“ Mit diesem Wortlaut bestätigt Emil den Erhalt und kündigt eine weitere Prüfung an.",
+      "explanation": "Eine Eingangsbestätigung teilt mit, dass eine Nachricht oder Bestellung angekommen ist. Daraus folgt allein noch keine Zusage zur Lieferung. Prüfe bei einer solchen Nachricht den Text. Eine klare Annahme der Bestellung kann auch dann vorliegen, wenn die Überschrift „Eingangsbestätigung“ lautet."
+    },
+    "kaufpreiszahlung": {
+      "example": "Nach einem wirksamen Kaufvertrag bezahlt Alster Cycling die Rechnung für die Räder. Emil prüft dafür die vereinbarte Zahlungsfrist und einen möglichen Skontoabzug.",
+      "explanation": "Beim Kaufvertrag verpflichtet sich der Käufer, den vereinbarten Preis zu zahlen. Wann und wie viel er zahlt, ergibt sich aus dem Vertrag. Wenn ein Preisnachlass für schnelle Zahlung vereinbart ist, kann der Käufer ihn bei Einhaltung der Bedingungen abziehen."
+    },
+    "konstitutive-auftragsbestaetigung": {
+      "example": "Stellt Alster Cycling mit seiner Bestellung einen neuen Antrag, kann Global Bike diesen unverändert bestätigen. Dann entsteht der Vertrag durch diese Annahme.",
+      "explanation": "Eine konstitutive Auftragsbestätigung lässt den Vertrag erst entstehen. Das ist möglich, wenn die Kundenbestellung als verbindlicher Antrag vorliegt und die Bestätigung diesen Antrag rechtzeitig und ohne Änderung annimmt. Entscheidend ist, dass die Nachricht eine Zustimmung enthält."
+    },
+    "lieferfrist": {
+      "example": "Bei den 20 Rädern beginnt die vierzehntägige Lieferfrist in M2 mit dem Vertragsschluss. Emil braucht deshalb das Datum, an dem der Vertrag zustande kommt.",
+      "explanation": "Die Lieferfrist gibt an, bis wann der Verkäufer die Ware liefern muss. Für die Berechnung ist wichtig, wann die Frist beginnt. Als Beginn können die Parteien beispielsweise den Tag des Vertragsschlusses vereinbaren. Daraus ergibt sich der späteste Lieferzeitpunkt."
+    },
+    "mengenrabatt": {
+      "example": "Emil sucht in den Konditionen die Stufe für 20 Räder. Den passenden Rabattsatz wendet er in diesem Fall auf alle 20 Räder an.",
+      "explanation": "Ein Mengenrabatt ist ein Preisnachlass, der von der bestellten Stückzahl abhängt. Das Angebot kann dafür mehrere Mengenstufen nennen. Ab einer bestimmten Anzahl gilt dann der jeweilige Rabattsatz. Die Bedingungen zeigen auch, ob der Nachlass für alle Stücke gilt."
+    },
+    "nettoangebotspreis": {
+      "example": "Emil rechnet zuerst den Listenwert der 20 Räder aus und zieht den Mengenrabatt ab. Der verbleibende Betrag ist der Nettoangebotspreis.",
+      "explanation": "Der Nettoangebotspreis ist der Preis des Angebots ohne Umsatzsteuer. Für die Rechnung ziehst du fest vereinbarte Nachlässe, etwa einen Mengenrabatt, vom Listenwert ab. Ein bedingter Nachlass wie Skonto hängt dagegen davon ab, wann der Käufer später bezahlt."
+    },
+    "neuer-antrag": {
+      "example": "Verlangt Alster Cycling verbindlich eine kürzere Lieferfrist, muss Global Bike diesen neuen Vorschlag noch annehmen. Emil prüft dazu, wann die Räder bereitstehen.",
+      "explanation": "Ein neuer Antrag ist ein eigener Vorschlag für einen Vertrag. Er kann zum Beispiel entstehen, wenn die Antwort auf ein Angebot andere verbindliche Bedingungen nennt. Erst wenn die andere Partei den neuen Vorschlag wirksam annimmt, entsteht der Vertrag zu diesen Bedingungen."
+    },
+    "skonto": {
+      "example": "M2 erlaubt Alster Cycling 2 Prozent Skonto bei rechtzeitiger Zahlung. Der Händler prüft deshalb vor der Überweisung die vereinbarte Skontofrist.",
+      "explanation": "Skonto ist ein Preisnachlass, den der Käufer bei schneller Zahlung abziehen darf. Voraussetzung ist, dass Skonto vereinbart wurde und die Zahlung innerhalb der Skontofrist erfolgt. Nach Ablauf dieser kürzeren Frist ist der Abzug in der Regel nicht mehr möglich."
+    },
+    "uebergabe": {
+      "example": "Global Bike liefert die Räder an Alster Cycling. Das Team nimmt sie im Laden an und kann sie dort ins Lager bringen.",
+      "explanation": "Bei der Übergabe erhält der Käufer die Ware so, dass er tatsächlich über sie verfügen kann. Er bekommt also Besitz an der Ware, zum Beispiel indem er sie übernimmt. Eigentum und Besitz sind zwei verschiedene Dinge und können zu unterschiedlichen Zeitpunkten übergehen."
+    },
+    "umsatzsteuer": {
+      "example": "Wenn der Nettobetrag beispielhaft 1.000 Euro beträgt, ergeben 19 Prozent Umsatzsteuer 190 Euro. Global Bike addiert die 190 Euro zum Nettopreis.",
+      "explanation": "Bei einem steuerpflichtigen Verkauf berechnet der Betrieb die Umsatzsteuer auf den Nettopreis. In Deutschland gibt es verschiedene Steuersätze. Für die angebotenen Räder nennt die Kalkulation 19 Prozent. Die Umsatzsteuer wird zum Nettobetrag addiert und ist im Bruttobetrag enthalten."
+    },
+    "willenserklaerung": {
+      "example": "Alster Cycling bittet zunächst um ein Angebot für 20 Räder. Emil prüft später an der nächsten Nachricht, wozu der Händler sich verbindlich erklären möchte.",
+      "explanation": "Mit einer Willenserklärung zeigt jemand, dass eine bestimmte rechtliche Wirkung eintreten soll, etwa ein Vertrag. Dafür sind der Inhalt und die Umstände der Nachricht wichtig. Eine E-Mail kann einen verbindlichen Vorschlag enthalten oder lediglich um Auskunft bitten."
+    },
+    "zahlungsziel": {
+      "example": "Laut M2 gilt für Alster Cycling ohne Skonto ein Zahlungsziel von 30 Tagen ab Rechnungsdatum. Für den Skontoabzug gilt eine eigene Frist.",
+      "explanation": "Das Zahlungsziel sagt, bis wann eine Rechnung bezahlt werden muss. Die Frist kann zum Beispiel ab dem Rechnungsdatum laufen. Gibt es zusätzlich Skonto, ist dessen Frist meist kürzer. Bis zum normalen Zahlungsziel muss dann der volle Rechnungsbetrag bezahlt werden."
+    },
+    "zugang": {
+      "example": "Im Fall gilt der 3. Februar 2027 als Zugangsdatum des Angebots. Emil unterscheidet dieses Datum davon, wann Global Bike das Angebot abgeschickt hat.",
+      "explanation": "Eine Nachricht geht zu, sobald sie in den Empfangsbereich der anderen Seite gelangt und dort unter normalen Umständen gelesen werden kann. Wann sie tatsächlich gelesen wird, ist dafür nicht entscheidend. Beim Versand liegen das Abschicken und der Zugang häufig zu verschiedenen Zeiten."
+    }
+  },
+  "LF02/LS05": {
+    "angebot": {
+      "example": "Jan schaut in das Angebot zu KA2601. Die Frist im Angebot zeigt ihm, bis wann Alster Cycling es annehmen konnte.",
+      "explanation": "Ein Angebot nennt die Bedingungen, unter denen ein Unternehmen verkaufen möchte. Dazu gehören die Ware, die Menge, der Preis und oft ein Liefertermin. Ein verbindliches Angebot kann der Kunde innerhalb der angegebenen Frist annehmen. An den Bedingungen erkennt man, was genau angeboten wird."
+    },
+    "auftragsbestaetigung": {
+      "example": "Drahtesel fragt wegen der Helme nach. Jan liest in der Auftragsbestätigung nach, welche Menge der Verkäufer bestätigt hat.",
+      "explanation": "Eine Auftragsbestätigung ist eine Nachricht des Verkäufers zur Bestellung. Sie hält zum Beispiel die Menge, den Preis und die Lieferung fest. Der Kunde kann diese Angaben mit seiner Bestellung vergleichen. Bei Abweichungen sollten beide Seiten klären, was vereinbart ist."
+    },
+    "ausgangsrechnung": {
+      "example": "Global Bike stellt VeloDOM die Rechnung RE-2603 aus. Emma kann dort den Nettobetrag, die Steuer und den Gesamtbetrag ablesen.",
+      "explanation": "Die Ausgangsrechnung ist die Rechnung, die ein Unternehmen an seinen Kunden schickt. Sie nennt die abgerechneten Waren oder Leistungen und den zu zahlenden Betrag. Darauf stehen auch Angaben zur Steuer und oft die Zahlungsfrist. Der Begriff bezieht sich auf die Sicht des Verkäufers."
+    },
+    "kommissionierung": {
+      "example": "Für KA2602 stellt das Lager die Helme zusammen. Jan gleicht die dafür erfasste Menge mit der bestellten Menge ab.",
+      "explanation": "Bei der Kommissionierung holen Mitarbeitende die für einen Auftrag benötigten Artikel aus dem Lager. Sie prüfen Artikelnummer und Stückzahl und legen die Ware für den Versand bereit. Die vorbereitete Menge kann später mit dem Auftrag und der Lieferung verglichen werden."
+    },
+    "kundenanfrage": {
+      "example": "Alster Cycling möchte wissen, zu welchen Bedingungen Global Bike liefern kann. Die Anfrage ist der erste Beleg dieser Kette.",
+      "explanation": "Mit einer Kundenanfrage bittet ein Kunde um Informationen. Er möchte zum Beispiel wissen, wie viel eine Ware kostet oder wann sie geliefert werden kann. Mit der Anfrage zeigt er Interesse. Ob er tatsächlich bestellt, entscheidet er später."
+    },
+    "lieferschein": {
+      "example": "Bei der Rückfrage von Drahtesel zieht Jan den Lieferschein LS-2602 heran. Darin steht die erfasste Liefermenge der Helme.",
+      "explanation": "Der Lieferschein gehört zu einer Lieferung. Darauf stehen zum Beispiel die Artikel und die Anzahl der versandten Stücke. Beim Auspacken kann der Kunde prüfen, ob diese Angaben zur Ware passen. Den zu zahlenden Betrag findet er auf der Rechnung."
+    },
+    "offener-posten": {
+      "example": "Emma stellt fest, dass eine Überweisung kleiner ist als der Rechnungsbetrag. Sie prüft die Skontobedingung, bevor sie den Restbetrag einordnet.",
+      "explanation": "Ein offener Posten zeigt im Kundenkonto, welcher Betrag aus einer Rechnung noch nicht ausgeglichen ist. Die Buchhaltung ordnet eine Zahlung der passenden Rechnung zu. Bei einer Teilzahlung bleibt ein Rest offen, wenn für den Unterschied kein vereinbarter Abzug oder anderer Ausgleich vorliegt."
+    },
+    "rabatt": {
+      "example": "In der Auftragsbestätigung für die Luftpumpen steht ein Rabatt. Jan prüft, ob der Nachlass bei der Abrechnung vom richtigen Warenwert abgezogen wurde.",
+      "explanation": "Ein Rabatt ist ein Nachlass auf einen Preis. Bei einem prozentualen Rabatt berechnet man zuerst den entsprechenden Anteil am Ausgangspreis. Diesen Betrag zieht man dann ab. In Bestellung oder Angebot steht, für welche Ware und zu welchen Bedingungen der Rabatt gilt."
+    },
+    "sachliche-rechnungspruefung": {
+      "example": "Jan hält die Rechnung über die Helme neben Auftragsbestätigung und Lieferschein. Er prüft, ob alle drei Belege dieselben Mengen ausweisen.",
+      "explanation": "Bei der sachlichen Rechnungsprüfung vergleicht man die Rechnung mit dem, was vereinbart und geliefert wurde. Man prüft Artikel, Menge, Preis und mögliche Nachlässe. Dafür legt man passende Belege nebeneinander. So erkennt man auch Abweichungen in einer Rechnung, deren Beträge richtig addiert wurden."
+    },
+    "skonto": {
+      "example": "Für VeloDOM legt Emma die Zahlungsbedingung, das Empfangsdatum der Rechnung und den Zahlungstag nebeneinander. An diesen Angaben prüft sie den Abzug.",
+      "explanation": "Skonto ist ein Preisnachlass bei schneller Zahlung. Er gilt, wenn Verkäufer und Käufer ihn vereinbart haben und die Zahlung innerhalb der vorgesehenen Frist erfolgt. Die Zahlungsbedingung nennt den Prozentsatz und die Frist. Die Frist für Skonto kann kürzer sein als die allgemeine Zahlungsfrist."
+    },
+    "umsatzsteuer": {
+      "example": "Emma prüft in RE-2603, auf welchen Nettobetrag sich die 19 Prozent Umsatzsteuer beziehen. Dafür schaut sie auch auf den vereinbarten Rabatt.",
+      "explanation": "Die Umsatzsteuer ist eine Steuer auf viele Waren und Leistungen. Auf der Rechnung wird der Steuerbetrag zum Nettobetrag addiert. Das Ergebnis heißt Bruttobetrag. Wenn für die Ware ein Rabatt gilt, wird die Steuer in diesem Fall auf den niedrigeren Nettobetrag berechnet."
+    },
+    "vertriebsprozess": {
+      "example": "Bei Auftrag KA2601 folgt Jan den Belegnummern von der Anfrage bis zum Kontoauszug. So kann er den Ablauf auch später nachvollziehen.",
+      "explanation": "Der Vertriebsprozess umfasst die Schritte, mit denen ein Unternehmen etwas verkauft. Oft beginnt er mit einer Anfrage. Danach folgen zum Beispiel ein Angebot, eine Bestellung, die Lieferung und die Rechnung. Am Schluss prüft das Unternehmen, ob die Zahlung zur Rechnung passt."
+    }
+  },
+  "LF02/LS06A": {
+    "absoluter-zellbezug": {
+      "example": "Emmas Gesamtbetrag steht in D5. Mit =D2/$D$5 teilt sie einen Belegbetrag durch den Gesamtbetrag. Beim Kopieren bleibt der Bezug $D$5 erhalten.",
+      "explanation": "Ein absoluter Zellbezug hält fest, auf welche Zelle eine Formel verweist. Dafür schreibt man ein Dollarzeichen vor den Spaltenbuchstaben und vor die Zeilennummer. Beim Kopieren der Formel bleibt der Verweis gleich. Den Wert in der Zelle kann man weiterhin ändern."
+    },
+    "arbeitsmappe": {
+      "example": "Emma öffnet eine Datei und wechselt zwischen den Blättern für Post, Fristen, Kosten und Besprechung. Diese Blätter gehören zu derselben Arbeitsmappe.",
+      "explanation": "Eine Arbeitsmappe ist eine Excel-Datei. Sie enthält ein oder mehrere Arbeitsblätter mit Tabellen, Berechnungen oder Diagrammen. Die Blätter können sich aufeinander beziehen. So kann sich eine Übersicht automatisch ändern, wenn man auf einem anderen Blatt einen Betrag oder eine Frist aktualisiert."
+    },
+    "budgetauslastung": {
+      "example": "Angenommen, Emma hat 2.000 Euro netto ausgegeben. Bezogen auf 2.500 Euro netto wären das 80 Prozent Budgetauslastung.",
+      "explanation": "Die Budgetauslastung zeigt, wie viel vom eingeplanten Geld ausgegeben wurde. Dazu teilt man die Ausgaben durch das Budget und zeigt das Ergebnis als Prozentwert an. Bei 100 Prozent ist das Budget ausgeschöpft. Ein höherer Wert zeigt, dass die Ausgaben das Budget übersteigen."
+    },
+    "datenreihe": {
+      "example": "Emma kann die Büroausgaben von Januar bis Juni als eine Datenreihe darstellen. Die Linie zeigt, in welchen Monaten die Ausgaben höher lagen.",
+      "explanation": "Eine Datenreihe ist eine Gruppe von Werten, die ein Diagramm gemeinsam darstellt. Dazu gehören beispielsweise die Monatskosten einer Kategorie. In einem Liniendiagramm verbindet eine Linie die Punkte derselben Reihe. Ein Diagramm kann auch mehrere Reihen mit eigenen Beschriftungen enthalten."
+    },
+    "druckbereich": {
+      "example": "Emma setzt den Druckbereich auf ihre Besprechungsübersicht. Die Rohdaten, die sie auswertet, wählt sie für diese Ausgabe nicht mit aus.",
+      "explanation": "Der Druckbereich legt fest, welche Zellen eines Arbeitsblatts ausgegeben werden. Excel druckt dann nur den ausgewählten Teil. Dabei beeinflussen auch Papierformat und Seiteneinstellungen, ob alles auf eine Seite passt. Der Ausdruck sollte trotz Anpassung lesbar bleiben."
+    },
+    "druckvorschau": {
+      "example": "In der Druckvorschau sieht Emma, ob die Tabelle und das Diagramm zusammen lesbar auf der geplanten Besprechungsseite erscheinen.",
+      "explanation": "Die Druckvorschau zeigt, wie das Arbeitsblatt mit den aktuellen Einstellungen auf Papier oder im PDF aussehen würde. Dort sieht man die Zahl der Seiten und die Seitenumbrüche. Vor der Ausgabe kann man noch Schriftgröße, Ausschnitt oder Ausrichtung der Seite prüfen."
+    },
+    "filtern": {
+      "example": "Emma filtert die Terminliste auf offene Vorgänge. Nach dem Aufheben des Filters erscheinen die erledigten Vorgänge wieder.",
+      "explanation": "Beim Filtern legt man fest, welche Zeilen einer Tabelle angezeigt werden. Die anderen Zeilen werden vorübergehend ausgeblendet. Sie bleiben Teil der Tabelle. Eine Formel wie SUMME kann deshalb auch ausgeblendete Werte berücksichtigen, wenn sie im gewählten Bereich liegen."
+    },
+    "formel": {
+      "example": "Steht die Menge in B2 und der Einzelpreis in C2, liefert =B2*C2 die Kosten für diesen Beleg. Das Sternchen bedeutet „mal“.",
+      "explanation": "Eine Excel-Formel sagt, wie ein Wert berechnet wird. Sie beginnt mit einem Gleichheitszeichen. Danach können zum Beispiel Zahlen, Zelladressen und Rechenzeichen stehen. Wenn sich ein Wert in einer verwendeten Zelle ändert, berechnet Excel das Ergebnis erneut."
+    },
+    "max": {
+      "example": "Emma betrachtet als Übung drei Kostenbeträge von 40, 15 und 60 Euro. MAX liefert ihr 60 Euro als höchsten Betrag.",
+      "explanation": "MAX ist eine Excel-Funktion. Sie gibt die größte Zahl aus dem angegebenen Bereich zurück. Damit kann man zum Beispiel den höchsten Betrag in einer Kostenliste finden. Die zugehörige Kostenart liest man anschließend in der passenden Zeile ab."
+    },
+    "min": {
+      "example": "In einer kurzen Übung mit Belegbeträgen von 40, 15 und 60 Euro liefert MIN den Betrag von 15 Euro.",
+      "explanation": "MIN ist eine Excel-Funktion. Sie gibt die kleinste Zahl aus dem angegebenen Bereich zurück. Wenn dieser Wert in mehreren Zellen vorkommt, zeigt die Funktion immer denselben kleinsten Wert. Welche Belege dazu gehören, sieht man in den Zeilen der Tabelle."
+    },
+    "mittelwert": {
+      "example": "Aus drei Belegbeträgen von 20, 40 und 60 Euro ergibt sich ein durchschnittlicher Betrag von 40 Euro je Beleg.",
+      "explanation": "MITTELWERT berechnet in Excel den Durchschnitt der angegebenen Zahlen. Dafür addiert Excel die Zahlen und teilt die Summe durch ihre Anzahl. Wenn der Bereich die Beträge der Belege enthält, bezieht sich das Ergebnis auf diese Belege."
+    },
+    "rangfolge": {
+      "example": "Betragen vier Kostenposten zum Beispiel 90, 70, 70 und 40 Euro, lauten ihre Plätze bei RANG.GLEICH 1, 2, 2 und 4.",
+      "explanation": "Eine Rangfolge ordnet Werte nach ihrer Größe und vergibt Plätze. In einer absteigenden Rangfolge erhält der größte Wert Rang 1. Bei der Excel-Funktion RANG.GLEICH teilen sich gleich hohe Werte denselben Platz. Danach wird der entsprechend belegte Platz übersprungen."
+    },
+    "relativer-zellbezug": {
+      "example": "Emmas Kostenformel =B2*C2 wird eine Zeile tiefer zu =B3*C3. So verwendet jede Kostenzeile ihre eigene Menge und ihren eigenen Einzelpreis.",
+      "explanation": "Ein relativer Zellbezug verweist auf eine Zelle, zum Beispiel B2. Excel passt diesen Verweis an, wenn man die Formel in eine andere Zelle kopiert. Beim Kopieren um eine Zeile nach unten steigt die Zeilennummer ebenfalls um eins."
+    },
+    "restbudget": {
+      "example": "Wären vom Halbjahresbudget von 2.500 Euro netto bereits 2.000 Euro netto ausgegeben, hätte Emma noch 500 Euro zur Verfügung.",
+      "explanation": "Das Restbudget zeigt, wie viel vom eingeplanten Geld übrig ist. Dazu zieht man die tatsächlichen Ausgaben vom Budget ab. Beide Beträge müssen auf derselben Grundlage berechnet sein. Wird das Ergebnis kleiner als null, sind die Ausgaben höher als das Budget."
+    },
+    "sortieren": {
+      "example": "Emma sortiert die gesamte Kostenliste vom höchsten zum niedrigsten Betrag. Ganz oben sieht sie den größten Betrag mit der dazugehörigen Belegnummer.",
+      "explanation": "Beim Sortieren ändert Excel die Reihenfolge der Zeilen nach einer Regel. Die Liste kann zum Beispiel nach Datum oder Betrag geordnet werden. Dabei müssen alle Angaben eines Eintrags gemeinsam verschoben werden. Sonst könnten Belegnummer und Betrag zu unterschiedlichen Vorgängen gehören."
+    },
+    "stichtag": {
+      "example": "Emmas Stichtag ist der 1. Juli 2027. Eine offene Frist, die am 30. Juni endete, hat die Verwaltung zu diesem Zeitpunkt bereits versäumt.",
+      "explanation": "Der Stichtag ist das feste Datum, zu dem man einen Stand beurteilt. Bei einer offenen Frist vergleicht man das Fristende mit diesem Datum. Liegt das Fristende davor, ist der Vorgang am Stichtag überfällig. Am Stichtag selbst endet die Frist an diesem Tag."
+    },
+    "summe": {
+      "example": "Mit =SUMME(D2:D5) addiert Emma die Belegbeträge aus vier Zeilen. Sie erhält einen Gesamtbetrag für diesen Ausschnitt der Liste.",
+      "explanation": "SUMME ist eine Excel-Funktion. Sie zählt die Zahlen zusammen, die man in der Formel angibt. Ein Doppelpunkt zwischen zwei Zelladressen bezeichnet einen zusammenhängenden Bereich. In der Kostenübersicht kann man so mehrere Belegbeträge in einem Schritt addieren."
+    },
+    "vorgangskennzeichen": {
+      "example": "Emma findet zu einem Posteintrag die zugehörige Frist. Sie sucht in beiden Listen nach dem gleichen Vorgangskennzeichen.",
+      "explanation": "Ein Vorgangskennzeichen ist eine eindeutige Nummer oder ein Kürzel für einen Fall. Es steht auf den Einträgen, die zu diesem Fall gehören. So lassen sich Angaben aus mehreren Listen zuordnen, auch wenn dort jeweils ein anderer Teil des Falls beschrieben ist."
+    },
+    "zelladresse": {
+      "example": "Wenn ein Kostenbetrag in D5 steht, findet Emma ihn in der Spalte D und in der fünften Zeile.",
+      "explanation": "Die Zelladresse zeigt, wo eine Zelle auf einem Arbeitsblatt liegt. Sie besteht aus dem Buchstaben der Spalte und der Nummer der Zeile. Mit einer Adresse kann man den Inhalt einer Zelle in einer Formel verwenden oder einem Kollegen die genaue Stelle nennen."
+    },
+    "zellwert": {
+      "example": "In Emmas Budgetübersicht ist der Wert 0,8 gespeichert. Stellt sie das Format auf Prozent, zeigt Excel dafür 80 Prozent an.",
+      "explanation": "Der Zellwert ist der Inhalt einer Zelle oder das Ergebnis ihrer Formel. Excel kann denselben Wert in verschiedenen Formaten anzeigen, etwa als Dezimalzahl oder Prozentwert. Das Format ändert die Darstellung. Wenn eine Formel mit der Zelle rechnet, verwendet sie den zugrunde liegenden Wert."
+    }
+  },
+  "LF02/LS06B": {
+    "angebot": {
+      "example": "Global Bike legt für Bavaria Bikes ein Angebot über Wasserflaschen an. Der Anfragebeleg aus demselben Vorgang dient als Vorlage.",
+      "explanation": "Mit einem Angebot nennt der Vertrieb die Bedingungen für einen möglichen Verkauf. Im SAP-Angebot stehen zum Beispiel Artikel, Menge, Preis und Lieferbedingungen. Der Vertrieb kann ein Angebot mit Bezug zu einer vorhandenen Anfrage anlegen. So bleibt die Verbindung zwischen beiden Belegen sichtbar."
+    },
+    "belegfluss": {
+      "example": "Bei Bavaria Bikes vergleichst du den Verkaufslaufzettel mit dem Belegfluss. So findest du die Lieferung und die Rechnung zum Kundenauftrag.",
+      "explanation": "Der Belegfluss zeigt in SAP, welche Belege zu einem Geschäftsvorgang gehören. Jeder Schritt kann mit seinem Vorgänger oder Nachfolger verbunden sein. Die verknüpften Nummern helfen, von einem Auftrag zur Lieferung und Rechnung zu wechseln. Man sieht auch, welche Belege schon vorhanden sind."
+    },
+    "faktura": {
+      "example": "Für Alster Cycling wird die Faktura auf Grundlage der gebuchten Lieferung erstellt. So lässt sich die Rechnung den Fahrradcomputern aus diesem Auftrag zuordnen.",
+      "explanation": "Faktura heißt in SAP der Beleg, mit dem eine Lieferung oder Leistung abgerechnet wird. Daraus geht hervor, was der Kunde zahlen soll. Die Faktura wird hier mit Bezug zur gebuchten Lieferung erstellt. Der Zahlbetrag wird in der Buchhaltung als Forderung erfasst."
+    },
+    "kommissionierung": {
+      "example": "Beim Auftrag von Drahtesel stellt das Lager die Verbandskästen bereit. Der Versand vergleicht die bereitgestellte Menge mit der Menge im Lieferbeleg.",
+      "explanation": "Beim Kommissionieren stellen Lagermitarbeitende die Ware zusammen, die in einer Lieferung enthalten sein soll. Sie wählen den richtigen Artikel und zählen die benötigten Stücke. Im SAP-Schulungssystem wird die bereitgestellte Menge erfasst. Diese Menge ist die Grundlage für den nächsten Schritt im Versand."
+    },
+    "kundenanfrage": {
+      "example": "Bavaria Bikes fragt bei Global Bike nach 100 Wasserflaschen. Der Vertrieb erfasst dazu einen Anfragebeleg.",
+      "explanation": "Eine Kundenanfrage zeigt, welche Informationen ein Kunde benötigt. Er fragt zum Beispiel nach Preis, Menge und Liefertermin. Der Vertrieb kann die Angaben im SAP-Schulungssystem als Anfrage erfassen und später für ein Angebot nutzen. Aus einer Anfrage entsteht noch keine Bestellung."
+    },
+    "kundenauftrag": {
+      "example": "Für Bavaria Bikes wird die Bestellung über die Wasserflaschen als Kundenauftrag erfasst. Der Versand kann darauf später die Lieferung anlegen.",
+      "explanation": "Ein Kundenauftrag ist ein Beleg, in dem der Vertrieb die Bestellung des Kunden in SAP festhält. Er enthält Artikel, Mengen, Preise und Termine. Versand und Buchhaltung können sich in späteren Schritten auf diesen Beleg beziehen. Die Kundenbestellung und der SAP-Auftrag haben jeweils eigene Nummern."
+    },
+    "kundenreferenz": {
+      "example": "Bei Alster Cycling wird die Bestellnummer aus der Kundenbestellung als Kundenreferenz erfasst. Sie hilft dabei, die Bestellung wiederzufinden.",
+      "explanation": "Die Kundenreferenz ist eine Kennung des Kunden, häufig seine eigene Bestellnummer. Der Verkäufer überträgt diese Kennung in den Kundenauftrag. So können beide Seiten bei Rückfragen dieselbe Bestellung finden. SAP vergibt zusätzlich eine eigene Nummer für den internen Auftragsbeleg."
+    },
+    "offener-posten": {
+      "example": "Für Alster Cycling vergleicht die Buchhaltung Zahlung und offenen Posten. Die Buchung soll den richtigen Rechnungsbetrag im Kundenkonto ausgleichen.",
+      "explanation": "Ein offener Posten ist in diesem Verkaufsvorgang ein Rechnungsbetrag, den der Kunde noch schuldet. In SAP sieht die Buchhaltung, welche Rechnung noch offen ist. Beim Buchen ordnet sie die Zahlung der passenden Rechnung zu. Ist der Betrag vollständig ausgeglichen, bleibt daraus kein offener Posten mehr."
+    },
+    "sparte": {
+      "example": "In den drei Fällen für Bavaria Bikes, Drahtesel und Alster Cycling ist für die Sparte jeweils ZU vorgegeben.",
+      "explanation": "Eine Sparte fasst Waren oder Leistungen zu einem Produktbereich zusammen. In SAP wird der Produktbereich mit einem Kürzel gekennzeichnet. Die Sparte ist eine der Angaben, mit denen ein Unternehmen den Verkauf in SAP ordnet. Sie kann bei unterschiedlichen Kunden gleich sein."
+    },
+    "verkaufsorganisation": {
+      "example": "Der Fall Bavaria Bikes gehört in die Verkaufsorganisation DS01. Für Drahtesel und Alster Cycling ist DN01 vorgesehen.",
+      "explanation": "Eine Verkaufsorganisation ist ein Teil des Unternehmens, der für bestimmte Verkäufe zuständig ist. Sie hilft in SAP, einen Vertriebsbeleg dem richtigen Bereich zuzuordnen. Unternehmen verwenden dafür Kürzel. Welches Kürzel zum Auftrag passt, steht in den Vorgaben für den Fall."
+    },
+    "vertriebsweg": {
+      "example": "In den Vorgaben steht für Bavaria Bikes der Vertriebsweg EH. Drahtesel und Alster Cycling bearbeitest du dagegen mit dem Kürzel GH.",
+      "explanation": "Der Vertriebsweg zeigt, über welche Art des Verkaufs ein Unternehmen seine Waren anbietet. Einzelhandel und Großhandel können zum Beispiel eigene Vertriebswege sein. SAP speichert den Weg als Kürzel im Vertriebsbeleg. Das richtige Kürzel gehört zu den Vorgaben des Falls."
+    },
+    "warenausgang": {
+      "example": "Sobald die Ware für Drahtesel zusammengestellt ist, wird der Warenausgang im vorgesehenen Werk Hamburg HH01 gebucht.",
+      "explanation": "Beim Warenausgang verlässt Ware das Lager. Mit der Buchung hält SAP fest, welche Menge für die Lieferung entnommen wurde. Dadurch sinkt der Bestand im zugehörigen Lager. Die Buchung bestätigt den Versand im System und folgt in diesem Ablauf auf die Kommissionierung."
+    }
+  },
+  "LF02/LS07": {
+    "angebotsbezug": {
+      "example": "Im Fall HOLZER gehört das Angebot zum anschließenden Kundenauftrag. Fahrrad Glocke bestellt direkt. Für diesen Fall gibt es kein früheres Angebot zum Verknüpfen.",
+      "explanation": "Ein Kundenauftrag mit Angebotsbezug verweist auf ein früheres SAP-Angebot. Beim Anlegen werden Angaben wie Ware und Menge aus dem Angebot übernommen. Der Vertrieb gleicht diese Angaben mit der Bestellung des Kunden ab. Im Belegfluss kann man den Zusammenhang zwischen Angebot und Auftrag sehen."
+    },
+    "bestellentwicklung": {
+      "example": "Zur Bestellung bei Cologne Bike vergleichst du die Bestellentwicklung mit deinem Laufzettel. Die Nummern für Wareneingang und Rechnung müssen zum Einkaufsvorgang gehören.",
+      "explanation": "Die Bestellentwicklung zeigt in SAP, welche Belege nach einer Bestellung im Einkauf hinzugekommen sind. Dazu zählen zum Beispiel der Wareneingang und die Rechnung des Lieferanten. Über die Belegnummern kann man den Ablauf zur konkreten Einkaufsbestellung nachverfolgen."
+    },
+    "bestellung": {
+      "example": "Im HOLZER-Fall bestellt Global Bike 300 Satteltaschen bei Cologne Bike. Ein Teil der Menge ist für künftige Aufträge vorgesehen.",
+      "explanation": "Mit einer Bestellung sagt ein Käufer, welche Ware er zu welchen Bedingungen haben möchte. Eine Bestellung im SAP-Einkauf hält zum Beispiel Artikel, Anzahl, Liefertermin und Preis fest. Später lässt sich prüfen, ob die gelieferte Ware und die Rechnung zu dieser Bestellung passen."
+    },
+    "bevorratung": {
+      "example": "Global Bike bestellt im HOLZER-Fall mehr Satteltaschen als die Menge für den Kundenauftrag. Ein Teil der Bestellung dient daher dem Aufbau eines Vorrats.",
+      "explanation": "Bei der Bevorratung beschafft ein Unternehmen Ware für später. Es bestellt dafür mehr als die Menge, die sofort an einen Kunden geliefert werden soll. Die übrigen Stücke bleiben im Lager. Künftige Aufträge können aus diesem Vorrat bedient werden."
+    },
+    "eingangsrechnung": {
+      "example": "Global Bike erhält die Rechnung von Cologne Bike. Vor der Buchung legst du sie neben die Einkaufsbestellung und den erfassten Wareneingang.",
+      "explanation": "Eine Eingangsrechnung ist eine Rechnung, die ein Unternehmen von einem Lieferanten erhält. Aus ihr geht hervor, für welche Ware oder Leistung Geld verlangt wird. Vor der Zahlung vergleicht die Buchhaltung Artikel, Menge und Preis mit der Bestellung und der tatsächlich erfassten Lieferung."
+    },
+    "faktura": {
+      "example": "Bei Fahrrad Glocke sind die gelieferten 300 LED-Sets die Grundlage für die Faktura. Dabei gelten die geprüften Preise und Zahlungsbedingungen.",
+      "explanation": "Die Faktura ist der Beleg, mit dem der Vertrieb eine Lieferung oder Leistung in SAP abrechnet. Sie enthält die berechneten Artikel, Preise und den Betrag für den Kunden. In dieser Lernsituation bezieht sich die Faktura auf die gebuchte Lieferung. Die Zahlung wird später getrennt gebucht."
+    },
+    "fallfreigabe": {
+      "example": "Ein Lieferantenbeleg für den HOLZER-Fall enthält einen abweichenden Skontohinweis. Die Fallfreigabe in M2 legt fest, wie er im Schulungssystem behandelt wird.",
+      "explanation": "Eine Fallfreigabe ist hier eine bestätigte Vorgabe für einen Übungsfall. Sie legt fest, welche Angaben im SAP-Schulungssystem verwendet werden sollen. Das ist zum Beispiel wichtig, wenn in zwei Unterlagen unterschiedliche Termine oder Zahlungsbedingungen stehen. Die Fallfreigabe sagt, welcher Wert für die Bearbeitung gilt."
+    },
+    "fehlbedarf": {
+      "example": "Wären für HOLZER am Liefertermin 150 der benötigten 200 Satteltaschen verfügbar, läge der Fehlbedarf für diesen Auftrag bei 50 Stück.",
+      "explanation": "Der Fehlbedarf ist der Teil der benötigten Menge, der zum gewünschten Termin fehlt. Man vergleicht die benötigte Stückzahl mit der Menge, die zum Termin tatsächlich verfügbar ist. Fehlen Stücke, kann der Einkauf die Beschaffung prüfen oder der Vertrieb einen anderen Termin abstimmen."
+    },
+    "kommissionierung": {
+      "example": "Für HOLZER werden 200 Satteltaschen aus dem vorgesehenen Lagerort bereitgestellt. Die Stückzahl gehört zur Lieferung für diesen Kunden.",
+      "explanation": "Kommissionieren heißt, bestellte Ware für den Versand aus dem Lager zu holen. Mitarbeitende prüfen die Artikel und die Stückzahl und stellen die Waren zur Abholung bereit. Erst mit der folgenden Buchung des Warenausgangs wird hier die Entnahme im SAP-Bestand erfasst."
+    },
+    "kundenanfrage": {
+      "example": "HOLZER fragt nach einem Angebot für 200 Fahrradsatteltaschen. Bevor Global Bike einen Termin zusagt, prüft der Vertrieb die verfügbare Menge.",
+      "explanation": "Eine Kundenanfrage ist die Bitte um Informationen zu einer möglichen Bestellung. Der Kunde nennt seinen Bedarf und fragt zum Beispiel nach Preis oder Liefertermin. Der Vertrieb prüft, was machbar ist, und kann ein Angebot erstellen. Eine Anfrage verpflichtet den Kunden noch nicht zum Kauf."
+    },
+    "md04": {
+      "example": "Nach dem Erfassen des Kundenauftrags für HOLZER kontrollierst du in MD04, ob der Auftrag in der Anzeige für die Satteltaschen enthalten ist.",
+      "explanation": "MD04 ist eine SAP-Anzeige für Bestand und Bedarf eines Artikels in einem Werk. Sie zeigt zum Beispiel, welche Mengen vorhanden sind, wann neue Ware erwartet wird und welche Aufträge Ware benötigen. Die Angaben helfen bei der Prüfung, wie viel zum Liefertermin verfügbar sein kann."
+    },
+    "offener-posten": {
+      "example": "Nach der Buchung für Fahrrad Glocke prüfst du, ob der Zahlungseingang der richtigen Rechnung zugeordnet ist und ob ein Rest offen bleibt.",
+      "explanation": "Ein offener Posten ist ein noch nicht vollständig ausgeglichener Rechnungsbetrag auf einem Konto. Auf dem Kundenkonto zeigt er, was der Kunde noch schuldet. Auf dem Lieferantenkonto zeigt er, was das eigene Unternehmen noch zahlen muss. Beim Buchen ordnet die Buchhaltung die Zahlung dem passenden Posten zu."
+    },
+    "skonto": {
+      "example": "Fahrrad Glocke darf laut Vereinbarung 3 Prozent abziehen, wenn die Firma binnen 30 Tagen zahlt. Du prüfst die Voraussetzungen am Zahlungsbeleg.",
+      "explanation": "Skonto ist ein vereinbarter Nachlass, den man bei einer Zahlung innerhalb einer bestimmten Frist abziehen darf. Wie hoch der Nachlass ist und wann die kürzere Frist endet, steht in den Zahlungsbedingungen. Bei der Buchung werden der gezahlte Betrag und der berechtigte Abzug der Rechnung zugeordnet."
+    },
+    "verfuegbare-menge": {
+      "example": "Für die 200 Satteltaschen prüft der Vertrieb, wie viele Stücke zum vorgesehenen Termin im freigegebenen Werk für HOLZER zur Verfügung stehen.",
+      "explanation": "Die verfügbare Menge zeigt, wie viele Stücke eines Artikels zum gewünschten Termin genutzt werden können. Dazu betrachtet man den Bestand und Ware, die rechtzeitig eintrifft. Auch Stücke, die bis dahin für andere Aufträge gebraucht werden, sind zu berücksichtigen. Entscheidend sind das richtige Werk und der gewünschte Termin."
+    },
+    "vertriebsbelegfluss": {
+      "example": "Bei Fahrrad Glocke startet die Kette mit dem Kundenauftrag. Du verfolgst von dort die Vertriebsbelege bis zur Rechnung über die LED-Sets.",
+      "explanation": "Der Vertriebsbelegfluss zeigt, welche SAP-Belege zum selben Verkauf gehören. Je nach Fall beginnt die Kette mit einer Anfrage oder direkt mit dem Kundenauftrag. Danach kann man zum Beispiel zur Lieferung und zur Rechnung wechseln. Die Einkaufsbestellung hat eine eigene Belegübersicht."
+    },
+    "wareneingang": {
+      "example": "Wenn die Satteltaschen von Cologne Bike eintreffen, kontrollierst du Stückzahl und Werk. Danach prüfst du, wie viele Taschen im System verfügbar sind.",
+      "explanation": "Beim Wareneingang kommt Ware im Lager an. Die Mitarbeitenden prüfen die Lieferung und buchen die erhaltene Menge in SAP. Die Buchung erhöht den Bestand im angegebenen Lager. Der zugehörige Beleg zeigt später, welche Ware die Mitarbeitenden wann als eingegangen erfasst haben."
+    }
+  },
+  "LF03/LS01": {
+    "bestellkosten": {
+      "example": "In M1 entstehen pro Bestellung 20 Euro Bearbeitungskosten. Fünf Bestellungen kosten den Einkauf im Modell zusammen 100 Euro.",
+      "explanation": "Bestellkosten entstehen, wenn der Einkauf eine Bestellung vorbereitet und abwickelt. Dazu gehört zum Beispiel die Zeit für das Erfassen und Prüfen der Bestellung. Im Modell kostet jede Bestellung gleich viel. Mehr Bestellungen führen deshalb zu höheren Bestellkosten."
+    },
+    "bestellpunktverfahren": {
+      "example": "Wenn Global Bike vor dem Wochenende mehr Stück als geplant ausgibt, kann der Bestand früher auf 70 Stück sinken. Dann bestellt der Einkauf früher.",
+      "explanation": "Beim Bestellpunktverfahren beobachtet der Einkauf den Lagerbestand laufend. Er bestellt nach, sobald der Bestand den Meldebestand erreicht oder darunter fällt. Der Zeitpunkt hängt also davon ab, wie schnell die Ware aus dem Lager abgeht. Bei höherem Verbrauch wird eher bestellt."
+    },
+    "bestellrhythmusverfahren": {
+      "example": "Global Bike prüft in M2 alle zehn Tage. Am Prüftag bestellt der Einkauf die Menge, die zum Zielbestand von 170 Stück fehlt.",
+      "explanation": "Beim Bestellrhythmusverfahren prüft der Einkauf den Bestand in festen Zeitabständen. Am Prüftag berechnet er, wie viel Ware bis zum angestrebten Zielbestand fehlt. Die Menge je Bestellung kann sich ändern. Der Abstand zwischen den Prüfungen bleibt gleich."
+    },
+    "durchschnittlicher-lagerbestand": {
+      "example": "In M1 nimmt der Bestand nach einer Lieferung von 100 Stück gleichmäßig ab. Im Durchschnitt liegen 50 Stück im Lager.",
+      "explanation": "Der durchschnittliche Lagerbestand zeigt, wie viele Stück im Mittel im Lager liegen. Im vereinfachten Modell sinkt der Bestand zwischen zwei Lieferungen gleichmäßig bis auf null. Ohne Sicherheitsbestand entspricht der Durchschnitt dann der Hälfte der Liefermenge."
+    },
+    "jahresbedarf": {
+      "example": "Im Rechenbeispiel M1 braucht Global Bike 500 Stück im Jahr. Bei 100 Stück je Bestellung plant der Einkauf fünf Bestellungen.",
+      "explanation": "Der Jahresbedarf gibt an, wie viele Stück eines Artikels ein Betrieb in einem Jahr voraussichtlich braucht. Der Einkauf nutzt diese Zahl, um die Bestellungen über das Jahr zu planen. Für eine einzelne Bestellung kann die Menge kleiner sein."
+    },
+    "just-in-time": {
+      "example": "Wenn neue Teile genau am Montag für die Montage nötig wären, könnte Global Bike eine Anlieferung für Montagmorgen vereinbaren. Eine verspätete Lieferung könnte die Montage unterbrechen.",
+      "explanation": "Bei Just-in-time trifft die Ware möglichst kurz vor dem Einsatz im Betrieb ein. Dadurch braucht der Betrieb weniger Platz für Vorräte. Das klappt besonders gut, wenn der Bedarf planbar ist, die Lieferzeiten stimmen und Lieferant und Einkauf sich eng abstimmen."
+    },
+    "lagerhaltungskosten": {
+      "example": "Global Bike rechnet in M1 mit 2 Euro je Stück und Jahr. Bei im Schnitt 50 Stück ergibt das 100 Euro Lagerhaltungskosten.",
+      "explanation": "Lagerhaltungskosten entstehen, während Waren aufbewahrt werden. Beispiele sind Kosten für Lagerfläche und das Personal im Lager. Im Modell gibt es einen festen Betrag je Stück und Jahr. Für die Rechnung zählt, wie viele Stück im Durchschnitt im Lager liegen."
+    },
+    "lieferzeit": {
+      "example": "In M2 dauert eine Lieferung fünf Tage. Bei zehn verbrauchten Stück pro Tag braucht Global Bike während der Wartezeit 50 Stück.",
+      "explanation": "Die Lieferzeit beginnt mit der Bestellung und endet mit dem Eingang der Ware. Während der Wartezeit braucht der Betrieb weiter Ware aus dem Lager. Je länger die Lieferung dauert, desto mehr Stück müssen bei gleichem Verbrauch vorrätig sein."
+    },
+    "meldebestand": {
+      "example": "In M2 braucht Global Bike während der Lieferzeit 50 Stück. Mit 20 Stück Sicherheitsbestand bestellt der Einkauf bei 70 Stück nach.",
+      "explanation": "Der Meldebestand ist die Grenze für eine neue Bestellung. Er setzt sich im einfachen Modell aus dem Verbrauch während der Lieferzeit und dem Sicherheitsbestand zusammen. Sobald der Lagerbestand diese Grenze erreicht oder unterschreitet, bestellt der Einkauf nach."
+    },
+    "optimale-bestellmenge": {
+      "example": "In M1 vergleicht Global Bike Bestellungen mit 50, 100 und 200 Stück. 100 Stück ergeben in diesem Modell die niedrigsten Jahreskosten.",
+      "explanation": "Die optimale Bestellmenge ist die günstigste Menge für eine einzelne Bestellung im Rechenmodell. Bestellt der Einkauf kleine Mengen, muss er öfter bestellen. Bei großen Bestellungen liegt mehr Ware im Lager. Die optimale Menge hält die Summe aus Bestellkosten und Lagerhaltungskosten möglichst klein."
+    },
+    "sicherheitsbestand": {
+      "example": "In M2 hält Global Bike 20 Stück als Reserve vor. Sie können zum Beispiel zwei Tage mit je zehn Stück Mehrverbrauch abdecken.",
+      "explanation": "Der Sicherheitsbestand ist eine zusätzliche Menge im Lager. Sie hilft, wenn der Betrieb plötzlich mehr Ware braucht oder die Lieferung später eintrifft. Wie groß die Reserve sein soll, hängt von den erwarteten Schwankungen beim Verbrauch und bei der Lieferung ab."
+    },
+    "zielbestand": {
+      "example": "In M2 liegt der Zielbestand bei 170 Stück. Sind 60 Stück im Lager und keine Bestellungen offen, bestellt Global Bike 110 Stück.",
+      "explanation": "Der Zielbestand ist die Menge, auf die der Einkauf am Prüftag rechnerisch auffüllen möchte. Sie deckt den Verbrauch bis zur nächsten Prüfung und während der Lieferzeit. Dazu kommt eine Reserve. Für die Bestellung zieht der Einkauf den aktuellen Bestand und rechtzeitig eintreffende Lieferungen ab."
+    }
+  },
+  "LF03/LS02": {
+    "a-gueter": {
+      "example": "In der Excel-Auswertung M3 gehört ein Artikel mit einem kumulierten Anteil von 72 Prozent zur Klasse A. Ali Gül könnte seinen Bestand häufiger prüfen.",
+      "explanation": "A-Güter stehen in der Gruppe mit dem höchsten Anteil am gesamten Verbrauchswert. Oft sind es wenige Artikel, die einen großen Teil des Wertes ausmachen. Der Einkauf kann diese Artikel häufiger kontrollieren. Für die Einteilung gelten die Grenzen, die in der Aufgabe vorgegeben sind."
+    },
+    "abc-analyse": {
+      "example": "Ali Gül vergleicht mit der ABC-Analyse fünf Übungsartikel. Das Ergebnis hilft ihm zu entscheiden, bei welchen Artikeln sich eine genauere Lagerkontrolle lohnt.",
+      "explanation": "Die ABC-Analyse teilt Artikel in drei Gruppen ein. In dieser Lernsituation zählt, wie viel Euro die verbrauchten Artikel im Jahr wert sind. Zuerst ordnest du sie nach diesem Wert. Dann berechnest du ihre Anteile und nutzt festgelegte Grenzen für A, B und C."
+    },
+    "b-gueter": {
+      "example": "Bei einem kumulierten Anteil von rund 85,51 Prozent ordnet Global Bike den Artikel im Übungsdatensatz der Klasse B zu.",
+      "explanation": "B-Güter stehen in der mittleren Gruppe der ABC-Analyse. Sie werden nach den festgelegten Grenzen zugeordnet. Weil ihr Anteil am Verbrauchswert zwischen den anderen Gruppen liegt, kann der Betrieb ihren Bestand zum Beispiel in regelmäßigen Abständen kontrollieren."
+    },
+    "c-gueter": {
+      "example": "Ein günstiges Kleinteil in Klasse C kann eine ganze Auslieferung aufhalten, wenn es fehlt. Ali Gül prüft deshalb auch bei C-Gütern das Lieferrisiko.",
+      "explanation": "C-Güter tragen vergleichsweise wenig zum gesamten Verbrauchswert bei. Sie stehen nach der Sortierung am Ende der ABC-Tabelle. Der Betrieb kann für sie einfachere Regeln nutzen. Entscheidend bleibt auch, welche Folgen es hätte, wenn ein solcher Artikel plötzlich fehlt."
+    },
+    "eigenlagerung": {
+      "example": "Wenn Global Bike das Lager in Hamburg selbst betreibt, entscheidet das Lagerteam, wo es häufig benötigte Artikel ablegt und wie oft es sie zählt.",
+      "explanation": "Bei der Eigenlagerung kümmert sich der Betrieb selbst um seine Ware. Er legt fest, wo Artikel liegen, wer sie prüft und wie sie versendet werden. Dafür braucht er geeignete Räume und Personal. Die Kosten für diese Arbeit trägt der Betrieb selbst."
+    },
+    "fremdlagerung": {
+      "example": "Wenn Global Bike bei Platzmangel einen Lagerdienst beauftragt, könnte dieser einen Teil der Ware aufnehmen. Ali Gül würde die Lieferabläufe mit ihm vereinbaren.",
+      "explanation": "Bei der Fremdlagerung beauftragt ein Betrieb eine andere Firma mit der Lagerung. Diese Firma übernimmt vereinbarte Aufgaben, etwa die Annahme der Ware oder den Versand. Der Betrieb bezahlt dafür und muss sich mit der anderen Firma abstimmen, etwa über Lieferzeiten und Bestände."
+    },
+    "jahresverbrauch": {
+      "example": "Im Datensatz M3/M8 steht für Artikel C ein Jahresverbrauch von 300 Stück. Die Zahl kommt in die Excel-Spalte für die verbrauchte Menge.",
+      "explanation": "Der Jahresverbrauch zeigt, wie viele Stück eines Artikels im Laufe eines Jahres verbraucht werden. Je nach Betrieb zählen dazu zum Beispiel verkaufte Stücke oder Teile, die in der Produktion verwendet wurden. Zusammen mit dem Stückpreis ergibt die Menge den jährlichen Verbrauchswert."
+    },
+    "kumulierter-anteil": {
+      "example": "Wenn zwei Artikel im Beispiel 60 und 20 Prozent ausmachen, zeigt die erste Zeile 60 Prozent und die zweite Zeile bereits 80 Prozent.",
+      "explanation": "Der kumulierte Anteil ist die laufende Summe der Prozentanteile. Zu jedem Artikel addierst du die Anteile aller Artikel, die in der sortierten Tabelle darüber stehen. Ganz unten ergeben die Anteile zusammen 100 Prozent. Kleine Abweichungen können durch Rundung entstehen."
+    },
+    "lagerhaltung": {
+      "example": "Ali Gül organisiert das Lager in Hamburg. Dort hält Global Bike Ware bereit, um Kunden im Nordwesten aus dem vorhandenen Bestand beliefern zu können.",
+      "explanation": "Bei der Lagerhaltung bewahrt ein Betrieb Waren auf, bis er sie für die Produktion oder den Verkauf braucht. Dazu gehört auch zu wissen, wie viel Ware da ist und wo sie liegt. Ein Vorrat kann Wartezeiten für Kunden verkürzen."
+    },
+    "lagerkosten": {
+      "example": "Für die Entscheidung vergleicht Ali Gül die Kosten eigener Lagerplätze mit dem Preis, den ein externer Lagerdienst für dieselben Leistungen verlangt.",
+      "explanation": "Lagerkosten sind die Ausgaben, die durch das Lagern von Ware entstehen. Im eigenen Lager zählen etwa Fläche, Geräte und Personal dazu. Bei der Fremdlagerung zahlt der Betrieb zum Beispiel für belegte Stellplätze oder für die Bearbeitung einer Auslieferung."
+    },
+    "lieferfaehigkeit": {
+      "example": "Ein Händler in Ostfriesland könnte kurzfristig Ersatzteile brauchen. Global Bike wäre lieferfähig, wenn das Lager in Hamburg die benötigte Menge zum vereinbarten Zeitpunkt bereitstellen kann.",
+      "explanation": "Lieferfähigkeit bedeutet, dass der Betrieb bestellte Ware rechtzeitig und in der benötigten Menge bereitstellen kann. Dazu muss er wissen, was im Lager liegt und wann neue Ware ankommt. Auch die Zusammenarbeit mit Lieferanten oder einem Lagerdienst beeinflusst, ob eine Lieferung pünktlich ist."
+    },
+    "stueckpreis": {
+      "example": "In M3/M8 kostet ein Stück von Artikel A 45 Euro. Für den Verbrauchswert rechnet Global Bike diesen Preis mal 120 Stück.",
+      "explanation": "Der Stückpreis ist der Preis für genau eine Einheit eines Artikels. In der ABC-Analyse wird dieser Preis für jedes Produkt mit der jährlich verbrauchten Menge multipliziert. Ein einzelner teurer Artikel hat deshalb bei wenigen Entnahmen möglicherweise einen kleinen Verbrauchswert."
+    },
+    "verbrauchswert": {
+      "example": "Für Artikel A rechnet Global Bike in M3/M8 mit 120 Stück pro Jahr zu je 45 Euro. Das ergibt einen Verbrauchswert von 5.400 Euro.",
+      "explanation": "Der Verbrauchswert zeigt in Euro, welchen Wert die verbrauchte Menge eines Artikels hat. Für ein Jahr rechnest du Jahresverbrauch mal Stückpreis. Der Wert kann auch bei einem günstigen Stück hoch sein, wenn der Betrieb davon sehr viele Stück braucht."
+    }
+  },
+  "LF03/LS03": {
+    "bestellung": {
+      "example": "Die Bestellung 4500001082 in M1 nennt 100 Verbandkästen. Laut Bestätigung soll Cologne Bike sie am 15. Juni liefern.",
+      "explanation": "Mit einer Bestellung teilt der Käufer mit, welche Ware er zu welchen Bedingungen kaufen will. In der Bestellung stehen Angaben wie Artikel, Stückzahl und Liefertermin. Der Einkauf kann diese Angaben später mit dem Vertrag und mit der tatsächlich gelieferten Ware vergleichen."
+    },
+    "ersatzlieferung": {
+      "example": "Schickt Cologne Bike acht neue Kästen im Tausch für die acht gerissenen, ist das eine Ersatzlieferung. Die fünf fehlenden Kästen sind separat nachzuliefern.",
+      "explanation": "Bei einer Ersatzlieferung stellt der Verkäufer mangelfreie Ware anstelle der beschädigten oder fehlerhaften Stücke bereit. Ausgetauscht werden die Stücke, die schon geliefert wurden. Eine Nachlieferung ist etwas anderes. Sie füllt Stücke auf, die bei der ersten Lieferung gefehlt haben."
+    },
+    "faelligkeit": {
+      "example": "Cologne Bike hat den 15. Juni als Liefertermin bestätigt. An diesem Tag ist die Lieferung von 100 Verbandkästen fällig.",
+      "explanation": "Mit der Fälligkeit ist der Zeitpunkt gemeint, ab dem eine Seite die vereinbarte Leistung verlangen kann. Beim Kauf kann das zum Beispiel der vereinbarte Liefertermin sein. Sobald die Lieferung fällig ist, kann der Käufer auf die Lieferung bestehen."
+    },
+    "lieferschein": {
+      "example": "Auf dem Lieferschein von Cologne Bike stehen 100 Verbandkästen. Elias Schmidt zählt beim Auspacken nur 95 Kästen und hält den Unterschied fest.",
+      "explanation": "Der Lieferschein begleitet eine Lieferung. Darin nennt der Lieferant zum Beispiel die Artikel und die Stückzahlen, die er nach seinen Angaben mitgeschickt hat. Im Lager zählt eine Person nach und vergleicht, ob die tatsächliche Lieferung mit diesen Angaben übereinstimmt."
+    },
+    "lieferverzug": {
+      "example": "Die Kästen waren für den 15. Juni zugesagt. Am 16. Juni fehlt die Ware. Global Bike prüft nun, ob Cologne Bike für die Verspätung verantwortlich ist.",
+      "explanation": "Lieferverzug hat mehrere Voraussetzungen. Die Ware ist fällig, aber noch nicht geliefert. Der Lieferant muss für die Verspätung verantwortlich sein. Meist ist auch eine Mahnung nötig. Bei einem festen Kalenderdatum kann sie entfallen. Fällig bedeutet hier, dass der Käufer die Lieferung bereits verlangen kann."
+    },
+    "mahnung": {
+      "example": "Global Bike kann Cologne Bike schriftlich zur Lieferung auffordern. Da der 15. Juni fest vereinbart war, prüft der Einkauf die Ausnahme von der Mahnung.",
+      "explanation": "Mit einer Mahnung fordert eine Seite die andere klar auf, eine bereits fällige Leistung zu erbringen. Beim Kauf kann der Käufer zum Beispiel die sofortige Lieferung verlangen. Eine Mahnung ist für Lieferverzug oft nötig. Das Gesetz erlaubt Ausnahmen, etwa bei einem fest vereinbarten Kalenderdatum."
+    },
+    "mengenabweichung": {
+      "example": "Cologne Bike sollte 100 Kästen liefern. Elias zählt 95. Es fehlen fünf Kästen. Acht der 95 gelieferten Kästen sind zusätzlich beschädigt.",
+      "explanation": "Eine Mengenabweichung liegt vor, wenn mehr oder weniger Ware eintrifft als vereinbart. Der Betrieb ermittelt sie, indem er die gelieferten Stücke zählt und die Zahl mit der Bestellung vergleicht. Schäden an bereits gelieferten Stücken hält er davon getrennt fest."
+    },
+    "minderung": {
+      "example": "Falls Cologne Bike einen Mangel trotz Gelegenheit nicht beseitigt und Global Bike die Ware behalten will, kann der Einkauf die Voraussetzungen für einen niedrigeren Preis prüfen.",
+      "explanation": "Bei einer Minderung sinkt der Kaufpreis, weil die Ware einen Mangel hat. Der Käufer behält die Ware und zahlt einen Preis, der dem geringeren Wert entspricht. Dafür müssen die gesetzlichen Voraussetzungen erfüllt sein. In der Regel hat der Verkäufer vorher die Gelegenheit, den Mangel zu beheben."
+    },
+    "nachbesserung": {
+      "example": "Cologne Bike könnte beschädigte Gehäuse an den bereits gelieferten Verbandkästen fachgerecht ersetzen. Die vorhandenen Kästen wären danach wieder so nutzbar wie vereinbart.",
+      "explanation": "Bei der Nachbesserung repariert der Verkäufer die bereits gelieferte Ware oder beseitigt den Mangel auf andere Weise. Der Käufer behält danach die reparierte Ware. Die Reparatur soll dafür sorgen, dass die Ware wieder die Anforderungen aus dem Kaufvertrag erfüllt."
+    },
+    "nacherfuellung": {
+      "example": "Global Bike könnte Cologne Bike bitten, die fünf fehlenden Kästen nachzuliefern. Für die acht beschädigten Kästen könnte Global Bike mangelfreie Kästen verlangen.",
+      "explanation": "Nacherfüllung bedeutet, dass der Verkäufer die Ware nachträglich so bereitstellt, wie sie geschuldet war. Er kann den Mangel beseitigen oder mangelfreie Ware liefern. Bei einer fehlenden Menge kann der Käufer die restlichen Stücke verlangen. In der Regel kommt die Nacherfüllung vor weiteren Rechten."
+    },
+    "nachfrist": {
+      "example": "Global Bike könnte Cologne Bike am 16. Juni eine angemessene Nachfrist setzen und eindeutig angeben, bis zu welchem Tag die Kästen eintreffen sollen.",
+      "explanation": "Eine Nachfrist ist zusätzliche Zeit, in der der Lieferant seine Leistung noch erbringen kann. Der Käufer sagt dabei klar, bis wann er die Leistung erwartet. Verstreicht die angemessene Nachfrist ohne Erfolg, können je nach Fall weitere Rechte entstehen, etwa der Rücktritt."
+    },
+    "offener-mangel": {
+      "example": "Elias Schmidt öffnet die Kartons und sieht acht gerissene Gehäuse. Die Risse sind ein offener Mangel, weil sie bei der üblichen Kontrolle erkennbar sind.",
+      "explanation": "Einen offenen Mangel kannst du bei einer üblichen, sorgfältigen Prüfung der Lieferung entdecken. Das muss nicht sofort beim ersten Blick auf den Karton sein. Auch beim Auspacken, Zählen oder bei einer einfachen Funktionsprüfung können offene Mängel auffallen."
+    },
+    "ruecktritt": {
+      "example": "Wenn Cologne Bike trotz angemessener Nachfrist keine vertragsgemäße Ware bereitstellt, kann der Einkauf von Global Bike prüfen, ob er vom Vertrag zurücktreten darf.",
+      "explanation": "Wer wirksam vom Kaufvertrag zurücktritt, macht den Kauf rückgängig. Der Käufer gibt bereits erhaltene Ware zurück und bekommt gezahltes Geld zurück. Meist muss er dem Verkäufer vorher eine angemessene Frist zur Lieferung oder zur Behebung des Mangels geben. Das Gesetz kennt Ausnahmen."
+    },
+    "ruegepflicht": {
+      "example": "Elias meldet die Schäden intern an Alexander Sahin. Für die Rüge muss Global Bike zusätzlich Cologne Bike über die fehlenden Kästen und die Risse informieren.",
+      "explanation": "Eine Rüge ist die Nachricht an den Verkäufer, dass die Ware einen Mangel hat. Bei einem Handelsgeschäft für beide Seiten muss der Käufer erkennbare Mängel ohne vermeidbare Verzögerung melden. Später entdeckte Mängel muss er nach der Entdeckung zügig melden. Eine Meldung im eigenen Betrieb allein reicht dafür nicht."
+    },
+    "sachmangel": {
+      "example": "Bei der Lieferung von Cologne Bike haben acht Kästen Risse. Außerdem fehlen fünf Kästen. Global Bike dokumentiert die Schäden und die fehlende Menge getrennt.",
+      "explanation": "Ein Sachmangel liegt vor, wenn die Ware nicht den vereinbarten oder gesetzlichen Anforderungen entspricht. Entscheidend ist ihr Zustand zu dem Zeitpunkt, ab dem der Käufer das Risiko für zufällige Schäden trägt. Das ist bei einer Übergabe oft deren Zeitpunkt. Auch zu wenig gelieferte Ware kann ein Sachmangel sein."
+    },
+    "soll-ist-vergleich": {
+      "example": "Das Soll für die Bestellung bei Cologne Bike sind 100 Verbandkästen. Tatsächlich kommen 95 Kästen an. In der Tabelle hält Elias die Abweichung von fünf Stück fest.",
+      "explanation": "Beim Soll-Ist-Vergleich stellst du gegenüber, was vereinbart war und was tatsächlich passiert ist. Das Soll steht zum Beispiel in der Bestellung. Das Ist findest du im Prüfbericht. Du kannst Termin, Artikel, Menge und Zustand der Ware einzeln vergleichen."
+    },
+    "untersuchungspflicht": {
+      "example": "Elias Schmidt untersucht die Lieferung im Hamburger Lager. Er öffnet die Kartons, zählt die Kästen und kontrolliert von außen sichtbare Schäden.",
+      "explanation": "Wenn der Kauf für beide Seiten ein Handelsgeschäft ist, muss der Käufer die gelieferte Ware zeitnah untersuchen. Die Prüfung soll ohne vermeidbare Verzögerung erfolgen, soweit das im üblichen Geschäftsbetrieb möglich ist. Wie der Käufer prüft, hängt von der Ware und dem Umfang der Lieferung ab."
+    },
+    "verdeckter-mangel": {
+      "example": "Würde bei einem zunächst unauffälligen Verbandkasten erst beim Gebrauch ein Fehler im Verschluss auffallen, könnte ein verdeckter Mangel vorliegen. Global Bike müsste ihn dann zügig melden.",
+      "explanation": "Ein verdeckter Mangel bleibt bei einer üblichen, sorgfältigen Prüfung beim Wareneingang unentdeckt. Er zeigt sich erst später, zum Beispiel bei der Nutzung. Wenn der Käufer ihn entdeckt, muss er ihn beim Handelskauf zwischen Kaufleuten ohne vermeidbare Verzögerung dem Verkäufer melden."
+    },
+    "vertretenmuessen": {
+      "example": "Cologne Bike meldet am 17. Juni einen internen Bearbeitungsfehler. Für Global Bike ist dieser Hinweis wichtig, um zu beurteilen, wer für die Verspätung verantwortlich ist.",
+      "explanation": "Wer etwas zu vertreten hat, ist dafür rechtlich verantwortlich. Das kann zum Beispiel der Fall sein, wenn die Person einen Fehler macht, den sie bei sorgfältiger Arbeit hätte vermeiden können. Ob der Lieferant verantwortlich ist, prüft der Einkauf anhand der Gründe für die Verspätung."
+    },
+    "wareneingang": {
+      "example": "Beim Wareneingang am 19. Juni zählt Elias Schmidt 95 Verbandkästen. Er stellt die acht beschädigten Kästen gesondert ab, fotografiert sie und informiert den Einkauf.",
+      "explanation": "Wareneingang ist der Schritt, bei dem der Betrieb eintreffende Ware annimmt und prüft. Das Lager vergleicht die Lieferung mit der Bestellung und dem Lieferschein. Mitarbeitende prüfen die Stückzahl und sichtbare Schäden und schreiben Auffälligkeiten in den Prüfbericht."
+    }
+  },
+  "LF06/Buero/LS09": {
+    "arbeitsschutz": {
+      "example": "Beim Rundgang im Hamburger Büro fällt ein Kabel quer über einem Laufweg auf. Global Bike kann es anders verlegen, damit niemand darüber stolpert.",
+      "explanation": "Arbeitsschutz umfasst Maßnahmen, die Menschen bei ihrer Arbeit vor Unfällen und gesundheitlichen Schäden schützen. Der Betrieb prüft, welche Gefahren an einem Arbeitsplatz auftreten, und sorgt für passende Lösungen. Dazu gehören im Büro zum Beispiel sichere Kabel, freie Wege und geeignete Beleuchtung."
+    },
+    "blickabstand": {
+      "example": "Bei der Rechnungsprüfung könnte Emma Fuchs den Bildschirm etwas weiter weg stellen und die Schrift vergrößern. So kann sie die Zahlen lesen, ohne sich vorzubeugen.",
+      "explanation": "Der Blickabstand ist die Entfernung zwischen den Augen und dem Bildschirm. Viele Menschen können bei etwa 50 bis 80 Zentimetern bequem lesen. Der passende Abstand hängt unter anderem von der Bildschirmgröße und davon ab, wie groß die Schrift eingestellt ist."
+    },
+    "bueroform": {
+      "example": "Jan Richter und Emma Fuchs überlegen, wie Mitarbeitende in Hamburg ungestört Rechnungen prüfen können und zugleich kurze Wege für Absprachen im Vertrieb haben.",
+      "explanation": "Die Büroform beschreibt, wie Arbeitsplätze und Räume in einem Betrieb angeordnet sind. Es gibt zum Beispiel Räume für eine Person, Räume für Teams und große offene Flächen. Welche Form passt, hängt von der Arbeit ab. Manche Aufgaben brauchen Ruhe, bei anderen hilft der schnelle Austausch."
+    },
+    "einzelbuero": {
+      "example": "Ein Einzelbüro wäre bei Global Bike ein möglicher Ort für vertrauliche Gespräche. Emma Fuchs könnte es auch für eine längere Rechnungsprüfung nutzen.",
+      "explanation": "Im Einzelbüro arbeitet eine Person allein in einem Raum. Die Tür kann geschlossen werden, etwa bei einem vertraulichen Gespräch. Der Raum bietet Ruhe für Aufgaben, die Konzentration brauchen. Für eine Absprache muss die Person andere Mitarbeitende gezielt aufsuchen oder anrufen."
+    },
+    "ergonomie": {
+      "example": "Emma Fuchs könnte den Stuhl so einstellen, dass ihre Füße flach auf dem Boden stehen. Dann prüft sie, ob sie den Bildschirm bequem lesen kann.",
+      "explanation": "Ergonomie bedeutet, die Arbeit so einzurichten, dass sie zu den Menschen passt. Dazu gehören die Möbel, das Licht, die Geräte und der Ablauf der Arbeit. Ein einstellbarer Stuhl, blendfreies Licht und der Wechsel zwischen Sitzen und Stehen können körperliche Belastungen verringern."
+    },
+    "fluchtweg": {
+      "example": "Wenn Kartons im gekennzeichneten Fluchtweg bei Global Bike stehen würden, müsste das Team sie wegräumen. Im Notfall darf nichts den Weg zum Ausgang versperren.",
+      "explanation": "Ein Fluchtweg ist ein gekennzeichneter Weg aus einem gefährdeten Bereich. Im Notfall zeigt er den Weg zum Ausgang oder in einen sicheren Bereich. Der Betrieb muss den Fluchtweg freihalten, damit alle ihn ohne Hindernisse benutzen können."
+    },
+    "grossraumbuero": {
+      "example": "Wenn Global Bike mehrere Abteilungen in einer großen offenen Fläche unterbringen würde, könnte ein abgetrennter Telefonraum die Arbeitsplätze für die Rechnungsprüfung ruhiger machen.",
+      "explanation": "Ein Großraumbüro ist eine große, meist offene Fläche mit vielen Arbeitsplätzen. Dort können mehrere Teams nah beieinander arbeiten. Geräusche und Bewegung fallen auf einer offenen Fläche schnell auf. Bereiche für Telefonate und leise Aufgaben können die Arbeit erleichtern."
+    },
+    "gruppenbuero": {
+      "example": "Arbeiten Vertrieb und Verwaltung bei Global Bike zusammen in einem Gruppenbüro, kann Emma kurze Rückfragen direkt klären. Laute Kundentelefonate können aber ihre Rechnungsprüfung erschweren.",
+      "explanation": "In einem Gruppenbüro arbeiten mehrere Personen in einem gemeinsamen Raum. Sie können sich bei kurzen Fragen direkt absprechen. Bearbeiten sie gleichzeitig unterschiedliche Aufgaben, können Gespräche und Telefonate stören. Absprachen über Ruhezeiten oder ein eigener Raum zum Telefonieren können helfen."
+    },
+    "kombibuero": {
+      "example": "Global Bike könnte die abgetrennten Räume für Rechnungsprüfung und Telefonate nutzen. Ein gemeinsamer Bereich könnte Platz für kurze Absprachen zwischen Verwaltung und Vertrieb bieten.",
+      "explanation": "Ein Kombibüro verbindet kleine, abgetrennte Arbeitsräume mit Flächen, die alle gemeinsam nutzen. In den kleinen Räumen kann man ruhig arbeiten. Auf den gemeinsamen Flächen kann man sich treffen, Informationen austauschen oder kurz etwas im Team besprechen."
+    },
+    "nachhaltigkeit": {
+      "example": "Die Hamburger Verwaltung könnte Rechnungen digital prüfen und nur bei Bedarf ausdrucken. So spart Global Bike Papier und braucht weniger Platz für Ausdrucke.",
+      "explanation": "Nachhaltig arbeiten heißt hier, Energie und Material bewusst zu nutzen und unnötigen Abfall zu vermeiden. Dinge sollen möglichst lange verwendbar bleiben. Das Büro kann zum Beispiel Geräte reparieren, wenig drucken und Licht oder Geräte ausschalten, wenn niemand sie braucht."
+    },
+    "raumakustik": {
+      "example": "Im Hamburger Büro stören Telefonate die Rechnungsprüfung. Ein eigener Telefonbereich oder schalldämpfende Flächen könnten helfen, damit Gespräche an den Schreibtischen weniger zu hören sind.",
+      "explanation": "Raumakustik beschreibt, wie Geräusche sich in einem Raum ausbreiten und wie lange man sie hört. Glatte Wände werfen Schall oft zurück. Geeignete Stoffe oder besondere Platten können einen Teil des Schalls aufnehmen. Getrennte Räume können laute und leise Arbeiten voneinander trennen."
+    }
+  },
+  "LF06/LS01": {
+    "gl-aktionsfläche": {
+      "example": "Block reserviert für die Frühjahrsaktion einen Bereich für Licht und Schlösser. Der Weg zur Werkstatt bleibt frei.",
+      "explanation": "Eine Aktionsfläche ist ein eigener Bereich im Laden für bestimmte Waren. Der Laden nutzt ihn für eine begrenzte Zeit. Die Kundschaft soll die Waren dort leicht entdecken. Die Fläche muss groß genug für Regale und freie Wege sein."
+    },
+    "gl-gondel": {
+      "example": "Die Bike Arena stellt Zubehör auf zwei Gondeln aus. Kundinnen und Kunden können jeweils an beiden langen Seiten Ware erreichen.",
+      "explanation": "Eine Gondel ist ein Regal, das frei im Laden steht. Die Kundschaft kommt von beiden gegenüberliegenden Seiten an die Ware. Beim Planen muss man also auf beiden Seiten genug Platz zum Stehen und Greifen lassen."
+    },
+    "gl-hauptanliegen": {
+      "example": "Ein Kunde fragt vor allem nach einem sicheren Schloss. Block zählt seine Anfrage zum Thema „Fahrrad sicher abstellen“.",
+      "explanation": "Das Hauptanliegen ist der wichtigste Wunsch in einer Anfrage. Eine Person kann mehrere Dinge erwähnen. In dieser Auswertung zählt jede Anfrage nur einmal. Das Team ordnet sie dem Thema zu, das für die Person am wichtigsten war."
+    },
+    "gl-maßstab": {
+      "example": "Beim Maßstab 1:20 entspricht 1 cm im Plan 20 cm im Laden. Ein 5 cm langer Strich steht also für 1 m.",
+      "explanation": "Ein Maßstab zeigt, wie viel kleiner ein Plan als der echte Raum ist. Das Verhältnis gilt für alle Längen im Plan gleich. Wer eine Strecke im Plan misst, kann damit die Länge im Laden ausrechnen."
+    },
+    "gl-nachfragebeleg": {
+      "example": "Block notiert neun Anfragen zum Thema Sichtbarkeit auf dem Arbeitsweg. Diese Einträge helfen bei der Auswahl der Waren für die Aktion.",
+      "explanation": "Ein Nachfragebeleg hält fest, was Kundinnen und Kunden suchen oder erfragen. Eine einzelne Frage kann schon ein Beleg sein. Aus mehreren Belegen kann das Team erkennen, welche Wünsche häufiger vorkommen. Eine Frage bedeutet noch keinen Kauf."
+    },
+    "gl-standortprofil": {
+      "example": "Für Block nennt das Standortprofil die persönliche Beratung. Es hält auch fest, dass der Weg zur Werkstatt frei bleiben muss.",
+      "explanation": "Ein Standortprofil sammelt die wichtigsten Informationen über einen Laden an einem bestimmten Ort. Dazu gehören die Kundschaft, die Art des Verkaufs und der vorhandene Platz. Mit den Angaben kann das Team zwei Läden gezielt vergleichen und die Aktion planen."
+    },
+    "gl-verkaufsform": {
+      "example": "Block berät beim Ausprobieren eines Lichtsets persönlich. Auf der Aktionsfläche der Bike Arena kann die Kundschaft die Ware selbst auswählen.",
+      "explanation": "Die Verkaufsform beschreibt, wie die Kundschaft im Laden an die Ware kommt. In manchen Bereichen zeigt eine Verkäuferin die Ware und erklärt sie. In anderen Bereichen sucht und nimmt die Kundschaft die Artikel selbst. Ein Laden kann beide Formen nutzen."
+    },
+    "gl-wünschenswerte-anforderung": {
+      "example": "Ein zusätzliches Schild wäre hilfreich. Wenn dafür kein Platz ist, kann das Team das Regal gut lesbar und direkt beschriften.",
+      "explanation": "Eine wünschenswerte Anforderung macht eine Lösung besser. Das Team berücksichtigt sie, wenn es genug Platz, Zeit oder Geld gibt. Bei einem Konflikt haben die Anforderungen Vorrang, die unbedingt eingehalten werden müssen."
+    },
+    "gl-zielgruppe": {
+      "example": "Die Bike Arena kann Familien ansprechen, die am Wochenende Radtouren machen. Für sie können Pumpen und Taschen besonders nützlich sein.",
+      "explanation": "Eine Zielgruppe ist eine Gruppe von Menschen, für die ein Angebot gedacht ist. Die Menschen in dieser Gruppe haben ähnliche Wünsche oder nutzen ein Produkt in ähnlichen Situationen. Das hilft dem Laden bei der Auswahl der Waren und der Werbung."
+    },
+    "gl-zwingende-anforderung": {
+      "example": "Bei Block muss der Weg zur Werkstatt frei bleiben. Wenn ein Regal in diesem Weg steht, muss es woanders hin.",
+      "explanation": "Eine zwingende Anforderung ist eine Vorgabe, die jede mögliche Lösung erfüllen muss. Prüft diese Vorgabe zuerst. Wenn ein Vorschlag sie verletzt, muss das Team den Vorschlag ändern. Andere Vorteile können die fehlende Voraussetzung nicht ausgleichen."
+    }
+  },
+  "LF06/LS02": {
+    "gl-aktionsplatz": {
+      "example": "Die Bike Arena hat sechs Plätze für die Aktion. Den siebten Platz nutzt der Laden für Artikel aus seinem eigenen Angebot.",
+      "explanation": "Ein Aktionsplatz ist eine nutzbare Stelle für Ware aus der Aktion. Auf der Fläche gibt es nur eine begrenzte Zahl solcher Plätze. Das Team zählt, wie viele Artikel es gleichzeitig zeigen kann. Zusätzliche Ware braucht auch einen freien Platz."
+    },
+    "gl-artikelkennung": {
+      "example": "P50 steht für die Minipumpe. Wenn ihr P50 in die Liste schreibt, kann die Bike Arena die Minipumpe von der Standpumpe unterscheiden.",
+      "explanation": "Eine Artikelkennung besteht aus Buchstaben, Zahlen oder beidem. Sie bezeichnet einen genauen Artikel im Katalog oder im System des Lagers. Ähnliche Waren können fast gleich heißen. Mit der Kennung kann das Team die richtige Ware finden und eindeutig bestellen."
+    },
+    "gl-beratungstagebuch": {
+      "example": "Block und die Bike Arena notieren Fragen nach Beleuchtung und Schlössern. In M1 seht ihr, wie oft die Themen in beiden Läden vorkommen.",
+      "explanation": "In einem Beratungstagebuch hält das Verkaufsteam Fragen und Wünsche aus Gesprächen fest. So bleiben die Informationen auch nach dem Gespräch verfügbar. Das Team kann die Einträge nach Themen sortieren und zählen. Die Zahlen zeigen, was sich die Kundschaft häufiger wünscht."
+    },
+    "gl-kernsortiment": {
+      "example": "Block und die Bike Arena bieten vier gemeinsame Artikel an. Diese vier gehören zum Kernsortiment, auch wenn beide Läden weitere Artikel auswählen.",
+      "explanation": "Zum Kernsortiment gehören die wichtigsten Waren eines Angebots. Die Kundschaft soll diese Waren verlässlich finden. Bei einer gemeinsamen Aktion einigen sich die Läden auf diese Artikel. Jeder Laden kann das Kernsortiment um weitere Waren ergänzen, die zu seinem Standort passen."
+    },
+    "gl-lieferbarkeit": {
+      "example": "Bei der Klingel K70 steht „ab Folgewoche“. Für den Start der Frühjahrsaktion braucht ihr daher einen Artikel, der schon zu diesem Termin geliefert werden kann.",
+      "explanation": "Die Lieferbarkeit zeigt, ob ein Betrieb einen Artikel beschaffen kann und wann er eintrifft. Für eine Verkaufsaktion kommt es auf den Starttermin an. Ein Artikel kann grundsätzlich verfügbar sein und trotzdem erst nach Beginn der Aktion im Laden eintreffen."
+    },
+    "gl-lokale-sortimentsergänzung": {
+      "example": "Wenn Kundinnen und Kunden bei Block häufig nach Schutz vor einem nassen Sattel fragen, kann Block einen Sattelüberzug zusätzlich anbieten.",
+      "explanation": "Eine lokale Sortimentsergänzung ist ein zusätzlicher Artikel für einen bestimmten Laden. Der Artikel gehört nicht zum gemeinsamen Angebot der anderen Läden. Das Team wählt ihn aus, weil die Kundschaft vor Ort einen Bedarf hat und der Laden dafür Platz hat."
+    },
+    "gl-nennung": {
+      "example": "Eine Kundin fragt in einem Gespräch nach einem Fahrradlicht und einem Schloss. Wenn beide Wünsche einzeln zählen, entstehen zwei Nennungen.",
+      "explanation": "Eine Nennung ist ein einzelner gezählter Wunsch in der Nachfrageübersicht. Eine Person kann in einem Gespräch mehrere Wünsche nennen. Je nach Regel für die Auswertung zählt das Team diese Wünsche einzeln. Deshalb kann es mehr Nennungen als Gespräche geben."
+    },
+    "gl-platzbedarf": {
+      "example": "In der Frühjahrsaktion braucht jeder gewählte Artikel einen Platz je Laden. Bei sechs freien Plätzen passen also höchstens sechs verschiedene Artikel.",
+      "explanation": "Der Platzbedarf zeigt, wie viel Raum ein Artikel in einem Regal oder auf einer Fläche braucht. Das Team kann den Platz in Zentimetern oder in Stellplätzen angeben. So lässt sich vor der Auswahl prüfen, wie viele Artikel der Laden ausstellen kann."
+    },
+    "gl-sortimentsbreite": {
+      "example": "Bietet Block Lampen, Schlösser und Taschen an, sind das drei Warengruppen. Zwei verschiedene Lampen zählen zusammen zur Warengruppe Beleuchtung.",
+      "explanation": "Die Sortimentsbreite zeigt, wie viele verschiedene Warengruppen ein Laden anbietet. Eine Warengruppe fasst Waren mit ähnlicher Verwendung zusammen. Mehrere Arten von Schlössern bilden zusammen immer noch eine Warengruppe. Wenn ein Laden eine neue Warengruppe aufnimmt, wird sein Sortiment breiter."
+    },
+    "gl-sortimentslücke": {
+      "example": "Mehrere Personen wollen ihren Sattel vor Regen schützen. Wenn Block keinen passenden Schutz anbietet, kann ein Sattelüberzug diese Lücke schließen.",
+      "explanation": "Eine Sortimentslücke entsteht, wenn Kundinnen und Kunden etwas suchen und der Laden dafür keinen passenden Artikel anbietet. Das Team kann die Lücke in Gesprächen erkennen. Es prüft dann, ob die Nachfrage die Aufnahme eines zusätzlichen Artikels sinnvoll macht."
+    }
+  },
+  "LF06/LS03": {
+    "gl-aktionsfläche": {
+      "example": "Bei Block steht Zubehör auf der Aktionsfläche. Die Kundschaft kann dort das Licht ansehen und weiterhin durch den Hauptdurchgang zur Werkstatt gelangen.",
+      "explanation": "Auf einer Aktionsfläche zeigt ein Laden besondere Waren für eine begrenzte Zeit. Beim Planen legt das Team fest, wo Regale und Vorführplätze stehen. Die Kundschaft soll die Waren gut erreichen können. Andere Bereiche des Ladens müssen zugänglich bleiben."
+    },
+    "gl-bedienseite": {
+      "example": "Am Rollregal von Block greift das Personal über die markierte lange Seite zu. Vor dieser Seite darf der Vorführtisch den Zugang nicht versperren.",
+      "explanation": "Die Bedienseite ist die Seite eines Regals oder Warenträgers, an der man die Ware ansieht und herausnimmt. Das kann eine bestimmte kurze oder lange Seite sein. Wer Regale aufstellt, lässt an dieser Seite genug Platz für Kundschaft oder Personal."
+    },
+    "gl-beratungstresen": {
+      "example": "Bei Block bleibt der Beratungstresen während der Aktion an seinem Platz. Eine Kundin mit ihrem Fahrrad soll ihn weiterhin erreichen können.",
+      "explanation": "Ein Beratungstresen ist eine Theke, an der das Verkaufsteam mit der Kundschaft spricht. Hier kann das Personal Fragen klären, Artikel zeigen oder Ware übergeben. Im Plan zeichnet das Team den Tresen ein und lässt einen freien Weg dorthin."
+    },
+    "gl-hauptdurchgang": {
+      "example": "Bei Block führt der Hauptdurchgang zur Werkstatt. Die Minipumpen stehen im Regal neben dem Weg, damit Fahrräder auf dem Weg genügend Platz haben.",
+      "explanation": "Der Hauptdurchgang ist der wichtigste Weg durch den Laden. Viele Personen nutzen ihn, um andere Bereiche zu erreichen. Er muss frei bleiben, auch wenn ein Laden zusätzliche Ware ausstellt. Das ist bei einem Fahrradladen wichtig, weil manche Menschen ihr Fahrrad schieben."
+    },
+    "gl-muster": {
+      "example": "Eine Kundin probiert bei Block einen Sattelüberzug am Vorführrad aus. Danach kann sie einen verpackten Überzug aus dem Regal kaufen.",
+      "explanation": "Ein Muster ist ein einzelnes Stück eines Artikels, das zum Anschauen oder Ausprobieren bereitliegt. Die Kundschaft kann damit Größe, Material oder Funktion prüfen. Die Ware zum Kauf kann verpackt im Regal bleiben. Das Verkaufsteam greift bei der Beratung schnell zum Muster."
+    },
+    "gl-regalzone": {
+      "example": "Block stellt schwere Bügelschlösser in das untere Regal. Leichte Produkte, die im Vorbeigehen auffallen sollen, können weiter oben stehen.",
+      "explanation": "Eine Regalzone ist ein Bereich in einer bestimmten Höhe im Regal. Ware in Augenhöhe fällt meist schnell auf. Schwere Ware in unteren Fächern gibt dem Regal mehr Stabilität. Das Team berücksichtigt auch, wie leicht Kundinnen und Kunden an die Waren kommen."
+    },
+    "gl-vorführmodell": {
+      "example": "Die Verkäuferin setzt am Ventil des Vorführrads eine Minipumpe an. Die Kundschaft sieht, wie die Pumpe gehalten und benutzt wird.",
+      "explanation": "Ein Vorführmodell ist ein Gegenstand, an dem das Verkaufsteam zeigt, wie ein Produkt benutzt wird. Das Modell kann der Artikel selbst sein oder ein anderer Gegenstand, an dem man seine Anwendung zeigt. Bei Fahrradzubehör kann dafür ein Fahrrad bereitstehen."
+    },
+    "gl-vorführplatz": {
+      "example": "Bei Block zeigt die Verkäuferin am Vorführrad, wie das Licht am Lenker befestigt wird. Andere Kundinnen und Kunden können währenddessen vorbeigehen.",
+      "explanation": "Am Vorführplatz zeigt das Personal, wie ein Artikel benutzt wird. Dort muss genug Platz für die Menschen und das Vorführmodell sein. Wenn ein Fahrrad zum Test bereitsteht, braucht es zusätzlichen Raum. Der Vorführplatz soll so liegen, dass der übrige Laden zugänglich bleibt."
+    },
+    "gl-warenplatz": {
+      "example": "Das Muster des Lichtsets liegt am Vorführplatz. Die verpackten Lichtsets für den Verkauf stehen an einem beschrifteten Warenplatz im Regal.",
+      "explanation": "Ein Warenplatz ist die feste Stelle, an der ein Artikel im Laden zum Kauf liegt. Wer den Platz kennt, kann die Ware leicht finden und nachfüllen. Ein Muster desselben Artikels kann an einer anderen Stelle liegen, etwa dort, wo das Personal es vorführt."
+    },
+    "gl-warenträger": {
+      "example": "Block kann leichte Zubehörpakete im Rollregal zeigen. Auf dem Tisch kann das Team ein einzelnes Muster zum Ausprobieren bereitlegen.",
+      "explanation": "Ein Warenträger ist eine Einrichtung, auf oder an der der Laden Artikel zeigt. Beispiele sind ein Regal, ein Tisch und ein Ständer. Das Team wählt den Warenträger nach Größe und Gewicht der Ware und nach dem verfügbaren Platz aus."
+    }
+  },
+  "LF06/LS04": {
+    "gl-bedienzone": {
+      "example": "Vor jeder langen Regalseite mit Ware lässt die Bike Arena 1,20 m Platz. Dort kann eine Person stehen und Angaben auf einer Packung lesen.",
+      "explanation": "Die Bedienzone ist der freie Platz direkt vor einem Regal oder einem anderen Warenträger. Die Kundschaft braucht diesen Platz zum Lesen, Vergleichen und Greifen. Das Team plant ihn zusätzlich zur Größe des Regals ein. Der übrige Weg im Laden soll weiterhin nutzbar sein."
+    },
+    "gl-gondel": {
+      "example": "Die Bike Arena zeigt Pumpen an einer langen Seite der Gondel. Auf der anderen langen Seite kann das Team weiteres Zubehör präsentieren.",
+      "explanation": "Eine Gondel ist ein Verkaufsregal, das frei im Raum steht. Ein Laden kann darauf Ware an beiden langen Seiten zeigen. Dadurch braucht das Regal von beiden Seiten einen Zugang. Außerdem muss dort Platz für Personen sein, die in Ruhe Produkte vergleichen."
+    },
+    "gl-kompatibilität": {
+      "example": "Die Minipumpe P50 passt unter anderem auf ein Autoventil. Prüft auf dem Produktblatt, welche anderen Ventile ihr mit dieser Pumpe nutzen könnt.",
+      "explanation": "Kompatibilität bedeutet, dass zwei Dinge zusammenpassen und wie vorgesehen arbeiten. Dafür müssen zum Beispiel Maße, Anschlüsse oder eine Befestigung stimmen. Für die Kundschaft helfen genaue Angaben auf einer Karte, weil man die Eignung eines Artikels oft nicht sofort erkennen kann."
+    },
+    "gl-kundenlauf": {
+      "example": "Viele Personen gehen in der Bike Arena vom Eingang zur Fahrradabteilung. Ein Schild auf diesem Weg kann auf die Zubehörfläche aufmerksam machen.",
+      "explanation": "Der Kundenlauf beschreibt die Wege, die viele Kundinnen und Kunden im Laden nehmen. Manche Wege sind häufiger als andere. Das Team kann beobachten, wo Personen entlanggehen oder abbiegen. So findet es gute Stellen für Hinweise und erkennt, wo ein Regal den Weg behindern könnte."
+    },
+    "gl-manometer": {
+      "example": "Die Standpumpe P51 hat ein Manometer. Wer den Druck beim Aufpumpen sehen möchte, findet diesen Unterschied zur Minipumpe auf der Produktkarte.",
+      "explanation": "Ein Manometer ist ein Gerät, das Druck misst und anzeigt. An einer Fahrradpumpe liest man darauf den Druck im Reifen ab. Die Anzeige nennt häufig die Einheit bar. Die Kundschaft kann damit prüfen, wie viel Luft noch in den Reifen gepumpt werden soll."
+    },
+    "gl-orientierungsschild": {
+      "example": "Ein Schild mit „Fahrradzubehör“ und einem Pfeil führt in der Bike Arena zur Aktionsfläche. Am Regal findet die Kundschaft weitere Angaben.",
+      "explanation": "Ein Orientierungsschild zeigt der Kundschaft, wo sie hinmuss. Es kann einen Namen, ein leicht verständliches Symbol oder einen Pfeil enthalten. Ein gutes Schild steht dort, wo Personen zwischen verschiedenen Wegen wählen. Seine Angaben sollen zur Beschriftung am Regal passen."
+    },
+    "gl-rahmengewinde": {
+      "example": "Der Flaschenhalter F60 braucht zwei Rahmengewinde im Abstand von 64 mm. Die Produktkarte hilft der Kundschaft, das vor dem Kauf zu prüfen.",
+      "explanation": "Ein Rahmengewinde ist ein Loch am Fahrradrahmen mit Rillen für eine passende Schraube. Mit den Schrauben kann man Zubehör am Fahrrad festmachen. Wer einen Halter auswählt, prüft die Zahl und den Abstand der Löcher. Diese Angaben müssen zum Halter passen."
+    },
+    "gl-selbstbedienung": {
+      "example": "Eine Kundin liest in der Bike Arena auf den Produktkarten, welche Pumpe zu ihrem Ventil passt. Sie nimmt die ausgewählte Pumpe selbst aus dem Regal.",
+      "explanation": "Bei der Selbstbedienung findet, vergleicht und nimmt die Kundschaft die Ware selbst aus dem Regal. Das Verkaufsteam muss die Artikel dafür sinnvoll ordnen und gut beschriften. So können Kundinnen und Kunden ihren Einkauf selbst erledigen und bei Bedarf trotzdem Hilfe bekommen."
+    },
+    "gl-vergleichsinformation": {
+      "example": "Die Kundenkarte für zwei Pumpen nennt bei jeder Pumpe die passenden Ventile. So kann die Kundschaft schnell sehen, welche Pumpe zum eigenen Fahrrad passt.",
+      "explanation": "Eine Vergleichsinformation ist eine Angabe, mit der man zwei oder mehr Artikel vergleichen kann. Dazu gehören Maß, Ausstattung oder Eignung für einen bestimmten Zweck. Der Vergleich fällt leichter, wenn für alle Artikel dieselben Merkmale angegeben sind und die Angaben gut lesbar nebeneinanderstehen."
+    },
+    "gl-warengruppe": {
+      "example": "Mini- und Standpumpen gehören in der Bike Arena zur Warengruppe Pumpen. Schlösser bilden daneben eine eigene Gruppe für die Sicherung des Fahrrads.",
+      "explanation": "Eine Warengruppe fasst mehrere Artikel nach einem gemeinsamen Merkmal zusammen. Die Artikel helfen der Kundschaft häufig bei derselben Aufgabe. Ein Laden kann sie nebeneinander zeigen. So finden Kundinnen und Kunden passende Waren leichter und können direkt zwischen ähnlichen Artikeln wählen."
+    }
+  },
+  "LF06/LS05": {
+    "gl-einsatztermin": {
+      "example": "Der Aufsteller soll ab Freitag am Eingang der Bike Arena stehen. Damit das klappt, bekommt die Druckerei die fertige Vorlage einige Tage vorher.",
+      "explanation": "Der Einsatztermin ist der Zeitpunkt, an dem die Kundschaft ein Werbemittel zum ersten Mal sehen oder erhalten soll. Der Laden plant dafür einen Tag oder eine Uhrzeit. Entwurf, Freigabe und Herstellung müssen vorher fertig sein. Der Einsatztermin hilft, diese Arbeitsschritte rechtzeitig einzuplanen."
+    },
+    "gl-erfolgskontrolle": {
+      "example": "Nach der Frühjahrsaktion vergleichen Block und Bike Arena ihre Verkaufszahlen mit den Zahlen der Vergleichswoche. So erkennen sie, ob die geplante Steigerung erreicht wurde.",
+      "explanation": "Bei einer Erfolgskontrolle prüft das Team, ob eine Aktion ihr Ziel erreicht hat. Dazu sammelt es die vorher festgelegten Zahlen oder Rückmeldungen. Dann vergleicht es die Ergebnisse mit dem Ziel. Die Ergebnisse können helfen, die nächste Aktion besser zu planen."
+    },
+    "gl-freigabefrist": {
+      "example": "Die Druckerei braucht die Freigabe für den Aufsteller am Mittwoch bis 16 Uhr. Bis dahin muss die Ladenleitung den Entwurf geprüft haben.",
+      "explanation": "Die Freigabefrist ist der letzte Zeitpunkt, bis zu dem eine zuständige Person einen Entwurf bestätigen muss. Erst dann darf die Werbung zum Beispiel in den Druck gehen. Wer die Frist einhält, lässt genug Zeit für die Herstellung und den Einsatz."
+    },
+    "gl-kennzahl": {
+      "example": "Block kann die Zahl der verkauften Stücke aus dem Aktionssortiment pro Woche ermitteln. Diese Kennzahl zeigt, wie viel Zubehör über die Ladentheke geht.",
+      "explanation": "Eine Kennzahl ist eine Zahl, die einen bestimmten Vorgang oder ein Ergebnis messbar macht. Das Team legt vorher fest, was es zählt und für welchen Zeitraum. Die Zahl lässt sich dann mit einem Ziel oder mit einer früheren Kennzahl vergleichen."
+    },
+    "gl-kooperative-werbung": {
+      "example": "Global Bike stellt Produktdaten und Entwürfe bereit. Block und Bike Arena prüfen ihre jeweilige Fassung und setzen die Werbung in ihren Läden ein.",
+      "explanation": "Bei kooperativer Werbung arbeiten zwei oder mehr Unternehmen zusammen. Sie vereinbaren, welche Kundschaft sie ansprechen und welche Botschaft sie vermitteln wollen. Die Beteiligten teilen die Aufgaben. So können sie auch unterschiedliche Werbeträger nutzen und trotzdem dieselbe Aktion bekannt machen."
+    },
+    "gl-vergleichswoche": {
+      "example": "In der Vergleichswoche verkauft Block 40 Stück an denselben Öffnungstagen wie in der Aktionswoche. Diese 40 Stück sind der Ausgangspunkt für Block.",
+      "explanation": "Die Vergleichswoche ist eine frühere Woche, deren Zahlen als Ausgangspunkt dienen. Sie soll der Aktionswoche möglichst ähnlich sein, etwa bei der Zahl der Öffnungstage. Für jede Woche betrachtet das Team dieselben Artikel. So lassen sich die Ergebnisse sinnvoller nebeneinanderstellen."
+    },
+    "gl-werbeplan": {
+      "example": "Der Werbeplan zeigt, wer den Newsletter für Block entwirft. Er hält auch fest, bis wann die Ladenleitung ihn freigibt und wann Block ihn verschickt.",
+      "explanation": "Ein Werbeplan zeigt, wie ein Team eine Werbung vorbereitet, einsetzt und prüft. Darin stehen das Ziel, die Zielgruppe und die geplanten Werbemittel. Der Plan hält auch fest, wer für die Aufgaben zuständig ist und wann die einzelnen Schritte fertig sein müssen."
+    },
+    "gl-werbeträger": {
+      "example": "Der E-Mail-Newsletter verbreitet den fertigen Werbetext von Block. In der Bike Arena zeigt der Aufsteller am Eingang das bedruckte Werbeschild.",
+      "explanation": "Der Werbeträger bringt die fertige Werbung zur Kundschaft. Das kann ein Kanal wie ein Newsletter oder ein Platz wie eine Fläche am Eingang sein. Ein Betrieb wählt den Träger danach aus, wo die Menschen aus seiner Zielgruppe die Werbung gut wahrnehmen können."
+    },
+    "gl-zuständigkeit": {
+      "example": "Block bereitet seinen Newsletter vor und verschickt ihn selbst. Global Bike liefert für die Werbung die Angaben zum Fahrradzubehör.",
+      "explanation": "Eine Zuständigkeit sagt, wer sich um einen bestimmten Arbeitsschritt kümmert. Das kann eine Person, ein Team oder ein Betrieb sein. Wenn die Zuständigkeiten klar sind, wissen alle, an wen sie sich bei Fragen wenden und wer Entscheidungen treffen darf."
+    },
+    "gl-überprüfbares-werbeziel": {
+      "example": "Block kann sich vornehmen, in der Aktionswoche mindestens 20 Prozent mehr Artikel aus dem Aktionssortiment zu verkaufen als in seiner Vergleichswoche.",
+      "explanation": "Ein überprüfbares Werbeziel sagt genau, welches Ergebnis eine Werbung erreichen soll. Es nennt eine Größe, die man messen kann, etwa die Zahl verkaufter Stücke. Dazu gehören ein Zielwert und ein Zeitraum. Hinterher kann das Team eindeutig prüfen, ob es das Ziel erreicht hat."
+    }
+  },
+  "LF06/LS06": {
+    "gl-aussagencheck": {
+      "example": "Der Entwurf nennt für die Minipumpe P50 eine Druckanzeige. Das Produktblatt zeigt, dass sie keine hat. Das Team streicht diese Aussage.",
+      "explanation": "Bei einem Aussagencheck prüft das Team, ob eine Aussage im Werbeentwurf stimmt. Es sucht dazu die passende Angabe in einer verlässlichen Quelle, etwa im Produktblatt. Dann entscheidet das Team, ob es die Aussage übernimmt, genauer formuliert oder ganz weglässt."
+    },
+    "gl-belegbare-produktaussage": {
+      "example": "Im Produktblatt der P50 steht ein Höchstdruck von 6 bar. Diese genaue Zahl kann ins Werbemittel übernommen werden.",
+      "explanation": "Eine belegbare Produktaussage beschreibt eine Eigenschaft, die das Team mit einer Quelle nachweisen kann. Die Quelle kann zum Beispiel ein geprüftes Produktblatt sein. Der Werbetext muss genauso genau sein wie die Quelle. Er darf die Angabe nicht zu einem größeren Versprechen machen."
+    },
+    "gl-betreffzeile": {
+      "example": "Im Newsletter von Block steht „Fahrradzubehör für den Frühling“ als Betreff. Die Kundschaft sieht das Thema schon in der Übersicht der E-Mails.",
+      "explanation": "Die Betreffzeile steht im Posteingang neben dem Namen des Absenders. Sie gibt einen kurzen Hinweis darauf, was in der E-Mail steht. Wer einen Newsletter schreibt, wählt klare und passende Wörter. Die Kundschaft soll den Inhalt schon vor dem Öffnen einschätzen können."
+    },
+    "gl-blickfang": {
+      "example": "Eine große Überschrift am Eingang der Bike Arena fällt beim Vorbeigehen auf. Darunter liest die Kundschaft, wo das Fahrradzubehör steht.",
+      "explanation": "Ein Blickfang ist der Teil einer Werbung, den Menschen meist zuerst sehen. Das kann ein großes Wort, ein Foto oder eine auffällige Farbe sein. Ein guter Blickfang lenkt die Aufmerksamkeit auf das Thema. Die übrigen Angaben sollen trotzdem gut lesbar bleiben."
+    },
+    "gl-handlungsaufforderung": {
+      "example": "„Lasst euch bei Block beraten“ nennt einen nächsten Schritt. Die Einladung kann im Newsletter nach den Informationen zur Frühjahrsaktion stehen.",
+      "explanation": "Eine Handlungsaufforderung sagt direkt, was die Kundschaft als Nächstes tun kann. Das kann ein Besuch im Laden, eine Beratung oder ein Blick auf ein Regal sein. Wenn die Aufforderung genau sagt, wo man hingehen soll, kann die Kundschaft leichter handeln."
+    },
+    "gl-lieferumfang": {
+      "example": "Zum Lichtset L10 gehören ein Ladekabel und Halterungen. Wer zum Laden ein Netzteil braucht, muss eines haben oder zusätzlich besorgen.",
+      "explanation": "Der Lieferumfang nennt alles, was bei einem Kauf im Preis enthalten ist und mitgegeben oder geliefert wird. Dazu können Zubehörteile gehören. Wenn die Kundschaft noch etwas Zusätzliches braucht, hilft eine klare Angabe. So weiß sie, welches Zubehör sie selbst besorgen muss."
+    },
+    "gl-produktblatt": {
+      "example": "Im Produktblatt der Minipumpe P50 stehen die passenden Ventile und der Höchstdruck. Block kann diese Angaben für einen Newsletter nutzen.",
+      "explanation": "Ein Produktblatt sammelt geprüfte Angaben zu einem bestimmten Artikel. Darin stehen zum Beispiel Maße, passende Anschlüsse und Teile, die beim Kauf enthalten sind. Das Verkaufsteam nutzt die Angaben zum Beraten. Das Werbeteam prüft damit, welche Aussagen es in der Werbung machen darf."
+    },
+    "gl-werbebotschaft": {
+      "example": "Block und Bike Arena werben beide mit Fahrradzubehör für den Frühjahrsstart. Block nutzt einen Newsletter, die Bike Arena ein Schild.",
+      "explanation": "Die Werbebotschaft ist der wichtigste Gedanke einer Werbung. Diesen Gedanken soll die Zielgruppe behalten, auch wenn sie nur kurz hinschaut. Bild und Text sollen dazu passen. Verschiedene Werbemittel können dieselbe Botschaft vermitteln und dafür jeweils andere Wörter oder Bilder nutzen."
+    },
+    "gl-werbemittel": {
+      "example": "Der gestaltete Beitrag von Block mit Bild und Text ist das Werbemittel. Der E-Mail-Newsletter bringt diesen Beitrag zur Kundschaft.",
+      "explanation": "Ein Werbemittel ist ein fertig gestaltetes Stück Werbung. Es kann einen Text, ein Bild oder einen Ton enthalten. Ein fertiger Werbebeitrag ist ein Werbemittel. Der Kanal, über den die Menschen den Beitrag sehen oder erhalten, heißt Werbeträger."
+    },
+    "gl-zielgruppe": {
+      "example": "Block möchte Menschen erreichen, die im Alltag Rad fahren. Für sie kann der Newsletter zeigen, wie sie ein Licht am eigenen Fahrrad ausprobieren.",
+      "explanation": "Die Zielgruppe besteht aus den Menschen, die eine Werbung erreichen soll. Das Team überlegt, was sie brauchen und in welchen Situationen sie ein Produkt nutzen. Danach wählt es verständliche Wörter, passende Bilder und einen Weg, die Menschen mit der Werbung zu erreichen."
+    }
+  },
+  "LF06/LS07": {
+    "gl-auffindbarkeit": {
+      "example": "In der Bike Arena soll eine Testperson vom Eingang zur Minipumpe gehen. Das Team beobachtet, ob der Pfeil auf dem Schild zum richtigen Regal führt.",
+      "explanation": "Auffindbarkeit beschreibt, wie leicht jemand eine Ware oder einen Ort findet. Beim Test startet eine Person zum Beispiel am Eingang. Das Team schaut, welchen Weg sie nimmt und welche Hinweise ihr helfen. Wenn die Person suchen oder nachfragen muss, kann das Team die Hinweise verbessern."
+    },
+    "gl-beobachtung": {
+      "example": "„Die Person hielt vor dem ersten Regal an und ging dann zurück“ beschreibt, was passierte. „Sie hat das Schild übersehen“ wäre eine mögliche Erklärung.",
+      "explanation": "Eine Beobachtung hält fest, was jemand im Test tatsächlich sieht oder hört. Das Team schreibt genaue Schritte oder Worte auf. Vermutungen über Gründe sind ein eigener Teil der Auswertung. So können andere später prüfen, ob dieselbe Beobachtung auch eine andere Erklärung zulässt."
+    },
+    "gl-fundstelle": {
+      "example": "Die Testperson findet die Minipumpe am Wandregal in Reihe 2. Das Team schreibt diesen Platz als Fundstelle ins Protokoll.",
+      "explanation": "Die Fundstelle ist der genaue Ort, an dem die Testperson den gesuchten Artikel findet. Im Testprotokoll nennt ihr das Regal oder einen anderen gut erkennbaren Platz. Eine genaue Fundstelle hilft beim Prüfen, ob der Weg zum vorgesehenen Verkaufsplatz geführt hat."
+    },
+    "gl-neutrale-testanleitung": {
+      "example": "„Du möchtest die Minipumpe P50 kaufen. Zeig mir deinen Weg.“ So kann die Person selbst entscheiden, welchem Schild sie folgt.",
+      "explanation": "Eine neutrale Testanleitung sagt, wo der Test beginnt und was die Person erreichen soll. Sie verrät den Weg oder die Lösung nicht. So erkennt das Team, welche Hinweise im Laden die Testperson selbst findet und wo sie ohne Hilfe unsicher wird."
+    },
+    "gl-praxistest": {
+      "example": "Eine Testperson liest das Eingangsschild der Bike Arena und sucht die Minipumpe. Wenn sie am falschen Regal landet, prüft das Team die Wegweiser.",
+      "explanation": "Ein Praxistest ist eine Probe unter möglichst ähnlichen Bedingungen wie später im Alltag. Eine Testperson nutzt die Werbung oder sucht einen Artikel so, wie Kundinnen und Kunden es auch tun würden. Das Team hält fest, was klappt. Es kann den Entwurf vor der Freigabe ändern."
+    },
+    "gl-testprotokoll": {
+      "example": "Das Team notiert in M5, wo die Suche begonnen hat und an welchem Regal die Pumpe gefunden wurde. Es hält auch Rückfragen der Testperson fest.",
+      "explanation": "Ein Testprotokoll ist eine schriftliche Übersicht über den Ablauf eines Tests. Das Team hält die Aufgabe, die Schritte der Testperson und die Ergebnisse fest. Es schreibt auch auf, was es wegen der Beobachtungen ändern möchte. So bleiben die Änderungen später nachvollziehbar."
+    },
+    "gl-verständlichkeit": {
+      "example": "Eine Testperson liest den Newsletter von Block und erklärt, welches Zubehör beworben wird. Sie beschreibt auch, wo sie sich dazu beraten lassen kann.",
+      "explanation": "Verständlichkeit zeigt, wie leicht jemand eine Information richtig erfassen kann. Eine Werbung ist verständlich, wenn die Zielgruppe erkennt, was angeboten wird und was sie als Nächstes tun kann. Das Team kann dies prüfen, indem eine Testperson die Werbung mit eigenen Worten erklärt."
+    },
+    "gl-vorführmuster": {
+      "example": "Am Beratungsplatz zeigt Block, wie man das Lichtset am Lenker befestigt. Kundinnen und Kunden finden die verpackten Lichtsets am Warenplatz im Regal.",
+      "explanation": "Ein Vorführmuster ist ein einzelnes Stück eines Artikels, das zum Zeigen oder Ausprobieren bereitliegt. Das Verkaufsteam kann daran erklären, wie das Produkt funktioniert. Für den Verkauf stehen meist weitere Exemplare an einem festen Warenplatz. Das Muster kann an einem eigenen Beratungsplatz liegen."
+    },
+    "gl-werbebotschaft": {
+      "example": "Nach dem Lesen des Schildes erklärt die Testperson, dass es Fahrradzubehör für den Frühling gibt. Das Team vergleicht ihre Antwort mit der geplanten Botschaft.",
+      "explanation": "Die Werbebotschaft ist die Aussage, an die sich die Kundschaft nach dem Lesen erinnern soll. Sie kann ein Angebot oder einen Vorteil nennen. Im Test prüft ihr, ob die Person dieselbe Aussage verstanden hat. Dazu lasst ihr sie die Werbung selbst erklären."
+    },
+    "gl-werbeentwurf": {
+      "example": "Im Entwurf des Eingangsschildes verweist ein Text auf die grüne Markierung. Wenn Testpersonen sie nicht finden, kann das Team den Hinweis genauer machen.",
+      "explanation": "Ein Werbeentwurf ist eine Fassung der Werbung, an der das Team noch arbeiten kann. Darin stehen zum Beispiel der geplante Text, das Bild und der vorgesehene Platz. Das Team kann den Entwurf vor der Freigabe testen. Danach ändert es unklare Angaben oder unpassende Hinweise."
+    }
+  },
+  "LF06/LS08": {
+    "gl-absatzmenge": {
+      "example": "In M2 seht ihr, wie viele Minipumpen P50 Block und die Bike Arena in der Aktionswoche jeweils verkauft haben.",
+      "explanation": "Die Absatzmenge zählt, wie viele Stücke eines Artikels oder einer Gruppe von Artikeln verkauft wurden. Das Team legt dafür einen Zeitraum fest, etwa eine Woche. Mit der Zahl kann es verschiedene Wochen vergleichen. Sie sagt noch nichts darüber aus, wie viel Geld der Laden eingenommen hat."
+    },
+    "gl-aktionssortiment": {
+      "example": "Bei Block besteht das Aktionssortiment aus den vier gemeinsamen Artikeln und dem Sattelüberzug R40. Die übrige Ware im Laden gehört zur normalen Auswahl.",
+      "explanation": "Das Aktionssortiment umfasst alle Artikel, die ein Laden für eine bestimmte Verkaufsaktion anbietet. Ein Teil der Artikel kann in beiden Läden gleich sein. Jeder Laden kann zusätzlich Ware für die eigene Kundschaft aufnehmen. Das Team betrachtet bei der Auswertung alle Artikel, die zur Aktion gehören."
+    },
+    "gl-begründete-empfehlung": {
+      "example": "Bei Fragen zur passenden Rahmengröße empfehlt ihr eine zusätzliche Angabe an der Tasche. Als Grund nennt ihr die Rückmeldung der Kundschaft.",
+      "explanation": "Eine begründete Empfehlung verbindet einen Vorschlag mit einer verständlichen Erklärung. Das Team nennt eine konkrete Änderung und zeigt, worauf es sich stützt. Dafür eignen sich Zahlen, Beobachtungen oder Rückmeldungen aus dem Fall. So können andere den Vorschlag prüfen und eine Entscheidung dazu treffen."
+    },
+    "gl-kernsortiment": {
+      "example": "Die Minipumpe P50 gehört zu den vier gemeinsamen Artikeln. Ihr könnt ihre Verkäufe bei Block und in der Bike Arena anhand derselben Artikelkennung vergleichen.",
+      "explanation": "Im Kernsortiment stehen die wichtigsten Artikel eines Angebots. Die Kundschaft soll diese Waren verlässlich finden können. Bei einer gemeinsamen Aktion kann dieses Sortiment in mehreren Läden gleich sein. Artikel, die nur ein Laden zusätzlich anbietet, gehören zum örtlichen Zusatz und nicht zum Kernsortiment."
+    },
+    "gl-kundenrückmeldung": {
+      "example": "Eine Person sagt, dass ihr beim Vergleich der Taschen eine Angabe zur Rahmengröße gefehlt hat. Das Team prüft daraufhin die Produktkarte.",
+      "explanation": "Eine Kundenrückmeldung ist eine Aussage aus der Kundschaft über das Angebot, den Laden oder die Werbung. Sie kann zeigen, was gut funktioniert hat oder was unklar war. Das Team nutzt die Rückmeldung zusammen mit weiteren Hinweisen. Eine einzelne Meinung steht nicht automatisch für alle Kundinnen und Kunden."
+    },
+    "gl-lokale-sortimentsergänzung": {
+      "example": "Block bietet zusätzlich den Sattelüberzug R40 an. Aus den dort verkauften Stückzahlen und Rückmeldungen kann das Team lernen, ob die Ergänzung sinnvoll war.",
+      "explanation": "Eine lokale Sortimentsergänzung ist ein zusätzlicher Artikel, den nur ein bestimmter Laden in der gemeinsamen Aktion anbietet. Der Laden wählt ihn aus, weil er zu einem Wunsch seiner Kundschaft passt. Bei der Auswertung kann das Team prüfen, ob diese zusätzliche Ware nachgefragt wurde."
+    },
+    "gl-platzierung": {
+      "example": "Die Bike Arena zeigt Zubehör auf zwei Aktionsgondeln. Rückmeldungen dazu zeigen, ob die Kundschaft die gewünschten Artikel dort gut gefunden hat.",
+      "explanation": "Die Platzierung legt fest, wo und wie das Team einen Artikel im Laden zeigt. Dabei spielt eine Rolle, ob die Kundschaft ihn leicht sieht, erreicht oder mit anderen Waren vergleicht. Nach einer Aktion kann das Team prüfen, ob sich die gewählte Stelle bewährt hat."
+    },
+    "gl-prozentuale-absatzveränderung": {
+      "example": "Verkauft ein Laden zuerst 40 und später 48 Stück, sind das 8 Stück mehr. 8 geteilt durch 40 ergibt 0,2, also 20 Prozent mehr.",
+      "explanation": "Die prozentuale Absatzveränderung zeigt, um wie viel Prozent die verkaufte Menge gestiegen oder gesunken ist. Zieht zuerst die Menge der Vergleichswoche von der Menge der Aktionswoche ab. Teilt den Unterschied durch die Menge der Vergleichswoche und multipliziert das Ergebnis mit 100."
+    },
+    "gl-vergleichswoche": {
+      "example": "Bei Block haben beide Wochen je fünf Öffnungstage. Für den Vergleich stellt das Team die verkauften Stücke aus diesen beiden Wochen nebeneinander.",
+      "explanation": "Eine Vergleichswoche liefert die früheren Verkaufszahlen, mit denen das Team die Aktionswoche vergleicht. Beide Wochen sollen ähnliche Bedingungen haben, etwa gleich viele Öffnungstage. Jeder Laden nutzt dabei seine eigenen früheren Zahlen. So erkennt das Team die Veränderung für jeden Standort einzeln."
+    },
+    "gl-zielerreichung": {
+      "example": "Das Ziel lautet mindestens 20 Prozent mehr verkaufte Stücke. Wenn ein Laden 20 Prozent mehr verkauft, hat er das Ziel erreicht.",
+      "explanation": "Die Zielerreichung zeigt, ob das Team das vorher festgelegte Ergebnis geschafft hat. Dafür vergleicht es die gemessene Zahl mit dem Zielwert. Wenn das Ziel eine Mindeststeigerung vorsieht, zählt die Grenze mit. Bei gleicher oder höherer Steigerung ist das Ziel erreicht."
+    }
+  }
+}
