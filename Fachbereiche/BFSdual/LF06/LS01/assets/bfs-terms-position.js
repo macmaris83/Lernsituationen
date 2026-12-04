@@ -127,7 +127,7 @@
     }
     button.dataset.open=String(!s.complete&&(s.started||phases.indexOf(phase())>=3));
     button.dataset.complete=String(s.complete);
-    button.firstChild.textContent=s.complete?'✓':'•';
+    button.firstChild.textContent=s.complete?'✓':'Aa';
     button.setAttribute('aria-label','Fachbegriffe-Check öffnen: '+(s.complete?'vollständig richtig abgeschlossen':s.known+' von '+s.count+' richtig')+'.');
   }
   function officeNav(){

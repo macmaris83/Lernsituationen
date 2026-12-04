@@ -137,9 +137,15 @@ function exercise(pkg, code) {
     for (const box of page.checks) {
       if (required.has(box.dataset.done) && !gb.snapshot().done.includes(box.dataset.done)) change(box);
     }
-    if (route === 'durchfuehren' || route === 'bewerten') {
+    if (route === 'durchfuehren') {
       assert.ok(page.panels.length >= 3, route + ' must expose the three authored work paths');
       assert.ok(page.panels.every(panel => panel.hidden === (panel.dataset.path !== code)));
+    }
+    if (route === 'bewerten') {
+      assert.match(page.source, /<article\b[^>]*class="bfs-peer-card"[^>]*>[\s\S]*?data-edit-moodle="peer"/,
+        'The assessment phase must link to the Moodle peer activity');
+      assert.doesNotMatch(page.source, /\bdata-bac-review(?:-path)?\s*=/,
+        'The additional self-review block must stay removed');
     }
     if (route === 'reflektieren') {
       assert.equal(page.checks.length, 0, 'Separate Moodle feedback cannot require a SCORM checkbox');
