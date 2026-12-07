@@ -1,0 +1,1 @@
+window.SOZ_MEDIA={"slots":{"orientation":{"label":"Orientierung","src":"","alt":"Kriegserinnerungen verarbeiten"},"situation":{"label":"Handlungssituation","src":"","alt":"Kriegserinnerungen verarbeiten"}}};

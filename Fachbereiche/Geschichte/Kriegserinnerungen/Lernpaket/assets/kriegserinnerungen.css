@@ -1,0 +1,16 @@
+/* Content-specific source and evidence presentation; shared Formmaster unchanged. */
+.krieg-material .source-metadata{font-size:.92em;color:#3d5667;border-left:3px solid #009bd9;padding:.6rem 1rem;background:#f0f7fa}
+.krieg-material blockquote{margin:1.25rem 0;padding:1rem 1.4rem;border-left:4px solid #afca0b;background:#f7faf1}
+.krieg-material .source-note{font-size:.92em;color:#435969}
+.krieg-material h2,.krieg-material h3{break-after:avoid}
+.krieg-material table{width:100%;border-collapse:collapse}
+.krieg-material th,.krieg-material td{padding:.65rem;vertical-align:top;border:1px solid #c8dce7}
+.krieg-material th{background:#edf5f9;text-align:left}
+.krieg-material figure{margin:1rem 0}.krieg-material img{max-width:100%;height:auto}
+.task-help>summary{cursor:pointer;font-weight:650}.task-help{margin:.65rem 0}
+/* Keep the overview's complete instruction easy to open. Redundant material
+   links and optional help remain available inside the native task focus. */
+.task-original-preview>.assignment-note{display:none}
+.phase-introduction p:last-child{margin-bottom:0}
+.story-photo:empty{display:none}
+@media print{.krieg-material blockquote{break-inside:avoid}.task-help{display:block}.task-help>summary{font-weight:bold}}

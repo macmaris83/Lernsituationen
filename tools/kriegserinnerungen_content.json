@@ -1,0 +1,462 @@
+{
+  "title": "Kriegserinnerungen verarbeiten",
+  "competencies": [
+    {
+      "id": "GESCHICHTE-KRIEGSERINNERUNGEN-F",
+      "label": "Fachkompetenz",
+      "weight": 6,
+      "statement": "Ich analysiere das Geschichtsbild des Films und unterscheide historische Einordnung, filmische Gestaltung und begründetes Urteil."
+    },
+    {
+      "id": "GESCHICHTE-KRIEGSERINNERUNGEN-P",
+      "label": "Personalkompetenz",
+      "weight": 3,
+      "statement": "Ich überprüfe meinen ersten Filmeindruck an Szenenbelegen und begründeten Einwänden."
+    },
+    {
+      "id": "GESCHICHTE-KRIEGSERINNERUNGEN-S",
+      "label": "Sozialkompetenz",
+      "weight": 4,
+      "statement": "Ich verbinde Beobachtungen im Team zu einer gemeinsamen Aussage und gebe konkrete Rückmeldung."
+    },
+    {
+      "id": "GESCHICHTE-KRIEGSERINNERUNGEN-M",
+      "label": "Methodenkompetenz",
+      "weight": 5,
+      "statement": "Ich untersuche Bild, Ton und Erzählweise und nutze kurze Romanauszüge für einen gezielten Vergleich."
+    },
+    {
+      "id": "GESCHICHTE-KRIEGSERINNERUNGEN-D",
+      "label": "Medienkompetenz",
+      "weight": 4,
+      "statement": "Ich belege meine Filmanalyse nachvollziehbar und kennzeichne Quellen sowie verwendete digitale Hilfen."
+    }
+  ],
+  "version": "2.1",
+  "subtitle": "Im Westen nichts Neues (2022) · Edward Berger · 8 Unterrichtsstunden einschließlich Filmsichtung",
+  "priority_statement": "Ich untersuche, wie der Film Im Westen nichts Neues (2022) unser Bild vom Ersten Weltkrieg prägt, und begründe mein Urteil mit Filmszenen.",
+  "orientation_html": "<h2>Wie macht ein Film Krieg erfahrbar?</h2><p>Ein Spielfilm zeigt Vergangenheit aus einer gestalteten Perspektive. Bilder, Geräusche, Musik und Schnitt beeinflussen, was wir wahrnehmen und wie wir urteilen. In dieser Lernsituation steht Edward Bergers <em>Im Westen nichts Neues</em> von 2022 im Mittelpunkt.</p><h2>Ihr Ziel</h2><p>Sie erklären filmische Wirkungen an konkreten Szenen und beurteilen, welches Bild vom Ersten Weltkrieg entsteht. Historischer Hintergrund, filmische Erfindung und Ihr eigenes Urteil bleiben unterscheidbar.</p><h2>Ihr Vorgehen</h2><p>In <strong>Informieren sehen Sie den vollständigen Film und analysieren Schlüsselszenen</strong>. Die folgenden Phasen führen von Ihrer Auswahl zu einem begründeten Filmbeitrag. Kurze Romanauszüge aus Remarques Vorlage unterstützen die spätere Arbeit. Eine Lektüre des ganzen Romans wird nicht vorausgesetzt.</p><h2>Ihr Ergebnis</h2><p>Ein Beitrag für das Programmheft eines schulischen Filmgesprächs: 500–600 Wörter mit drei Filmszenen als Belegen und einem knappen Romanvergleich. Sie arbeiten im Dreierteam; die abschließende Reflexion ist individuell.</p>",
+  "situation_html": "<h2>Ein Filmabend braucht mehr als eine Inhaltsangabe</h2><p>Für ein schulisches Filmgespräch über <em>Im Westen nichts Neues</em> (Edward Berger, 2022) soll Ihre Klasse ein kleines Programmheft gestalten. Die Redaktion möchte Beiträge, die anderen Lernenden erklären, <strong>wie der Film ein Bild vom Ersten Weltkrieg erzeugt und wie überzeugend diese Darstellung ist</strong>.</p><p>Ihr Dreierteam übernimmt einen Beitrag von 500–600 Wörtern. Er enthält eine Leitthese, drei konkrete Szenenbelege zur Wirkung von Bild und Ton sowie ein begründetes Schlussurteil. Eine kurze Gegenüberstellung mit den bereitgestellten Romanauszügen soll eine Entscheidung des Films verständlicher machen. Der Roman bleibt Begleitmaterial; niemand muss das ganze Buch lesen.</p><p>Die vollständige Filmsichtung findet in der Phase <strong>Informieren</strong> statt. Dort sammeln und prüfen Sie Ihre Beobachtungen. Die Romanauszüge setzen Sie erst in den folgenden Phasen ergänzend ein. Ein anderes Team prüft Ihren Entwurf vor der Überarbeitung. Am Ende geben Sie den fertigen Programmbeitrag als PDF ab. Die Produktbeschreibung und das gemeinsame Prüfraster stehen in M6.</p><p class=\"source-note\">Unterrichtsszenario: Die Redaktion und das Programmheft sind der Arbeitsrahmen dieser Lernsituation.</p>",
+  "phases": [
+    {
+      "slug": "informieren",
+      "name": "Informieren",
+      "intro_html": "<p>Diese Phase gehört dem Film: erst die vollständige Sichtung, anschließend die vertiefte Szenenanalyse. Die Romanauszüge werden erst in späteren Phasen gebraucht.</p><div class=\"film-access\" data-film-access=\"\"><h2>Hier beginnt die Filmsichtung</h2><p><strong>Im Westen nichts Neues · Edward Berger · 2022</strong><br>Vollständiger Spielfilm, ca. 148 Minuten. Die Lehrkraft startet die vereinbarte Vorführung; M1 begleitet Ihre Beobachtungen.</p><p><a class=\"button primary\" href=\"https://www.netflix.com/de/title/81260280\" target=\"_blank\" rel=\"noopener\">Film bei Netflix öffnen</a></p><p class=\"source-note\">Der Link öffnet den offiziellen Anbieter außerhalb des Lernpakets. Der Film ist nicht als Videodatei in der SCORM-ZIP enthalten. Für die gemeinsame Vorführung wird der von der Lehrkraft bereitgestellte Zugang genutzt.</p></div>",
+      "tasks": [
+        {
+          "text_html": "<p><strong>Sehen Sie</strong> <em>Im Westen nichts Neues</em> (2022) vollständig. Halten Sie zu den drei Szenenankern aus M1 je eine konkrete Bild- oder Tonbeobachtung und Ihren ersten Eindruck fest.</p>",
+          "minutes": 165,
+          "workform": "single",
+          "materials": [
+            "M1"
+          ],
+          "help_html": "<p>Kurze Stichworte genügen während der Sichtung. Tragen Sie eine Zeitmarke nur ein, wenn Sie sie in der abgespielten Fassung selbst geprüft haben.</p>",
+          "workbook_layout": {
+            "columns": [
+              "Szenenanker",
+              "Bild- / Tonbeobachtung",
+              "Erster Eindruck"
+            ],
+            "rows": 3
+          }
+        },
+        {
+          "text_html": "<p><strong>Analysieren Sie</strong> im Team die drei beobachteten Szenen mithilfe von M2: Gestaltungsmittel, konkrete Beobachtung und mögliche Wirkung. Formulieren Sie daraus eine erste Antwort auf die Frage, welches Bild vom Krieg der Film vermittelt.</p>",
+          "minutes": 35,
+          "workform": "group",
+          "materials": [
+            "M1",
+            "M2"
+          ],
+          "help_html": "<p>„Die Szene ist traurig“ ist ein Eindruck. Eine Analyse erklärt, welche Bild- oder Tonentscheidung diesen Eindruck stützt. Unterschiedliche Wirkungen sind möglich, wenn sie begründet werden.</p>",
+          "workbook_layout": {
+            "columns": [
+              "Szene / Gestaltungsmittel",
+              "Konkrete Beobachtung",
+              "Mögliche Wirkung"
+            ],
+            "rows": 3,
+            "notes_lines": 3
+          }
+        }
+      ],
+      "outro_html": "<p>Sie haben den vollständigen Film gesehen und drei Szenen untersucht. Ihre Beobachtungen bilden die Grundlage aller weiteren Phasen.</p>",
+      "material_access": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "slug": "planen",
+      "name": "Planen",
+      "intro_html": "<p>Aus den Filmszenen entsteht ein Beitrag für andere Lernende. Die kurzen Romanimpulse ergänzen später eine konkrete Beobachtung; der Film bleibt der Schwerpunkt.</p>",
+      "tasks": [
+        {
+          "text_html": "<p><strong>Entwerfen Sie</strong> eine Gliederung für Ihren Programmbeitrag nach M6. Ordnen Sie die drei Filmszenen, einen kurzen Romanvergleich und das Schlussurteil zu; verteilen Sie die Arbeit im Team.</p>",
+          "minutes": 15,
+          "workform": "group",
+          "materials": [
+            "M6"
+          ],
+          "help_html": "<p>Die Gliederung folgt Ihrer Aussage, nicht der vollständigen Filmhandlung. Für den Romanvergleich genügt ein kurzer Abschnitt.</p>",
+          "workbook_layout": {
+            "columns": [
+              "Abschnitt / Funktion",
+              "Filmbeleg / Material",
+              "Verantwortlich"
+            ],
+            "rows": 4
+          }
+        }
+      ],
+      "outro_html": "<p>Die Gliederung hält den Film im Mittelpunkt und schafft einen klar begrenzten Platz für den Romanvergleich.</p>"
+    },
+    {
+      "slug": "entscheiden",
+      "name": "Entscheiden",
+      "intro_html": "<p>Die kurzen Romanauszüge helfen Ihnen, die Gestaltung des Films genauer zu beurteilen. M3 betrifft die Begegnung im Trichter, M4 den Schluss. M5 trennt den historischen Rahmen von der Filmhandlung.</p>",
+      "tasks": [
+        {
+          "text_html": "<p><strong>Begründen Sie</strong> Ihre Leitthese zum Film mit den drei Szenenbelegen. Nutzen Sie M3 oder M4 für einen knappen Vergleich und M5 zur historischen Einordnung. Legen Sie einen Einwand fest, den Ihr Beitrag aufgreifen soll.</p>",
+          "minutes": 20,
+          "workform": "group",
+          "materials": [
+            "M3",
+            "M4",
+            "M5",
+            "M6"
+          ],
+          "help_html": "<p>Eine Filmadaption darf von einem Roman abweichen. Entscheidend ist, was die Gestaltung für Perspektive, Wirkung und Aussage verändert. Ein Einwand kann auch eine Grenze Ihrer eigenen Deutung benennen.</p>"
+        }
+      ],
+      "outro_html": "<p>Leitthese, Filmbelege, ergänzender Romanvergleich und Einwand sind geklärt. Sie setzen diese Entscheidung jetzt in einen zusammenhängenden Beitrag um.</p>"
+    },
+    {
+      "slug": "durchfuehren",
+      "name": "Durchführen",
+      "intro_html": "<p>Ihr Beitrag erklärt konkrete Filmwirkungen und führt zu einem begründeten Urteil. Eine Inhaltsangabe dient nur der Orientierung.</p>",
+      "tasks": [
+        {
+          "text_html": "<p><strong>Verfassen Sie</strong> Ihren Programmbeitrag mit 500–600 Wörtern nach M6: Leitthese, drei analysierte Filmszenen, kurzer Romanvergleich und abgewogenes Schlussurteil. Sichern Sie den Entwurf als PDF.</p>",
+          "minutes": 55,
+          "workform": "group",
+          "materials": [
+            "M2",
+            "M3",
+            "M4",
+            "M5",
+            "M6"
+          ],
+          "help_html": "<p>Verknüpfen Sie Beobachtung und Deutung. M3 oder M4 liefert einen ergänzenden Vergleich; die Romanzusammenfassung ersetzt keinen Filmbeleg. Quellenhinweise und Angaben zu digitalen Hilfen stehen unter dem Text.</p>",
+          "workbook_pages": 3
+        }
+      ],
+      "outro_html": "<p>Ihr Entwurf enthält die drei Szenenbelege und den begrenzten Romanvergleich. Nun prüft ein anderes Team die Nachvollziehbarkeit Ihres Filmurteils.</p>"
+    },
+    {
+      "slug": "bewerten",
+      "name": "Bewerten",
+      "intro_html": "<p>Die Gegenprüfung fragt nach tragfähigen Filmbelegen, sauberer Einordnung und einem hilfreichen Romanvergleich. Ein anderes Urteil ist zulässig, wenn es begründet ist.</p>",
+      "tasks": [
+        {
+          "text_html": "<p><strong>Prüfen Sie</strong> den Beitrag eines anderen Teams mit M6: eine belegte Stärke, eine Rückfrage und ein Verbesserungsvorschlag.</p><p><strong>Überarbeiten Sie</strong> Ihren eigenen Beitrag und dokumentieren Sie zwei begründete Überarbeitungsentscheidungen.</p>",
+          "minutes": 30,
+          "workform": "peer",
+          "materials": [
+            "M3",
+            "M4",
+            "M5",
+            "M6"
+          ],
+          "help_html": "<p>Prüfen Sie besonders, ob der Romanvergleich eine Filmbeobachtung erklärt und ob historische Aussage und Filmfiktion getrennt bleiben. Eine begründete Überarbeitungsentscheidung kann auch ein Beibehalten erläutern.</p>"
+        }
+      ],
+      "outro_html": "<p>Der überarbeitete Programmbeitrag und zwei begründete Entscheidungen zeigen, wie Sie die Rückmeldung genutzt haben.</p>"
+    },
+    {
+      "slug": "reflektieren",
+      "name": "Reflektieren",
+      "intro_html": "<p>Zum Abschluss prüfen Sie, wie aus Ihrem ersten Filmeindruck ein begründetes Urteil geworden ist.</p>",
+      "tasks": [
+        {
+          "text_html": "<p><strong>Reflektieren Sie</strong> in 80–100 Wörtern: Welche Filmszene hat Ihr Urteil besonders geprägt, was hat der kurze Romanvergleich ergänzt und welche Frage bleibt offen? Ordnen Sie Ihren Lernfortschritt im Kompetenzprofil ein.</p>",
+          "minutes": 15,
+          "workform": "single",
+          "materials": [
+            "M3",
+            "M4"
+          ],
+          "help_html": "<p>Unterscheiden Sie die unmittelbare Wirkung beim Anschauen von Ihrem später begründeten Urteil. Persönliche oder familiäre Kriegserfahrungen müssen nicht eingebracht werden.</p>"
+        }
+      ],
+      "outro_html": "<p>Der Gruppenbeitrag und die individuelle Reflexion werden nach Absprache mit der Lehrkraft abgegeben. Mit dem ausdrücklichen Paketabschluss sichern Sie den Bearbeitungsstand.</p>"
+    }
+  ],
+  "rubric_html": "<p>Jedes Kriterium wird mit 0–2 Punkten eingeschätzt: <strong>0</strong> = fehlt oder unzutreffend; <strong>1</strong> = erkennbar, aber lückenhaft; <strong>2</strong> = klar und nachvollziehbar. Höchstens 10 fachliche Punkte. Die technischen Bearbeitungs-XP sind davon getrennt.</p><table><thead><tr><th>Kriterium</th><th>Woran wird es sichtbar?</th></tr></thead><tbody><tr><td>Konkrete Filmbelege</td><td>Drei Szenen sind wiederauffindbar beschrieben. Die Beobachtungen sind präzise; eine Inhaltsangabe ersetzt keine Analyse.</td></tr><tr><td>Bild, Ton und Wirkung</td><td>Gestaltungsmittel und mögliche Wirkung werden begründet miteinander verknüpft.</td></tr><tr><td>Roman als Ergänzung</td><td>Ein kurzer, zutreffender Vergleich mit M3 oder M4 erklärt eine Gestaltungsentscheidung des Films. Zitat und redaktioneller Kontext bleiben unterscheidbar.</td></tr><tr><td>Historische Einordnung und Urteil</td><td>Historischer Rahmen, Filmfiktion und eigene Wertung werden getrennt. Das Urteil berücksichtigt einen Einwand.</td></tr><tr><td>Verständlichkeit und Nachweise</td><td>Der Beitrag ist klar aufgebaut, hält 500–600 Wörter ein und nennt Film, Szenenbelege, verwendete Textmaterialien und digitale Hilfen.</td></tr></tbody></table>",
+  "rubric_title": "Prüfraster zum Filmbeitrag",
+  "materials": [
+    {
+      "id": "M1",
+      "title": "Den Film beobachten",
+      "surface": "onenote",
+      "html": "<h2>Den Film beobachten</h2><p><strong>Filmgrundlage:</strong> <em>Im Westen nichts Neues</em>, Regie Edward Berger, Deutschland/Großbritannien/USA, 2022; ca. 148 Minuten, FSK 16. Paul Bäumer zieht als Jugendlicher an die Westfront. Seine anfänglichen Vorstellungen treffen auf die Erfahrung des Krieges.</p><h3>Drei Anker für die vollständige Sichtung</h3><table><thead><tr><th>Szenenanker</th><th>Worauf richtet sich der Blick?</th></tr></thead><tbody><tr><td>Anfang: der Weg der Uniform</td><td>Wiederholung, Übergänge und die Verbindung zwischen einzelnen Menschen und militärischem Ablauf.</td></tr><tr><td>Im Trichter: Paul und der französische Soldat</td><td>Nähe und Distanz, Blickrichtung, Körper, Sprache, Geräusche und Stille.</td></tr><tr><td>Schluss: der letzte Angriff und sein Ende</td><td>Tempo, Zeitdruck, Montage, Ton und der Übergang vom Kampf zu seinem Ende.</td></tr></tbody></table><p>Der Sichtungsbogen hat drei Spalten: <strong>Szenenanker – konkrete Bild- oder Tonbeobachtung – erster Eindruck</strong>. Stichworte reichen während des Films. Die genaue Analyse folgt danach in Aufgabe 2. Zeitmarken hängen von der Fassung ab; eine präzise Szenenbeschreibung ist auch ohne Zeitcode ein Beleg.</p><p class=\"source-note\">Eigener Beobachtungsbogen, keine zusätzliche Aufgabe. Filmangaben: <a href=\"https://www.filmportal.de/film/im-westen-nichts-neues_c094a8c9f4b540ebb27860d4f3a2dc2f\" target=\"_blank\" rel=\"noopener\">DFF / filmportal.de</a>; Handlungseinordnung: <a href=\"https://www.netflix.com/de/title/81260280\" target=\"_blank\" rel=\"noopener\">offizielle Netflix-Filmseite</a>.</p>"
+    },
+    {
+      "id": "M2",
+      "title": "Werkzeug: Filmsprache untersuchen",
+      "surface": "onenote",
+      "html": "<h2>Werkzeug: Filmsprache untersuchen</h2><p>Eine Filmanalyse verbindet <strong>Beobachtung → Gestaltungsmittel → mögliche Wirkung → Aussage</strong>. Der Film ist ein gestaltetes Werk von 2022. Er ist kein unbearbeitetes Bilddokument des Ersten Weltkriegs.</p><table><thead><tr><th>Gestaltungsmittel</th><th>Beobachtbare Merkmale</th><th>Mögliche Bedeutung</th></tr></thead><tbody><tr><td>Einstellungsgröße</td><td>Was ist nah oder weit entfernt? Wie viel Umgebung ist sichtbar?</td><td>Zum Beispiel Nähe zu einer Figur oder Überblick über einen Raum.</td></tr><tr><td>Perspektive und Bewegung</td><td>Von wo blickt die Kamera? Bleibt sie ruhig oder bewegt sie sich?</td><td>Zum Beispiel Orientierung, Machtverhältnisse oder Unruhe.</td></tr><tr><td>Montage</td><td>Welche Bilder folgen aufeinander? Was wird parallel gezeigt?</td><td>Zum Beispiel Gegensatz, Zusammenhang oder Zeitdruck.</td></tr><tr><td>Ton und Musik</td><td>Welche Geräusche, Stimmen, Musik oder Stille fallen auf?</td><td>Zum Beispiel Überforderung, Erwartung oder ein Wechsel der Aufmerksamkeit.</td></tr><tr><td>Farbe und Licht</td><td>Welche Farbtöne, Helligkeiten oder Kontraste prägen das Bild?</td><td>Zum Beispiel eine Atmosphäre oder ein Gegensatz zwischen Orten.</td></tr></tbody></table><p>Diese Wirkungen sind Möglichkeiten, keine festen Regeln. Eine Nahaufnahme bedeutet nicht automatisch Mitgefühl. Der Zusammenhang entscheidet.</p><h3>Ein tragfähiger Analysesatz</h3><p>„In der Szene … ist … zu beobachten. Durch … kann … entstehen. Für das Kriegsbild des Films ist das bedeutsam, weil … .“ Eine zweite plausible Deutung darf danebenstehen.</p><p class=\"source-note\">Eigener Methodenbaustein für diese Lernsituation.</p>"
+    },
+    {
+      "id": "M3",
+      "title": "Romanimpuls: Der Gegner wird zum Menschen",
+      "surface": "acrobat",
+      "html": "<h2>Romanimpuls: Der Gegner wird zum Menschen</h2><p class=\"source-metadata\">Begleitmaterial für die Phasen nach Informieren · Erich Maria Remarque: <em>Im Westen nichts Neues</em> (Roman, 1929), Begegnung im Trichter. Der Kurzauszug und der folgende Kontext genügen für den Vergleich; eine Ganzlektüre ist nicht nötig.</p><blockquote>„Kamerad, ich wollte dich nicht töten.“</blockquote><p><strong>Redaktioneller Kontext – kein weiterer Originalauszug:</strong> Paul richtet sich an den von ihm getöteten französischen Soldaten. In der Passage beschreibt er, wie aus einer zuvor abstrakten Bedrohung ein einzelner Mensch mit Angehörigen wird. Er erkennt Gemeinsamkeiten und versucht, seine Schuld in Worte zu fassen. Sein innerer Konflikt wird durch die Ich-Perspektive und die direkte Anrede zugänglich.</p><p><strong>Bezug zum Film:</strong> Die Passage bietet einen Vergleichspunkt für die Trichterszene. Beim Film sind zusätzlich Blick, Körper, Geräusch, Stille und Dauer zu untersuchen. Dass beide Werke einen ähnlichen Vorgang zeigen, bedeutet nicht, dass sie ihn mit denselben Mitteln erzählen.</p><p class=\"source\">Wortlaut und Kontext nach dem veröffentlichten Romanauszug in Cambridge Assessment International Education, German 9780/04, Mai/Juni 2019, S. 7: <a href=\"https://www.cambridgeinternational.org/Images/607709-june-2019-question-paper-04.pdf#page=7\" target=\"_blank\" rel=\"noopener\">Originalnachweis</a>. Die sechs zitierten Wörter sind vom erläuternden Text getrennt.</p>"
+    },
+    {
+      "id": "M4",
+      "title": "Romanimpuls: Ein anderer Schluss",
+      "surface": "acrobat",
+      "html": "<h2>Romanimpuls: Ein anderer Schluss</h2><p class=\"source-metadata\">Begleitmaterial für die Phasen nach Informieren · Erich Maria Remarque: <em>Im Westen nichts Neues</em>, Schlusspassage. Der folgende Auszug enthält eine markierte Auslassung.</p><blockquote>„Er fiel im Oktober 1918 […] im Westen sei nichts Neues zu melden.“</blockquote><p><strong>Redaktioneller Kontext – kein weiterer Originalauszug:</strong> Am Ende wird Pauls Tod von außen und knapp mitgeteilt. Der erwähnte Heeresbericht steht in einem auffälligen Missverhältnis zum Verlust eines einzelnen Menschen. Der Roman nennt Oktober 1918; er erzählt Pauls Tod nicht als letzten Angriff unmittelbar vor dem Waffenstillstand.</p><p><strong>Bezug zum Film:</strong> Der Vergleich richtet sich auf Zeitpunkt, Erzählweise und Wirkung des Endes. Ein anderes Ende macht eine Adaption nicht automatisch misslungen. Für Ihr Filmurteil zählt, was die Veränderung hervorhebt oder zurücktreten lässt.</p><p class=\"source\">Gekürzter Wortlaut nach dem von Deutschlandradio veröffentlichten Zitat der Schlusspassage, 13.07.2016: <a href=\"https://www.hoerspielundfeature.de/oktober-1918-im-westen-nichts-neues-2-100.html\" target=\"_blank\" rel=\"noopener\">Nachweis des Romanendes</a>. Die Auslassung ist mit […] gekennzeichnet; die Erläuterung ist eine eigene Zusammenfassung.</p>"
+    },
+    {
+      "id": "M5",
+      "title": "Historischer Rahmen und Filmfiktion",
+      "surface": "acrobat",
+      "html": "<h2>Historischer Rahmen und Filmfiktion</h2><p><strong>Historisch belegt:</strong> Am 11. November 1918 wurde das Waffenstillstandsabkommen im Wald von Compiègne unterzeichnet. Die deutsche Delegation leitete Matthias Erzberger. Das Abkommen trat um 11 Uhr in Kraft.</p><p><strong>Im Spielfilm:</strong> Die Frontgeschichte Pauls wird mit politischen und militärischen Entscheidungsszenen verbunden. Dass eine historische Person vorkommt, macht jeden gezeigten Dialog oder jede Handlung noch nicht zu einer belegten Rekonstruktion.</p><p><strong>Für Ihr Urteil:</strong> Eine Aussage darüber, was der Film zeigt, braucht einen Filmbeleg. Eine Aussage darüber, was 1918 tatsächlich geschah, braucht einen historischen Nachweis. Die emotionale Wirkung eines Bildes kann stark sein, ohne seine historische Genauigkeit zu beweisen. Ebenso lässt sich die Qualität einer Filmadaption nicht allein an ihrer Nähe zum Roman messen.</p><p class=\"source\">Historische Eckdaten: <a href=\"https://www.bundesarchiv.de/themen-entdecken/online-entdecken/dokumente-zur-zeitgeschichte/waffenstillstand-von-compiegne/\" target=\"_blank\" rel=\"noopener\">Bundesarchiv: Waffenstillstand von Compiègne</a>. Filmischer Zusammenhang: <a href=\"https://www.filmportal.de/film/im-westen-nichts-neues_c094a8c9f4b540ebb27860d4f3a2dc2f\" target=\"_blank\" rel=\"noopener\">DFF / filmportal.de: Im Westen nichts Neues</a>. Die Unterscheidung ist ein eigener methodischer Kommentar.</p>"
+    },
+    {
+      "id": "M6",
+      "title": "Programmbeitrag: Produkt und Prüfraster",
+      "surface": "onenote",
+      "html": "<h2>Programmbeitrag: Produkt und Prüfraster</h2><h3>Ein Filmbeitrag für andere Lernende</h3><p>Ihr Team verfasst <strong>500–600 Wörter</strong> für das Programmheft eines schulischen Filmgesprächs. Das Ergebnis wird als PDF abgegeben. Eine Überschrift, wenige klare Absätze und eine kurze Quellenzeile genügen; Bilder oder ein aufwendig gestaltetes Layout sind nicht erforderlich.</p><h3>Der Film trägt das Argument</h3><p>Der Beitrag enthält eine Leitthese, <strong>drei konkrete Szenenbelege</strong>, die Analyse von Bild und Ton und ein abgewogenes Schlussurteil. Eine knappe Inhaltsorientierung ist erlaubt. Die Nacherzählung der Filmhandlung soll den Beitrag nicht bestimmen.</p><h3>Der Roman ergänzt gezielt</h3><p>Ein Vergleich mit <strong>M3 oder M4</strong> erklärt eine Gestaltungsentscheidung des Films. Für diesen Abschnitt reichen etwa 60–90 Wörter; er ist Teil der 500–600 Wörter. Die bereitgestellten Kurzauszüge und ihre redaktionellen Kontexte genügen. Weder die Lektüre des gesamten Romans noch eine Kapitelrecherche werden verlangt.</p><h3>Belegen und abwägen</h3><p>Filmbelege nennen die jeweilige Szene so genau, dass andere sie wiederfinden. Selbst geprüfte Zeitmarken sind hilfreich, aber keine Pflicht. Ein Einwand oder eine Grenze der eigenen Deutung wird aufgegriffen. Historische Aussagen werden mit M5 abgeglichen. In der Quellenzeile stehen Filmfassung, verwendete Textmaterialien und gegebenenfalls Werkzeug und Zweck digitaler Hilfen; diese Zeile zählt nicht zur Wortzahl.</p><h3>Gemeinsames Prüfraster</h3><p>Jedes Kriterium wird mit 0–2 Punkten eingeschätzt: <strong>0</strong> = fehlt oder unzutreffend; <strong>1</strong> = erkennbar, aber lückenhaft; <strong>2</strong> = klar und nachvollziehbar. Höchstens 10 fachliche Punkte. Die technischen Bearbeitungs-XP sind davon getrennt.</p><table><thead><tr><th>Kriterium</th><th>Woran wird es sichtbar?</th></tr></thead><tbody><tr><td>Konkrete Filmbelege</td><td>Drei Szenen sind wiederauffindbar beschrieben. Die Beobachtungen sind präzise; eine Inhaltsangabe ersetzt keine Analyse.</td></tr><tr><td>Bild, Ton und Wirkung</td><td>Gestaltungsmittel und mögliche Wirkung werden begründet miteinander verknüpft.</td></tr><tr><td>Roman als Ergänzung</td><td>Ein kurzer, zutreffender Vergleich mit M3 oder M4 erklärt eine Gestaltungsentscheidung des Films. Zitat und redaktioneller Kontext bleiben unterscheidbar.</td></tr><tr><td>Historische Einordnung und Urteil</td><td>Historischer Rahmen, Filmfiktion und eigene Wertung werden getrennt. Das Urteil berücksichtigt einen Einwand.</td></tr><tr><td>Verständlichkeit und Nachweise</td><td>Der Beitrag ist klar aufgebaut, hält 500–600 Wörter ein und nennt Film, Szenenbelege, verwendete Textmaterialien und digitale Hilfen.</td></tr></tbody></table><p><strong>Abgabe:</strong> überarbeiteter Programmbeitrag als PDF und zwei kurze Überarbeitungsentscheidungen, bei Bedarf auf einer zweiten Seite. Die individuelle Reflexion wird getrennt abgegeben. Ort und Zeitpunkt legt die Lehrkraft fest.</p>"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "situation-1",
+      "title": "Unser Film",
+      "question": "Welche Fassung steht im Mittelpunkt?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Die Verfilmung von 1930.",
+          "feedback": "Die Handlungssituation nennt Edward Bergers Spielfilm Im Westen nichts Neues von 2022."
+        },
+        {
+          "value": "B",
+          "label": "Die Verfilmung von Edward Berger aus dem Jahr 2022.",
+          "feedback": "Die Handlungssituation nennt Edward Bergers Spielfilm Im Westen nichts Neues von 2022."
+        },
+        {
+          "value": "C",
+          "label": "Ein Dokumentarfilm ohne literarische Vorlage.",
+          "feedback": "Die Handlungssituation nennt Edward Bergers Spielfilm Im Westen nichts Neues von 2022."
+        },
+        {
+          "value": "D",
+          "label": "Eine frei gewählte Kriegsserie.",
+          "feedback": "Die Handlungssituation nennt Edward Bergers Spielfilm Im Westen nichts Neues von 2022."
+        },
+        {
+          "value": "E",
+          "label": "Ausschließlich der Roman von 1929.",
+          "feedback": "Die Handlungssituation nennt Edward Bergers Spielfilm Im Westen nichts Neues von 2022."
+        },
+        {
+          "value": "F",
+          "label": "Die Verfilmung von 1979.",
+          "feedback": "Die Handlungssituation nennt Edward Bergers Spielfilm Im Westen nichts Neues von 2022."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "situation-2",
+      "title": "Unsere Sichtung",
+      "question": "In welcher Phase wird der vollständige Film gesehen?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Erst in Reflektieren.",
+          "feedback": "Die vollständige Filmsichtung und die anschließende Szenenanalyse gehören zu Informieren."
+        },
+        {
+          "value": "B",
+          "label": "Bereits vor der Orientierung als vorausgesetzte Hausaufgabe.",
+          "feedback": "Die vollständige Filmsichtung und die anschließende Szenenanalyse gehören zu Informieren."
+        },
+        {
+          "value": "C",
+          "label": "Ausschließlich in Bewerten.",
+          "feedback": "Die vollständige Filmsichtung und die anschließende Szenenanalyse gehören zu Informieren."
+        },
+        {
+          "value": "D",
+          "label": "In Informieren.",
+          "feedback": "Die vollständige Filmsichtung und die anschließende Szenenanalyse gehören zu Informieren."
+        },
+        {
+          "value": "E",
+          "label": "Erst nach der Abgabe.",
+          "feedback": "Die vollständige Filmsichtung und die anschließende Szenenanalyse gehören zu Informieren."
+        },
+        {
+          "value": "F",
+          "label": "In keiner Phase; es wird nur ein Trailer gesehen.",
+          "feedback": "Die vollständige Filmsichtung und die anschließende Szenenanalyse gehören zu Informieren."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "situation-3",
+      "title": "Unser Beitrag",
+      "question": "Was soll das Team am Ende abgeben?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Einen Programmbeitrag von 500–600 Wörtern mit drei Szenenbelegen und Filmurteil.",
+          "feedback": "Der Auftrag verlangt einen begründeten Beitrag für das Programmheft, der drei Filmszenen analysiert und als PDF gesichert wird."
+        },
+        {
+          "value": "B",
+          "label": "Eine vollständige Nacherzählung des Romans.",
+          "feedback": "Der Auftrag verlangt einen begründeten Beitrag für das Programmheft, der drei Filmszenen analysiert und als PDF gesichert wird."
+        },
+        {
+          "value": "C",
+          "label": "Nur eine Liste von Schauspielnamen.",
+          "feedback": "Der Auftrag verlangt einen begründeten Beitrag für das Programmheft, der drei Filmszenen analysiert und als PDF gesichert wird."
+        },
+        {
+          "value": "D",
+          "label": "Eine Sammlung unkommentierter Bilder.",
+          "feedback": "Der Auftrag verlangt einen begründeten Beitrag für das Programmheft, der drei Filmszenen analysiert und als PDF gesichert wird."
+        },
+        {
+          "value": "E",
+          "label": "Eine chronologische Liste aller Schlachten.",
+          "feedback": "Der Auftrag verlangt einen begründeten Beitrag für das Programmheft, der drei Filmszenen analysiert und als PDF gesichert wird."
+        },
+        {
+          "value": "F",
+          "label": "Ein neues Drehbuch für den gesamten Film.",
+          "feedback": "Der Auftrag verlangt einen begründeten Beitrag für das Programmheft, der drei Filmszenen analysiert und als PDF gesichert wird."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "situation-4",
+      "title": "Unser Romanbezug",
+      "question": "Welche Rolle spielt der Roman in dieser Lernsituation?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Das ganze Buch muss vor Unterrichtsbeginn gelesen sein.",
+          "feedback": "Der Film bleibt im Mittelpunkt. Kurze Auszüge dienen in späteren Phasen als Vergleichsmaterial; eine Ganzlektüre ist nicht nötig."
+        },
+        {
+          "value": "B",
+          "label": "Er ersetzt die vollständige Filmsichtung.",
+          "feedback": "Der Film bleibt im Mittelpunkt. Kurze Auszüge dienen in späteren Phasen als Vergleichsmaterial; eine Ganzlektüre ist nicht nötig."
+        },
+        {
+          "value": "C",
+          "label": "Jedes Kapitel wird in einer eigenen Phase bearbeitet.",
+          "feedback": "Der Film bleibt im Mittelpunkt. Kurze Auszüge dienen in späteren Phasen als Vergleichsmaterial; eine Ganzlektüre ist nicht nötig."
+        },
+        {
+          "value": "D",
+          "label": "Es werden ausschließlich Romanzitate abgeschrieben.",
+          "feedback": "Der Film bleibt im Mittelpunkt. Kurze Auszüge dienen in späteren Phasen als Vergleichsmaterial; eine Ganzlektüre ist nicht nötig."
+        },
+        {
+          "value": "E",
+          "label": "Kurze bereitgestellte Auszüge ergänzen die Arbeit nach Informieren.",
+          "feedback": "Der Film bleibt im Mittelpunkt. Kurze Auszüge dienen in späteren Phasen als Vergleichsmaterial; eine Ganzlektüre ist nicht nötig."
+        },
+        {
+          "value": "F",
+          "label": "Der Film wird nur danach bewertet, ob jedes Wort dem Roman entspricht.",
+          "feedback": "Der Film bleibt im Mittelpunkt. Kurze Auszüge dienen in späteren Phasen als Vergleichsmaterial; eine Ganzlektüre ist nicht nötig."
+        }
+      ],
+      "correct": "E"
+    },
+    {
+      "id": "situation-5",
+      "title": "Unsere Prüfung",
+      "question": "Wie wird der erste Entwurf weiterbearbeitet?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Er wird ohne Rückmeldung abgegeben.",
+          "feedback": "Die Handlungssituation sieht eine Gegenprüfung durch ein anderes Team und eine anschließende Überarbeitung vor."
+        },
+        {
+          "value": "B",
+          "label": "Alle Filmbelege werden gestrichen.",
+          "feedback": "Die Handlungssituation sieht eine Gegenprüfung durch ein anderes Team und eine anschließende Überarbeitung vor."
+        },
+        {
+          "value": "C",
+          "label": "Ein anderes Team prüft ihn; anschließend wird er begründet überarbeitet.",
+          "feedback": "Die Handlungssituation sieht eine Gegenprüfung durch ein anderes Team und eine anschließende Überarbeitung vor."
+        },
+        {
+          "value": "D",
+          "label": "Der Roman ersetzt nachträglich alle Filmszenen.",
+          "feedback": "Die Handlungssituation sieht eine Gegenprüfung durch ein anderes Team und eine anschließende Überarbeitung vor."
+        },
+        {
+          "value": "E",
+          "label": "Die Lehrkraft muss den gesamten Text neu schreiben.",
+          "feedback": "Die Handlungssituation sieht eine Gegenprüfung durch ein anderes Team und eine anschließende Überarbeitung vor."
+        },
+        {
+          "value": "F",
+          "label": "Die Gruppe beginnt ohne Prüfung ein anderes Thema.",
+          "feedback": "Die Handlungssituation sieht eine Gegenprüfung durch ein anderes Team und eine anschließende Überarbeitung vor."
+        }
+      ],
+      "correct": "C"
+    }
+  ],
+  "teacher_html": "<h2>Verbindlicher Schwerpunkt</h2><p>Diese Fassung stellt <em>Im Westen nichts Neues</em> von Edward Berger (2022) in den Mittelpunkt. <strong>Der vollständige Film läuft in Informieren.</strong> In dieser Phase werden ausschließlich der Film und seine Gestaltung untersucht. Die kurzen Romanmaterialien M3 und M4 flankieren erst die folgenden Phasen. Eine Ganzlektüre, Kapitelvorbereitung oder Buchanschaffung wird nicht vorausgesetzt.</p><h2>Zeitplanung: acht Unterrichtsstunden</h2><table><thead><tr><th>Phase</th><th>Minuten</th><th>Schwerpunkt</th></tr></thead><tbody><tr><td>Orientierung</td><td>10</td><td>Leitfrage, Ziel und Kompetenzprofil.</td></tr><tr><td>Handlungssituation</td><td>15</td><td>Programmbeitrag und Verständnisfragen.</td></tr><tr><td>Informieren · Aufgabe 1</td><td>165</td><td>Vollständige Filmsichtung (ca. 148 Minuten), kurze Notizen und unmittelbare Sicherung.</td></tr><tr><td>Informieren · Aufgabe 2</td><td>35</td><td>Drei Szenen gemeinsam analysieren.</td></tr><tr><td>Planen</td><td>15</td><td>Gliederung und Zuständigkeiten.</td></tr><tr><td>Entscheiden</td><td>20</td><td>Leitthese, Einwand, kurzer Romanvergleich und historische Einordnung.</td></tr><tr><td>Durchführen</td><td>55</td><td>Programmbeitrag mit 500–600 Wörtern.</td></tr><tr><td>Bewerten</td><td>30</td><td>Peerfeedback und Überarbeitung.</td></tr><tr><td>Reflektieren</td><td>15</td><td>Individuelles Urteil und Kompetenzprofil.</td></tr></tbody></table><p>Summe: 360 Minuten. Die gesamte Filmlaufzeit ist enthalten. Die Angaben sind Richtwerte ohne Unterrichtspausen. Die kurze Schreibzeit verlangt eine bereits geklärte Gliederung und arbeitsteilige Formulierung mit gemeinsamem Schlussabgleich.</p><h2>Vorführung und Materialeinsatz</h2><p>Der Filmzugang liegt auf der Seite Informieren. Der Anbieterlink öffnet Netflix außerhalb der SCORM-Anwendung; eine Filmdatei wird nicht mitgeliefert. Die Lehrkraft stellt den für die Vorführung vorgesehenen Zugang bereit. Die Fassung hat FSK 16 und zeigt deutliche Kriegsgewalt. Die Lerngruppe wird vor der Sichtung entsprechend vorbereitet; individuelle Unterbrechungen bleiben möglich.</p><p>Es werden keine ungeprüften Zeitcodes vorgegeben. Die drei Szenenanker sind über ihre Handlung erkennbar. Für eine erneute Betrachtung können Lehrkräfte in ihrer abgespielten Fassung eigene Zeitmarken setzen. M3 und M4 werden erst nach Informieren eingesetzt. Die Lernenden bearbeiten nur die bereitgestellten Kurz-Auszüge und Kontexte, nicht die verlinkten Quellen vollständig.</p><h2>Erwartungshorizont</h2><p><strong>Aufgaben 1–2:</strong> Erwartet sind konkrete Beobachtungen und die Trennung von Eindruck und Analyse. Beim Weg der Uniform lässt sich die Austauschbarkeit von Menschen als Deutung prüfen; in der Trichterszene der veränderte Blick auf den Gegner; beim Ende das Verhältnis von zeitlicher Zuspitzung und Sinnlosigkeit. Diese Lesarten sind Angebote, keine verbindlichen Lösungen. Benannte Kamera- oder Tonmittel müssen zur tatsächlich gezeigten Szene passen.</p><p><strong>Aufgabe 3:</strong> Die Gliederung muss vom Filmargument getragen werden. Der Romanvergleich erhält einen begrenzten Platz. Eine vollständige Filmchronologie ist keine notwendige Struktur.</p><p><strong>Aufgabe 4:</strong> M3 eröffnet den Vergleich zwischen sprachlich zugänglichem innerem Konflikt und filmischer Darstellung. M4 macht die unterschiedliche Setzung des Endes sichtbar. Eine Abweichung vom Roman wird in ihrer Wirkung beurteilt, nicht automatisch als Fehler gewertet. M5 verhindert die Gleichsetzung von historischer Person und dokumentiertem Dialog.</p><p><strong>Aufgabe 5:</strong> Ein guter Beitrag erklärt drei Filmbelege, statt sie lediglich aufzuzählen. Ein möglicher Einwand betrifft die Reichweite der erzeugten Emotion: Betroffenheit kann Verständnis anbahnen, belegt aber weder historische Genauigkeit noch eine bestimmte Wirkung bei allen Zuschauenden.</p><p><strong>Aufgabe 6:</strong> Rückmeldungen nennen Stelle, Kriterium und Begründung. Zwei Überarbeitungsentscheidungen dürfen auch ein begründetes Beibehalten enthalten.</p><p><strong>Aufgabe 7:</strong> Die individuelle Reflexion erklärt den Weg vom ersten Eindruck zum Urteil. Bewertet wird die Begründung, nicht eine erwartete persönliche Gefühlsreaktion.</p><h2>Bewertung und Curriculumanbindung</h2><p>Das Raster in M6 ergibt höchstens zehn fachliche Punkte. Eine Notenumrechnung und die Gewichtung von Gruppenprodukt und Individualleistung werden vorab geklärt. Die technischen 100 XP zeigen Bearbeitung, keine fachliche Note. Die Einheit knüpft an narrative Kompetenz, Perspektivität, die Unterscheidung von Quellen und Darstellungen sowie Geschichts- und Erinnerungskultur im bereitgestellten Kerncurriculum an.</p><h2>Lösungen zur Handlungssituation</h2><p>1 B · 2 D · 3 A · 4 E · 5 C. Die Antworten sind allein aus dem Szenario ableitbar und verraten keine Filmhandlung.</p><h2>Quellen und Textfassung</h2><p>Prüfstand: 7. Dezember 2026. M1, M2 und M6 sind eigene methodische beziehungsweise organisatorische Bausteine. M3 und M4 enthalten zusammen nur zwei kurze, gekennzeichnete Romanbelege sowie eigene Kontexte. Der Film wird weder vollständig noch auszugsweise als Datei in das Paket kopiert. Die früheren eigenständigen Fälle zu anderen Formen des Kriegsgedenkens sind durch den Filmfokus ersetzt.</p><ul><li><a href=\"https://www.netflix.com/de/title/81260280\" target=\"_blank\" rel=\"noopener\">Netflix: Im Westen nichts Neues (2022)</a></li><li><a href=\"https://www.filmportal.de/film/im-westen-nichts-neues_c094a8c9f4b540ebb27860d4f3a2dc2f\" target=\"_blank\" rel=\"noopener\">DFF / filmportal.de: Filmangaben</a></li><li><a href=\"https://www.kinofenster.de/filme/filme-des-monats/im-westen-nichts-neues/50055/im-westen-nichts-neues\" target=\"_blank\" rel=\"noopener\">kinofenster: Filmbesprechung zur Fassung von 2022</a></li><li><a href=\"https://www.cambridgeinternational.org/Images/607709-june-2019-question-paper-04.pdf#page=7\" target=\"_blank\" rel=\"noopener\">Cambridge Assessment: veröffentlichtes Romanzitat, S. 7</a></li><li><a href=\"https://www.hoerspielundfeature.de/oktober-1918-im-westen-nichts-neues-2-100.html\" target=\"_blank\" rel=\"noopener\">Deutschlandradio: Zitat der Roman-Schlusspassage</a></li><li><a href=\"https://www.bundesarchiv.de/themen-entdecken/online-entdecken/dokumente-zur-zeitgeschichte/waffenstillstand-von-compiegne/\" target=\"_blank\" rel=\"noopener\">Bundesarchiv: Waffenstillstand von Compiègne</a></li></ul>",
+  "glossary_html": "<dl><dt>Einstellungsgröße</dt><dd>Größe des sichtbaren Ausschnitts, etwa Detail, Nahaufnahme oder Totale.</dd><dt>Montage</dt><dd>Anordnung und Verbindung einzelner Einstellungen zu einer Folge.</dd><dt>Filmadaption</dt><dd>Eigenständige filmische Bearbeitung einer Vorlage, etwa eines Romans.</dd><dt>Perspektive</dt><dd>Standpunkt, von dem aus ein Geschehen wahrnehmbar und deutbar wird.</dd><dt>Geschichtsbild</dt><dd>Vorstellung von Vergangenheit, die durch Auswahl, Darstellung und Deutung entsteht.</dd><dt>Filmbeleg</dt><dd>Präzise beschriebene Beobachtung an einer wiederauffindbaren Filmszene.</dd></dl>",
+  "sources": [
+    {
+      "id": "film",
+      "url": "https://www.netflix.com/de/title/81260280",
+      "title": "film"
+    },
+    {
+      "id": "filmportal",
+      "url": "https://www.filmportal.de/film/im-westen-nichts-neues_c094a8c9f4b540ebb27860d4f3a2dc2f",
+      "title": "filmportal"
+    },
+    {
+      "id": "kinofenster",
+      "url": "https://www.kinofenster.de/filme/filme-des-monats/im-westen-nichts-neues/50055/im-westen-nichts-neues",
+      "title": "kinofenster"
+    },
+    {
+      "id": "trichter",
+      "url": "https://www.cambridgeinternational.org/Images/607709-june-2019-question-paper-04.pdf#page=7",
+      "title": "trichter"
+    },
+    {
+      "id": "schluss",
+      "url": "https://www.hoerspielundfeature.de/oktober-1918-im-westen-nichts-neues-2-100.html",
+      "title": "schluss"
+    },
+    {
+      "id": "archiv",
+      "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/dokumente-zur-zeitgeschichte/waffenstillstand-von-compiegne/",
+      "title": "archiv"
+    }
+  ],
+  "image_credits": []
+}
