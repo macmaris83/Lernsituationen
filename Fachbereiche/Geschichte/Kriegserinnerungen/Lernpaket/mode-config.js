@@ -1,1 +1,1 @@
-window.SOZ_CONFIG={"mode":1,"allowStudentMode":false,"singleLearningPath":true,"learningPaths":{"1":{"label":"Tradiert"}},"moodle":{},"media":{},"overrides":{},"packageRevision":"GESCHICHTE-KRIEGSERINNERUNGEN-2026-12-07.1","pinHash":1509442,"packageVersion":"2.0","formVersion":"1.8.8"};
+window.SOZ_CONFIG={"mode":1,"allowStudentMode":false,"singleLearningPath":true,"learningPaths":{"1":{"label":"Tradiert"}},"moodle":{},"media":{},"overrides":{},"packageRevision":"GESCHICHTE-KRIEGSERINNERUNGEN-2026-12-07.1-v2.1","pinHash":1509442,"packageVersion":"2.1","formVersion":"1.8.8"};

@@ -9,12 +9,14 @@ separate step; --refresh-manifest includes those files after they are written.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import html as stdhtml
 import json
 import math
 from pathlib import Path
 import re
 import shutil
+import subprocess
 import xml.etree.ElementTree as ET
 
 from lxml import html
@@ -25,6 +27,9 @@ DEST = ROOT / "Fachbereiche/Geschichte/Kriegserinnerungen/Lernpaket"
 SOURCE = ROOT / "tools/kriegserinnerungen_content.json"
 LS_ID = "GESCHICHTE-KRIEGSERINNERUNGEN"
 STORAGE_VERSION = "2026-12-07.1"
+REVISION_REPORT = ROOT / "tools/fixtures/kriegserinnerungen-content-revision-2.1.json"
+REVISION_BEFORE_COMMIT = "90f4883480a138fb60f43d9ab6cfa171ad352f93"
+REVISION_BEFORE_META_SHA256 = "9f10d1de7404fb0a5de0e584f1f08f4ffd5d821d7e71d218ae64ba1b0891692e"
 PHASES = ["informieren", "planen", "entscheiden", "durchfuehren", "bewerten", "reflektieren"]
 NAMES = dict(zip(PHASES, ["Informieren", "Planen", "Entscheiden", "Durchführen", "Bewerten", "Reflektieren"]))
 FULL_PDF = "pdf/Kriegserinnerungen_Gesamtdruck_A4.pdf"
@@ -33,6 +38,26 @@ WORKBOOK = "pdf/GoodNotes_Kriegserinnerungen_W1.pdf"
 
 def compact(value):
     return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+
+
+def package_version(content):
+    value = str(content.get('version', '2.0'))
+    if not re.fullmatch(r'\d+\.\d+(?:\.\d+)?', value):
+        raise ValueError('Package version must be a numeric dotted version.')
+    return value
+
+
+def content_revision(content):
+    # Keep the learner's storage identity stable; isolate obsolete editor
+    # overrides and cache entries when the public content version changes.
+    version = package_version(content)
+    return STORAGE_VERSION + ('-v' + version if version != '2.0' else '')
+
+
+def stamp_version(source, content):
+    return re.sub(r'(<small\b[^>]*data-package-version[^>]*>).*?(</small>)',
+                  lambda match: match[1] + 'Version ' + package_version(content) + match[2],
+                  source, flags=re.S)
 
 
 def esc(value):
@@ -199,8 +224,9 @@ def make_shell(page, fragment, title, content):
     source = source.replace('Überprüfen</strong>', 'Bewerten</strong>')
     source = source.replace('<span>Überprüfen</span>', '<span>Bewerten</span>')
     source = source.replace('W1 · Stark geführt', 'Tradiert')
-    source = source.replace('lg01-bilder-aufgaben-20261014', STORAGE_VERSION)
-    source = source.replace('</head>', '<link rel="stylesheet" href="assets/kriegserinnerungen.css?v=' + STORAGE_VERSION + '"></head>')
+    source = source.replace('lg01-bilder-aufgaben-20261014', content_revision(content))
+    source = source.replace('</head>', '<link rel="stylesheet" href="assets/kriegserinnerungen.css?v=' + content_revision(content) + '"></head>')
+    source = stamp_version(source, content)
     # Keep a canonical material page's previous/next arrows out of other materials.
     if re.fullmatch(r'm\d+\.html', page):
         source = re.sub(r'<nav class="page-turn".*?</nav>', '<nav class="page-turn" aria-label="Seitennavigation"><a class="page-prev" href="informieren.html">← Informieren</a></nav>', source, count=1, flags=re.S)
@@ -224,6 +250,7 @@ def refresh_manifest():
 
 
 def validate(content):
+    package_version(content)
     for name in ['title', 'subtitle', 'orientation_html', 'situation_html', 'teacher_html', 'rubric_html']:
         if not isinstance(content.get(name), str) or not content[name].strip():
             raise ValueError(f'Missing authored content: {name}')
@@ -251,11 +278,17 @@ def validate(content):
     for phase in content['phases']:
         if not 1 <= len(phase['tasks']) <= 2:
             raise ValueError('This new, concise LS has one or two tasks per working phase.')
+        if 'material_access' in phase:
+            access = phase['material_access']
+            if not isinstance(access, list) or not access or len(set(access)) != len(access) or any(mid not in valid_ids for mid in access):
+                raise ValueError('A phase material menu requires unique, existing material IDs.')
         for task in phase['tasks']:
             if not task['text_html'].strip() or not isinstance(task['minutes'], (int, float)) or task['minutes'] <= 0:
                 raise ValueError('Tasks require their authored instruction and positive orientation time.')
             if any(mid.upper() not in valid_ids for mid in task.get('materials', [])):
                 raise ValueError('Task refers to an unknown material ID.')
+            if 'material_access' in phase and any(mid.upper() not in phase['material_access'] for mid in task.get('materials', [])):
+                raise ValueError('A phase material menu must include its task materials.')
     if not content['quiz'] or len({q['id'] for q in content['quiz']}) != len(content['quiz']):
         raise ValueError('Meaningful, uniquely identified situation checks are required.')
     for q in content['quiz']:
@@ -264,11 +297,46 @@ def validate(content):
             raise ValueError('Situation check has inconsistent options/correct answer.')
 
 
-def build(content):
+def record_content_revision(content, meta):
+    """Record an explicit, auditable 2.0 → 2.1 content change, not a grouping.
+
+    This is opt-in. Ordinary builds must not silently update the preservation
+    record. The original metadata is pinned independently of Git checkout depth.
+    """
+    if package_version(content) != '2.1':
+        raise ValueError('This revision record is scoped to Kriegserinnerungen 2.1.')
+    if REVISION_REPORT.exists():
+        before = json.loads(REVISION_REPORT.read_text())['beforeMeta']
+    else:
+        path = (DEST / 'progress-meta.js').relative_to(ROOT).as_posix()
+        source = subprocess.check_output(['git', 'show', REVISION_BEFORE_COMMIT + ':' + path], cwd=ROOT, text=True)
+        before = json.loads(source.split('=', 1)[1].rstrip(';\n'))
+    canonical = json.dumps(before, ensure_ascii=False, sort_keys=True, separators=(',', ':')).encode()
+    if hashlib.sha256(canonical).hexdigest() != REVISION_BEFORE_META_SHA256:
+        raise ValueError('The original 2.0 metadata does not match the pinned release.')
+    if list(before['tasks']) != list(meta['tasks']):
+        raise ValueError('This content revision must preserve all seven task IDs.')
+    changed = [key for key, task in before['tasks'].items() if task['signature'] != meta['tasks'][key]['signature']]
+    report = {
+        'schemaVersion': 1, 'id': LS_ID, 'beforeCommit': REVISION_BEFORE_COMMIT,
+        'beforeVersion': '2.0', 'afterVersion': '2.1', 'storageVersion': STORAGE_VERSION,
+        'reason': 'Im Westen nichts Neues (Edward Berger, 2022) wird zum zentralen Lerngegenstand; der Roman flankiert die Filmanalyse. Geänderte Aufgaben und Einstiegschecks müssen neu bearbeitet werden.',
+        'beforeMeta': before, 'afterMeta': meta, 'changedTasks': changed,
+    }
+    write(REVISION_REPORT, json.dumps(report, ensure_ascii=False, indent=2) + '\n')
+
+
+def build(content, record_revision=False):
     validate(content)
     DEST.mkdir(parents=True, exist_ok=True)
     (DEST / 'assets').mkdir(exist_ok=True)
     (DEST / 'pdf').mkdir(exist_ok=True)
+    if package_version(content) != '2.0':
+        source_text = compact(content)
+        for name in ['vladslo.jpg', 'douaumont.jpg']:
+            relative = 'assets/media/' + name
+            if relative not in source_text:
+                (DEST / relative).unlink(missing_ok=True)
     # Only root assets are generic. Donor images and PDFs are lesson content.
     for asset in (DONOR / 'assets').iterdir():
         if asset.is_file():
@@ -318,7 +386,9 @@ def build(content):
     global_number = 0
     for phase in content['phases']:
         slug = phase['slug']
-        result = hero(NAMES[slug], content) + material_menu(content['materials'])
+        by_id = {material['id']: material for material in content['materials']}
+        menu_materials = [by_id[mid] for mid in phase['material_access']] if 'material_access' in phase else content['materials']
+        result = hero(NAMES[slug], content) + material_menu(menu_materials)
         if phase.get('intro_html'):
             result += '<section class="card phase-introduction">' + phase['intro_html'] + '</section>'
         result += '<section class="task-card phase-mode" data-mode-panel="1" data-phase="' + slug + '"><h2 class="phase-mode-title">Tradiert</h2><div class="task-text">'
@@ -381,8 +451,8 @@ def build(content):
     write(DEST / 'lesson-data.js', 'window.SOZPAED=' + compact(data) + ';\n')
     write(DEST / 'progress-meta.js', 'window.SOZ_PROGRESS_META=' + compact(meta) + ';\n')
     cfg = {'mode': 1, 'allowStudentMode': False, 'singleLearningPath': True, 'learningPaths': {'1': {'label': 'Tradiert'}},
-           'moodle': {}, 'media': {}, 'overrides': {}, 'packageRevision': LS_ID + '-' + STORAGE_VERSION,
-           'pinHash': 1509442, 'packageVersion': '2.0', 'formVersion': '1.8.8'}
+           'moodle': {}, 'media': {}, 'overrides': {}, 'packageRevision': LS_ID + '-' + content_revision(content),
+           'pinHash': 1509442, 'packageVersion': package_version(content), 'formVersion': '1.8.8'}
     write(DEST / 'mode-config.js', 'window.SOZ_CONFIG=' + compact(cfg) + ';\n')
     write(DEST / 'Konfiguration.json', json.dumps(cfg, ensure_ascii=False, indent=2) + '\n')
     media = {'slots': {slot: {'label': 'Orientierung' if slot == 'orientation' else 'Handlungssituation', 'src': '', 'alt': content['title']} for slot in ['orientation', 'situation']}}
@@ -406,14 +476,16 @@ def build(content):
     printing = hero('Druckansicht', content) + '<div class="card no-print"><button data-print="">Aktuelle Fassung drucken / als PDF speichern</button></div><div data-print-content=""></div>'
     write(DEST / 'druckansicht.html', make_shell('druckansicht.html', printing, 'Druckansicht', content))
     wrapper = (DONOR / 'scorm.html').read_text().replace('Einen Business-Plan erstellen', esc(content['title'])).replace('BRC-LG01-LS03', LS_ID)
-    write(DEST / 'scorm.html', wrapper)
-    version = {'version': '2.0', 'formVersion': '1.8.8', 'updated': '2026-12-07',
-               'changes': 'Neue Lernsituation Kriegserinnerungen auf Basis BRC 2.0: ein tradierter Lernweg, acht Phasen, kurze Aufträge, historische Materialien, Rückmeldung und SCORM-Fortschritt.',
+    write(DEST / 'scorm.html', stamp_version(wrapper, content))
+    version = {'version': package_version(content), 'formVersion': '1.8.8', 'updated': '2026-12-07',
+               'changes': content.get('changes', 'Lernsituation Kriegserinnerungen auf Basis BRC 2.0: ein tradierter Lernweg, acht Phasen, kurze Aufträge, Materialien, Rückmeldung und SCORM-Fortschritt.'),
                'formSourceSha256': json.loads((DONOR / 'Paketversion.json').read_text())['formSourceSha256']}
     write(DEST / 'Paketversion.json', json.dumps(version, ensure_ascii=False, indent=2) + '\n')
     manifest = (DONOR / 'imsmanifest.xml').read_text().replace('BRC_LG01_LS03_SCORM_REIHE', 'GESCHICHTE_KRIEGSERINNERUNGEN_SCORM').replace('Einen Business-Plan erstellen', esc(content['title']))
     write(DEST / 'imsmanifest.xml', manifest)
     refresh_manifest()
+    if record_revision:
+        record_content_revision(content, meta)
     print(f'Built {DEST.relative_to(ROOT)}: {len(pages)} content pages, {global_number} tasks, {len(content["quiz"])} situation checks.')
 
 
@@ -421,12 +493,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--content', type=Path, default=SOURCE)
     parser.add_argument('--refresh-manifest', action='store_true')
+    parser.add_argument('--record-content-revision', action='store_true', help='Record the explicit, pinned 2.0 → 2.1 content revision after building.')
     args = parser.parse_args()
     if args.refresh_manifest:
         refresh_manifest()
         print('SCORM manifest refreshed.')
     else:
-        build(json.loads(args.content.read_text(encoding='utf-8')))
+        build(json.loads(args.content.read_text(encoding='utf-8')), record_revision=args.record_content_revision)
 
 
 if __name__ == '__main__':

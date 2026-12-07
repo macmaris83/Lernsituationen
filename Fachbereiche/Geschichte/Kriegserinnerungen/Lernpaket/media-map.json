@@ -2,15 +2,13 @@
   "slots": {
     "orientation": {
       "label": "Orientierung",
-      "src": "assets/media/vladslo.jpg",
-      "alt": "Die beiden knienden Elternfiguren von Käthe Kollwitz auf dem Soldatenfriedhof Vladslo.",
-      "caption": "Foto: Bva, Februar 2009; Zuschnitt und Helligkeit: Jacek Halicki; CC BY-SA 3.0, Wikimedia Commons. Unveränderte verkleinerte Wiedergabe. Aufnahme von 2009."
+      "src": "",
+      "alt": "Kriegserinnerungen verarbeiten"
     },
     "situation": {
       "label": "Handlungssituation",
-      "src": "assets/media/douaumont.jpg",
-      "alt": "Beinhaus und Gräberfeld von Douaumont; Aufnahme von 2024.",
-      "caption": "Foto: Lukas Lober, 4. Oktober 2024; Helligkeit: Till.niermann; CC BY-SA 4.0, Wikimedia Commons. Unveränderte verkleinerte Wiedergabe. Ortsaufnahme von 2024, kein Bild des Gedenkakts von 1984."
+      "src": "",
+      "alt": "Kriegserinnerungen verarbeiten"
     }
   }
 }

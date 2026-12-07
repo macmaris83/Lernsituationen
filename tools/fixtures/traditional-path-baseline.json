@@ -5848,37 +5848,37 @@
       "0:1:1": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "92a58785"
+        "signature": "3fafdd5c"
       },
       "0:1:2": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "ecde7a75"
+        "signature": "fd47fbda"
       },
       "1:1:1": {
         "phase": "planen",
         "mode": 1,
-        "signature": "2b6f59b9"
+        "signature": "abab0737"
       },
       "2:1:1": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "81acfc87"
+        "signature": "8334afd4"
       },
       "3:1:1": {
         "phase": "durchfuehren",
         "mode": 1,
-        "signature": "8298f28e"
+        "signature": "7acdfb6b"
       },
       "4:1:1": {
         "phase": "bewerten",
         "mode": 1,
-        "signature": "2df1a693"
+        "signature": "9b8d2dc9"
       },
       "5:1:1": {
         "phase": "reflektieren",
         "mode": 1,
-        "signature": "32d3a296"
+        "signature": "21300ed5"
       }
     },
     "frames": {
@@ -5886,17 +5886,17 @@
         {
           "id": "0:1:1",
           "number": "1",
-          "body": "fc177e0060bf0014bc6ea3d2c3f21417fa3561fba0edf3de6c1a435ab65e600f",
+          "body": "b4f94eff779723c23e58e80bf3c38eca714b0a986c269adc447c68b5e7e2a670",
           "minutes": [
-            "50"
+            "165"
           ]
         },
         {
           "id": "0:1:2",
           "number": "2",
-          "body": "9e02da1511a07cd432cdf199519f6f3574cdebd8e49c988a0fd87592ef617689",
+          "body": "7256fcfbf1ab1c1048801be0475040badc148fd66504f2fd4e159dd030f4d6f4",
           "minutes": [
-            "60"
+            "35"
           ]
         }
       ],
@@ -5904,9 +5904,9 @@
         {
           "id": "1:1:1",
           "number": "3",
-          "body": "cbc6bf77120b56a5c8bd80861b808603e080a281f25008e745391bbd0c7d3f12",
+          "body": "0f5232fdbbd6006374435933ccaab8b87d5c42d999770bca8edf614fb14d9607",
           "minutes": [
-            "25"
+            "15"
           ]
         }
       ],
@@ -5914,9 +5914,9 @@
         {
           "id": "2:1:1",
           "number": "4",
-          "body": "dcbccb565d52a3a7adc7d73be42c9e35dbe11c441fdd758cd038356db9eada09",
+          "body": "f47d30576aca738915cf22600683f09f5b458a776d010e679add7668ca1fe04a",
           "minutes": [
-            "35"
+            "20"
           ]
         }
       ],
@@ -5924,9 +5924,9 @@
         {
           "id": "3:1:1",
           "number": "5",
-          "body": "b0de7c9510c2d81de3bf725202a0f227432b4efd303804458bea46ca1c194d38",
+          "body": "6f246bf49f6c624e8c9aacedb56a67605429b6355bfe23af7caa70eb43b2d5bf",
           "minutes": [
-            "90"
+            "55"
           ]
         }
       ],
@@ -5934,9 +5934,9 @@
         {
           "id": "4:1:1",
           "number": "6",
-          "body": "5d99731e16791e0174e6d8617b507debe64c6c301040bd7f60c44c06b28a71b2",
+          "body": "bba2f0186f1868fb81e58771fbce8ef6b94040df8ab53cb4686b208d81e738b3",
           "minutes": [
-            "45"
+            "30"
           ]
         }
       ],
@@ -5944,9 +5944,9 @@
         {
           "id": "5:1:1",
           "number": "7",
-          "body": "14b67e29558a104c83aa21503c5dc28ce7cc2ecaa1bf2fc5f2755a39d2526b71",
+          "body": "c81a94a89871616df01448c4a44dd80ca27636a5d52d23e0f6681d02c1fc5bd1",
           "minutes": [
-            "30"
+            "15"
           ]
         }
       ]
@@ -5956,31 +5956,31 @@
         "id": "GESCHICHTE-KRIEGSERINNERUNGEN-F",
         "label": "Fachkompetenz",
         "weight": 6,
-        "statement": "Ich erkläre den Wandel von Kriegserinnerungen und unterscheide historische Ereignisse, spätere Deutungen und heutige Urteile."
+        "statement": "Ich analysiere das Geschichtsbild des Films und unterscheide historische Einordnung, filmische Gestaltung und begründetes Urteil."
       },
       {
         "id": "GESCHICHTE-KRIEGSERINNERUNGEN-P",
         "label": "Personalkompetenz",
         "weight": 3,
-        "statement": "Ich prüfe mein erstes Urteil und ändere es, wenn neue Belege oder begründete Einwände dafür sprechen."
+        "statement": "Ich überprüfe meinen ersten Filmeindruck an Szenenbelegen und begründeten Einwänden."
       },
       {
         "id": "GESCHICHTE-KRIEGSERINNERUNGEN-S",
         "label": "Sozialkompetenz",
         "weight": 4,
-        "statement": "Ich führe unterschiedliche Sichtweisen im Team zusammen und gebe konkrete, respektvolle Rückmeldung."
+        "statement": "Ich verbinde Beobachtungen im Team zu einer gemeinsamen Aussage und gebe konkrete Rückmeldung."
       },
       {
         "id": "GESCHICHTE-KRIEGSERINNERUNGEN-M",
         "label": "Methodenkompetenz",
         "weight": 5,
-        "statement": "Ich ordne Quellen und Darstellungen ein, vergleiche Erinnerungsformen und begründe Aussagen mit überprüfbaren Belegen."
+        "statement": "Ich untersuche Bild, Ton und Erzählweise und nutze kurze Romanauszüge für einen gezielten Vergleich."
       },
       {
         "id": "GESCHICHTE-KRIEGSERINNERUNGEN-D",
         "label": "Medienkompetenz",
         "weight": 4,
-        "statement": "Ich gestalte eine verständliche Erinnerungstafel und kennzeichne Quellen, Bildrechte sowie verwendete digitale Hilfen."
+        "statement": "Ich belege meine Filmanalyse nachvollziehbar und kennzeichne Quellen sowie verwendete digitale Hilfen."
       }
     ],
     "quiz": [
@@ -6045,8 +6045,8 @@
         ]
       }
     ],
-    "quizSignature": "91ccd9aa",
-    "orientationSignature": "277379f8",
+    "quizSignature": "aca60ed5",
+    "orientationSignature": "cb694e6e",
     "flashcard": null,
     "orientationVideo": null
   }

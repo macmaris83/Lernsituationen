@@ -177,16 +177,17 @@ def inline(node):
 
 class WritingArea(Flowable):
     """Use remaining task-page space without adding a separate work instruction."""
-    def __init__(self, columns=None, rows=4, notes_lines=0):
+    def __init__(self, columns=None, rows=4, notes_lines=0, maximum_height=150 * mm):
         super().__init__()
         self.columns = columns or []
         self.rows = max(2, min(int(rows), 8))
         self.notes_lines = max(0, min(int(notes_lines), 5))
+        self.maximum_height = maximum_height
         self.height = 110 * mm
 
     def wrap(self, available_width, available_height):
         self.width = available_width
-        self.height = min(150 * mm, max(75 * mm, available_height - 4 * mm))
+        self.height = min(self.maximum_height, max(75 * mm, available_height - 4 * mm))
         return self.width, self.height
 
     def draw(self):
@@ -228,6 +229,10 @@ class PDFBuilder:
     def __init__(self, package, data):
         self.package = package
         self.data = data
+        package_metadata = json.loads((package / 'Paketversion.json').read_text(encoding='utf-8'))
+        self.version = str(data.get('version', package_metadata['version']))
+        if self.version != str(package_metadata['version']):
+            raise ValueError('Rebuild the web package before its PDFs: source and package versions differ.')
         self.styles = make_styles()
         media_path = package / 'media-map.json'
         self.media = json.loads(media_path.read_text()).get('slots', {}) if media_path.is_file() else {}
@@ -260,6 +265,7 @@ class PDFBuilder:
         canvas.restoreState()
 
     def render(self, path, story, label):
+        label = f'{label} · Version {self.version}'
         doc = BaseDocTemplate(str(path), pagesize=A4, leftMargin=LEFT, rightMargin=LEFT,
                               topMargin=TOP, bottomMargin=BOTTOM,
                               title=self.data['title'] + ' - ' + label,
@@ -406,6 +412,16 @@ class PDFBuilder:
                 story.append(PageBreak())
             story.append(self.paragraph(esc(phase['name']), 'h1'))
             story += self.task(task, first_number + offset, workbook=True)
+            pages = int(task.get('workbook_pages', (task.get('workbook_layout') or {}).get('pages', 1)))
+            if not 1 <= pages <= 4:
+                raise ValueError('A task workbook must contain one to four pages.')
+            for continuation in range(2, pages + 1):
+                story += [PageBreak(), self.paragraph(esc(phase['name']), 'h1'),
+                          self.paragraph(f'Aufgabe {first_number + offset} · Fortsetzung {continuation}/{pages}', 'h3'),
+                          Spacer(1, 3 * mm)]
+                area = WritingArea(maximum_height=220 * mm)
+                area.styles = self.styles
+                story.append(area)
         return story
 
     def full_print(self):
@@ -470,13 +486,14 @@ class PDFBuilder:
         if data.get('rubric_html') and not any(
                 normalized(plain(data['rubric_html'])) in normalized(plain(m['html']))
                 for m in data['materials']):
-            story += [PageBreak(), self.paragraph('Kriterien für die Erinnerungstafel', 'h1')]
+            story += [PageBreak(), self.paragraph(esc(data.get('rubric_title', 'Prüfraster')), 'h1')]
             story += self.html(data['rubric_html'])
         if data.get('glossary_html'):
             story += [PageBreak(), self.paragraph('Fachbegriffe', 'h1')]
             story += self.html(data['glossary_html'])
         if source_blocks:
-            story += [PageBreak(), self.paragraph('Quellen und Bildrechte', 'h1')]
+            source_title = 'Quellen und Bildrechte' if data.get('image_credits') else 'Quellen und Links'
+            story += [PageBreak(), self.paragraph(source_title, 'h1')]
             story += source_blocks
         return story
 
@@ -493,7 +510,8 @@ def build(content_path, package):
     pdf_dir.mkdir(exist_ok=True)
     result = {'source': str(content_path.relative_to(ROOT)),
               'source_sha256': hashlib.sha256(content_path.read_bytes()).hexdigest(),
-              'package': str(package.relative_to(ROOT)), 'page_size': 'A4 · 210 × 297 mm',
+              'package': str(package.relative_to(ROOT)), 'version': builder.version,
+              'page_size': 'A4 · 210 × 297 mm',
               'files': [], 'task_map': [], 'checks': []}
     combined_story = []
     first_number = 1
@@ -524,7 +542,7 @@ def build(content_path, package):
     builder.render(combined_path, combined_story, 'Arbeitsheft · Kriegserinnerungen')
     result['files'].append({'file': str(combined_path.relative_to(package)), 'pages': len(PdfReader(combined_path).pages), 'bytes': combined_path.stat().st_size})
     full_path = pdf_dir / 'Kriegserinnerungen_Gesamtdruck_A4.pdf'
-    builder.render(full_path, builder.full_print(), 'Gesamtdruck · Tradiert · Version 2.0')
+    builder.render(full_path, builder.full_print(), 'Gesamtdruck · Tradiert')
     reader = PdfReader(full_path)
     text = extract_body_text(full_path)
     required = [('orientation', data['orientation_html']), ('situation', data['situation_html'])]
@@ -556,7 +574,7 @@ def build(content_path, package):
                 raise AssertionError('Unexpected page geometry: ' + output['file'])
     result['checks'].append('Alle acht PDFs: vollständiges A4-Format, eingebettete Schriftarten')
     result['result'] = 'PASS'
-    report_path = ROOT.parent / 'pdfqa/final/kriegserinnerungen-pdfs.json'
+    report_path = ROOT.parent / 'pdfqa' / ('v' + builder.version.replace('.', '-')) / 'kriegserinnerungen-pdfs.json'
     report_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
     print(json.dumps(result, ensure_ascii=False, indent=2))

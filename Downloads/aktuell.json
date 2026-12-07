@@ -699,13 +699,13 @@
       "bereich": "Geschichte",
       "typ": "Lernsituation",
       "master": "Fachbereiche/Geschichte/Kriegserinnerungen/Lernpaket",
-      "version": "2.0",
+      "version": "2.1",
       "formVersion": "1.8.8",
       "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152",
-      "archive": "Downloads/GESCHICHTE-KRIEGSERINNERUNGEN/Kriegserinnerungen_v2.0_SCORM12.zip",
-      "masterSha256": "1da2aacd05c00188bd91472485a5c08445b4f9aeb1ed11ed869d304833b253ee",
-      "archiveSha256": "c2027118c10c3c439e593270c849886a89d4a0a9434abb714c5d28adbc2a71aa",
-      "files": 84
+      "archive": "Downloads/GESCHICHTE-KRIEGSERINNERUNGEN/Kriegserinnerungen_v2.1_SCORM12.zip",
+      "masterSha256": "5f665b1ac294ecf906a312f6a426a992e352f8579d97a7343995ed5d82e882ac",
+      "archiveSha256": "15d23634a4422e4f93d9bc5433729fd35bbc39eb219ca7c15560213077876960",
+      "files": 82
     },
     {
       "id": "LS-MASTER",

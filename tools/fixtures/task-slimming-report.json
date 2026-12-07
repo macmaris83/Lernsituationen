@@ -17148,37 +17148,37 @@
           "0:1:1": {
             "phase": "informieren",
             "mode": 1,
-            "signature": "92a58785"
+            "signature": "3fafdd5c"
           },
           "0:1:2": {
             "phase": "informieren",
             "mode": 1,
-            "signature": "ecde7a75"
+            "signature": "fd47fbda"
           },
           "1:1:1": {
             "phase": "planen",
             "mode": 1,
-            "signature": "2b6f59b9"
+            "signature": "abab0737"
           },
           "2:1:1": {
             "phase": "entscheiden",
             "mode": 1,
-            "signature": "81acfc87"
+            "signature": "8334afd4"
           },
           "3:1:1": {
             "phase": "durchfuehren",
             "mode": 1,
-            "signature": "8298f28e"
+            "signature": "7acdfb6b"
           },
           "4:1:1": {
             "phase": "bewerten",
             "mode": 1,
-            "signature": "2df1a693"
+            "signature": "9b8d2dc9"
           },
           "5:1:1": {
             "phase": "reflektieren",
             "mode": 1,
-            "signature": "32d3a296"
+            "signature": "21300ed5"
           }
         },
         "quiz": [
@@ -17243,8 +17243,8 @@
             ]
           }
         ],
-        "quizSignature": "91ccd9aa",
-        "orientationSignature": "277379f8",
+        "quizSignature": "aca60ed5",
+        "orientationSignature": "cb694e6e",
         "migration": null,
         "resumePages": [
           "index.html",
@@ -17293,37 +17293,37 @@
           "0:1:1": {
             "phase": "informieren",
             "mode": 1,
-            "signature": "92a58785"
+            "signature": "3fafdd5c"
           },
           "0:1:2": {
             "phase": "informieren",
             "mode": 1,
-            "signature": "ecde7a75"
+            "signature": "fd47fbda"
           },
           "1:1:1": {
             "phase": "planen",
             "mode": 1,
-            "signature": "2b6f59b9"
+            "signature": "abab0737"
           },
           "2:1:1": {
             "phase": "entscheiden",
             "mode": 1,
-            "signature": "81acfc87"
+            "signature": "8334afd4"
           },
           "3:1:1": {
             "phase": "durchfuehren",
             "mode": 1,
-            "signature": "8298f28e"
+            "signature": "7acdfb6b"
           },
           "4:1:1": {
             "phase": "bewerten",
             "mode": 1,
-            "signature": "2df1a693"
+            "signature": "9b8d2dc9"
           },
           "5:1:1": {
             "phase": "reflektieren",
             "mode": 1,
-            "signature": "32d3a296"
+            "signature": "21300ed5"
           }
         },
         "quiz": [
@@ -17388,8 +17388,8 @@
             ]
           }
         ],
-        "quizSignature": "91ccd9aa",
-        "orientationSignature": "277379f8",
+        "quizSignature": "aca60ed5",
+        "orientationSignature": "cb694e6e",
         "migration": null,
         "resumePages": [
           "index.html",
@@ -17443,10 +17443,10 @@
             "from": [
               {
                 "id": "0:1:1",
-                "signature": "92a58785"
+                "signature": "3fafdd5c"
               }
             ],
-            "minutes": 50.0
+            "minutes": 165.0
           },
           {
             "id": "0:1:2",
@@ -17454,10 +17454,10 @@
             "from": [
               {
                 "id": "0:1:2",
-                "signature": "ecde7a75"
+                "signature": "fd47fbda"
               }
             ],
-            "minutes": 60.0
+            "minutes": 35.0
           }
         ],
         "planen": [
@@ -17467,10 +17467,10 @@
             "from": [
               {
                 "id": "1:1:1",
-                "signature": "2b6f59b9"
+                "signature": "abab0737"
               }
             ],
-            "minutes": 25.0
+            "minutes": 15.0
           }
         ],
         "entscheiden": [
@@ -17480,10 +17480,10 @@
             "from": [
               {
                 "id": "2:1:1",
-                "signature": "81acfc87"
+                "signature": "8334afd4"
               }
             ],
-            "minutes": 35.0
+            "minutes": 20.0
           }
         ],
         "durchfuehren": [
@@ -17493,10 +17493,10 @@
             "from": [
               {
                 "id": "3:1:1",
-                "signature": "8298f28e"
+                "signature": "7acdfb6b"
               }
             ],
-            "minutes": 90.0
+            "minutes": 55.0
           }
         ],
         "bewerten": [
@@ -17506,10 +17506,10 @@
             "from": [
               {
                 "id": "4:1:1",
-                "signature": "2df1a693"
+                "signature": "9b8d2dc9"
               }
             ],
-            "minutes": 45.0
+            "minutes": 30.0
           }
         ],
         "reflektieren": [
@@ -17519,10 +17519,10 @@
             "from": [
               {
                 "id": "5:1:1",
-                "signature": "32d3a296"
+                "signature": "21300ed5"
               }
             ],
-            "minutes": 30.0
+            "minutes": 15.0
           }
         ]
       },
