@@ -5840,5 +5840,214 @@
     "orientationSignature": "876731d9",
     "flashcard": null,
     "orientationVideo": null
+  },
+  "GESCHICHTE-KRIEGSERINNERUNGEN": {
+    "id": "GESCHICHTE-KRIEGSERINNERUNGEN",
+    "storageVersion": "2026-12-07.1",
+    "tasks": {
+      "0:1:1": {
+        "phase": "informieren",
+        "mode": 1,
+        "signature": "92a58785"
+      },
+      "0:1:2": {
+        "phase": "informieren",
+        "mode": 1,
+        "signature": "ecde7a75"
+      },
+      "1:1:1": {
+        "phase": "planen",
+        "mode": 1,
+        "signature": "2b6f59b9"
+      },
+      "2:1:1": {
+        "phase": "entscheiden",
+        "mode": 1,
+        "signature": "81acfc87"
+      },
+      "3:1:1": {
+        "phase": "durchfuehren",
+        "mode": 1,
+        "signature": "8298f28e"
+      },
+      "4:1:1": {
+        "phase": "bewerten",
+        "mode": 1,
+        "signature": "2df1a693"
+      },
+      "5:1:1": {
+        "phase": "reflektieren",
+        "mode": 1,
+        "signature": "32d3a296"
+      }
+    },
+    "frames": {
+      "informieren": [
+        {
+          "id": "0:1:1",
+          "number": "1",
+          "body": "fc177e0060bf0014bc6ea3d2c3f21417fa3561fba0edf3de6c1a435ab65e600f",
+          "minutes": [
+            "50"
+          ]
+        },
+        {
+          "id": "0:1:2",
+          "number": "2",
+          "body": "9e02da1511a07cd432cdf199519f6f3574cdebd8e49c988a0fd87592ef617689",
+          "minutes": [
+            "60"
+          ]
+        }
+      ],
+      "planen": [
+        {
+          "id": "1:1:1",
+          "number": "3",
+          "body": "cbc6bf77120b56a5c8bd80861b808603e080a281f25008e745391bbd0c7d3f12",
+          "minutes": [
+            "25"
+          ]
+        }
+      ],
+      "entscheiden": [
+        {
+          "id": "2:1:1",
+          "number": "4",
+          "body": "dcbccb565d52a3a7adc7d73be42c9e35dbe11c441fdd758cd038356db9eada09",
+          "minutes": [
+            "35"
+          ]
+        }
+      ],
+      "durchfuehren": [
+        {
+          "id": "3:1:1",
+          "number": "5",
+          "body": "b0de7c9510c2d81de3bf725202a0f227432b4efd303804458bea46ca1c194d38",
+          "minutes": [
+            "90"
+          ]
+        }
+      ],
+      "bewerten": [
+        {
+          "id": "4:1:1",
+          "number": "6",
+          "body": "5d99731e16791e0174e6d8617b507debe64c6c301040bd7f60c44c06b28a71b2",
+          "minutes": [
+            "45"
+          ]
+        }
+      ],
+      "reflektieren": [
+        {
+          "id": "5:1:1",
+          "number": "7",
+          "body": "14b67e29558a104c83aa21503c5dc28ce7cc2ecaa1bf2fc5f2755a39d2526b71",
+          "minutes": [
+            "30"
+          ]
+        }
+      ]
+    },
+    "competencies": [
+      {
+        "id": "GESCHICHTE-KRIEGSERINNERUNGEN-F",
+        "label": "Fachkompetenz",
+        "weight": 6,
+        "statement": "Ich erkläre den Wandel von Kriegserinnerungen und unterscheide historische Ereignisse, spätere Deutungen und heutige Urteile."
+      },
+      {
+        "id": "GESCHICHTE-KRIEGSERINNERUNGEN-P",
+        "label": "Personalkompetenz",
+        "weight": 3,
+        "statement": "Ich prüfe mein erstes Urteil und ändere es, wenn neue Belege oder begründete Einwände dafür sprechen."
+      },
+      {
+        "id": "GESCHICHTE-KRIEGSERINNERUNGEN-S",
+        "label": "Sozialkompetenz",
+        "weight": 4,
+        "statement": "Ich führe unterschiedliche Sichtweisen im Team zusammen und gebe konkrete, respektvolle Rückmeldung."
+      },
+      {
+        "id": "GESCHICHTE-KRIEGSERINNERUNGEN-M",
+        "label": "Methodenkompetenz",
+        "weight": 5,
+        "statement": "Ich ordne Quellen und Darstellungen ein, vergleiche Erinnerungsformen und begründe Aussagen mit überprüfbaren Belegen."
+      },
+      {
+        "id": "GESCHICHTE-KRIEGSERINNERUNGEN-D",
+        "label": "Medienkompetenz",
+        "weight": 4,
+        "statement": "Ich gestalte eine verständliche Erinnerungstafel und kennzeichne Quellen, Bildrechte sowie verwendete digitale Hilfen."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "situation-1",
+        "correct": "B",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ]
+      },
+      {
+        "id": "situation-2",
+        "correct": "D",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ]
+      },
+      {
+        "id": "situation-3",
+        "correct": "A",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ]
+      },
+      {
+        "id": "situation-4",
+        "correct": "E",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ]
+      },
+      {
+        "id": "situation-5",
+        "correct": "C",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ]
+      }
+    ],
+    "quizSignature": "91ccd9aa",
+    "orientationSignature": "277379f8",
+    "flashcard": null,
+    "orientationVideo": null
   }
 }

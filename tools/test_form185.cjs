@@ -1,10 +1,27 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),vm=require('node:vm'),cp=require('node:child_process');
 const root=path.resolve(__dirname,'..');
 const catalog=JSON.parse(fs.readFileSync(path.join(root,'master-katalog.json'))).packages;
+const checkedInCatalog=JSON.parse(cp.execFileSync('git',['show','HEAD:master-katalog.json'],{cwd:root,encoding:'utf8'})).packages;
 for(const p of catalog.filter(p=>p.typ==='Lernsituation'||['VORLAGE-TRADIERT','VORLAGE-FUENF-LERNWEGE'].includes(p.id))){
  const result=cp.spawnSync(process.execPath,[path.join(__dirname,'test_idn_completion.cjs')],{env:{...process.env,LS_TEST_MASTER:p.master},encoding:'utf8'});
  assert.equal(result.status,0,p.id+'\n'+result.stderr+'\n'+result.stdout);
  const current=fs.readFileSync(path.join(root,p.master,'progress-meta.js'),'utf8');
+ if(!checkedInCatalog.some(item=>item.id===p.id)){
+  // A genuinely new catalog entry has no previous learner state in HEAD.
+  // Require its explicit initial snapshot; existing IDs retain every check below.
+  const initial=JSON.parse(fs.readFileSync(path.join(root,'tools/fixtures/traditional-path-baseline.json'),'utf8'))[p.id];
+  const after=JSON.parse(current.slice(current.indexOf('=')+1).trim().replace(/;$/,''));
+  assert.ok(initial,p.id+': new package requires an explicit initial preservation baseline');
+  assert.equal(initial.id,p.id,p.id+': new package needs its own stable content identity');
+  for(const field of ['id','tasks','quiz','quizSignature','orientationSignature','flashcard','orientationVideo']){
+   // capture() records missing optional activities as null through Python dict.get().
+   const value=['flashcard','orientationVideo'].includes(field)?after[field]??null:after[field];
+   assert.deepEqual(value,initial[field],p.id+': match initial '+field);
+  }
+  assert.ok(Object.values(after.tasks).every(task=>task.mode===1),p.id+': new package uses only the traditional path');
+  console.log('PASS',p.id,'100 XP, completion, failures, retry, reopen, explicit initial preservation baseline');
+  continue;
+ }
  const baseline=cp.execFileSync('git',['show','HEAD:'+p.master+'/progress-meta.js'],{cwd:root,encoding:'utf8'});
  if(p.id==='VORLAGE-FUENF-LERNWEGE'){
   assert.equal(current,baseline,p.id+': five-path template remains unchanged');

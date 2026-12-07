@@ -17115,6 +17115,420 @@
       "crossReferences": []
     },
     {
+      "id": "GESCHICHTE-KRIEGSERINNERUNGEN",
+      "master": "Fachbereiche/Geschichte/Kriegserinnerungen/Lernpaket",
+      "changed": false,
+      "pdfChanged": false,
+      "beforeMeta": {
+        "id": "GESCHICHTE-KRIEGSERINNERUNGEN",
+        "legacyTaskDictionaries": [],
+        "competencies": [
+          {
+            "id": "GESCHICHTE-KRIEGSERINNERUNGEN-F",
+            "label": "Fachkompetenz"
+          },
+          {
+            "id": "GESCHICHTE-KRIEGSERINNERUNGEN-P",
+            "label": "Personalkompetenz"
+          },
+          {
+            "id": "GESCHICHTE-KRIEGSERINNERUNGEN-S",
+            "label": "Sozialkompetenz"
+          },
+          {
+            "id": "GESCHICHTE-KRIEGSERINNERUNGEN-M",
+            "label": "Methodenkompetenz"
+          },
+          {
+            "id": "GESCHICHTE-KRIEGSERINNERUNGEN-D",
+            "label": "Medienkompetenz"
+          }
+        ],
+        "tasks": {
+          "0:1:1": {
+            "phase": "informieren",
+            "mode": 1,
+            "signature": "92a58785"
+          },
+          "0:1:2": {
+            "phase": "informieren",
+            "mode": 1,
+            "signature": "ecde7a75"
+          },
+          "1:1:1": {
+            "phase": "planen",
+            "mode": 1,
+            "signature": "2b6f59b9"
+          },
+          "2:1:1": {
+            "phase": "entscheiden",
+            "mode": 1,
+            "signature": "81acfc87"
+          },
+          "3:1:1": {
+            "phase": "durchfuehren",
+            "mode": 1,
+            "signature": "8298f28e"
+          },
+          "4:1:1": {
+            "phase": "bewerten",
+            "mode": 1,
+            "signature": "2df1a693"
+          },
+          "5:1:1": {
+            "phase": "reflektieren",
+            "mode": 1,
+            "signature": "32d3a296"
+          }
+        },
+        "quiz": [
+          {
+            "id": "situation-1",
+            "correct": "B",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ]
+          },
+          {
+            "id": "situation-2",
+            "correct": "D",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ]
+          },
+          {
+            "id": "situation-3",
+            "correct": "A",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ]
+          },
+          {
+            "id": "situation-4",
+            "correct": "E",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ]
+          },
+          {
+            "id": "situation-5",
+            "correct": "C",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ]
+          }
+        ],
+        "quizSignature": "91ccd9aa",
+        "orientationSignature": "277379f8",
+        "migration": null,
+        "resumePages": [
+          "index.html",
+          "handlungssituation.html",
+          "informieren.html",
+          "planen.html",
+          "entscheiden.html",
+          "durchfuehren.html",
+          "bewerten.html",
+          "reflektieren.html",
+          "m1.html",
+          "m2.html",
+          "m3.html",
+          "m4.html",
+          "m5.html",
+          "m6.html"
+        ],
+        "legacyOrientationSignatures": []
+      },
+      "afterMeta": {
+        "id": "GESCHICHTE-KRIEGSERINNERUNGEN",
+        "legacyTaskDictionaries": [],
+        "competencies": [
+          {
+            "id": "GESCHICHTE-KRIEGSERINNERUNGEN-F",
+            "label": "Fachkompetenz"
+          },
+          {
+            "id": "GESCHICHTE-KRIEGSERINNERUNGEN-P",
+            "label": "Personalkompetenz"
+          },
+          {
+            "id": "GESCHICHTE-KRIEGSERINNERUNGEN-S",
+            "label": "Sozialkompetenz"
+          },
+          {
+            "id": "GESCHICHTE-KRIEGSERINNERUNGEN-M",
+            "label": "Methodenkompetenz"
+          },
+          {
+            "id": "GESCHICHTE-KRIEGSERINNERUNGEN-D",
+            "label": "Medienkompetenz"
+          }
+        ],
+        "tasks": {
+          "0:1:1": {
+            "phase": "informieren",
+            "mode": 1,
+            "signature": "92a58785"
+          },
+          "0:1:2": {
+            "phase": "informieren",
+            "mode": 1,
+            "signature": "ecde7a75"
+          },
+          "1:1:1": {
+            "phase": "planen",
+            "mode": 1,
+            "signature": "2b6f59b9"
+          },
+          "2:1:1": {
+            "phase": "entscheiden",
+            "mode": 1,
+            "signature": "81acfc87"
+          },
+          "3:1:1": {
+            "phase": "durchfuehren",
+            "mode": 1,
+            "signature": "8298f28e"
+          },
+          "4:1:1": {
+            "phase": "bewerten",
+            "mode": 1,
+            "signature": "2df1a693"
+          },
+          "5:1:1": {
+            "phase": "reflektieren",
+            "mode": 1,
+            "signature": "32d3a296"
+          }
+        },
+        "quiz": [
+          {
+            "id": "situation-1",
+            "correct": "B",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ]
+          },
+          {
+            "id": "situation-2",
+            "correct": "D",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ]
+          },
+          {
+            "id": "situation-3",
+            "correct": "A",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ]
+          },
+          {
+            "id": "situation-4",
+            "correct": "E",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ]
+          },
+          {
+            "id": "situation-5",
+            "correct": "C",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ]
+          }
+        ],
+        "quizSignature": "91ccd9aa",
+        "orientationSignature": "277379f8",
+        "migration": null,
+        "resumePages": [
+          "index.html",
+          "handlungssituation.html",
+          "informieren.html",
+          "planen.html",
+          "entscheiden.html",
+          "durchfuehren.html",
+          "bewerten.html",
+          "reflektieren.html",
+          "m1.html",
+          "m2.html",
+          "m3.html",
+          "m4.html",
+          "m5.html",
+          "m6.html"
+        ],
+        "legacyOrientationSignatures": []
+      },
+      "phaseCounts": {
+        "informieren": {
+          "before": 2,
+          "after": 2
+        },
+        "planen": {
+          "before": 1,
+          "after": 1
+        },
+        "entscheiden": {
+          "before": 1,
+          "after": 1
+        },
+        "durchfuehren": {
+          "before": 1,
+          "after": 1
+        },
+        "bewerten": {
+          "before": 1,
+          "after": 1
+        },
+        "reflektieren": {
+          "before": 1,
+          "after": 1
+        }
+      },
+      "groups": {
+        "informieren": [
+          {
+            "id": "0:1:1",
+            "number": 1,
+            "from": [
+              {
+                "id": "0:1:1",
+                "signature": "92a58785"
+              }
+            ],
+            "minutes": 50.0
+          },
+          {
+            "id": "0:1:2",
+            "number": 2,
+            "from": [
+              {
+                "id": "0:1:2",
+                "signature": "ecde7a75"
+              }
+            ],
+            "minutes": 60.0
+          }
+        ],
+        "planen": [
+          {
+            "id": "1:1:1",
+            "number": 3,
+            "from": [
+              {
+                "id": "1:1:1",
+                "signature": "2b6f59b9"
+              }
+            ],
+            "minutes": 25.0
+          }
+        ],
+        "entscheiden": [
+          {
+            "id": "2:1:1",
+            "number": 4,
+            "from": [
+              {
+                "id": "2:1:1",
+                "signature": "81acfc87"
+              }
+            ],
+            "minutes": 35.0
+          }
+        ],
+        "durchfuehren": [
+          {
+            "id": "3:1:1",
+            "number": 5,
+            "from": [
+              {
+                "id": "3:1:1",
+                "signature": "8298f28e"
+              }
+            ],
+            "minutes": 90.0
+          }
+        ],
+        "bewerten": [
+          {
+            "id": "4:1:1",
+            "number": 6,
+            "from": [
+              {
+                "id": "4:1:1",
+                "signature": "2df1a693"
+              }
+            ],
+            "minutes": 45.0
+          }
+        ],
+        "reflektieren": [
+          {
+            "id": "5:1:1",
+            "number": 7,
+            "from": [
+              {
+                "id": "5:1:1",
+                "signature": "32d3a296"
+              }
+            ],
+            "minutes": 30.0
+          }
+        ]
+      },
+      "crossReferences": []
+    },
+    {
       "id": "LS-MASTER",
       "master": "Vorlagen/LS-Master",
       "changed": true,

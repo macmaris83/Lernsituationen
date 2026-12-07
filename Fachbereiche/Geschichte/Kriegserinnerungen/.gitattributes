@@ -1,0 +1,2 @@
+# ReportLab PDFs can contain only ASCII bytes but are binary documents.
+Lernpaket/pdf/*.pdf binary
