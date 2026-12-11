@@ -3,8 +3,8 @@
 Die Reihe setzt den bereitgestellten narrativen Reihenplan mit der zuletzt
 freigegebenen Oberfläche und SCORM-Technik um. Sechs Lernsituationen umfassen
 zusammen **74 Unterrichtsstunden**. Die aktuellen Schülerpakete verwenden den
-tradierten Lernweg W1. Version 2.0 enthält je Phase höchstens vier kurze
-Arbeitsaufträge mit konkreten Ergebnissen.
+tradierten Lernweg W1. Seit Version 2.0 enthält jede Aufgabenphase höchstens
+vier kurze Arbeitsaufträge mit konkreten Ergebnissen.
 
 | LS | Lernsituation | Umfang | SCORM-Paket |
 |---|---|---:|---|
@@ -32,7 +32,8 @@ vollständigen Auftrag, Kompetenz, Uhr, Arbeitsform und KI-Hilfe. Erledigt marki
 und Weiter klicken sind zwei getrennte Handlungen. Materialwechsel erhält den
 Bezug zur konkreten Aufgabe und zum Lernweg. Aus dem Material führt nur der
 schwebende Button zur Aufgabe zurück; die Phasenübersicht bleibt unterhalb des
-Materials erreichbar.
+Materials erreichbar. Die Lupe an markierten Fachbegriffen öffnet das Glossar
+mit Definitionen und einer Suche auf derselben Seite.
 
 ## Arbeitshefte, Druck und Bearbeitung
 
@@ -41,12 +42,13 @@ Phasen-PDFs und ein zusammengeführtes Arbeitsheft.
 
 Das Druckersymbol unten rechts öffnet die aktuelle Druckansicht. Die
 Gesamtdruck-PDF enthält Orientierung, Handlungssituation, die Aufgaben und
-sämtliche Materialien. Die mitgelieferten PDFs verwenden die Aufgaben der
-Version 2.0. Individuell gespeicherte Editoränderungen erscheinen in der
-aktuellen Druckansicht.
+sämtliche Materialien. Die mitgelieferten PDFs greifen den aktuellen
+Aufgabenstand auf. Individuell gespeicherte Editoränderungen erscheinen in
+der aktuellen Druckansicht.
 
-Aufgaben, Fallgeschichte, Materialtexte, Tabellen, Quellen und fachliche Sicherung
-stammen vollständig aus dem [Reihenplan](quellen/Reihenplan.md).
+Der [Reihenplan](quellen/Reihenplan.md) ist die fachliche Grundlage für
+Aufgaben, Fallgeschichte, Materialien und Sicherung. Die Arbeitsaufträge
+wurden für Version 2.0 redaktionell verdichtet.
 Kompetenzen sind ohne fachliche Kürzung in die Ich-Perspektive übertragen.
 Aufgabenzeiten sind zusätzliche Orientierungsvorschläge, deren Summe pro Weg
 genau zum Phasenbudget passt, einschließlich halber Unterrichtsstunden.
@@ -100,8 +102,8 @@ Je Lernsituation sind das zugehörige Orientierungs- und Handlungssituationsbild
 
 Die aktualisierten Pakete können alte Lernstände derselben sechs BioCasa-Pakete übernehmen. Eine zusammengefasste Aufgabe wird dabei nur als erledigt übernommen, wenn alle früheren Teile erledigt waren. Unvollständige Prüfblöcke bleiben offen. Die sechs LS-Kennungen und Kompetenzberichte bleiben dieselben. Bei Paketänderung in Moodle die bestehenden Einstellungen zum Speichern oder Zurücksetzen von Versuchen beachten.
 
-## LS04 · Verkürzter Business-Angel-Pitch (1.8.11)
+## LS04 · Verkürzter Business-Angel-Pitch
 
-Sechs Unterrichtsstunden, neun Aufgaben je Lernweg, höchstens fünf Folien, vier Minuten Pitch und zwei Minuten Rückfragen. Die detaillierte Kredit-/Leasinganalyse entfällt. Materialien, Kurztest, Lösungen und PDF-Arbeitshefte sind auf dieselbe Fassung abgestimmt.
+Für neun Aufgaben im tradierten Lernweg sind sechs Unterrichtsstunden vorgesehen. Der Pitch umfasst höchstens fünf Folien und dauert vier Minuten. Für Rückfragen stehen zwei Minuten zur Verfügung. Die detaillierte Kredit-/Leasinganalyse entfällt. Materialien, Kurztest, Lösungen und PDF-Arbeitshefte sind auf dieselbe Fassung abgestimmt.
 
 Die Paketidentität und Kompetenzkennungen bleiben erhalten. Die inhaltlich neuen Aufgaben, Orientierung und Einstiegsfragen erhalten neue Signaturen und gelten daher nicht automatisch durch alte Haken als erledigt. Kompetenzreflexionen bleiben gespeichert.

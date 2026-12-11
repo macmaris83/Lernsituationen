@@ -143,5 +143,6 @@
       "source": "assets/task-focus.js",
       "target": "assets/runtime.js"
     }
-  ]
+  ],
+  "glossary": true
 }

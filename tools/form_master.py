@@ -9,6 +9,7 @@ import json
 from pathlib import Path
 import re
 
+import ls_glossary
 import master
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -113,6 +114,7 @@ def plan(root):
     if spec.get('schemaVersion') != 1 or not spec.get('files'):
         raise ValueError('Ungültiger Formmaster')
     master.version(spec['version'])
+    glossary_enabled = spec.pop('glossary', False)
     data = master.catalog(root)
     validate_coverage(root, data)
     selected = targets(data)
@@ -165,6 +167,8 @@ def plan(root):
             region_targets.add(target)
     fingerprint = hashlib.sha256(encoded({'manifest': spec, 'sources': {
         name: master.digest(value) for name, value in sorted(source_bytes.items())}})).hexdigest()
+    # Optional assets affect only masters with authored glossary data.
+    glossary_assets = {name: read_source(name) for name in (ls_glossary.CSS, ls_glossary.SCRIPT)} if glossary_enabled else {}
     writes, changed = {}, {}
 
     def stage(path, value, package_changes, folder):
@@ -215,13 +219,26 @@ def plan(root):
                 stage(destination, content, package_changes, folder)
         if spec.get('regions') and not matched:
             raise ValueError(f'{item["id"]}: kein kompatibler XP-UI-Anschluss')
-        form_changed = item.get('formVersion') != spec['version'] or item.get('formSourceSha256') != fingerprint
+        package_fingerprint = fingerprint
+        glossary_data = folder / ls_glossary.DATA
+        has_glossary = glossary_enabled and glossary_data.exists()
+        if has_glossary:
+            if glossary_data.is_symlink() or not glossary_data.is_file():
+                raise ValueError(f'{item["id"]}: Glossardaten sind keine reguläre Datei')
+            glossary_content = glossary_data.read_bytes()
+            ls_glossary.validate_data(item['id'], glossary_content)
+            for name, value in glossary_assets.items():
+                stage(folder / name, value, package_changes, folder)
+            assets = {**glossary_assets, ls_glossary.DATA: glossary_content}
+            package_fingerprint = hashlib.sha256(encoded({'base': fingerprint, 'glossary': {
+                name: master.digest(value) for name, value in sorted(assets.items())}})).hexdigest()
+        form_changed = item.get('formVersion') != spec['version'] or item.get('formSourceSha256') != package_fingerprint
         old_version = item['version']
         new_version = max([old_version, spec['version']], key=master.version)
         exported = previous.get(item['id'])
         if (package_changes or form_changed) and exported and master.version(new_version) <= master.version(exported['version']):
             new_version = bump(exported['version'])
-        item.update(version=new_version, formVersion=spec['version'], formSourceSha256=fingerprint)
+        item.update(version=new_version, formVersion=spec['version'], formSourceSha256=package_fingerprint)
 
         # Presentation metadata is separate from packageRevision and all storage IDs.
         config = folder / 'mode-config.js'
@@ -237,9 +254,9 @@ def plan(root):
         info_file = folder / 'Paketversion.json'
         if info_file.exists():
             info = json.loads(info_file.read_text(encoding='utf-8'))
-            info.update(version=new_version, formVersion=spec['version'], formSourceSha256=fingerprint)
+            info.update(version=new_version, formVersion=spec['version'], formSourceSha256=package_fingerprint)
             stage(info_file, encoded(info), package_changes, folder)
-        # Only version labels change; lesson HTML and stable manifest identifiers stay intact.
+        # Update version labels, managed references and the optional glossary region.
         managed = {rule['target'] for rule in spec['files']}
         managed.update(name for rule in spec.get('regions', []) for name in rule['targets'])
         managed.update(rule['target'] for rule in spec.get('components', []))
@@ -252,11 +269,15 @@ def plan(root):
                     return match[0]
                 return match[1] + match[2] + match[3] + '?v=form-' + fingerprint[:16] + match[2]
             value = re.sub(r'''((?:src|href)=)(["'])(assets/[^?"'#]+)(?:\?[^"']*)?\2''', cache_key, value)
+            if has_glossary and ls_glossary.is_learner_page(page.name):
+                value = ls_glossary.decorate_page(value, package_fingerprint)
             stage(page, value.encode(), package_changes, folder)
         manifest = folder / 'imsmanifest.xml'
         original = manifest.read_bytes().decode('utf-8')
         value = re.sub(r'(<title>[^<]*? · )[0-9]+\.[0-9]+(?:\.[0-9]+)?(</title>)',
                        lambda m: m[1] + new_version + m[2], original)
+        if has_glossary:
+            value = ls_glossary.decorate_manifest(value)
         stage(manifest, value.encode(), package_changes, folder)
         if package_changes or form_changed or old_version != new_version:
             changed[item['id']] = sorted(package_changes)
