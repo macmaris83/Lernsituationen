@@ -2,8 +2,9 @@
 
 Die Reihe setzt den bereitgestellten narrativen Reihenplan mit der zuletzt
 freigegebenen Oberfläche und SCORM-Technik um. Sechs Lernsituationen umfassen
-zusammen **74 Unterrichtsstunden**. Jede enthält **fünf alternative Lernwege**;
-die Wege werden zeitlich nicht addiert.
+zusammen **74 Unterrichtsstunden**. Die aktuellen Schülerpakete verwenden den
+tradierten Lernweg W1. Seit Version 2.0 enthält jede Aufgabenphase höchstens
+vier kurze Arbeitsaufträge mit konkreten Ergebnissen.
 
 | LS | Lernsituation | Umfang | SCORM-Paket |
 |---|---|---:|---|
@@ -20,12 +21,8 @@ als eigene SCORM-Aktivität hochladen.
 
 ## Lernweg und Unterricht
 
-W1 ist stark geführt, W2 begleitet, W3 teiloffen, W4 selbstgesteuert mit
-Checkpoints und W5 Löppt. Die Kennfarben folgen dem Reihenplan; Hausfarben und
-Bedienelemente bleiben im freigegebenen BBS-Design. Die Lehrkraft wählt den Weg im
-bestehenden Lehrkräftemodus. Für die Verteilung einen konfigurierten SCORM-Export
-erstellen; die Schüleransicht zeigt keine alternativen Lernwege oder Wegauswahl.
-Jedes Paket startet standardmäßig mit W1.
+W1 ist der tradierte, stark geführte Lernweg. Die Lehrkraft kann die
+Aufgaben im Editor für den Unterricht anpassen und als SCORM-Paket exportieren.
 
 Die Handlungssituation und ihre fallbezogenen Kurzprüfungen führen in die
 Aufgabenphasen. Die fünf Kurzprüfungen pro LS enthalten jeweils sechs
@@ -35,26 +32,25 @@ vollständigen Auftrag, Kompetenz, Uhr, Arbeitsform und KI-Hilfe. Erledigt marki
 und Weiter klicken sind zwei getrennte Handlungen. Materialwechsel erhält den
 Bezug zur konkreten Aufgabe und zum Lernweg. Aus dem Material führt nur der
 schwebende Button zur Aufgabe zurück; die Phasenübersicht bleibt unterhalb des
-Materials erreichbar.
+Materials erreichbar. Die Lupe an markierten Fachbegriffen öffnet das Glossar
+mit Definitionen und einer Suche auf derselben Seite.
 
 ## Arbeitshefte, Druck und Bearbeitung
 
-Jede der sechs Aufgabenphasen bietet ausschließlich ihre eigenen
-GoodNotes-Arbeitsheftseiten im aktuellen Lernweg. Je Paket sind 30 Teil-Arbeitshefte
-und fünf zusammengeführte Arbeitshefte enthalten. Der Schülerzugang bietet keine
-vollständige GoodNotes-Datei in Orientierung oder Handlungssituation an.
+Die GoodNotes-Phasenblätter, die Arbeitshefte und der A4-Gesamtdruck enthalten für jede Aufgabe den passenden Schreibraum mit Zeilen oder 7-mm-Karos. Längere Arbeitsprodukte erhalten bei Bedarf Platz über mehrere Seiten.
 
-Das PDF-Symbol steht ausschließlich unten rechts neben dem Lehrkräftezugang.
-Die Gesamtdruck-PDF enthält Orientierung, Handlungssituation, die W1-Aufgaben und
-sämtliche Materialien. Die vollständigen Arbeitshefte für W2–W5 liegen getrennt
-im Paket. Die aktuelle Druckansicht berücksichtigt den ausgewählten Weg und
-gespeicherte Seitenänderungen. Nach redaktionellen Änderungen die aktuelle
-Druckansicht nutzen; die vorab erzeugten PDF-Arbeitshefte enthalten die
-ursprüngliche Quellfassung. Die sichtbaren Aufgaben und der Akkordeon-Fokus werden
-aus denselben gespeicherten Seiteninhalten erzeugt.
+Jede Aufgabenphase bietet ihre eigenen GoodNotes-Seiten. Je Paket gibt es sechs
+Phasen-PDFs und ein zusammengeführtes Arbeitsheft.
 
-Aufgaben, Fallgeschichte, Materialtexte, Tabellen, Quellen und fachliche Sicherung
-stammen vollständig aus dem [Reihenplan](quellen/Reihenplan.md).
+Das Druckersymbol unten rechts öffnet die aktuelle Druckansicht. Die
+Gesamtdruck-PDF enthält Orientierung, Handlungssituation, die Aufgaben und
+sämtliche Materialien. Die mitgelieferten PDFs greifen den aktuellen
+Aufgabenstand auf. Individuell gespeicherte Editoränderungen erscheinen in
+der aktuellen Druckansicht.
+
+Der [Reihenplan](quellen/Reihenplan.md) ist die fachliche Grundlage für
+Aufgaben, Fallgeschichte, Materialien und Sicherung. Die Arbeitsaufträge
+wurden für Version 2.0 redaktionell verdichtet.
 Kompetenzen sind ohne fachliche Kürzung in die Ich-Perspektive übertragen.
 Aufgabenzeiten sind zusätzliche Orientierungsvorschläge, deren Summe pro Weg
 genau zum Phasenbudget passt, einschließlich halber Unterrichtsstunden.
@@ -108,8 +104,8 @@ Je Lernsituation sind das zugehörige Orientierungs- und Handlungssituationsbild
 
 Die aktualisierten Pakete können alte Lernstände derselben sechs BioCasa-Pakete übernehmen. Eine zusammengefasste Aufgabe wird dabei nur als erledigt übernommen, wenn alle früheren Teile erledigt waren. Unvollständige Prüfblöcke bleiben offen. Die sechs LS-Kennungen und Kompetenzberichte bleiben dieselben. Bei Paketänderung in Moodle die bestehenden Einstellungen zum Speichern oder Zurücksetzen von Versuchen beachten.
 
-## LS04 · Verkürzter Business-Angel-Pitch (1.8.11)
+## LS04 · Verkürzter Business-Angel-Pitch
 
-Sechs Unterrichtsstunden, neun Aufgaben je Lernweg, höchstens fünf Folien, vier Minuten Pitch und zwei Minuten Rückfragen. Die detaillierte Kredit-/Leasinganalyse entfällt. Materialien, Kurztest, Lösungen und PDF-Arbeitshefte sind auf dieselbe Fassung abgestimmt.
+Für neun Aufgaben im tradierten Lernweg sind sechs Unterrichtsstunden vorgesehen. Der Pitch umfasst höchstens fünf Folien und dauert vier Minuten. Für Rückfragen stehen zwei Minuten zur Verfügung. Die detaillierte Kredit-/Leasinganalyse entfällt. Materialien, Kurztest, Lösungen und PDF-Arbeitshefte sind auf dieselbe Fassung abgestimmt.
 
 Die Paketidentität und Kompetenzkennungen bleiben erhalten. Die inhaltlich neuen Aufgaben, Orientierung und Einstiegsfragen erhalten neue Signaturen und gelten daher nicht automatisch durch alte Haken als erledigt. Kompetenzreflexionen bleiben gespeichert.

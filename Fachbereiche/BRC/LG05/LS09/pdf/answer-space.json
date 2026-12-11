@@ -2,66 +2,56 @@
   "0:1:1": {
     "lines": 38,
     "area": "grid",
-    "reason": "Kernaussagen aus drei Materialien zu sechs Maßnahmen und den betroffenen Gruppen festhalten. Sechs Maßnahmen jeweils mit Betroffenen, Änderung, Vorteil, Belastung und Datenrisiko zuordnen."
+    "reason": "Beschäftigtengruppen und jeweils betroffene Änderungen, Chancen, Belastungen und Datenrisiken in einer Übersicht zuordnen."
   },
   "0:1:3": {
     "lines": 48,
-    "area": "lines",
-    "reason": "Sechs Maßnahmen mit Beteiligungsform, passender Norm, Voraussetzungen und Rechtsunsicherheit nachvollziehbar prüfen. Konkrete Fakten mit Tatbestandsvoraussetzungen verbinden und nicht belegte Voraussetzungen gesondert benennen."
+    "area": "grid",
+    "reason": "Die Beteiligungsform für jeden Fall tabellarisch prüfen. Gesicherte Rechte, offene Rechtsfragen und verhandelbare Ziele getrennt festhalten."
   },
   "0:1:5": {
     "lines": 22,
     "area": "lines",
-    "reason": "Zeit, Budget, Beschäftigung, Qualität, Schulung und Datenrahmen mit den Beschäftigteninteressen vergleichen. Mehrere Verhandlungsgrenzen mit kurzer Begründung und verbleibendem Spielraum notieren."
+    "reason": "Verhandlungsgrenzen aus M5 und den Interessen des Betriebsrats herleiten. Den jeweils verbleibenden Spielraum begründen."
   },
   "1:1:1": {
     "lines": 16,
     "area": "lines",
-    "reason": "Kataloggliederung mit sieben Themenfeldern und den zugehörigen Forderungsgegenständen entwerfen."
+    "reason": "Forderungskatalog nach sieben Themenfeldern und den jeweiligen Forderungsgegenständen gliedern."
   },
   "1:1:2": {
     "lines": 14,
     "area": "grid",
-    "reason": "Themenverantwortung, notwendige Übergaben, Abstimmungstermine und fachliche Abhängigkeiten dokumentieren."
+    "reason": "Zuständigkeiten, fachliche Abhängigkeiten und verbindliche Übergaben zwischen den Themenfeldern skizzieren."
   },
   "2:1:1": {
-    "lines": 14,
-    "area": "lines",
-    "reason": "Mehrere Forderungen in eine Rangfolge bringen und die Priorität jeweils kurz begründen."
-  },
-  "2:1:2": {
-    "lines": 18,
+    "lines": 32,
     "area": "grid",
-    "reason": "Forderungen drei Zeithorizonten zuordnen und die jeweilige Voraussetzung konkret benennen."
+    "reason": "Forderungen nach Dringlichkeit und Zeithorizont ordnen und die wichtigen Voraussetzungen festhalten."
   },
   "2:1:3": {
     "lines": 10,
     "area": "lines",
-    "reason": "Pilotunterstützung oder Verschiebung mit tragenden Gründen und notwendigen Klärungen abwägen."
+    "reason": "Position des Betriebsrats zum Pilot mit tragenden Gründen und notwendigen Bedingungen oder Klärungen ausformulieren."
   },
   "3:1:1": {
     "lines": 56,
     "area": "lines",
-    "reason": "Forderungskatalog mit Adressatin sowie etwa sieben Themenfeldern; je Forderung Ist, Soll, Regelung, Begründung und Kontrolle."
+    "reason": "Forderungskatalog mit mehreren vollständigen Forderungen aus Befund, Ziel, Begründung, Umsetzung und Kontrolle ausarbeiten."
   },
   "4:1:1": {
-    "lines": 8,
+    "lines": 28,
     "area": "lines",
-    "reason": "Mündliche Simulation; zentrale Gegenargumente und Reaktionen als kurze Ergebnisnotiz sichern."
-  },
-  "4:1:2": {
-    "lines": 20,
-    "area": "grid",
-    "reason": "Mehrere Forderungen anhand von fünf Prüfkriterien prüfen und konkreten Änderungsbedarf festhalten."
+    "reason": "Simulierte Erstreaktion und Rückmeldungen zu Fakten, Recht, Umsetzbarkeit, Zuständigkeit und Verhandlungsspielraum protokollieren."
   },
   "5:1:1": {
     "lines": 6,
     "area": "lines",
-    "reason": "Zwei konkrete Forderungen benennen und den Unterschied zwischen Recht und Verhandlungsziel kurz erklären."
+    "reason": "Ein gesichertes Beteiligungsrecht und ein verhandelbares Ziel anhand zweier eigener Forderungen vergleichen."
   },
   "5:1:2": {
-    "lines": 3,
-    "area": "lines",
-    "reason": "Online-Feedback und Selbsteinschätzung; nur kurze persönliche Abschlussnotiz nötig."
+    "lines": 14,
+    "area": "grid",
+    "reason": "Fünf Kompetenzwerte für die Selbsteinschätzung in einem Netzdiagramm eintragen oder für die Übertragung markieren."
   }
 }

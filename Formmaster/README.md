@@ -15,6 +15,17 @@ die vorhandenen Schnittstellen der LS-Vorlagen verwenden. Die eigenständigen
 Lernpfadübungen und BioCasa OS verwenden andere Oberflächen und sind nicht Teil
 dieses Formmasters.
 
+## Glossar mit Lupenfunktion
+
+Falls ein Master `assets/ls-glossary-data.js` enthält, ergänzt der Formmaster
+auf den Lern- und Materialseiten die Glossarsuche und die Lupe am Fachbegriff.
+Die Datei gehört zum jeweiligen Master. Jeder Eintrag enthält den Fachbegriff,
+mindestens drei erläuternde Sätze und bei Bedarf einen Fallbezug. Belegte
+Alternativbezeichnungen und Abkürzungen können im Feld `aliases` stehen.
+Suche und Lupenverweise führen bei diesen Bezeichnungen zum selben Eintrag. Die beiden
+Bedienassets werden aus `Formmaster/assets/` synchronisiert. Die
+Glossaränderungen fließen in die Paketversion des jeweiligen Masters ein.
+
 ## Gestaltung zentral ändern
 
 1. Die zuständige Datei in `Formmaster/assets/` bearbeiten. Allgemeine Änderungen
