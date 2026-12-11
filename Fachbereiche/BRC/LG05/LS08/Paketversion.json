@@ -1,5 +1,5 @@
 {
-  "version": "2.0.1",
+  "version": "2.0.2",
   "referenceMaster": "macmaris83/Lernsituationen/Lieferungen/BioCasa_LG01/BRC_LG01_LS04_v1.8_SCORM12.zip",
   "referenceCommit": "bc1e1a914a79d95a1efa70d2761174972ee055fa",
   "scope": "Logik- und Lösbarkeitskorrektur aller Aufgaben; kontextnahe Fachbegriffe; konsistente Zeitplanung; gespeicherte Selbsteinschätzung 1–5; synchrone A4-/GoodNotes-PDFs; Orientierungs-Kurzfragen entfernt, fallbezogene MC-Antworten angeglichen, Editor-Symbolgröße und SCORM-Export repariert; Lehrbuchbezüge nach Aufträgen, Absatz- und Ausrichtungsverbesserung, Kompetenznetz nach Reflektieren; KI-Hinweise in Aufgaben entfernt; Lehrkraft-Walkthrough; Aufgabenzeiten im Editor; Gesamt-PDFs durchgehend nummeriert",
@@ -10,5 +10,5 @@
   "formVersion": "1.8.8",
   "updated": "2026-11-11",
   "changes": "Ausschließlich tradierter Lernweg 1. Alternative Aufgaben, Lernwege und PDF-Dateien entfernt; W1-Aufgaben, Kennungen, PDFs und vorhandene Lernstände erhalten.",
-  "formSourceSha256": "7a5faf3a21d686dd444df4b41c1e9ee63d798568431e9c711d70b05f6a9f736d"
+  "formSourceSha256": "6ff7ad54ab33b581d08499c6044f124e17306d9da2392a803bc31a693b563ff0"
 }

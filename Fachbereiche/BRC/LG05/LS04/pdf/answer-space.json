@@ -1,52 +1,52 @@
 {
   "0:1:1": {
-    "lines": 26,
+    "lines": 36,
     "area": "lines",
-    "reason": "Kernaussagen aus drei Materialien als knappe Analysenotizen. Zusätzlich Platz für die nun ausdrücklich beauftragten Begriffserklärungen vor dem MC-Check."
+    "reason": "Bedeutungen und je ein konkretes Beispiel zu den hervorgehobenen Fachbegriffen aus M4–M5, mit Fallbezug zu M1–M3."
   },
   "0:1:2": {
-    "lines": 24,
+    "lines": 28,
     "area": "grid",
-    "reason": "Material- und Informationsfluss skizzieren, Ursache/Folgen erklären sowie zwei Rechnungen mit Einheiten darstellen."
+    "reason": "Material- und Informationsfluss mit Störungsursache und Folgewirkungen skizzieren. Restfehlmenge und Anteil mit Rechenwegen und Einheiten festhalten."
   },
   "0:1:3": {
-    "lines": 10,
-    "area": "lines",
-    "reason": "Kundenvorgaben bündeln und Transparenz von Resilienz mit Fallbezug unterscheiden."
+    "lines": 20,
+    "area": "grid",
+    "reason": "Kundenvorgaben und aktuelle Lieferkette tabellarisch gegenüberstellen. Lücken bei Transparenz und Resilienz getrennt sichtbar machen."
   },
   "1:1:1": {
-    "lines": 18,
+    "lines": 20,
     "area": "grid",
-    "reason": "Gliederung, Kriterien und vier voneinander abhängige Rollenbeiträge mit Abstimmung notieren."
+    "reason": "Tischvorlage mit Vergleichskriterien und abgestimmten Beiträgen aus allen vier Funktionsperspektiven gliedern."
   },
   "2:1:1": {
-    "lines": 30,
+    "lines": 36,
     "area": "grid",
-    "reason": "Zwei Preisaufschläge, drei Serviceabweichungen, vier Paketkosten und zwei Zeitgewinnrechnungen samt Vergleich dokumentieren."
+    "reason": "Preisaufschläge, Abweichungen vom Serviceziel, Paketkosten für zwei Zeiträume und beide Angaben zur verkürzten Erkennungszeit nachvollziehbar berechnen."
   },
   "2:1:2": {
     "lines": 18,
     "area": "lines",
-    "reason": "Zielbild und digitale Maßnahmen begründet auswählen. Akzeptiertes Restrisiko und konkreten Eskalationsschwellenwert festhalten."
+    "reason": "Zielbild und digitale Maßnahmen mit Rechenbefunden begründen. Akzeptiertes Risiko und konkrete Eskalationsschwelle festhalten."
   },
   "3:1:1": {
     "lines": 50,
     "area": "grid",
-    "reason": "Komprimierte Tischvorlage mit Kopf, Lage, Optionen, Entscheidung und Umsetzung nach der Methodenkarte. Konkrete Verantwortlichkeiten und mindestens zwei Kennzahlen mit Zielbezug festhalten."
+    "reason": "Tischvorlage mit Lage, Optionen, Entscheidung und Umsetzung entwerfen. Zuständigkeiten sowie mindestens zwei messbare Steuerungskennzahlen ausweisen."
   },
   "4:1:1": {
     "lines": 16,
     "area": "lines",
-    "reason": "Wesentliche Rückmeldungen der anderen Geschäftsführungsgruppe notieren. Fünf Prüfkriterien mit Befund und nötiger Korrektur dokumentieren."
+    "reason": "Rückmeldung der anderen Geschäftsführung zu fünf Kriterien festhalten und nötige Änderungen benennen."
   },
   "5:1:1": {
     "lines": 4,
     "area": "lines",
-    "reason": "Zwei vollständige Sätze zum Unterschied zwischen Transparenz und Resilienz."
+    "reason": "Zwei vollständige Sätze zur Unterscheidung von Transparenz und Resilienz."
   },
   "5:1:2": {
-    "lines": 2,
-    "area": "lines",
-    "reason": "Kurze persönliche Notiz zum ansonsten in Moodle ausgeführten Abschluss."
+    "lines": 14,
+    "area": "grid",
+    "reason": "Fünf Kompetenzwerte für die Selbsteinschätzung in einem Netzdiagramm eintragen oder für die Übertragung markieren."
   }
 }

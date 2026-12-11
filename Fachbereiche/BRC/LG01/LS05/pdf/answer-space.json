@@ -1,0 +1,62 @@
+{
+  "0:1:1": {
+    "lines": 26,
+    "area": "grid",
+    "reason": "Der Fallsteckbrief erfasst Vertragsanforderungen, vier Gründerprofile, Entscheidungsrechte, Haftung und finanzielle Verpflichtungen."
+  },
+  "0:1:4": {
+    "lines": 34,
+    "area": "grid",
+    "reason": "Vier Rechtsformen werden anhand von neun Merkmalen verglichen und mit Fundstellen ergänzt."
+  },
+  "0:1:6": {
+    "lines": 22,
+    "area": "grid",
+    "reason": "Eine Falltabelle hält vier Haftungskonstellationen sowie Korrekturen und die zugehörigen Gesetzesbelege fest."
+  },
+  "0:1:8": {
+    "lines": 16,
+    "area": "grid",
+    "reason": "Die Skizze stellt die Folge der Gründungsschritte bis zum wirksamen Auftreten der Gesellschaft dar."
+  },
+  "1:1:1": {
+    "lines": 14,
+    "area": "grid",
+    "reason": "Die Gewichtung der Kriterien mit Gesamtsumme von hundert Prozent kann mit Rechenweg und Kurzbegründungen festgehalten werden."
+  },
+  "1:1:2": {
+    "lines": 18,
+    "area": "grid",
+    "reason": "Ein Ablaufschema benötigt Raum für Ausschlussbedingungen, Bewertung, Sensitivitätsprüfung und Beteiligungsregeln."
+  },
+  "1:1:4": {
+    "lines": 16,
+    "area": "grid",
+    "reason": "Zwei Beteiligungsmodelle werden anhand von Geldbeitrag, Fachbeitrag, Verantwortung und Zustimmung verglichen."
+  },
+  "2:1:1": {
+    "lines": 26,
+    "area": "grid",
+    "reason": "Die gewichtete Matrix und die Varianten der Sensitivitätsprüfung erfordern Platz für Rechnungen und Rechtsfolgen."
+  },
+  "2:1:4": {
+    "lines": 20,
+    "area": "lines",
+    "reason": "Die ausformulierten Rollen-, Beteiligungs- und Vertretungsregeln werden begründet und um den nächsten Schritt ergänzt."
+  },
+  "3:1:1": {
+    "lines": 44,
+    "area": "lines",
+    "reason": "Die umfangreiche Beschlussvorlage benötigt Platz für Alternativen, Kriterien, Empfehlung, Leitungsregeln, Risiken und Gründungsschritte."
+  },
+  "4:1:1": {
+    "lines": 24,
+    "area": "lines",
+    "reason": "Mehrere Korrekturen mit Fundstellen, offenen Beratungsfragen und Terminen müssen dokumentiert werden."
+  },
+  "5:1:1": {
+    "lines": 12,
+    "area": "lines",
+    "reason": "Drei Reflexionspunkte verbinden persönliche Kriterien, einen Haftungsfall und ein Szenario mit weniger Eigenmitteln."
+  }
+}

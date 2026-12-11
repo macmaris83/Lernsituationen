@@ -28,9 +28,14 @@ def validate_data(identifier, content):
         sentences = re.split(r'(?<=[.!?])\s+(?=[A-ZÄÖÜ])', definition)
         if not term or len(sentences) < 3 or not definition.endswith(('.', '!', '?')):
             raise ValueError(f'{identifier}: Glossareintrag braucht drei erläuternde Sätze: {term}')
-        if term.casefold() in seen:
-            raise ValueError(f'{identifier}: doppelter Glossarbegriff: {term}')
-        seen.add(term.casefold())
+        aliases = entry.get('aliases', [])
+        if not isinstance(aliases, list) or any(not isinstance(alias, str) or not alias.strip() for alias in aliases):
+            raise ValueError(f'{identifier}: ungültige Alternativbezeichnungen: {term}')
+        for name in (term, *aliases):
+            key = name.strip().casefold()
+            if key in seen:
+                raise ValueError(f'{identifier}: doppelter Glossarbegriff oder Alias: {name}')
+            seen.add(key)
 
 
 def is_learner_page(name):

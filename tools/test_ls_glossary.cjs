@@ -66,12 +66,21 @@ async function checkDialog(page, item, entries, base) {
     term: node.textContent,
     definition: node.nextElementSibling.firstChild.nodeValue,
     context: node.nextElementSibling.querySelector('p')?.textContent || '',
+    aliases: node.nextElementSibling.querySelector('.ls-glossary-aliases')?.textContent || '',
   })));
   const definitions = new Map(entries.map(entry => [entry.term, entry]));
-  for (const term of displayed) assert.deepEqual(term, definitions.get(term.term), item.id);
+  for (const term of displayed) {
+    const { aliases = [], ...expected } = definitions.get(term.term);
+    assert.deepEqual(term, { ...expected, aliases: aliases.length ? 'Auch genannt: ' + aliases.join(', ') : '' }, item.id);
+  }
 
   await search.fill(entries[0].term);
   assert.ok((await dialog.locator('dt').allTextContents()).includes(entries[0].term), item.id);
+  const aliasEntry = entries.find(entry => entry.aliases?.length);
+  if (aliasEntry) {
+    await search.fill(aliasEntry.aliases[0]);
+    assert.ok((await dialog.locator('dt').allTextContents()).includes(aliasEntry.term), item.id);
+  }
   await search.fill('qqqqgibtesnicht');
   assert.equal(await dialog.locator('dt').count(), 0, item.id);
   assert.equal(await dialog.getByRole('status').isVisible(), true, item.id);

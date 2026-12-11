@@ -37,6 +37,8 @@ mit Definitionen und einer Suche auf derselben Seite.
 
 ## Arbeitshefte, Druck und Bearbeitung
 
+Die GoodNotes-Phasenblätter, die Arbeitshefte und der A4-Gesamtdruck enthalten für jede Aufgabe den passenden Schreibraum mit Zeilen oder 7-mm-Karos. Längere Arbeitsprodukte erhalten bei Bedarf Platz über mehrere Seiten.
+
 Jede Aufgabenphase bietet ihre eigenen GoodNotes-Seiten. Je Paket gibt es sechs
 Phasen-PDFs und ein zusammengeführtes Arbeitsheft.
 

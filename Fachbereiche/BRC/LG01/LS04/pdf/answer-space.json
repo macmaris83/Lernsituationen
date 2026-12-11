@@ -1,0 +1,47 @@
+{
+  "0:1:1": {
+    "lines": 9,
+    "area": "lines",
+    "reason": "Der Kurzsteckbrief enthält zwei Sätze sowie die drei zentralen Finanzbeträge."
+  },
+  "0:1:2": {
+    "lines": 10,
+    "area": "lines",
+    "reason": "Der Stichpunktvergleich hält Kapital, Unterstützung und Gegenleistung für beide Finanzierungswege fest."
+  },
+  "1:1:1": {
+    "lines": 18,
+    "area": "grid",
+    "reason": "Ein Storyboard bietet Platz für bis zu fünf Folienskizzen mit Kernbotschaften und Belegen."
+  },
+  "1:1:2": {
+    "lines": 14,
+    "area": "grid",
+    "reason": "Der Ablaufplan ordnet Zeit, Rollen und zwei kurze Frage-Antwort-Paare zu."
+  },
+  "2:1:1": {
+    "lines": 16,
+    "area": "grid",
+    "reason": "Die Rechnung stellt Beträge vor und nach der Beteiligung gegenüber und ergänzt Mittelverwendung und Restfinanzierung."
+  },
+  "2:1:2": {
+    "lines": 12,
+    "area": "lines",
+    "reason": "Nutzen, Nachteil sowie Risiko und Gegenmaßnahme werden jeweils begründet."
+  },
+  "3:1:1": {
+    "lines": 30,
+    "area": "grid",
+    "reason": "Die Präsentationsvorbereitung benötigt Raum für Folienentwürfe, Sprechabfolge, Probezeit und Rückfragen."
+  },
+  "4:1:1": {
+    "lines": 12,
+    "area": "lines",
+    "reason": "Rückmeldung, überarbeitete Aussage und Begründung können getrennt notiert werden."
+  },
+  "5:1:1": {
+    "lines": 9,
+    "area": "lines",
+    "reason": "Drei vollständige Reflexionssätze erhalten jeweils mehrere Schreibzeilen."
+  }
+}

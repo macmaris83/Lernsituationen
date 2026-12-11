@@ -41,14 +41,18 @@
   document.body.append(launch, modal);
   const ordered = [...entries].sort((a, b) => a.term.localeCompare(b.term, 'de'));
   const normalize = s => s.toLocaleLowerCase('de').normalize('NFD').replace(/\p{M}/gu, '').replace(/ß/g, 'ss');
+  const spellings = entry => [entry.term, ...(entry.aliases || [])];
+  const searchNames = ordered.map(entry => spellings(entry).map(normalize));
   let trigger;
   const draw = (exact) => {
     const query = normalize(search.value.trim());
-    const found = ordered.filter(x => exact ? x.term === exact : normalize(x.term).includes(query));
+    const found = ordered.filter((entry, index) => exact ? entry.term === exact :
+      searchNames[index].some(name => name.includes(query)));
     list.replaceChildren();
     for (const item of found) {
       const dt = make('dt', item.term), dd = make('dd', item.definition);
       if (item.context) dd.append(make('p', item.context));
+      if (item.aliases?.length) dd.append(make('div', 'Auch genannt: ' + item.aliases.join(', '), 'ls-glossary-aliases'));
       list.append(dt, dd);
     }
     empty.hidden = Boolean(found.length);
@@ -75,9 +79,10 @@
     dismiss();
   });
   const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const known = new Map(ordered.map(x => [x.term.toLocaleLowerCase('de'), x.term]));
+  const known = new Map(ordered.flatMap(entry =>
+    spellings(entry).map(name => [name.toLocaleLowerCase('de'), entry.term])));
   const matches = new RegExp('(?<![\\p{L}\\p{N}])(' +
-    [...ordered].sort((a, b) => b.term.length - a.term.length).map(x => esc(x.term)).join('|') +
+    [...known.keys()].sort((a, b) => b.length - a.length).map(esc).join('|') +
     ')(?![\\p{L}\\p{N}])', 'giu');
   const regions = '.assignment-frame,[data-case-prose],.source-document,.lesson-content p,.lesson-content li,.material-content p,main article p,main section p';
   const skip = 'a,button,.task-original-preview,input,textarea,select,option,summary,label,nav,header,footer,dialog,script,style,[contenteditable],.ls-glossary-inline,[aria-hidden="true"]';
