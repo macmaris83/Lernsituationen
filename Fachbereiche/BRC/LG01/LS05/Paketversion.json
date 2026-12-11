@@ -1,7 +1,7 @@
 {
-  "version": "2.0",
+  "version": "2.0.1",
   "formVersion": "1.8.8",
   "updated": "2026-11-11",
   "changes": "Titelkasten Ein Unternehmen gründen auf der Orientierung ergänzt; bisherige Lesemarkierung bleibt durch gezielte Migration erhalten.",
-  "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152"
+  "formSourceSha256": "a69ce7798c3c3b596aef955890b68c3e7f3038f0e577f697a3ae44d15c8b1ed8"
 }
