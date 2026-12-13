@@ -31,6 +31,17 @@ const output=path.join(root,'test-results/form185');fs.mkdirSync(output,{recursi
    if(!fs.existsSync(file))throw Error('Missing material source: '+file);
    const context={window:{}};vm.runInNewContext(fs.readFileSync(file,'utf8'),context);
    const data=context.window.SOZPAED;
+   // BFS materials are independently authored HTML documents rather than data.pages.
+   if(item.id.startsWith('BFSDUAL-')){
+    const folder=path.join(sourceRoot,item.master);
+    const files=fs.readdirSync(path.join(folder,'material')).filter(name=>name.endsWith('.html'));
+    assert.ok(files.length>0,item.id+': separate source documents');
+    for(const name of files){
+     const markup=fs.readFileSync(path.join(folder,'material',name),'utf8');
+     assert.ok(/form20-materials[.]css/.test(markup),item.id+': document stylesheet '+name);
+    }
+    continue;
+   }
    for(const [name,html] of Object.entries(data.pages).filter(([name])=>/^m\d+\.html$/.test(name))){
     for(const width of [390,1024]){
      await page.setViewportSize({width,height:844});

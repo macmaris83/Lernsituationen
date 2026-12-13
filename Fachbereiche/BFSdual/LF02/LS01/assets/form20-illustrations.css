@@ -1,0 +1,31 @@
+/* The photograph floats inside the reading card, on small screens as well. */
+section.card:has(> figure.image-slot.inline-picture){display:flow-root}
+@media screen{
+  section.extra-task.card:is(.relevance,.situation-prose){padding:24px;margin:22px 0;border:1px solid #dcebf1;border-radius:20px;background:linear-gradient(140deg,#fff,#f4fafc);box-shadow:0 7px 18px #264d6310}
+}
+@media screen and (max-width:720px){section.extra-task.card:is(.relevance,.situation-prose){padding:18px}}
+section.card > figure.image-slot.inline-picture{
+  float:left;width:42%;max-width:340px;box-sizing:border-box;
+  margin:0 16px 8px 0;padding:0;border:0;border-radius:0;
+  background:none;box-shadow:none;position:relative
+}
+section.card > figure.inline-picture[data-image-slot$="-2"]{clear:left}
+section.card > figure.image-slot.inline-picture > a{display:block;width:100%;color:inherit}
+section.card > figure.image-slot.inline-picture a:focus-visible{outline:3px solid #006993;outline-offset:-4px}
+section.card > figure.image-slot.inline-picture img{display:block;width:100%;height:auto;max-width:100%;max-height:none;object-fit:contain;background:transparent;margin:0;border:0;border-radius:0}
+/* Keep authored descriptions accessible with the complete original. A focused or hovered
+   full-size link also shows the original caption without changing the wrap geometry. */
+section.card > figure.image-slot.inline-picture figcaption{
+  display:block;position:absolute;inset:auto 0 0;margin:0;padding:5px 8px;max-height:100%;
+  overflow:auto;clip-path:inset(100%);background:rgba(255,255,255,.97);color:#29424e;font-size:.78rem;
+  text-align:left;line-height:1.25;pointer-events:none
+}
+section.card > figure.inline-picture:is(:hover,:focus-within) figcaption{clip-path:none}
+section.card:has(>.inline-picture)>:is(h2,h3):first-of-type{margin-top:0}
+@media(max-width:480px){section.card > figure.image-slot.inline-picture{margin-right:12px}}
+@media print{
+  section.card:has(>figure.inline-picture){break-inside:auto!important}
+  section.card > figure.image-slot.inline-picture{display:block!important;float:left;width:42%;max-width:70mm;margin:0 4mm 2mm 0;break-inside:avoid}
+  section.card > figure.image-slot.inline-picture img{height:auto!important;width:100%!important;max-height:70mm!important;object-fit:contain}
+  section.card > figure.image-slot.inline-picture figcaption{clip-path:inset(100%)}
+}

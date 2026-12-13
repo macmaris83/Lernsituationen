@@ -15,6 +15,7 @@ import json
 import re
 from html.parser import HTMLParser
 from pathlib import Path
+from check_traditional_paths import legacy_w1_packages
 from w1_content_patch import SpanParser
 
 PHASES = ['informieren','planen','entscheiden','durchfuehren','bewerten','reflektieren']
@@ -214,7 +215,7 @@ def source_updates(root, reports):
 
 def apply(root):
     root=Path(root).resolve();catalog=json.loads((root/'master-katalog.json').read_text())
-    packages=[p for p in catalog['packages'] if p['typ']=='Lernsituation' or p['id']=='VORLAGE-TRADIERT']
+    packages=legacy_w1_packages(catalog)
     report_path=root/'tools/fixtures/task-slimming-report.json';saved=json.loads(report_path.read_text()) if report_path.exists() else {'schemaVersion':1,'version':VERSION,'packages':[]}
     old_reports={r['id']:r for r in saved['packages']};reports=[];changed=[]
     for package in packages:
