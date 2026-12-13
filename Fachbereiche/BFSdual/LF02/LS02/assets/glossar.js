@@ -89,3 +89,28 @@
   panel.querySelector('[data-glossary-close]').hidden = Boolean(source);
   entry.querySelector('h2')?.focus({preventScroll: true});
 })();
+
+// Durchsuchbare Gesamtliste, wenn die Seite ohne gültigen Einzellink geöffnet wird.
+(() => {
+  const panel = document.querySelector('[data-glossary-panel]');
+  const deck = document.querySelector('[data-glossary-deck]');
+  const empty = document.querySelector('[data-glossary-empty]');
+  const search = document.querySelector('[data-find-term]');
+  if (!deck || !search || panel?.open || deck.inert) return;
+  const cards = [...deck.querySelectorAll('.glossary-entry')];
+  const clean = text => text.trim().toLocaleLowerCase('de').replace(/ß/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  const results = document.querySelector('[data-number-terms]');
+  const filter = () => {
+    const key = clean(search.value);
+    let count = 0;
+    for (const card of cards) {
+      const match = !key || clean(card.textContent).includes(key);
+      card.hidden = !match;
+      if (match) count++;
+    }
+    results.textContent = count ? count+' von '+cards.length+' Begriffen' : 'Kein Treffer. Versuche ein kürzeres Wort.';
+  };
+  deck.hidden = false;
+  empty.hidden = false;
+  window.addEventListener('DOMContentLoaded',()=>{search.addEventListener('input',filter);filter()},{once:true});
+})();

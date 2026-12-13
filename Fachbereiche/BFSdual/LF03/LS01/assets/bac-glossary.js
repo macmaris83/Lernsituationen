@@ -1,7 +1,7 @@
 /* The editable source text stays in its original element; decoration runs on the learner view. */
 (() => {
   'use strict';
-  const terms = [["jahresbedarf", "Jahresbedarf"], ["bestellkosten", "Bestellkosten"], ["lagerhaltungskosten", "Lagerhaltungskosten"], ["optimale-bestellmenge", "Optimale Bestellmenge"], ["durchschnittlicher-lagerbestand", "Durchschnittlicher Lagerbestand"], ["lieferzeit", "Lieferzeit"], ["sicherheitsbestand", "Sicherheitsbestand"], ["meldebestand", "Meldebestand"], ["bestellpunktverfahren", "Bestellpunktverfahren"], ["bestellrhythmusverfahren", "Bestellrhythmusverfahren"], ["zielbestand", "Zielbestand"], ["just-in-time", "Just-in-time"]];
+  const terms = [["jahresbedarf","Jahresbedarf"],["bestellkosten","Bestellkosten"],["lagerhaltungskosten","Lagerhaltungskosten"],["optimale-bestellmenge","Optimale Bestellmenge"],["durchschnittlicher-lagerbestand","Durchschnittlicher Lagerbestand"],["lieferzeit","Lieferzeit"],["sicherheitsbestand","Sicherheitsbestand"],["meldebestand","Meldebestand"],["bestellpunktverfahren","Bestellpunktverfahren"],["bestellrhythmusverfahren","Bestellrhythmusverfahren"],["zielbestand","Zielbestand"],["just-in-time","Just-in-time"],["kurz-001","Bestellkosten (K)"],["kurz-002","Bestellmenge (Q)"],["kurz-003","Jahresbedarf (D)"],["kurz-004","Lagerhaltungskosten (H)"]];
   const base = new URL('../', document.currentScript.src);
   const lookup = new Map(terms);
   const relativePage = decodeURIComponent(location.pathname.slice(base.pathname.length));

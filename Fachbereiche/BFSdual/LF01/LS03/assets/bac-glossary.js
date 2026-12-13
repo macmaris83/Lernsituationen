@@ -1,7 +1,7 @@
 /* The editable source text stays in its original element; decoration runs on the learner view. */
 (() => {
   'use strict';
-  const terms = [["aufbauorganisation", "Aufbauorganisation"], ["ablauforganisation", "Ablauforganisation"], ["aufgabe", "Aufgabe"], ["stelle", "Stelle"], ["abteilung", "Abteilung"], ["zustaendigkeit", "Zuständigkeit"], ["befugnis", "Befugnis"], ["verantwortung", "Verantwortung"], ["organigramm", "Organigramm"], ["hierarchie", "Hierarchie"], ["weisungsweg", "Weisungsweg"], ["berichtsweg", "Berichtsweg"], ["stabsstelle", "Stabsstelle"], ["schnittstelle", "Schnittstelle"]];
+  const terms = [["aufbauorganisation","Aufbauorganisation"],["ablauforganisation","Ablauforganisation"],["aufgabe","Aufgabe"],["stelle","Stelle"],["abteilung","Abteilung"],["zustaendigkeit","Zuständigkeit"],["befugnis","Befugnis"],["verantwortung","Verantwortung"],["organigramm","Organigramm"],["hierarchie","Hierarchie"],["weisungsweg","Weisungsweg"],["berichtsweg","Berichtsweg"],["stabsstelle","Stabsstelle"],["schnittstelle","Schnittstelle"],["kurz-001","Arbeitsteilung"],["kurz-002","Aufgabenanalyse"],["kurz-003","Aufgabensynthese"],["kurz-004","Delegation"],["kurz-005","Formale Organisation"],["kurz-006","Funktionale Organisation"],["kurz-007","Informelle Organisation"],["kurz-008","Instanz"],["kurz-009","Kongruenzprinzip"],["kurz-010","Koordination"],["kurz-011","Linienorganisation"],["kurz-012","Stelleninhaber / Stelleninhaberin"],["kurz-013","Weisungsbefugnis"]];
   const base = new URL('../', document.currentScript.src);
   const lookup = new Map(terms);
   const relativePage = decodeURIComponent(location.pathname.slice(base.pathname.length));

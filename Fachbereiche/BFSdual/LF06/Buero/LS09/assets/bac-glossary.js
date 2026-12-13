@@ -1,7 +1,7 @@
 /* The editable source text stays in its original element; decoration runs on the learner view. */
 (() => {
   'use strict';
-  const terms = [["bueroform", "Büroform"], ["einzelbuero", "Einzelbüro"], ["gruppenbuero", "Gruppenbüro"], ["grossraumbuero", "Großraumbüro"], ["kombibuero", "Kombibüro"], ["ergonomie", "Ergonomie"], ["blickabstand", "Blickabstand"], ["arbeitsschutz", "Arbeitsschutz"], ["fluchtweg", "Fluchtweg"], ["nachhaltigkeit", "Nachhaltigkeit"], ["raumakustik", "Raumakustik"]];
+  const terms = [["bueroform","Büroform"],["einzelbuero","Einzelbüro"],["gruppenbuero","Gruppenbüro"],["grossraumbuero","Großraumbüro"],["kombibuero","Kombibüro"],["ergonomie","Ergonomie"],["blickabstand","Blickabstand"],["arbeitsschutz","Arbeitsschutz"],["fluchtweg","Fluchtweg"],["nachhaltigkeit","Nachhaltigkeit"],["raumakustik","Raumakustik"],["kurz-001","Büroformen"]];
   const base = new URL('../', document.currentScript.src);
   const lookup = new Map(terms);
   const relativePage = decodeURIComponent(location.pathname.slice(base.pathname.length));

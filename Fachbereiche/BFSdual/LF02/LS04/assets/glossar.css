@@ -29,3 +29,21 @@ body:has(.glossary-panel-fallback[open]) .glossary-deck{filter:blur(5px);opacity
 .bfs-glossary[data-glossary-embedded]{min-height:0;background:#fff}
 .bfs-glossary[data-glossary-embedded] .glossary-page{display:none}
 .bfs-glossary[data-glossary-embedded] .glossary-panel{width:100%;max-height:none;margin:0;position:static;border:0;border-radius:0;box-shadow:none}
+
+/* Kurzdefinition und aufklappbare Originalfassung */
+.glossary-entry,.glossary-page,.glossary-panel,.glossary-panel-header,.glossary-brand{min-width:0;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere;hyphens:auto}
+.glossary-panel-header>*{max-width:100%;min-width:0;white-space:normal;box-sizing:border-box}
+.glossary-page .glossary-deck:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr);gap:1rem}
+.glossary-entry .gl-kurz{color:#183a52;font-size:1.04rem;line-height:1.56;margin:.45rem 0 .7rem;max-width:72ch}
+.glossary-entry .gl-quelle{font-size:.94rem;border-top:1px solid #d1e2eb;padding-top:.45rem;color:#315065}
+.glossary-entry .gl-quelle summary{cursor:pointer;color:#00688e;font-weight:650;padding:.2rem 0}
+.glossary-entry .gl-quelle[open] summary{margin-bottom:.4rem}
+.glossary-entry .gl-quelle small{font-weight:600}
+.glossary-page [data-glossary-empty] input{display:block;width:100%;box-sizing:border-box;font:inherit;border:1px solid #8eafbe;border-radius:.6rem;padding:.65rem .8rem;margin:.25rem 0}
+.glossary-page [data-glossary-empty] h1{font-size:1.7rem;margin:.65rem 0}
+.glossary-page [data-glossary-empty] a{color:#00668d;font-weight:650}
+.glossary-page [data-number-terms]{margin:.5rem 0;color:#446070}
+.glossary-page .glossary-entry[hidden],.glossary-page [data-glossary-empty][hidden]{display:none!important}
+.glossary-panel .glossary-entry h2{font-size:clamp(1.25rem,5vw,1.8rem)}
+.glossary-panel .glossary-entry{padding:clamp(.85rem,4vw,1.5rem)}
+@media(max-width:500px){.glossary-brand img{max-width:42%}.glossary-panel-header{gap:.3rem}.glossary-panel-header>span{font-size:.88rem}.glossary-panel-header a{font-size:.9rem}.glossary-entry .gl-kurz{font-size:1rem}}
