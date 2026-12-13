@@ -10,6 +10,7 @@ Frühere Fassungen bleiben in der Git-Historie nachvollziehbar.
 |---|---|
 | BRC · BioCasa OS | [Lernunternehmen: Quellcode, Tests und Codex-Einstieg](Fachbereiche/BRC/BioCasaOS/) |
 | BRC · BioCasa LG01 | [Sechs Lernsituationen](Fachbereiche/BRC/LG01/) |
+| BFS dual · Wirtschaft | [50 Lernpakete](https://github.com/macmaris83/Lernsituationen/blob/codex/bfsdual-lf01-lf03-global-bike/Fachbereiche/BFSdual/README.md) · 1. Halbjahr [Theorie](https://github.com/macmaris83/Lernsituationen/blob/codex/bfsdual-lf01-lf03-global-bike/Fachbereiche/BFSdual/README.md#hj1-theorie) / [Praxis](https://github.com/macmaris83/Lernsituationen/blob/codex/bfsdual-lf01-lf03-global-bike/Fachbereiche/BFSdual/README.md#hj1-praxis) · 2. Halbjahr [Theorie](https://github.com/macmaris83/Lernsituationen/blob/codex/bfsdual-lf01-lf03-global-bike/Fachbereiche/BFSdual/README.md#hj2-theorie) / [Praxis](https://github.com/macmaris83/Lernsituationen/blob/codex/bfsdual-lf01-lf03-global-bike/Fachbereiche/BFSdual/README.md#hj2-praxis) |
 | BFS Dual · LF01–03 | [Zehn Lernpfadübungen für Lernfeld 1 bis 3](Fachbereiche/BFSdual/Lernpfaduebungen/) |
 | Sozialpädagogik | [30 Lernpfadübungen](Fachbereiche/Sozialpaedagogik/Lernpfaduebungen/) |
 | ReNo | [Fachbereich mit Einstieg zum LS-Master](Fachbereiche/ReNo/) |
