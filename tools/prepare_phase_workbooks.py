@@ -15,7 +15,7 @@ def prepare(root):
             found=[key for key,label in PHASES.items() if label in lines or any(s.endswith('-'+label) for s in lines)]
             assert len(found)<=1,(filename,i,found)
             if found:active=found[0]
-            # SozPaed orientation sheets at the beginning/end are not phase tasks.
+            # Orientation sheets at the beginning/end are not phase tasks.
             if any(s.endswith('-Orientierung') for s in lines):active=None
             if active:groups[active].append(i)
         assert all(groups.values()),(filename,groups)

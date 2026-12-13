@@ -18,7 +18,7 @@ Anhand des offiziellen Quellcodes und der Herstellerinformationen geprüft:
 - API-Schlüsselpflicht, Zeichenlimits, Anfragelimits und Sperren sind konfigurierbar. Quellcode enthält Fehlerpfade unter anderem für 403 und 429. Ein öffentlicher Server ist daher nicht automatisch kostenlos oder für eine ganze Klasse unbegrenzt nutzbar.
 - LibreTranslate verwendet Argos Translate. Der offizielle Modellindex enthält Deutsch → Englisch und Englisch → Arabisch; in der geprüften Indexfassung kein direktes Deutsch → Arabisch-Modell. Argos unterstützt zusammengesetzte Übersetzungen über Zwischensprachen. Arabisch ist technisch erreichbar, wenn die passende Instanz diese Modelle/Zielpaare bereitstellt. Fachwortqualität eines solchen Sprachweges ist noch praktisch zu prüfen.
 
-**Empfehlung:** LibreTranslate für einen ersten technischen Versuch mit einer verlässlich betriebenen Instanz. Vor dauerhaftem Schuleinsatz Übersetzungsqualität mit typischen Fachbegriffen der Businessplan- und Sozialpädagogik-Lernsituationen prüfen. Eine authentifizierte kommerzielle Übersetzungs-API wie Azure Translator bleibt eine Alternative; deren offizielle REST-Beispiele verlangen Dienstzugang, Endpunkt und Schlüssel. Hier wurde kein Qualitätsvergleich durchgeführt.
+**Empfehlung:** LibreTranslate für einen ersten technischen Versuch mit einer verlässlich betriebenen Instanz. Vor dauerhaftem Schuleinsatz Übersetzungsqualität mit typischen Fachbegriffen der Businessplan-Lernsituation prüfen. Eine authentifizierte kommerzielle Übersetzungs-API wie Azure Translator bleibt eine Alternative; deren offizielle REST-Beispiele verlangen Dienstzugang, Endpunkt und Schlüssel. Hier wurde kein Qualitätsvergleich durchgeführt.
 
 ## Einbindung in das Lernpaket
 

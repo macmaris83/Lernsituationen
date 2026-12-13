@@ -9,8 +9,7 @@ Keine zusätzlichen Ordner namens „neu“, „final“, „v2“ oder „aktua
 
 Die bestehenden BRC-Master liegen direkt unter `Fachbereiche/BRC/LG01/LS01` bis `LS06`.
 Ihre redaktionellen Quellen liegen gemeinsam unter `Fachbereiche/BRC/LG01/quellen`.
-Diese Reihenquelle muss bei fachlichen Änderungen mitgepflegt werden. Die
-Sozialpädagogik-Lernpfadübungen haben ihre eigenen Quellen und Generatoren.
+Diese Reihenquelle muss bei fachlichen Änderungen mitgepflegt werden.
 
 ## Bearbeiten und exportieren
 
@@ -79,9 +78,6 @@ Die bisherige reguläre BioCasa-LS03 ist die Lernsituation der sechsteiligen Rei
 (`BRC-LG01-LS03`, sieben Materialien). Die bisher „Aktualisiert“ genannte ZIP war ein
 älterer Export der separaten Fünf-Lernwege-Vorlage (`LG01-LS03`, zehn Materialien).
 Beide Identitäten bleiben erhalten und werden eindeutig im Katalog getrennt geführt.
-Die Sozialpädagogik-Vorlage LS1.1 ist ebenfalls von der Lernpfadübung LS1.1 getrennt.
-
-
 
 ## BioCasa OS
 

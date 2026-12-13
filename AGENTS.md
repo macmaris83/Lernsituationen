@@ -101,14 +101,13 @@ Wenn der Nutzer einen neuen Formstand bzw. eine neue GitHub-Version für Lernsit
 
 ## Getrennte Vorlagentypen
 
-`Vorlagen/Lernpfaduebung/` und `Fachbereiche/Sozialpaedagogik/Lernpfaduebungen/`
-gehören zum eigenständigen Vorlagentyp Lernpfadübung. Die nachfolgenden Regeln für
+`Vorlagen/Lernpfaduebung/` ist eine eigenständige Vorlage. Die Regeln für
 Lernsituationen gelten nicht automatisch für Lernpfadübungen. Für diese gelten
-die gesonderten Vorgaben in den dortigen `AGENTS.md`-Dateien.
+die gesonderten Vorgaben in `Vorlagen/Lernpfaduebung/AGENTS.md`.
 
 ## Aufgaben und Fokus
 
-- Die Kennzeichnungen T/Theorie, PT/Praxistheorie und P/Praxis sind ausschließlich für Sozialpädagogik vorgesehen. In Geschichte, BRC und allen anderen Fachbereichen nur Aufgabennummer, GoodNotes und Arbeitsform verwenden; dort weder Lernanteilssymbole noch die zugehörige Lernanteils-Auswahl im Editor anbieten. Die Arbeitsform bleibt sichtbar und bearbeitbar.
+- Über dem Auftrag nur Aufgabennummer, GoodNotes und Arbeitsform anzeigen. Keine Lernanteilssymbole oder zugehörige Lernanteils-Auswahl im Editor anbieten. Die Arbeitsform bleibt sichtbar und bearbeitbar.
 - Pro Aufgabenphase ein bis höchstens vier inhaltlich zusammenhängende Aufgaben vorsehen, möglichst zwei bis drei. Vier Aufgaben bilden die absolute Obergrenze. Sichtbare Aufgabennummern laufen über alle sechs Aufgabenphasen fortlaufend; interne Aufgabenkennungen bleiben davon getrennt. Keine zusätzlichen Aufgaben ausschließlich auf Materialseiten oder nur in PDFs ergänzen; alle verbindlichen Arbeitsaufträge gehören in die passende Phase und die gemeinsamen Lernsituationsdaten. Zusammengehörige Teilschritte bleiben Absätze derselben Aufgabe.
 - Originale Aufgabenstellungen vollständig anzeigen; keine Textkürzung oder zusätzliche Aufgabenüberschrift. Operatoren bleiben fett. Zusammenhängende Prüfaufträge mit Kriterienliste, Rückmeldung und Überarbeitung bilden eine einzige Aufgabe; Kriterien und optionale KI-Hinweise nicht als eigene Erledigt-Karten behandeln. Reflexionsfragen gemeinsam mit ihrer Einleitung darstellen. Arbeitsformen pro Auftrag differenzieren: Einzelarbeit, Partnerarbeit, Expertengruppe, Gruppenarbeit und externe Prüfgruppen statt pauschalem „Lernteam“. Bei offenen Arbeitsweisen Empfehlungen kennzeichnen.
 - Kompetenzbeschreibungen konsequent aus der Ich-Perspektive formulieren und gemeinsame Lernsituationsdaten verwenden. In der Orientierung ein kompaktes Kompetenzprofil zeigen: Netz links (beim Businessplan ca. 25 Prozent kleiner, höchstens 420 Pixel breit), rechts die vier weiteren Kompetenzen mit ihren vollständigen Ich-Beschreibungen in einem 2×2-Raster (auf schmalen Smartphones lesbar untereinander). Die Fachkompetenz mit Beschreibung steht als vorrangige Kompetenz oberhalb des Netzes, ohne doppelte Karte in der rechten Liste. Auf kleinen Bildschirmen lesbar untereinander anordnen. Die vollständigen Ich-Beschreibungen bleiben in den Daten und im Aufgabenfokus erhalten.
@@ -116,7 +115,7 @@ die gesonderten Vorgaben in den dortigen `AGENTS.md`-Dateien.
 - Geschlossene Aufgabenkarten nach tatsächlicher Text- und Symbolhöhe bemessen. Keine feste Mindesthöhe mit großer Leerfläche unter dem Lehrbuchbezug.
 - In allen sechs Aufgabenphasen (Informieren, Planen, Entscheiden, Durchführen, Bewerten, Reflektieren) öffnet ein Klick auf die Aufgabenkarte ein Akkordeon auf derselben Seite. Andere Aufgaben und die übergeordnete Navigation werden im Fokus ausgeblendet; der Materialzugriff bleibt verfügbar.
 - Die Karte gleitend erweitern und nach oben scrollen; reduzierte Bewegung respektieren. Der offene Rahmen ist hellblau/blau.
-- Nummer, GoodNotes-Logo und Arbeitsform stehen oberhalb des Auftrags. Zusätzliche Theorie-/Praxistheorie-/Praxis-Symbole ausschließlich in Sozialpädagogik nach der vorstehenden Fachbereichsregel verwenden. Die geöffnete Kopfzeile enthält keine Links und klappt durch Klick, Enter oder Leertaste nicht zu. Die Rückkehr erfolgt über die Schaltfläche unten links.
+- Nummer, GoodNotes-Logo und Arbeitsform stehen oberhalb des Auftrags. Die geöffnete Kopfzeile enthält keine Links und klappt durch Klick, Enter oder Leertaste nicht zu. Die Rückkehr erfolgt über die Schaltfläche unten links.
 - Nach dem Öffnen keinen orangefarbenen Fokusrahmen um die Kopfzeile anzeigen. Den Tastatur-/Screenreader-Fokus in den Aufgabenbereich setzen; der Aufgabenrahmen bleibt blau. Bedienelemente behalten eine sichtbare Tastaturfokusmarkierung.
 - In Fokus und Phasenübersicht stehen einzelne Arbeitsaufträge in denselben eigenen Absätzen mit sichtbarem Abstand, auch zwischen gebündelten Aufgaben und einer Zwischensicherung. Zusammengehörende Operatorenteile wie „Arbeiten … heraus“ nicht auseinanderreißen. Die aktuelle, bereits im Editor angepasste Aufgabe einmal für beide Ansichten aufbereiten; Text, Verknüpfungen und Fortschrittskennungen erhalten.
 - In der Schüleransicht entfallen die zusätzlichen phasenweiten Zeilen „Arbeitszeit“ und „Arbeitsform“ zwischen Materialzugriff und GoodNotes-Import. Aufgabenspezifische Zeitangaben, Uhr und Arbeitsformen bleiben sichtbar. Die zugrunde liegenden Phasenmetadaten bleiben für Editor und vorhandene Aufgaben-Fallbacks erhalten.

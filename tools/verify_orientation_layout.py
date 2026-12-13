@@ -33,7 +33,7 @@ try:
     assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
     page.locator('[data-orientation-complete]').check();page.reload();assert page.locator('[data-orientation-complete]').is_checked()
     if width==1024:
-     page.locator('.orientation-competence-layout').scroll_into_view_if_needed();name='Businessplan' if 'BRC' in root.name else 'Sozialpaedagogik'
+     page.locator('.orientation-competence-layout').scroll_into_view_if_needed();name='Businessplan' if 'BRC' in root.name else root.name
      page.locator('.orientation-competence-layout').locator('..').screenshot(path=str(repo/'Pruefberichte'/f'{name}_Orientierung_Kompetenzen.png'))
    assert not errors,errors
    print('PASS:',root.name,'chart <=420px, four full Ich descriptions alongside, priority Fachkompetenz above without duplicate, responsive, orientation completion retained',flush=True)

@@ -32,15 +32,13 @@ Das Kompetenzprofil der Orientierung wurde neu angeordnet: Netz links, beim Busi
 
 ## Phasenbezogener GoodNotes-Import
 
-30 zusätzliche Teil-Arbeitshefte: sechs Phasen × fünf Lernwege. Die jeweiligen Original-PDF-Seiten werden übernommen, ohne Aufgaben umzuschreiben. Jeder Import bietet nur die aktuelle Phase und den aktuellen Lernweg. Der Import-Button einschließlich seiner gerahmten Leiste steht in allen sechs Aufgabenphasen unmittelbar unter der Arbeitsform, passend zum gewählten Lernweg. Orientierung und Handlungssituation zeigen weder Import-Button noch leere Import-Leiste. Der separate PDF-/Druck-Button öffnet ausdrücklich das gesamte Dokument, unabhängig von der aktuellen Phase. Ein kleines rotes Acrobat/PDF-Symbol steht links neben „Gesamtdokument als PDF“. Der Gesamtzugriff bleibt ausschließlich in der unteren rechten Fußleiste direkt neben dem Lehrkräftezugang erreichbar, auch auf Materialseiten und im Aufgabenfokus. Der Businessplan verwendet die vorhandene vollständige PDF-Datei; Sozialpädagogik die vollständige Druckansicht mit dem bisherigen PDF-Druckmechanismus. Lehrkräfte können weiterhin exportieren. Originale PDF-Dateien bleiben als Quelldateien im Archiv erhalten.
-
-Die Sozialpädagogik-Vorlage und das Paket LS 1.1 enthalten dieselbe technische Oberflächenanpassung, mit sechs Teil-Arbeitsheften für den einen Lernweg. Die vorhandenen Ich-Kompetenzen dort bleiben erhalten.
+30 zusätzliche Teil-Arbeitshefte: sechs Phasen × fünf Lernwege. Die jeweiligen Original-PDF-Seiten werden übernommen, ohne Aufgaben umzuschreiben. Jeder Import bietet nur die aktuelle Phase und den aktuellen Lernweg. Der Import-Button einschließlich seiner gerahmten Leiste steht in allen sechs Aufgabenphasen unmittelbar unter der Arbeitsform, passend zum gewählten Lernweg. Orientierung und Handlungssituation zeigen weder Import-Button noch leere Import-Leiste. Der separate PDF-/Druck-Button öffnet ausdrücklich das gesamte Dokument, unabhängig von der aktuellen Phase. Ein kleines rotes Acrobat/PDF-Symbol steht links neben „Gesamtdokument als PDF“. Der Gesamtzugriff bleibt ausschließlich in der unteren rechten Fußleiste direkt neben dem Lehrkräftezugang erreichbar, auch auf Materialseiten und im Aufgabenfokus. Der Businessplan verwendet die vorhandene vollständige PDF-Datei. Lehrkräfte können weiterhin exportieren. Originale PDF-Dateien bleiben als Quelldateien im Archiv erhalten.
 
 ## Glas-Optik und Hintergrund
 
 Transparente Flächen, weiche Schatten, helle Kanten und moderate Hintergrundunschärfe (`backdrop-filter` und WebKit-Variante) sind wieder deutlicher eingesetzt. Erledigte Aufgaben behalten ihre eindeutige hellgrüne Statusfarbe, Dokumentseiten ihre lesbare Papierfläche. Eine feste dekorative Ebene füllt die gesamte Bildschirmfläche und wird beim Drucken ausgeblendet. Sie zeigt das unverändert übernommene Originalmotiv proportional skaliert mit `cover` und bleibt beim Scrollen stehen.
 
-Das als ZIP nachgereichte BBS-Hintergrundmotiv liegt jetzt als lokale PNG-Datei in beiden Paketen vor und ist in beiden Manifesten aufgeführt. Es benötigt keinen externen Bildabruf.
+Das als ZIP nachgereichte BBS-Hintergrundmotiv liegt jetzt als lokale PNG-Datei im Businessplan-Paket vor und ist im Manifest aufgeführt. Es benötigt keinen externen Bildabruf.
 
 ## Online-Übersetzung: nur geprüft
 
@@ -60,24 +58,23 @@ Die neuen Teil-Arbeitshefte und deren lokalen Share-Skripte sind im Manifest ent
 - 25 Phasenübergänge: Sperren in Navigation und bei direktem Seitenaufruf.
 - Alle zehn Materialien in allen fünf Lernwegen: Materialwechsel, genaue Aufgabenrückkehr, erhaltene Restzeit, kompakte Auswahl, Phasenübersicht unter dem Material. Zusätzlich mit blockiertem oder bei jedem Seitenaufruf geleertem Sitzungsspeicher geprüft. Ungültige Aufgabenreferenzen führen zu keinem beliebigen Ziel.
 - Prüffragen: offen/falsch blau, nach richtiger Prüfung grün, ohne Haken; Wiederaufnahme nach Neuladen.
-- Alle 30 tatsächlichen GoodNotes-Share-Aufrufe mit Dateiobjekten geprüft: Phase, Lernweg, Dateiname und PDF-Größe stimmen. Sechs entsprechende Share-Aufrufe in Sozialpädagogik LS 1.1 geprüft. Die PDF-Teilseiten wurden textlich mit den entsprechenden Originalseiten verglichen.
+- Alle 30 tatsächlichen GoodNotes-Share-Aufrufe mit Dateiobjekten geprüft: Phase, Lernweg, Dateiname und PDF-Größe stimmen. Die PDF-Teilseiten wurden textlich mit den entsprechenden Originalseiten verglichen.
 - Lehrkräfte-Editor: PIN-Prüfung, gespeicherte Zeitänderungen, Akkordeon und tatsächlicher ZIP-Export mit aktuellen Assets und unveränderten Fortschrittssignaturen.
 - SCORM-API-Simulation: Commit, Kompetenzberichte, ursprüngliche Aufgabenkennungen und Wiederaufnahme.
 - Ansichten bei 1024 × 768, 768 × 1024 und 390 × 844 Pixeln: kein seitlicher Seiten-/Materialscroll, kompakte Karten, sichtbarer Rücksprung, unverdeckte Materialien.
-- GoodNotes-Position: gerahmter Import direkt nach dem Arbeitsform-/Arbeitszeitbereich in allen sechs Phasen und fünf Businessplan-Lernwegen sowie den sechs Sozialpädagogik-Phasen geprüft.
+- GoodNotes-Position: gerahmter Import direkt nach dem Arbeitsform-/Arbeitszeitbereich in allen sechs Phasen und fünf Businessplan-Lernwegen geprüft.
 - Orientierung-Kompetenzprofil: Netz höchstens 420 Pixel, rechts vier weitere Kompetenzen mit vollständigen Ich-Beschreibungen, vorrangige Fachkompetenz mit Beschreibung oberhalb ohne doppelte rechte Karte, responsive Ansichten 1024/768/390 Pixel und gespeicherte Orientierung-Markierung nach Neuladen geprüft.
-- Orientierung: kein Materialzugriff, kein Ersatz und keine leere Material-/Import-Leiste; in beiden Paketen im Browser geprüft.
+- Orientierung: kein Materialzugriff, kein Ersatz und keine leere Material-/Import-Leiste. Im Browser geprüft.
 - Gesamt-PDF: getrennt vom phasenweisen GoodNotes-Import, Symbol und Gesamtziel ausschließlich in der unteren Fußleiste neben dem Lehrkräftezugang in Übersicht, Materialansicht und Aufgabenfokus geprüft.
 - Glasflächen und feste Hintergrundebene bei 2000/1024/390 Pixeln, Hintergrundgröße über die ganze Bildschirmbreite, unveränderter Ursprung beim Scrollen und ausgeblendeter Druckhintergrund geprüft. Das vom Nutzer als ZIP gelieferte Originalfoto ist unverändert als lokale PNG-Datei eingebunden; Auslieferung im Browser, proportionaler bildschirmfüllender Hintergrund und Scrollverhalten wurden geprüft.
 - Lange Texte: CSS-Blocksatz/automatische Silbentrennung und deutsches Dokument geprüft. Aufgaben bleiben linksbündig; Handlungssituationsrahmen konsistent; keine Import-Leiste in Orientierung/Handlungssituation.
-- Fertige ZIPs: fehlerfrei entpackbar, alle Manifest-Dateien vorhanden, Archivinhalt identisch mit den jeweils geprüften Ausgabeordnern.
+- Die fertige ZIP lässt sich fehlerfrei entpacken. Alle Manifest-Dateien sind vorhanden. Der Archivinhalt stimmt mit dem geprüften Ausgabeordner überein.
 
 Prüfungen lokal mit Chromium und einer SCORM-API-Simulation. Der echte Moodle-App-Betrieb, native GoodNotes-Übergabe/iPad-Ton und AIS-Einbettung/Anmeldung wurden hier nicht geprüft. AIS und Web Share wurden im Browser simuliert. Die Moodle-Pakete müssen ersetzt werden; GitHub aktualisiert vorhandene Moodle-Kopien nicht automatisch.
 
 ## Dateien und Reproduktion
 
 - [Businessplan-SCORM-ZIP](https://github.com/macmaris83/Lernsituationen/blob/bcd1140e0a86287709a9709a20ac2ad618b23f6b/Downloads/BRC_LG01_LS03_Aktualisiert_SCORM.zip)
-- [Sozialpädagogik LS 1.1 SCORM-ZIP](https://github.com/macmaris83/Lernsituationen/blob/bcd1140e0a86287709a9709a20ac2ad618b23f6b/Downloads/Sozialpaedagogik_LS1_1_SCORM.zip)
 - [Kompakte Aufgabenübersicht](BRC_LG01_LS03_Kompakte_Karten.png)
 - [Materialansicht](BRC_LG01_LS03_Materialansicht.png)
 - Aufbau: `python tools/prepare_businessplan_scorm.py ORIGINAL.zip AUSGABEORDNER`
@@ -88,15 +85,14 @@ Prüfungen lokal mit Chromium und einer SCORM-API-Simulation. Der echte Moodle-A
 - Phase-Import-/Typografie-Prüfung: `python tools/verify_phase_imports.py AUSGABEORDNER`
 - Voraussetzungen: Python 3, PyMuPDF, Node.js, Python-Paket Playwright, Chromium unter `/usr/bin/chromium`. Die Prüfungen starten und beenden ihren lokalen HTTP-Server selbst.
 
-## Archiv-Prüfsummen
+## Archiv-Prüfsumme
 
 - `BRC_LG01_LS03_Aktualisiert_SCORM.zip` · SHA256 `30ba82a215787c9334bf94d8a577181285804ff7b852ec072844f3cb6d48baf9`
-- `Sozialpaedagogik_LS1_1_SCORM.zip` · SHA256 `bd1c07fac6103364cc3a6f172f7ae083d3ca4e85363726b735f6cae3dd688469`
 
 ## Nachtrag: Kompetenzbeschreibungen und Originalhintergrund
 
-Die am 14.10.2026 nachgereichte ZIP enthält das Originalmotiv „Frosted-Glass Campus in Pastelltönen.png“. Beide Vorlagen und SCORM-Ausgaben enthalten es bytegleich als `assets/bbs1-campus-background.png`, einschließlich Manifest-Eintrag. Die feste Hintergrundebene verwendet das Foto lokal, ohne Internetabruf. Die vier weiteren Kompetenzbeschreibungen bleiben neben dem Netz sichtbar; die Fachkompetenz steht als vorrangige Kompetenz oberhalb. Gemeinsame Daten, Editor-Inhalte und vorhandene Fortschrittssignaturen bleiben erhalten. Orientierung und Glas-/Hintergrundprüfung haben für beide Pakete bestanden; die Businessplan-Erstellung aus dem Originalarchiv mit neuer Grafik wurde ebenfalls ausgeführt.
+Die am 14.10.2026 nachgereichte ZIP enthält das Originalmotiv „Frosted-Glass Campus in Pastelltönen.png“. Die Businessplan-Vorlage und ihre SCORM-Ausgabe enthalten es bytegleich als `assets/bbs1-campus-background.png`, einschließlich Manifest-Eintrag. Die feste Hintergrundebene verwendet das Foto lokal, ohne Internetabruf. Die vier weiteren Kompetenzbeschreibungen bleiben neben dem Netz sichtbar; die Fachkompetenz steht als vorrangige Kompetenz oberhalb. Gemeinsame Daten, Editor-Inhalte und vorhandene Fortschrittssignaturen bleiben erhalten. Orientierung und Glas-/Hintergrundprüfung waren erfolgreich. Die Businessplan-Erstellung aus dem Originalarchiv mit neuer Grafik wurde ebenfalls ausgeführt.
 
 ## Nachtrag: Materialnavigation und neues Hintergrundmotiv
 
-Das neue Originalmotiv aus `1ff5fab9-1eb0-418c-8f11-5c31bb1e6df7.zip` ersetzt die bisherige Grafik unverändert in beiden Vorlagen und SCORM-Ausgaben. Auch das PDF-Symbol entfällt im Materialkopf. Es steht nach letzter Nutzervorgabe nur unten rechts in der Fußleiste neben dem Lehrkräftezugang. Die separate Weiter-Schaltfläche entfällt; die acht Phasen bleiben über die Übersicht erreichbar und ihre Sperren bleiben wirksam. Der alleinige Flyover zur konkreten Aufgabe ist blau und berücksichtigt Verkleinerung/Verschiebung des sichtbaren Viewports. Materialwechsel, Rücksprung bei verweigertem Sitzungsspeicher, Position und Anklickbarkeit bei drei Bildschirmgrößen und beim Scrollen sowie eine simulierte WebView-Viewport-Verkleinerung wurden im Browser geprüft. Eine Prüfung in der echten Moodle-App ist weiterhin erforderlich.
+Das neue Originalmotiv aus `1ff5fab9-1eb0-418c-8f11-5c31bb1e6df7.zip` ersetzt die bisherige Grafik unverändert in der Businessplan-Vorlage und ihrer SCORM-Ausgabe. Auch das PDF-Symbol entfällt im Materialkopf. Es steht nach letzter Nutzervorgabe nur unten rechts in der Fußleiste neben dem Lehrkräftezugang. Die separate Weiter-Schaltfläche entfällt; die acht Phasen bleiben über die Übersicht erreichbar und ihre Sperren bleiben wirksam. Der alleinige Flyover zur konkreten Aufgabe ist blau und berücksichtigt Verkleinerung/Verschiebung des sichtbaren Viewports. Materialwechsel, Rücksprung bei verweigertem Sitzungsspeicher, Position und Anklickbarkeit bei drei Bildschirmgrößen und beim Scrollen sowie eine simulierte WebView-Viewport-Verkleinerung wurden im Browser geprüft. Eine Prüfung in der echten Moodle-App ist weiterhin erforderlich.
