@@ -93,6 +93,24 @@
     const root = document.querySelector('#page,main');
     if(!root)return;
     decorate(root);
+
+    // Glossarsuche in der Orientierung, auch für Begriffe ohne eigene Fundstelle.
+    const tools = document.querySelector('footer .footer-utils');
+    if (tools && (relativePage === 'index.html' || relativePage === '')) {
+      const glossary = document.createElement('a');
+      glossary.setAttribute('href','ls-glossar.html');
+      glossary.className = 'bfs-search-glossary';
+      const style = document.createElement('style');
+      style.textContent = '@media (max-width: 500px){footer .footer-utils a.bfs-search-glossary{flex-basis:100%;justify-content:flex-end;min-height:32px}}';
+      document.head.append(style);
+      glossary.innerHTML = '<svg class="footer-action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg><span>Glossar</span>';
+      const showSearch = () => {
+        if (office && !['','#index'].includes(location.hash)) glossary.remove();
+        else if (!glossary.isConnected) tools.prepend(glossary);
+      };
+      showSearch();
+      if (office) window.addEventListener('hashchange',showSearch);
+    }
     // The hyperlink works on its own in a new tab or a webview without modal dialogs.
     let requested=office?new URL(location).searchParams.get('glossarStelle'):decodeURIComponent(location.hash.slice(1));
     function restoreSource() {
