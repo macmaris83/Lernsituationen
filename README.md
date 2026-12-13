@@ -10,6 +10,7 @@ Frühere Fassungen bleiben in der Git-Historie nachvollziehbar.
 |---|---|
 | BRC · BioCasa OS | [Lernunternehmen: Quellcode, Tests und Codex-Einstieg](Fachbereiche/BRC/BioCasaOS/) |
 | BRC · BioCasa LG01 | [Sechs Lernsituationen](Fachbereiche/BRC/LG01/) |
+| BFS dual · Wirtschaft | [50 Lernpakete](Fachbereiche/BFSdual/README.md) · 1. Halbjahr [Theorie](Fachbereiche/BFSdual/README.md#hj1-theorie) / [Praxis](Fachbereiche/BFSdual/README.md#hj1-praxis) · 2. Halbjahr [Theorie](Fachbereiche/BFSdual/README.md#hj2-theorie) / [Praxis](Fachbereiche/BFSdual/README.md#hj2-praxis) |
 | Sozialpädagogik | [30 Lernpfadübungen](Fachbereiche/Sozialpaedagogik/Lernpfaduebungen/) |
 | ReNo | [Fachbereich mit Einstieg zum LS-Master](Fachbereiche/ReNo/) |
 | Geschichte | [Identität und Nation sowie sechs Julikrise-Rollenpakete](Fachbereiche/Geschichte/) |
