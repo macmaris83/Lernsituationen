@@ -68,11 +68,10 @@ als tatsächlichen Moodle-/iPad-Test ausgeben.
 
 ---
 
-# Sozialpädagogik-Lernpfadübungen
+# Archivierte Lernpfadübungen
 
-Diese 30 Übungen haben je einen fortlaufenden Master in `LS1_1` bis `LS7_4`.
-Der aktuelle Master und seine sichtbare Version werden im zentralen
-`master-katalog.json` geführt. Normaler Export: `python tools/master.py export --all`.
+Die Übungen und ZIPs liegen außerhalb des aktiven Katalogs. Der reguläre Export
+fasst sie nicht an. Keine Einträge oder Paketlisten im Hauptprojekt erzeugen.
 Die folgenden Lernpfad-Regeln gelten; Lernsituations-Akkordeons nicht übernehmen.
 
 - Fachliche Eingaben: `quellen/LS*.json` (Text-Snapshots der Nutzerpakete) und
@@ -91,11 +90,8 @@ Die folgenden Lernpfad-Regeln gelten; Lernsituations-Akkordeons nicht übernehme
 - Fünf Originalkompetenzen, 66-%-Schwelle, Festigungsrunde, Hilfen und SCORM-1.2-
   Interaktionen/Kompetenzziele/Resume erhalten. Speicher pro Übung getrennt.
 - Quellen-Dialog und Quellen-Dateien im Manifest und Lehrkräfte-Export mitliefern.
-- Prüfungen mit `python Fachbereiche/Sozialpaedagogik/Lernpfaduebungen/tools/verify.py`.
-  Einen neuen Prüfbericht nach tatsächlicher Prüfung in die betroffenen Master
-  übernehmen und normal exportieren. ZIP-Dateien müssen mit den Masterdateien
-  übereinstimmen; dazu keinen Generator ausführen.
-- Aktuelle Einzelpakete über die zentrale `Downloads/README.md` finden. Falls ein
-  Sammelarchiv erstellt wird, das äußere Archiv nicht als einzelnes Moodle-Paket ausgeben.
+- Prüfungen mit `python Archiv/Lernpfaduebungen/tools/verify.py`.
+  Die archivierten ZIP-Dateien und Master müssen übereinstimmen.
+  Prüfungen ohne Neuerzeugung der Master durchführen.
 - Tatsächliche Moodle-/iPad-Tests und externe Erreichbarkeit nicht aus Simulationen
   ableiten. Google-Drive-Upload erst nach bestätigtem Upload-Werkzeug als erfolgt melden.

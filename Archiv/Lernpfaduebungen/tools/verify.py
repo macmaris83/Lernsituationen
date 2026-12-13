@@ -11,7 +11,7 @@ import xml.etree.ElementTree as ET
 
 ROOT=Path(__file__).resolve().parents[1]
 ENTRIES=json.loads((ROOT/'bestand.json').read_text())
-REPO=ROOT.parents[2]
+REPO=ROOT.parents[1]
 BLUEPRINT=REPO/'Vorlagen/Lernpfaduebung'
 
 
@@ -22,12 +22,14 @@ def bank(folder):
 
 
 def current_archive(folder):
-    catalog=json.loads((REPO/'master-katalog.json').read_text())
-    master=folder.resolve().relative_to(REPO).as_posix()
-    matches=[entry for entry in catalog['packages'] if entry['master']==master]
-    assert len(matches)==1,('Master nicht eindeutig im Katalog',master)
-    entry=matches[0]
-    return REPO/'Downloads'/entry['id']/f"{entry['archiveStem']}_v{entry['version']}_SCORM12.zip"
+    # The archive has its own files and is independent of the live catalog.
+    downloads = ROOT / 'Downloads'
+    entry = next(item for item in ENTRIES if item['folder'] == folder.name)
+    if entry.get('zip'):
+        return downloads / entry['zip']
+    matches = list(downloads.glob(f'*_{folder.name}_v*_SCORM12.zip'))
+    assert len(matches) == 1, ('Archiv nicht eindeutig', folder.name)
+    return matches[0]
 
 
 def archive_checks():
@@ -326,8 +328,8 @@ Alle Prüfungen erfolgreich. Kein tatsächlicher Moodle- oder iPad-Test.
 - Layout bei 1024×768, 768×1024 und 390×844: keine horizontale Überbreite,
   letzte Editor-Aktionen erreichbar, Rückkehr zur Lerneransicht möglich.
 - Einzel-ZIPs ohne fehlerhafte Einträge, imsmanifest.xml im Wurzelverzeichnis,
-  eindeutige Paketkennungen, alle Manifestdateien vorhanden. Die aktuelle ZIP wird
-  aus dem Master-Katalog bestimmt. Dateien stimmen mit den aktuellen Mastern überein.
+  eindeutige Paketkennungen, alle Manifestdateien vorhanden. Die ZIP wird im lokalen
+  Archivbestand geprüft. Dateien stimmen mit den aktuellen Mastern überein.
 
 Die Prüfungen sichern technische Funktion und strukturelle Antwortkonsistenz ab.
 Fachliche Bausteine, Ausgangsfragen und Quellenbezüge sind als editierbare Eingaben

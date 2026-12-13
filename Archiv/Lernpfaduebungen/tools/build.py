@@ -12,7 +12,7 @@ import argparse, hashlib, html, json, random, re, shutil, zipfile
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-REPO = ROOT.parents[2]
+REPO = ROOT.parents[1]
 BLUEPRINT = REPO / 'Vorlagen/Lernpfaduebung'
 J = lambda value: json.dumps(value, ensure_ascii=False, separators=(',', ':'))
 
@@ -587,8 +587,8 @@ def main():
     parser.add_argument('--regenerate-masters',action='store_true',help='Bestehende Master aus Quellen neu erzeugen und dabei überschreiben')
     args=parser.parse_args()
     if not args.regenerate_masters:
-        parser.error('Master werden nicht automatisch neu erzeugt. Normaler Export: python tools/master.py export --all. Bewusste Neuerzeugung nur mit --regenerate-masters; vorher alle Master- und Editoränderungen in die Eingaben übernehmen.')
-    print('ACHTUNG: Die Neuerzeugung überschreibt bestehende Master. Anschließend python tools/master.py export --all ausführen.',flush=True)
+        parser.error('Master werden nicht automatisch neu erzeugt. Bewusste Neuerzeugung nur mit --regenerate-masters; vorher alle Master- und Editoränderungen in die Eingaben übernehmen.')
+    print('ACHTUNG: Die Neuerzeugung überschreibt bestehende Master. Die Pakete bleiben im Archiv.',flush=True)
     if args.import_inventory:import_sources(args.import_inventory)
     topics={}
     for line in (ROOT/'tools/fachliche_bausteine.txt').read_text().splitlines():
@@ -611,51 +611,7 @@ def main():
         archive(folder,downloads/zip_name)
         entries.append({'ls':source['id'],'title':source['title'],'folder':folder.name,'zip':zip_name,'tasks':30})
     (ROOT/'bestand.json').write_text(json.dumps(entries,ensure_ascii=False,indent=2)+'\n')
-    rows=''.join(f'<tr><td>LS {e["ls"]}</td><td>{html.escape(e["title"])}</td><td><a href="{e["folder"]}/index.html">Vorschau</a></td><td><a download href="Downloads/{e["zip"]}">SCORM-ZIP</a></td></tr>' for e in entries)
-    (ROOT/'index.html').write_text(f'''<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>30 Lernpfadübungen · Sozialpädagogik</title><style>body{{font:16px/1.5 'Segoe UI',sans-serif;margin:0;color:#173a63;background:#f6fafc}}main{{max-width:1000px;margin:auto;padding:24px}}h1{{border-bottom:5px solid #afca0b;padding-bottom:16px}}a{{color:#006a9d}}table{{border-collapse:collapse;width:100%;background:white}}td,th{{padding:12px;text-align:left;border-bottom:1px solid #d9e6eb}}.table{{overflow:auto}}.download{{display:inline-block;background:#173a63;color:white;border-radius:10px;padding:12px 18px}}</style><main><h1>30 Lernpfadübungen · Sozialpädagogik</h1><p>Je 30 Aufgaben · sechs Antwortmöglichkeiten · ohne Lückentexte · SCORM 1.2</p><p><a class="download" download href="Downloads/Sozialpaedagogik_30_Lernpfaduebungen_SCORM12.zip">Alle 30 Pakete herunterladen</a></p><p>Gesamt-ZIP entpacken; in Moodle jeweils die einzelne SCORM-ZIP verwenden. Vorschauen speichern nur in diesem Browser.</p><div class="table"><table><thead><tr><th>Situation</th><th>Lernpfadübung</th><th>Öffnen</th><th>Download</th></tr></thead><tbody>{rows}</tbody></table></div></main></html>''')
-    readme='''# Sozialpädagogik · 30 Lernpfadübungen
-
-Eigenständige SCORM-1.2-Übungen zu allen 30 Ausgangssituationen.
-Je 12 Orientierung + 12 Anwendung + 6 verknüpfte Transferentscheidungen,
-immer sechs Antwortmöglichkeiten, keine Cloze-Aufgaben.
-
-Orientierung und Anwendung erlauben eine oder mehrere richtige Antworten.
-Im Transfer wird pro Kapitel eine Handlung ausgewählt; das geschützte Netz
-bewertet die ganze Entscheidungskette. Zwei Varianten je Schwerpunkt bewahren
-die drei Entscheidungsrollen der Blaupause. Der 66-%-Aufstieg, Festigungsrunden,
-Hilfen, Selbsteinschätzung und SCORM-Tracking bleiben erhalten.
-
-**Aktuelle Downloads:** [Paketübersicht](../../../Downloads/README.md).
-Je Übung wird genau die im Master-Katalog eingetragene Version angeboten.
-In Moodle jeweils das einzelne SCORM-Paket verwenden.
-
-**Vorschau:** `index.html` über einen Webserver öffnen; außerhalb von Moodle
-steht ausdrücklich Browser-Speicherung. Lehrkräfte-Editor: Stil und PIN aus
-der Lernpfad-Blaupause, Entwürfe je Übung getrennt, validierter SCORM-Export.
-
-**Quellen:** `quellen/LS*.json` enthält nachvollziehbare Text-Snapshots der
-hochgeladenen Lernsituationen und deren SHA-256-Herkunftsnachweise.
-LS1.1 stammt aus der vorhandenen Sozialpädagogik-Vorlage. Fallfragen wurden
-aus den Ausgangspaketen übernommen und um passende fachliche Aussagen ergänzt.
-Weitere Fragen verwenden Falltexte und die fünf originalen Kompetenzen;
-erfundene Veränderungen heißen ausdrücklich „Übungsvariante“.
-
-**Weiterentwicklung:** Den jeweiligen Masterordner `LS1_1` bis `LS7_4` bearbeiten.
-Normaler Export aus dem Repository-Stamm: `python tools/master.py export --all`.
-Die ursprünglichen fachlichen Eingaben liegen in `quellen/LS*.json`,
-`tools/fachliche_bausteine.txt` und im Generator. Eine vollständige Neuerzeugung
-mit `python Fachbereiche/Sozialpaedagogik/Lernpfaduebungen/tools/build.py --regenerate-masters`
-überschreibt die Master und ist nur nach Übernahme sämtlicher neuer Änderungen
-in diese Eingaben vorgesehen.
-Prüfungen: `tools/verify.py`, Ergebnisse in `PRUEFBERICHT.md`.
-
-**Google Drive:** Der Upload ist gewünscht und autorisiert, aber in dieser Sitzung
-steht kein Drive-Upload-Werkzeug zur Verfügung. Diese Dateien sind deshalb
-zunächst hier und im Repository bereitgestellt; kein Drive-Upload wird behauptet.
-
-'''
-    readme+='| LS | Lernpfadübung | Paket |\n|---|---|---|\n'+''.join(f'| {e["ls"]} | {e["title"]} | [ZIP](Downloads/{e["zip"]}) |\n' for e in entries)
-    (ROOT/'README.md').write_text(readme)
+    # Archived material stays separate from the published catalog.
     with zipfile.ZipFile(downloads/'Sozialpaedagogik_30_Lernpfaduebungen_SCORM12.zip','w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
         for e in entries:z.write(downloads/e['zip'],e['zip'])
         z.writestr('BITTE_ZUERST_LESEN.txt','30 einzelne Lernpfadübungen · Sozialpädagogik · SCORM 1.2\nGesamtarchiv entpacken. In Moodle jeweils eine der 30 inneren ZIP-Dateien als SCORM-Paket verwenden.\nJede Übung: 30 Aufgaben, sechs Antwortmöglichkeiten, keine Lückentexte.\n')
