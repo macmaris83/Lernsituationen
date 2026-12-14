@@ -583,7 +583,7 @@ Vergleichen Sie die Mengen in den Belegen. Nutzen Sie M02.3.
 | Beleg | Datum | Inhalt |
 | --- | --- | --- |
 | Auftragsbestätigung AB-2603 | 05.11. | 40 Luftpumpen PUMP1000 × 20,00 € netto; 10 % [Rabatt](#rabatt); 19 % USt; 2 % [Skonto](#skonto) auf Brutto binnen 10 Tagen ab Rechnungserhalt, 30 Tage netto |
-| Rechnung RE-2603 | 10.11. | Vollständige Lieferung und Rechnungserhalt am 10.11.; Warenwert 800,00 €; Rabatt 80,00 €; netto 720,00 €; USt 136,80 €; brutto 856,80 € |
+| Rechnung RE-2603 (Ausgangsrechnung von Global Bike) | 10.11. | Vollständige Lieferung und Rechnungserhalt am 10.11.; Warenwert 800,00 €; Rabatt 80,00 €; netto 720,00 €; USt 136,80 €; brutto 856,80 € |
 | Kontoauszug | 25.11. | 839,66 € von VeloDOM, RE-2603 abzgl. 2 % Skonto |
 
 <details>
