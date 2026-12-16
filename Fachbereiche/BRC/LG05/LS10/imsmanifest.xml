@@ -18,6 +18,13 @@
       <file href="assets/ls-glossary.js" />
       <file href="assets/ls-glossary-data.js" />
       <file href="assets/ls-reflection.js" />
+
+      <file href="assets/brc-lernvideo.css" />
+      <file href="assets/brc-lernvideo.js" />
+      <file href="assets/lernvideo/lernvideo.mp4" />
+      <file href="assets/lernvideo/sprechertext.txt" />
+      <file href="assets/lernvideo/untertitel.vtt" />
+      <file href="assets/lernvideo/vorschau.jpg" />
 </resource>
   </resources>
 </manifest>

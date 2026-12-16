@@ -9,6 +9,6 @@
   "contentRevision": "2026-10-27-v1.8.2-walkthrough-task-times-continuous-pagination",
   "formVersion": "1.8.8",
   "updated": "2026-12-16",
-  "changes": "Kompetenzbezogene Arbeitsaufträge mit fett gesetzten Operatoren, überprüfbaren Ergebnissen und direkt verknüpftem Fachglossar. GoodNotes und Gesamtdruck aktualisiert.",
+  "changes": "Kompetenzbezogene Arbeitsaufträge mit fett gesetzten Operatoren, überprüfbaren Ergebnissen und direkt verknüpftem Fachglossar. GoodNotes und Gesamtdruck aktualisiert. Optionales, lokal eingebettetes BRC-Lernvideo (Sprachfassung V2) in Informieren mit Untertiteln und Sprechertext; Aufgaben, Punkte und Lernstand unverändert.",
   "formSourceSha256": "0a549d1f4e3858fb766dbd8a3e005b0dbaca1eaeb54ae137a5139570b91664fa"
 }

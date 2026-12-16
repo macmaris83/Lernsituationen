@@ -1,0 +1,21 @@
+Supply Chain gestalten
+
+Fachkompetenz: Ich kann Material-, Informations- und Wertflüsse einer Supply Chain analysieren, zentrale Risiken identifizieren und ein auf BioCasa abgestimmtes, resilientes Supply-Chain-Konzept beurteilen.
+
+1. Die Sauce fehlt – und die Information auch
+TerraVerde liefert nicht wie geplant. Aluna erfährt erst nach sechsunddreißig Stunden alle Einzelheiten. Fari gibt ein Los nicht frei, weil Temperaturdaten fehlen. Der Kunde wartet trotzdem auf seine Ware. Was ist in der Lieferkette schiefgelaufen, und wie könnte BioCasa bei der nächsten Störung schneller und besser reagieren?
+
+2. Drei Flüsse zusammen betrachten
+Die Supply Chain, also Lieferkette, verbindet die Lieferanten, Transporte, BioCasa und die Kunden. Im Materialfluss bewegen sich die Waren. Im Informationsfluss gehen etwa Bestellungen, Liefertermine und Qualitätsdaten in beide Richtungen. Der Wertfluss betrifft die wirtschaftlichen Beziehungen, beispielsweise Rechnungen und Zahlungen. Eine Störung kann alle drei Flüsse betreffen.
+
+3. Vom Risiko zur passenden Absicherung
+Wo sind die kritischen Übergaben und Abhängigkeiten? Ein weiterer geprüfter Lieferant kann das Ausfallrisiko senken, ein Sicherheitsbestand verschafft Reaktionszeit. Frühwarnungen helfen nur, wenn jemand zuständig ist und weiß, wann ein Problem gemeldet werden muss. Vergleiche Kosten, gebundenes Kapital, Lieferfähigkeit, Umweltwirkung und die Zeit, bis die Lösung verfügbar wäre.
+
+4. Mehr Sicherheit hat einen Preis
+Nehmen wir an, BioCasa könnte bei einem weiteren geprüften Lieferanten einkaufen. Der Preis liegt zehn Cent je Kilogramm höher. Bei tausend Kilogramm sind das hundert Euro mehr. Dafür sinkt möglicherweise das Risiko einer Lieferunterbrechung. Entscheidend ist auch, wie hoch mögliche Stillstandskosten wären und wie zuverlässig der Lieferant liefern kann.
+
+5. Ein Warnsignal verhindert keinen Ausfall
+Ein digitales System kann eine Störung früher melden. Das kaputte Kühlaggregat repariert es aber nicht. Ein größerer Vorrat hilft wenig, wenn die Qualität ungeklärt ist. Und ein gesperrtes Los ist nicht zwangsläufig verdorben: Es wurde noch nicht freigegeben. Eine Kundenzusage ersetzt keine fachgerechte Qualitätsentscheidung und keine Nachweise.
+
+6. Eine Kettenentscheidung begründen
+Welche Störung könnte BioCasa am meisten schaden? Schlage eine konkrete Maßnahme vor. Erkläre, was sich dadurch beim Warenfluss, beim Informationsfluss und bei den Kosten verändert. Wer sollte dafür zuständig sein, und welche Nachteile könnte die Maßnahme haben? Damit kannst du beurteilen, ob die Lieferkette wirklich widerstandsfähiger wird.
