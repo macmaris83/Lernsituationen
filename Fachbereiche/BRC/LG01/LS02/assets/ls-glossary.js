@@ -54,6 +54,19 @@
   };
   const topic = cases[window.SOZPAED?.id?.replace(/^BRC-/, '')];
   const caseLabel = topic ? 'BioCasa · ' + topic : 'Fallbeispiel';
+  function exampleHeading() {
+    const heading = make('strong', caseLabel);
+    if (topic) {
+      const logo = make('img');
+      logo.src = 'assets/biocasa-logo.svg';
+      logo.alt = '';
+      logo.width = logo.height = 56;
+      logo.style.cssText = 'flex:none;object-fit:contain;margin:0;width:56px;height:56px';
+      heading.style.cssText = 'display:flex;align-items:center;gap:6px;line-height:1.25';
+      heading.prepend(logo);
+    }
+    return heading;
+  }
   function draw(exact) {
     const query = normalize(search.value.trim());
     const found = ordered.filter((entry, index) => exact ? entry.term === exact : searchText[index].includes(query));
@@ -65,8 +78,7 @@
       if (item.aliases?.length) dd.append(make('div', item.aliases.join(' · '), 'ls-glossary-aliases'));
       if (example) {
         const box = make('div', '', 'ls-glossary-example');
-        const caption = caseLabel;
-        box.append(make('strong', caption), make('p', example));
+        box.append(exampleHeading(), make('p', example));
         dd.append(box);
       }
       list.append(dt, dd);
@@ -168,7 +180,7 @@
     const entry = byTerm.get(node.dataset.term);
     const [meaning, example] = explanation(entry);
     fly.replaceChildren(make('strong', entry.term), make('p', meaning),
-      make('strong', caseLabel), make('p', example));
+      exampleHeading(), make('p', example));
     fly.hidden = false;
     node.setAttribute('aria-describedby', fly.id);
     const box = node.getBoundingClientRect();
