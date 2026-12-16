@@ -2,71 +2,66 @@
   "0:1:1": {
     "lines": 38,
     "area": "grid",
-    "reason": "Rücklaufquote, sechs Zustimmungsanteile und Prozentpunktvergleich mit Nennern, Rechenweg und Einordnung. Mindestanforderungen, Mitarbeiterinteressen und Konflikte zwischen Gruppen mit Belegen herausarbeiten."
+    "reason": "Rücklaufquote, sechs Zustimmungsanteile und den Prozentpunktabstand mit Bezugsgrößen und Rechenwegen darstellen. Anforderungen und Interessen einordnen."
   },
   "0:1:3": {
     "lines": 34,
     "area": "grid",
-    "reason": "Drei Arbeitszeitmodelle anhand mehrerer gemeinsamer Kriterien übersichtlich vergleichen. Gesetzliche Grenzen und Mitbestimmungsfelder auf die konkreten Arbeitszeitbestandteile anwenden."
+    "reason": "Drei Arbeitszeitmodelle tabellarisch nach betrieblicher Ausgestaltung, gesetzlichen Mindestgrenzen und Mitbestimmungsfeldern vergleichen."
   },
   "0:1:5": {
     "lines": 26,
     "area": "grid",
-    "reason": "Hygienefaktoren, Motivatoren sowie intrinsische und extrinsische Anreize mit Fallbezug zuordnen. Mehrere mögliche Fehlanreize benennen und ihre Wirkung knapp erläutern."
+    "reason": "Maßnahmen nach Hygienefaktoren, Motivatoren und Motivationswirkung ordnen. Mögliche Fehlanreize mit Fallbezug erläutern."
   },
   "1:1:1": {
     "lines": 6,
     "area": "lines",
-    "reason": "Vorläufige Position und eine noch zu klärende materialbezogene Frage formulieren."
+    "reason": "Vorläufige Antwort auf die Leitfrage und eine noch zu klärende Frage ausformulieren."
   },
   "1:1:2": {
     "lines": 24,
-    "area": "grid",
-    "reason": "Mehrere Pro- und Kontra-Argumentketten mit Behauptung, Begründung, Beleg und Leitfragenbezug sammeln."
+    "area": "lines",
+    "reason": "Mehrere vollständige Pro- und Kontra-Argumentketten mit Behauptung, Begründung, Beleg und Rückbezug notieren."
   },
   "1:1:3": {
     "lines": 10,
     "area": "lines",
-    "reason": "Argumentreihenfolge planen und mit der vorläufigen Position sowie M6/M7 verbinden."
+    "reason": "Argumentreihenfolge und die Einordnung der Belege aus M6 und M7 für die Erörterung planen."
   },
   "2:1:1": {
-    "lines": 22,
+    "lines": 30,
     "area": "grid",
-    "reason": "Argumente gewichten, zwei absolute und zwei relative Mehrkosten berechnen und erforderlichen Nutzen erklären."
+    "reason": "Die Modelle in einer Entscheidungstabelle vergleichen. Mehrkosten gegenüber A und B getrennt in Euro und Prozent berechnen."
   },
   "2:1:2": {
-    "lines": 8,
+    "lines": 10,
     "area": "lines",
-    "reason": "Eindeutige oder bedingte Position mit Begründung formulieren."
+    "reason": "Tragende Kriterien, Gewichtung der Argumente und Bedeutung der Kostenbefunde kurz begründen."
   },
   "2:1:3": {
-    "lines": 8,
+    "lines": 10,
     "area": "lines",
-    "reason": "Mehrere konkrete Bewertungsmaßstäbe mit ihrer Bedeutung festhalten."
+    "reason": "Urteil zur Einführung, Ablehnung oder bedingten Einführung in mehreren fallbezogenen Stichpunkten begründen."
   },
   "3:1:1": {
     "lines": 60,
     "area": "lines",
-    "reason": "Ausformulierte Erörterung mit Einleitung, mehreren belegten Pro-/Kontra-Argumenten, Rechts-/Theorieanwendung, Abwägung und Schluss."
+    "reason": "Ausformulierte Erörterung mit Einleitung, belegten Pro- und Kontra-Argumenten, angewandten Rechtsnormen, Abwägung und Schluss."
   },
   "4:1:1": {
-    "lines": 14,
+    "lines": 28,
     "area": "lines",
-    "reason": "Sechs Reviewkriterien sowie Lehrkrafthinweise und daraus abgeleitete Änderungen dokumentieren."
-  },
-  "4:1:2": {
-    "lines": 14,
-    "area": "lines",
-    "reason": "Zu ersetzende oder ergänzende Textpassagen für die Endfassung ausformulieren; keine vollständige Zweitabschrift."
+    "reason": "Rückmeldungen zu den Prüfpunkten festhalten und ausgewählte Passagen der Erörterung lesbar überarbeiten."
   },
   "5:1:1": {
     "lines": 8,
     "area": "lines",
-    "reason": "Stärkstes Gegenargument und seine begrenzende Wirkung auf die eigene Position erläutern."
+    "reason": "Stärkstes Gegenargument zum Urteil in einem vollständigen Satz festhalten."
   },
   "5:1:2": {
-    "lines": 2,
-    "area": "lines",
-    "reason": "Kurze persönliche Notiz zum ansonsten in Moodle ausgeführten Abschluss."
+    "lines": 14,
+    "area": "grid",
+    "reason": "Fünf Kompetenzwerte für die Selbsteinschätzung in einem Netzdiagramm eintragen oder für die Übertragung markieren."
   }
 }

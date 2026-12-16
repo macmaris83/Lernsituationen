@@ -1,62 +1,52 @@
 {
   "0:1:1": {
     "lines": 54,
-    "reason": "Struktur-, Ablauf- und Projektprobleme sowie sechs Rechen-/Prüfschritte mit Einsetzen, Einheiten, Annahmen und Deutung. Zusätzlich Platz für die nun ausdrücklich beauftragten Begriffserklärungen vor dem MC-Check.",
-    "area": "grid"
+    "area": "grid",
+    "reason": "Organisationsdiagnose mit Begriffsnotizen und Rechentabelle ausarbeiten. Warteanteile, Restzeit und Zielverkürzung mit Einheiten, Annahmen und Grenzen darstellen."
   },
   "1:1:1": {
     "lines": 16,
-    "reason": "Sieben Sollbildkriterien mit fallbezogener Konkretisierung und erkennbarem Maßstab.",
-    "area": "lines"
+    "area": "lines",
+    "reason": "Sieben Kriterien für die künftige Organisation mit je einer fallbezogenen Anforderung formulieren."
   },
   "1:1:2": {
     "lines": 20,
-    "reason": "Blueprint-Ebenen, vier Funktionsperspektiven und Vereinbarungen zu Übergaben, Entscheidungen und Daten.",
-    "area": "grid"
+    "area": "grid",
+    "reason": "Blueprint-Ebenen sowie die Abstimmung der vier Funktionsbereiche in einer gemeinsamen Skizze darstellen."
   },
   "2:1:1": {
     "lines": 24,
-    "reason": "Drei Organisationsoptionen anhand mehrerer Kriterien und der unterschiedlichen Rolleninteressen vergleichen.",
-    "area": "grid"
+    "area": "grid",
+    "reason": "Drei Organisationsoptionen mit einheitlichen Kriterien und den Rolleninteressen aus M5 tabellarisch vergleichen."
   },
   "2:1:2": {
     "lines": 12,
-    "reason": "Gewählte Organisationsform oder Kombination, tragende Argumente und Abwägung verworfener Alternativen.",
-    "area": "lines"
+    "area": "lines",
+    "reason": "Gewählte Organisationsform oder Kombination mit den entscheidenden Kriterien und dem Vergleich zu den Alternativen begründen."
   },
   "2:1:3": {
     "lines": 18,
-    "reason": "Prozessowner, konkrete Entscheidungsrechte und mehrere Projektrollen einschließlich Abgrenzung.",
-    "area": "grid"
+    "area": "grid",
+    "reason": "Prozessverantwortung, Entscheidungsrechte, Projektrollen und ihre Beziehungen in einer Zuständigkeitsskizze sichtbar machen."
   },
   "3:1:1": {
-    "lines": 76,
-    "reason": "Ist-/Soll-Organigramm, Ist-/Soll-Prozess, Rollen und Legende sowie Managementkommentar mit 250–400 Wörtern.",
-    "area": "grid"
-  },
-  "3:1:2": {
-    "lines": 14,
-    "reason": "Mehrere messbare Ziele mit Ausgangs-/Zielwert, Pilotgrenzen und Prüfterminen.",
-    "area": "lines"
+    "lines": 90,
+    "area": "grid",
+    "reason": "Ist- und Soll-Organigramme, Prozessskizzen, Legende, Messziele und Pilotgrenzen darstellen. Den Managementkommentar mit 250–400 Wörtern ausformulieren."
   },
   "4:1:1": {
-    "lines": 18,
-    "reason": "Drei Auftragssimulationen mit jeweils Übergabe, Entscheidung, Verlauf und beobachtetem Problem.",
-    "area": "grid"
-  },
-  "4:1:2": {
-    "lines": 12,
-    "reason": "Prüfbefunde zu vier Fehlerarten sowie fachliche Rückmeldung und nötige Korrekturen.",
-    "area": "lines"
+    "lines": 30,
+    "area": "grid",
+    "reason": "Drei Testaufträge mit Verlauf und Prüfbefunden zu Wartezeit, Doppelzuständigkeit, Kontrolle und Überlastung nebeneinander dokumentieren."
   },
   "5:1:1": {
     "lines": 7,
-    "reason": "Eine geklärte Verantwortung und ein neuer Abstimmungsbedarf mit jeweils konkretem Beispiel.",
-    "area": "lines"
+    "area": "lines",
+    "reason": "Eine klarere Zuständigkeit und einen neuen Abstimmungsbedarf in je einem konkreten Stichpunkt benennen."
   },
   "5:1:2": {
-    "lines": 0,
-    "reason": "Abschluss erfolgt im Moodle-Feedback bzw. der Selbsteinschätzung; kein zusätzlicher schriftlicher Auftrag.",
-    "area": "lines"
+    "lines": 14,
+    "area": "grid",
+    "reason": "Fünf Kompetenzwerte für die Selbsteinschätzung in einem Netzdiagramm eintragen oder für die Übertragung markieren."
   }
 }

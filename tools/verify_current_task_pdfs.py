@@ -13,6 +13,8 @@ from pathlib import Path
 
 import fitz
 
+from verify_answer_spaces import inspect_pdf as inspect_answer_spaces
+
 TIME_COLOUR = 0x365F7C
 TIME_TEXT = re.compile(r"ca\.\s*([0-9]+(?:[.,][0-9]+)?)\s+Minuten")
 
@@ -90,6 +92,8 @@ def inspect(root, entry, output):
             continue
         doc[page_no].get_pixmap(matrix=fitz.Matrix(1.15, 1.15), alpha=False).save(output / f"{prefix}_p{page_no+1}.png")
     doc.close()
+    if all(task.get("answerSpace") for task in tasks):
+        inspect_answer_spaces(root, entry)
     return record, time_map
 
 

@@ -114,102 +114,82 @@ Damit steht nicht die Frage im Raum, ob eine Idee „gut klingt“, sondern ob a
 **Arbeitsform:** zunächst Einzelarbeit, anschließend Vierergruppen  
 **Materialien:** M1 bis M6
 
-1. **Identifizieren** Sie in M1 das zentrale betriebliche Problem und **nennen** Sie mindestens drei mögliche wirtschaftliche Folgen, wenn das Gründerteam ohne Einigung in das Beratungsgespräch geht.
+1. **Analysieren** Sie anhand von M1–M3, worüber sich das Gründungsteam vor dem Beratungstermin einigen muss.
 
-   **Arbeiten** Sie aus M1 und M2 **heraus**, welche fachlichen Stärken, persönlichen Ziele und Befürchtungen die vier Gründerinnen und Gründer einbringen. Halten Sie Ihre Ergebnisse in der vorgegebenen Struktur fest: Person – Stärke/Ressource – Ziel – Befürchtung.
+   **Zwischenergebnis** · Eine Tabelle zeigt Stärken, Ziele und Befürchtungen der vier Gründenden. Stichpunkte nennen drei mögliche wirtschaftliche Folgen der Uneinigkeit und zwei mit M3 belegte Kundenbedürfnisse. Eigene Vermutungen sind markiert.
 
-   **Analysieren** Sie die Kundenimpulse in M3. **Ermitteln** Sie zwei klar abgrenzbare Kundenbedürfnisse, die BioCasa mit einem ersten Angebot besonders gut erfüllen könnte. Trennen Sie dabei Beobachtungen aus dem Material von eigenen Vermutungen.
+2. **Analysieren** Sie, wie die Interessen von vier Anspruchsgruppen die Unternehmensziele von BioCasa beeinflussen (M1–M4).
 
-2. **Ordnen** Sie die Aussagen aus M1 bis M4 wirtschaftlichen, sozialen oder ökologischen Unternehmenszielen **zu**. Kennzeichnen Sie außerdem, ob es sich um ein Sachziel oder ein Formalziel handelt.
+   **Zwischenergebnis** · Die Übersicht zeigt je Gruppe Interesse, Beitrag und möglichen Zielkonflikt. Die Ziele sind als wirtschaftlich, sozial oder ökologisch und, wo möglich, als Sachziel oder Formalziel eingeordnet.
 
-   **Analysieren** Sie mithilfe von M4 die Interessen der Anspruchsgruppen. **Erläutern** Sie für vier besonders wichtige Anspruchsgruppen jeweils einen möglichen Beitrag zum Unternehmen und einen möglichen Konflikt mit einem Ziel des Gründerteams.
+3. **Präsentieren** Sie in höchstens zwei Minuten, wie BioCasa das Kundenproblem lösen kann und welche Betriebsart dazu passt (M5–M6).
 
-3. **Einordnen** Sie BioCasa mithilfe von M5 hinsichtlich der Betriebsart. **Begründen** Sie, weshalb andere Einordnungen für den geplanten Schwerpunkt weniger passend sind.
-
-   **Vergleichen** Sie die in M6 dargestellten Leistungsprozesse des Industrieunternehmens Nordfriesische Feinkostwerke mit den geplanten Abläufen bei BioCasa. **Skizzieren** Sie anschließend eine einfache Prozesskette für BioCasa vom Einkauf bis zum Zahlungseingang.
-
-   **Zwischensicherung:** Jede Gruppe gibt eine maximal zweiminütige Problemdiagnose ab. Darin müssen das gemeinsame Kundenproblem, zwei zentrale Zielkonflikte, die Betriebsart und die geplante Prozesskette erkennbar sein.
+   **Zwischenergebnis** · Der Kurzvortrag benennt zwei Zielkonflikte und begründet die Betriebsart anhand der Wertschöpfung. Eine Prozessskizze vergleicht die Abläufe bei BioCasa und in M6 von der Bedarfsplanung über Einkauf, Fertigung und Absatz bis zum Zahlungseingang.
 
 #### Planen
 
 **Arbeitszeit:** 2 Unterrichtsstunden  
 **Arbeitsform:** Vierergruppen
 
-4. **Erstellen** Sie einen Arbeitsplan für die Abstimmung der gemeinsamen Geschäftsidee. Berücksichtigen Sie dabei mindestens folgende Entscheidungen: Kundenproblem, Zielgruppe, Nutzenversprechen, Startsortiment, Unternehmensziele, Umgang mit Zielkonflikten, Betriebsart und grundlegende Leistungsprozesse.
+4. **Erstellen** Sie einen Arbeitsplan für die gemeinsame Tischvorlage zur Geschäftsidee.
 
-5. **Entwickeln** Sie selbstständig auf der Grundlage der Materialien vier Prüfkriterien für eine tragfähige Lösung. Mindestens ein Kriterium muss sich auf wirtschaftliche Tragfähigkeit, eines auf Kundenorientierung, eines auf Umsetzbarkeit und eines auf die Interessen wichtiger Anspruchsgruppen beziehen.
+   **Zwischenergebnis** · Der Plan nennt Zuständigkeiten und Termine für Kundenproblem, Zielgruppe, Nutzenversprechen, Startsortiment, Ziele und Zielkonflikte, Betriebsart und Leistungsprozesse.
 
-6. **Erstellen** Sie zunächst je zwei mögliche wirtschaftliche, soziale und ökologische Zielformulierungen für BioCasa. Die Ziele müssen eindeutig, überprüfbar und mit einem Zeithorizont versehen sein.
+5. **Entwickeln** Sie vier Prüfkriterien für den regionalen und den überregionalen Marktstart (M1–M4).
 
-7. **Stellen** Sie die Beziehungen zwischen den vorgeschlagenen Zielen **dar**. Unterscheiden Sie Zielharmonie, Zielkonflikt und Zielneutralität.
+   **Zwischenergebnis** · Je eine Prüffrage zu Wirtschaftlichkeit, Kundenorientierung, Umsetzbarkeit und Interessen der Anspruchsgruppen lässt sich mit den Materialien beantworten.
+
+6. **Formulieren** Sie für BioCasa je zwei wirtschaftliche, soziale und ökologische Unternehmensziele.
+
+   **Zwischenergebnis** · Die sechs Ziele enthalten jeweils eine Messgröße, einen realistischen Zielwert und einen Termin.
+
+7. **Analysieren** Sie an ausgewählten Paaren Ihrer sechs Ziele, welche Zielbeziehung jeweils vorliegt.
+
+   **Zwischenergebnis** · Eine Übersicht enthält je ein begründetes Beispiel für Zielharmonie, Zielkonflikt und Zielneutralität.
 
 #### Entscheiden
 
 **Arbeitszeit:** 2 Unterrichtsstunden  
 **Arbeitsform:** Vierergruppen mit fest vergebenen Gründerrollen
 
-8. **Diskutieren** Sie aus den Perspektiven der vier Gründerinnen und Gründer zwei realistische Varianten:
+8. **Diskutieren** Sie aus den Rollen von Christian, Fari, Aluna und Julia, welche Startvariante besser zu BioCasa passt (M1–M3).
 
-   • Variante A: breiter, schneller Marktstart mit fünf Gerichten und überregionalem Vertrieb;
+   **Zwischenergebnis** · Ein Protokoll hält für jede Rolle die Argumente zu beiden Varianten fest. Variante A startet überregional mit fünf Gerichten, Variante B regional mit drei Standardgerichten.
 
-   • Variante B: regionaler Start mit drei standardisierten Gerichten für eine klar eingegrenzte Zielgruppe.
+9. **Beurteilen** Sie den regionalen und den überregionalen Marktstart anhand der vier Prüfkriterien aus Aufgabe 5.
 
-9. **Beurteilen** Sie beide Varianten anhand Ihrer vier Prüfkriterien.
+   **Zwischenergebnis** · Eine Vergleichstabelle enthält zu jedem Kriterium ein durch die Materialien gestütztes Urteil für A und B sowie ein Gesamturteil.
 
-10. **Entwickeln** Sie selbstständig aus Ihrer Beurteilung eine gemeinsame Ausrichtung. Falls Sie Elemente beider Varianten verbinden, müssen Sie deutlich darstellen, welche Bestandteile übernommen und welche verworfen werden.
+10. **Begründen** Sie die gemeinsame Entscheidung des Gründungsteams für den Marktstart.
 
-11. **Begründen** Sie, wie Ihr Vorschlag die zwei wichtigsten Zielkonflikte löst oder bewusst begrenzt.
+   **Zwischenergebnis** · Stichpunkte halten Zielgruppe, Absatzmarkt, Startsortiment und Nutzenversprechen fest. Für die zwei wichtigsten Zielkonflikte ist erkennbar, welche Interessen Vorrang haben und warum.
 
 #### Durchführen
 
 **Arbeitszeit:** 2 Unterrichtsstunden  
 **Arbeitsform:** Vierergruppen
 
-12. Setzen Sie Ihre Entscheidung in einer präzisen Unterlage für das Erstgespräch mit Berg & Macher um. Nutzen Sie ausschließlich Informationen, die sich aus der Handlungssituation, den Materialien und Ihren begründeten Entscheidungen ergeben. Widersprüchliche oder noch ungeklärte Punkte sind als offene Frage kenntlich zu machen.
+11. **Erstellen** Sie für Berg & Macher die Tischvorlage „Gemeinsame Geschäftsidee“.
 
-   **Handlungsergebnis: Tischvorlage „Gemeinsame Geschäftsidee“**
+   **Handlungsergebnis** · Die Vorlage verbindet Kundenproblem, Zielgruppe, Nutzenversprechen, Startsortiment, messbare Ziele, Interessen der Anspruchsgruppen, Betriebsart und Prozessskizze. Materialbelege stützen den Umgang mit zwei Zielkonflikten. Offene Beratungsfragen schließen die Vorlage ab.
 
 #### Kontrollieren / Überprüfen
 
 **Arbeitszeit:** 1 Unterrichtsstunde  
 **Arbeitsform:** Partnergruppen
 
-13. Tauschen Sie Ihr Handlungsergebnis mit einer anderen Gruppe und **überprüfen** Sie es anhand der folgenden Kriterien:
+12. **Überarbeiten** Sie Ihre Tischvorlage nach der gegenseitigen Prüfung mit einer anderen Gruppe.
 
-   • Das Kundenproblem und die Zielgruppe sind eindeutig formuliert.
-
-   • Das Nutzenversprechen unterscheidet BioCasa nachvollziehbar von Alternativen.
-
-   • Die Ziele sind wirtschaftlich, sozial und ökologisch ausgewogen und überprüfbar.
-
-   • Zentrale Anspruchsgruppen und ihre Interessen sind berücksichtigt.
-
-   • Mindestens ein Zielkonflikt wird offengelegt und bearbeitet.
-
-   • Die Einordnung als Betriebsart ist fachlich begründet.
-
-   • Die Prozesskette passt zu einem produzierenden Unternehmen.
-
-   • Alle Aussagen sind untereinander widerspruchsfrei.
-
-   • Offene Fragen für die Beratung sind ausdrücklich benannt.
-
-   Geben Sie zwei konkrete Stärken und einen konkreten Überarbeitungshinweis. Überarbeiten Sie anschließend Ihre eigene Fassung.
+   **Prüfergebnis** · Die Rückmeldung nennt zwei Stärken und einen Verbesserungshinweis zu Kundenproblem, Zielgruppe, Nutzen, messbaren Zielen, Zielkonflikten, Anspruchsgruppen, Betriebsart, Prozessskizze oder Beratungsfragen. Die Änderungen sind erkennbar.
 
 #### Reflektieren
 
 **Arbeitszeit:** 1 Unterrichtsstunde  
 **Arbeitsform:** Einzelarbeit, Abschlussgespräch im Plenum
 
-14. Nehmen Sie schriftlich zu den folgenden Fragen Stellung:
+13. **Reflektieren** Sie, wie Ihre Gruppe den schwierigsten Zielkonflikt beim Marktstart gelöst hat.
 
-   • Welche Information hat Ihre ursprüngliche Vorstellung von BioCasa am stärksten verändert?
-
-   • Welche Entscheidung war in der Gruppe besonders schwierig und warum?
-
-   • Welche Folge hätte es für BioCasa, wenn ein wichtiger Zielkonflikt nur verdeckt, aber nicht gelöst wird?
-
-   • Welche eigene Stärke haben Sie in der Gruppenarbeit genutzt? Was möchten Sie bei der nächsten betrieblichen Entscheidung verbessern?
+   **Reflexion** · Drei Stichpunkte benennen die wichtigste Erkenntnis, die Folgen der Abwägung für eine Anspruchsgruppe und einen persönlichen Verbesserungsschritt für die nächste Entscheidung.
 
 ## 6. Materialien M1–M6
 
@@ -571,112 +551,82 @@ Eine falsche Entscheidung hätte unmittelbare Folgen: Das Team könnte Geld an e
 **Arbeitsform:** Einzelarbeit und arbeitsteilige Vierergruppen  
 **Materialien:** M1 bis M5 sowie die Tischvorlage aus LS 1
 
-1. **Identifizieren** Sie in der Handlungssituation und in M1 das zentrale Entscheidungsproblem. **Nennen** Sie vier Risiken, die aus einem ungeplanten Vorgehen entstehen können.
+1. **Analysieren** Sie die Risiken der Hallenreservierung für 2.500 Euro anhand der Handlungssituation und M1–M2.
 
-   **Ordnen** Sie die offenen Punkte aus M1 und M2 den drei Kategorien persönliche, sachliche und rechtliche Voraussetzungen **zu**. Mehrfachzuordnungen sind möglich, müssen aber **begründet** werden.
+   **Zwischenergebnis** · Eine Übersicht verbindet vier Risiken mit persönlichen, sachlichen oder rechtlichen Gründungsvoraussetzungen. Mehrfachzuordnungen sind kurz begründet.
 
-2. **Analysieren** Sie M2. **Arbeiten** Sie mindestens fünf Punkte **heraus**, die vor einer verbindlichen Anmietung oder einem Umbau geklärt werden müssen.
+2. **Ermitteln** Sie anhand der Standortakte und der Teamprofile, was vor Anmietung oder Umbau noch zu klären ist (M2–M3).
 
-   **Vergleichen** Sie die Anforderungen aus M1 und M2 mit den Kompetenz- und Ressourcenangaben in M3. **Ermitteln** Sie für das Gründerteam mindestens drei Kompetenzlücken oder ungeklärte Verantwortlichkeiten.
+   **Zwischenergebnis** · Die Liste enthält mindestens fünf offene Standortfragen und drei Lücken bei Fachkenntnissen oder Zuständigkeiten im Team. Ungeprüfte Angaben des Vermieters sind als solche erkennbar.
 
-3. Teilen Sie die Quellenakte M4 innerhalb Ihrer Gruppe auf. **Arbeiten** Sie für jede Stelle **heraus**:
+3. **Beurteilen** Sie die Quellenqualität der Informationen aus M4 für die offenen Gründungsfragen von BioCasa.
 
-   • Wofür ist sie im BioCasa-Fall zuständig?
+   **Zwischenergebnis** · Eine Tabelle nennt je Stelle Zuständigkeit, Kontaktzeitpunkt, Nachweis und Aussagekraft. Die Urteile zu den drei ungeprüften Links berücksichtigen Absender, Aktualität, Rechtsgrundlage und Bezug zum Einzelfall.
 
-   • Zu welchem Zeitpunkt ist der Kontakt erforderlich oder sinnvoll?
+4. **Erläutern** Sie mit M4–M5, wie geprüfte Gründungsvoraussetzungen den Businessplan beeinflussen.
 
-   • Welche Information oder welcher Nachweis wird benötigt?
-
-   • Ist die Quelle für eine verbindliche Entscheidung geeignet?
-
-   **Überprüfen** Sie die drei Fundstücke im „ungeprüften Linkordner“ von M4. **Begründen** Sie, weshalb sie als alleinige Entscheidungsgrundlage geeignet oder ungeeignet sind.
-
-4. **Erläutern** Sie mithilfe von M5, weshalb der Gründungsfahrplan vor der Erstellung des Businessplans benötigt wird.
-
-   **Zwischensicherung:** Tragen Sie Ihre Ergebnisse in einer gemeinsamen Übersicht zusammen. Jede Angabe zu einer rechtlichen oder behördlichen Voraussetzung muss eine zuständige Stelle und eine offizielle Quelle enthalten.
+   **Zwischenergebnis** · Die Übersicht nennt für jede rechtliche Anforderung die zuständige Stelle und eine amtliche Quelle. Ein Satz erklärt an einem Beispiel, wie eine offene Prüfung Termine oder Kosten im Businessplan verändert.
 
 #### Planen
 
 **Arbeitszeit:** 1,5 Unterrichtsstunden  
 **Arbeitsform:** Vierergruppen
 
-5. **Erstellen** Sie aus den ermittelten Punkten eine vorläufige Reihenfolge. Nutzen Sie die Zeitfenster:
+5. **Erstellen** Sie eine vorläufige Maßnahmenliste nach Stärken und verfügbaren Wochenstunden im Gründungsteam (LS 1 und M3).
 
-   • sofort und vor einer Standortbindung,
+   **Zwischenergebnis** · Je Maßnahme sind Verantwortung, Vertretung im Team, Nachweis und Zeitfenster festgelegt. Die fünf Zeitfenster sind vor Standortbindung, vor Vertrag oder Umbau, vor Produktionsstart, bei der Gründung und im ersten Monat danach.
 
-   • vor Abschluss wichtiger Verträge oder Umbauten,
+6. **Entwickeln** Sie drei Kriterien, nach denen BioCasa das Beratungsbudget auf zwei Schwerpunkte aus M1 verteilen sollte.
 
-   • vor Aufnahme der Produktion,
-
-   • bei bzw. unmittelbar nach der formalen Gründung,
-
-   • innerhalb eines Monats nach Aufnahme der Tätigkeit.
-
-6. **Bestimmen** Sie für jede Maßnahme eine hauptverantwortliche Person aus dem Gründerteam und eine Vertretung. Berücksichtigen Sie dabei die Profile aus LS 1 und M3.
-
-7. **Bestimmen** Sie für jede Maßnahme einen überprüfbaren Nachweis, zum Beispiel schriftliche Auskunft, Terminbestätigung, eingereichtes Formular, Freigabe, Vertragsentwurf oder Schulungsbescheinigung.
-
-8. **Entwickeln** Sie selbstständig drei Kriterien für die Auswahl der zwei Beratungsleistungen von Berg & Macher. Berücksichtigen Sie mindestens Risiko, eigene Kompetenz und Bedeutung für den Zeitplan.
+   **Zwischenergebnis** · Je eine Prüffrage erfasst das wirtschaftliche oder rechtliche Risiko, das Wissen im Team und die Folgen einer Verzögerung für den Zeitplan.
 
 #### Entscheiden
 
-**Arbeitszeit:** 1 Unterrichtsstunde  
+**Arbeitszeit:** 1 Unterrichtsstunde<br>
 **Arbeitsform:** Vierergruppen
 
-9. **Beurteilen** Sie die offenen Aufgaben anhand Ihrer Kriterien.
+7. **Beurteilen** Sie anhand Ihrer drei Kriterien, welche Maßnahmen in den zwölf Tagen bis zur Entscheidung über die Hallenreservierung Vorrang haben.
 
-10. **Beurteilen** Sie auf dieser Grundlage die möglichen Beratungsthemen und **begründen** Sie die Auswahl der zwei Themen, die Berg & Macher vertieft begleiten soll. Ordnen Sie die übrigen Aufgaben dem Team oder dem direkten Kontakt mit zuständigen Stellen zu.
+   **Zwischenergebnis** · Eine begründete Rangfolge zeigt, welche Fragen vor der Zahlung geklärt sein müssen und welche später bearbeitet werden können.
 
-11. **Begründen** Sie die Verteilung der Verantwortung und die Reihenfolge besonders kritischer Maßnahmen.
+8. **Begründen** Sie, für welche zwei Beratungsschwerpunkte bei Berg & Macher BioCasa das Beratungsbudget von 1.800 Euro einsetzen sollte (M1).
 
-12. Kennzeichnen Sie Entscheidungen, die erst nach der Rechtsformwahl in LS 5 abschließend getroffen werden können. Formulieren Sie hierfür einen konkreten Wiedervorlagetermin oder Auslöser.
+   **Zwischenergebnis** · Die Übersicht weist jedem der beiden 90-minütigen Termine eine konkrete Frage zu. Bei den übrigen Fragen unterscheidet sie eigene Recherche, Auskunft der zuständigen Stelle und erforderliche Fachberatung.
+
+9. **Erläutern** Sie für die kritischen Maßnahmen, wovon ihre Reihenfolge und die Zuständigkeit im Team abhängen.
+
+   **Zwischenergebnis** · Ein Ablaufplan zeigt, welcher Nachweis vor dem nächsten Schritt vorliegen muss, wer ihn einholt und was parallel möglich ist.
+
+10. **Ermitteln** Sie mit M4, welche Entscheidungen erst nach der Wahl der Rechtsform in LS 5 möglich sind.
+
+   **Zwischenergebnis** · Für jeden betroffenen Schritt hält die Liste den Grund für die Abhängigkeit sowie einen Termin oder Auslöser für die Wiedervorlage fest.
 
 #### Durchführen
 
 **Arbeitszeit:** 1,5 Unterrichtsstunden  
 **Arbeitsform:** Vierergruppen
 
-13. Setzen Sie Ihre Ergebnisse so um, dass das Gründerteam die nächsten Schritte unmittelbar abarbeiten und den Bearbeitungsstand kontrollieren kann. Verwenden Sie für jede Maßnahme mindestens: Voraussetzung bzw. offene Frage, konkrete Handlung, verantwortliche Person, zuständige externe Stelle/Quelle, Termin oder Auslöser, erwarteter Nachweis und Status.
+11. **Erstellen** Sie den Gründungsfahrplan von BioCasa für Berg & Macher (M1–M5).
 
-   **Handlungsergebnis: Maßnahmenplan „Gründungsfahrplan“**
+   **Handlungsergebnis** · Der Maßnahmenplan zum 1. September nennt je Voraussetzung Maßnahme, verantwortliche Person, Stelle oder Quelle, Termin oder Auslöser, Nachweis und Status. Er zeigt Abhängigkeiten, Beratungsschwerpunkte und offene Prüfungen für den Businessplan.
 
 #### Kontrollieren / Überprüfen
 
 **Arbeitszeit:** 0,5 Unterrichtsstunde  
 **Arbeitsform:** Partnergruppen
 
-14. **Überprüfen** Sie den Gründungsfahrplan einer anderen Gruppe:
+12. **Überarbeiten** Sie Ihren Gründungsfahrplan nach der gegenseitigen Prüfung mit einer anderen Gruppe.
 
-   • Sind persönliche, sachliche und rechtliche Voraussetzungen enthalten?
-
-   • Werden standortkritische Fragen vor Mietbindung und Umbau geklärt?
-
-   • Sind ausschließlich geeignete Quellen und zuständige Stellen angegeben?
-
-   • Sind Reihenfolge, parallele Schritte und Abhängigkeiten nachvollziehbar?
-
-   • Ist jede Maßnahme einer verantwortlichen Person und einem Nachweis zugeordnet?
-
-   • Werden rechtsformabhängige Schritte nicht fälschlich vorweggenommen?
-
-   • Passt die Auswahl der zwei Beratungsleistungen zum größten Risiko?
-
-   • Führt der Plan zu den Informationen, die für den Businessplan benötigt werden?
-
-   Markieren Sie eine Lücke, eine besonders überzeugende Priorisierung und einen konkreten Verbesserungsvorschlag. Überarbeiten Sie anschließend Ihren Plan.
+   **Prüfergebnis** · Die Rückmeldung nennt eine Lücke, eine gute Priorisierung und einen Verbesserungsvorschlag. Die Änderungen betreffen Standortbindung, Quellen, Zuständigkeiten, Nachweise, Abhängigkeiten, Rechtsform, Beratung oder Angaben für den Businessplan.
 
 #### Reflektieren
 
 **Arbeitszeit:** 0,5 Unterrichtsstunde  
 **Arbeitsform:** Einzelarbeit
 
-15. • Welche vermeintlich einfache Gründungsaufgabe erwies sich als abhängig von mehreren anderen Entscheidungen?
+13. **Reflektieren** Sie, wie eine übersehene Abhängigkeit im Gründungsfahrplan den Betriebsstart gefährden könnte.
 
-   • An welchem Merkmal haben Sie erkannt, dass eine Quelle für den BioCasa-Fall belastbar ist?
-
-   • Welche Aufgabe würden Sie persönlich im Gründerteam übernehmen, und welche Kompetenz müssten Sie dafür noch entwickeln?
-
-   • Welche wirtschaftliche Folge könnte ein einziger übersehener Schritt für BioCasa auslösen?
+   **Reflexion** · Drei Stichpunkte enthalten die Abhängigkeit mit ihrer wirtschaftlichen Folge, ein Merkmal einer belastbaren Quelle und eine Fähigkeit, die Sie dafür noch ausbauen möchten.
 
 ## 6. Materialien M1–M5
 
@@ -1004,132 +954,82 @@ Das eigentliche Problem besteht deshalb nicht darin, einen Businessplan „zu sc
 **Arbeitsform:** Einzelarbeit, anschließend arbeitsteilige Stamm- und Expertengruppen  
 **Materialien:** M1 bis M5, Tischvorlage aus LS 1 und Gründungsfahrplan aus LS 2
 
-1. **Identifizieren** Sie in der Handlungssituation und M1 das zentrale Unternehmensproblem. **Nennen** Sie fünf Zusammenhänge, die im Businessplan widerspruchsfrei sein müssen.
+1. **Vergleichen** Sie die fünf Produktkonzepte P1 bis P5 im Hinblick auf einen verlässlichen Marktstart von BioCasa (M1–M2).
 
-   **Analysieren** Sie M2. **Arbeiten** Sie für jedes der fünf Produktkonzepte Entwicklungsstand, Kundennutzen, Produktionsrisiko und Eignung für den Marktstart **heraus**.
+   **Zwischenergebnis** · Ein Satz erklärt den Konflikt um das Startsortiment. Eine Tabelle vergleicht Entwicklungsstand, Kundennutzen, Produktionsrisiko und Eignung jedes Produkts für den Start.
 
-2. **Werten** Sie die Markt- und Kundendaten in M3 **aus**. **Ermitteln** Sie:
+2. **Analysieren** Sie anhand der Szenariodaten aus M3–M4, wie sich BioCasa im Wettbewerb positionieren könnte.
 
-   • die am besten passende Startzielgruppe,
+   **Zwischenergebnis** · Das Marktprofil nennt Zielgruppe, drei Kaufkriterien, Preisspanne, Absatzwege, zwei Marktchancen und zwei Marktrisiken. Der Wettbewerbsvergleich stützt einen ersten Vorschlag für den Marketingmix.
 
-   • deren drei wichtigsten Kaufkriterien,
+3. **Berechnen** Sie für P1–P3, PR-2 und D-A den Kapitalbedarf zum Start und die Planwerte für das erste volle Betriebsjahr (M3–M5).
 
-   • einen vertretbaren Endverkaufspreis,
+   **Zwischenergebnis** · Die Tabelle zeigt Investitionen, einmalige Gründungsausgaben, Betriebsmittelbedarf für drei Monate inklusive Liquiditätsreserve, Kapitalbedarf, Eigenmittel und Finanzierungslücke. Die Jahresvorschau zeigt Jahresabsatz, nutzbare Produktionskapazität, Kapazitätspuffer und operativen Zahlungsmittelüberschuss nach M5 E.
 
-   • geeignete erste Absatzwege,
+4. **Analysieren** Sie die sechs Widersprüche im Entwurf für den Businessplan (M2–M5).
 
-   • zwei Marktchancen und zwei Marktrisiken.
-
-   **Vergleichen** Sie die fiktiven Wettbewerbsangebote in M3 nach Zielgruppe, Nutzen, Preis, Vertrieb und erkennbarer Schwäche. **Erläutern** Sie eine mögliche Positionierung von BioCasa.
-
-   **Analysieren** Sie die Marketingoptionen in M4. **Arbeiten** Sie heraus, welche Kombinationen der vier Instrumente Produkt, Preis, Distribution und Kommunikation zueinander und zu den Kundendaten passen.
-
-3. **Ermitteln** Sie mit M5 in einer Tabellenkalkulation:
-
-   • den Kapitalbedarf für Investitionen und einmalige Gründungsausgaben,
-
-   • den Betriebsmittelbedarf für die ersten drei Monate,
-
-   • den gesamten Kapitalbedarf,
-
-   • das gesamte Eigenkapital der vier Gründer,
-
-   • die verbleibende Finanzierungslücke.
-
-   **Überprüfen** Sie die Absatz- und Kapazitätsdaten in M5. **Berechnen** Sie die geplante Jahresmenge, die praktisch verfügbare Jahreskapazität und den erwarteten operativen Zahlungsmittelüberschuss vor Finanzierung, Steuern und Abschreibungen.
-
-4. **Analysieren** Sie die sechs Widerspruchsnotizen am Ende von M5. **Erläutern** Sie jeweils, welche Businessplan-Entscheidung erforderlich ist.
-
-   **Verbindliche Zwischensicherung:** Jede Expertengruppe legt ihre Ergebnisse in einem standardisierten Kurzbericht vor: Datenbasis – Auswertung – Schlussfolgerung – offene Annahme – Risiko. Die Stammgruppe übernimmt nur Ergebnisse, die rechnerisch oder materialgestützt nachvollziehbar sind.
+   **Zwischenergebnis** · Der Kurzbericht zeigt je Notiz aus M5 F die widersprüchlichen Angaben mit Quellen, die Ursache der Abweichung, die nötige Entscheidung, eine offene Annahme und das Risiko.
 
 #### Planen
 
 **Arbeitszeit:** 3 Unterrichtsstunden  
 **Arbeitsform:** Stammgruppen
 
-5. **Erstellen** Sie auf Grundlage von M1 einen Bearbeitungsplan für den Businessplan. Ordnen Sie jedem Kapitel eine verantwortliche Person, benötigte Materialien, ein Zwischenergebnis und einen Prüftermin zu.
+5. **Erstellen** Sie nach M1 einen Arbeitsplan für die zehn Kapitel des Businessplans innerhalb der zweiwöchigen Abgabefrist.
 
-6. **Stellen** Sie die Abhängigkeiten zwischen den Kapiteln **dar**. Berücksichtigen Sie mindestens:
+   **Zwischenergebnis** · Für jedes Kapitel stehen Zuständigkeit, Materialien, Zwischenergebnis und Prüftermin fest. Die Zusammenfassung entsteht nach den übrigen Kapiteln.
 
-   • Zielgruppe → Produktgestaltung und Kommunikation,
+6. **Skizzieren** Sie, wie die Wahl von Zielgruppe und Absatzwegen den Kapitalbedarf von BioCasa beeinflusst.
 
-   • Absatzwege → Preis und Logistik,
+   **Zwischenergebnis** · Ein Schaubild verbindet die Kapitel über Absatzmenge, Personal, Produktionskapazität und Investitionen mit Kapitalbedarf und Finanzierungslücke. Beschriftete Pfeile erklären die Abhängigkeiten.
 
-   • Absatzmenge → Produktionskapazität und Personal,
+7. **Entwickeln** Sie eine gemeinsame Prüfliste für die Konsistenz des Businessplans.
 
-   • Ressourcen → Kapitalbedarf,
-
-   • Kapitalbedarf → späteres Finanzierungskonzept.
-
-7. **Entwickeln** Sie selbstständig eine gemeinsame Kriterienliste für die folgenden Unternehmensentscheidungen. Sie muss Kundennutzen, Marktdaten, Umsetzbarkeit, Wirtschaftlichkeit, Kapitalbedarf, Lieferfähigkeit und Ziele aus LS 1 enthalten.
-
-8. **Bestimmen** Sie, wie Annahmen, Rechenwege, Quellen und noch offene Prüfaufträge im Businessplan kenntlich gemacht werden.
+   **Zwischenergebnis** · Die Prüffragen betreffen Kundennutzen, Marktdaten, Umsetzbarkeit, Wirtschaftlichkeit, Kapitalbedarf, Lieferfähigkeit und Ziele aus LS 1. Einheitliche Zeichen unterscheiden Quellen, Annahmen, Rechnungen und offene Prüfungen.
 
 #### Entscheiden
 
 **Arbeitszeit:** 3 Unterrichtsstunden  
 **Arbeitsform:** Stammgruppen; abschließende Geschäftsführungsrunde
 
-9. **Beurteilen** Sie die fünf Produktkonzepte und **entscheiden** Sie über das Startsortiment.
+8. **Begründen** Sie anhand von M2–M3, welches Startsortiment BioCasa welcher Zielgruppe anbieten sollte.
 
-   **Beurteilen** Sie die Zielgruppen und **begründen** Sie die Auswahl einer primären Zielgruppe sowie die daraus abgeleitete Positionierung.
+   **Zwischenergebnis** · Eine kurze Entscheidungsvorlage verbindet Kaufkriterien und Produktionsrisiken mit der Produktauswahl. Die Positionierung benennt den Vorteil für die Zielgruppe im Vergleich zur Konkurrenz.
 
-10. **Entwickeln** Sie selbstständig einen abgestimmten Marketingmix. **Begründen** Sie jede Auswahl mit mindestens einer Angabe aus M3 oder M4 und einem Ziel aus LS 1.
+9. **Entwickeln** Sie für Ihre Positionierung einen Marketingmix innerhalb des Kommunikationsbudgets aus M4.
 
-11. **Beurteilen** Sie, ob die zugrunde gelegte Absatzmenge und die Investition in die Produktionslinie zur Startstrategie passen. Nehmen Sie zu der Alternative Stellung, zunächst mit einer kleineren Anlage oder Lohnfertigung zu starten.
+   **Zwischenergebnis** · Die Wahl von Produkt, Preis, Absatzwegen und Kommunikation ist mit M3 oder M4 und einem Ziel aus LS 1 begründet. Endverkaufspreis und Nettoerlös je Einheit sowie die Ausgaben vor und nach Marktstart sind getrennt ausgewiesen.
 
-   **Beurteilen** Sie die Risiken und **bestimmen** Sie, welche im Businessplan durch konkrete Maßnahmen begrenzt und welche als offene Annahmen ausgewiesen werden.
+10. **Beurteilen** Sie, ob die angebotene Produktionslinie zum geplanten Jahresabsatz und zum Kapitalbedarf von BioCasa passt (M3–M5).
+
+   **Zwischenergebnis** · Eine Entscheidungstabelle vergleicht die Linie mit einer kleineren Anlage oder Lohnfertigung nach Kapazität, Kapitalbedarf und Lieferfähigkeit. Sie kennzeichnet fehlende Daten, Annahmen und Risiken mit Gegenmaßnahmen.
 
 #### Durchführen
 
 **Arbeitszeit:** 4 Unterrichtsstunden  
 **Arbeitsform:** Stammgruppen
 
-12. Führen Sie Ihre Teilentscheidungen in einem einheitlichen, adressatengerechten und rechnerisch nachvollziehbaren Dokument zusammen. Die Zusammenfassung wird erst nach Fertigstellung aller Kapitel verfasst. Zahlen sind mit Einheit, Zeitraum und Annahme zu kennzeichnen. Verweise zwischen Text und Tabellen müssen eindeutig sein.
+11. **Erstellen** Sie nach M1 den Businessplan für das Finanzierungsgespräch von BioCasa mit der Ostfriesischen Wirtschaftsbank.
 
-   **Handlungsergebnis: Businessplan BioCasa**
+   **Handlungsergebnis** · Alle Kapitel beruhen auf denselben Annahmen zu Sortiment, Marketingmix, Absatz, Kapazität und Finanzierungslücke. Zahlen sind mit Einheit, Zeitraum, Annahme und Tabellenverweis belegt. Die abschließend verfasste Zusammenfassung umfasst höchstens eine Seite.
 
 #### Kontrollieren / Überprüfen
 
 **Arbeitszeit:** 1 Unterrichtsstunde  
 **Arbeitsform:** Prüfgruppen
 
-13. Führen Sie für einen fremden Businessplan einen Konsistenzcheck durch. **Überprüfen** Sie:
+12. **Überarbeiten** Sie den Businessplan anhand des Prüfprotokolls einer anderen Gruppe.
 
-   • Ist die Geschäftsidee aus LS 1 wiederzuerkennen?
-
-   • Sind Zielgruppe, Kundenproblem und Nutzenversprechen eindeutig?
-
-   • Ist das Startsortiment mit Markt- und Prozessdaten begründet?
-
-   • Bilden Produkt, Preis, Distribution und Kommunikation einen abgestimmten Marketingmix?
-
-   • Stimmen Absatzmenge, Kapazität, Personal- und Ressourcenannahmen überein?
-
-   • Ist der Kapitalbedarf vollständig, rechnerisch richtig und von laufenden Kosten abgegrenzt?
-
-   • Stimmen Eigenkapital und Finanzierungslücke?
-
-   • Werden Szenariodaten, externe Quellen und eigene Annahmen unterschieden?
-
-   • Werden mindestens drei wesentliche Risiken mit Maßnahmen benannt?
-
-   • Ist die Zusammenfassung mit den Detailkapiteln widerspruchsfrei?
-
-   Dokumentieren Sie jede Abweichung mit Fundstelle, Begründung und Korrekturvorschlag. Die Erstellergruppe überarbeitet anschließend ihre Fassung und entscheidet begründet über die Hinweise.
+   **Prüfergebnis** · Das Protokoll nennt je Abweichung Fundstelle, Begründung und Korrekturvorschlag. Die Änderungen betreffen Geschäftsidee, Zielgruppe, Sortiment, Marketingmix, Absatz, Kapazität, Personal, Finanzierung, Quellen oder Zusammenfassung. Drei Risiken sind mit Gegenmaßnahmen verknüpft.
 
 #### Reflektieren
 
 **Arbeitszeit:** 1 Unterrichtsstunde  
 **Arbeitsform:** Einzelarbeit und Blitzlicht
 
-14. • Welche Entscheidung in einem Kapitel hatte die stärkste Auswirkung auf andere Kapitel?
+13. **Reflektieren** Sie die Folgen für Ihre Planung, wenn der Jahresabsatz bei sonst gleichen Annahmen um 20 Prozent sinkt (M5 E).
 
-   • Welche Annahme ist trotz der verfügbaren Daten besonders unsicher?
-
-   • Wie würde sich eine um 20 Prozent niedrigere Absatzmenge auf BioCasa auswirken?
-
-   • Welche Arbeitsweise hat geholfen, Widersprüche im Team zu erkennen? Was würden Sie beim nächsten umfangreichen Planungsauftrag verändern?
+   **Reflexion** · Drei Stichpunkte zeigen die wichtigste Abhängigkeit zwischen zwei Kapiteln, die rechnerische Veränderung des operativen Zahlungsmittelüberschusses und eine konkrete Verbesserung Ihrer Arbeitsweise.
 
 ## 6. Materialien M1–M5
 
@@ -1612,64 +1512,65 @@ Gleiche neun Aufgaben und gleicher fachlicher Zielkern; unterschiedlich starke L
 
 ### Lernweg W1 · Stark geführt
 
-#### Informieren
+#### Informieren / Analysieren
 
-**Arbeitszeit:** 1 Unterrichtsstunden
+**Arbeitszeit:** 1 Unterrichtsstunde
 
-**Arbeitsform:** Einzelarbeit / Partnerarbeit
+1. **Beschreiben** Sie, welches Kundenproblem BioCasa löst und wie viel Kapital für den Start noch fehlt (M1, Businessplan aus LS 3).
 
-1. **Fassen** Sie die Geschäftsidee von BioCasa in zwei Sätzen **zusammen**. **Notieren** Sie aus M1 Kapitalbedarf, Eigenmittel und Finanzierungslücke mit Einheit.
+   **Zwischenergebnis** · Ein Steckbrief nennt Zielgruppe, Problem und Lösung in zwei Sätzen. Er weist Kapitalbedarf, Eigenmittel und Finanzierungslücke in Euro aus.
 
-2. **Erläutern** Sie mithilfe von M2 und M7, was ein Business-Angel außer Kapital einbringen kann und welche Gegenleistung im Fall erwartet wird. **Nennen** Sie einen Unterschied zu einem Bankdarlehen.
+2. **Vergleichen** Sie die Beteiligung eines Business Angels mit einem Bankdarlehen für BioCasa (M2, M7).
 
+   **Zwischenergebnis** · Stichpunkte zeigen Kapital, Unterstützung und Gegenleistung für beide Varianten. Ein Beispiel verdeutlicht den Nutzen von Erfahrung oder Kontakten für BioCasa.
 
 #### Planen
 
-**Arbeitszeit:** 1 Unterrichtsstunden
+**Arbeitszeit:** 1 Unterrichtsstunde
 
-**Arbeitsform:** Pitchteam
+3. **Entwerfen** Sie mit M3 ein Pitchdeck für die Kapitalanfrage von BioCasa.
 
-1. **Planen** Sie mit M3 höchstens fünf Folien. **Notieren** Sie je Folie eine Kernbotschaft; verwenden Sie die Geschäftsidee und einen vorhandenen Marktbeleg aus LS 3.
+   **Zwischenergebnis** · Höchstens fünf Folienskizzen zeigen je eine Kernbotschaft zu Idee, Zielgruppe und Team, Mittelverwendung, Beteiligung und Risiko sowie dem nächsten Schritt. Ein Marktbeleg aus LS 3 stützt die Idee.
 
-2. **Verteilen** Sie die Sprechrollen im Team. **Bereiten** Sie mit M5 kurze Antworten auf zwei erwartbare Rückfragen **vor**. Der Pitch dauert höchstens vier Minuten, die Fragerunde zwei Minuten.
+4. **Planen** Sie den gemeinsamen Pitch und die anschließende Fragerunde mit M5.
 
+   **Zwischenergebnis** · Der Ablaufplan verteilt vier Minuten Redezeit auf alle Teammitglieder. Für die zweiminütige Fragerunde liegen zwei mögliche Rückfragen mit kurzen Antworten zum Fall vor.
 
 #### Entscheiden
 
-**Arbeitszeit:** 1 Unterrichtsstunden
+**Arbeitszeit:** 1 Unterrichtsstunde
 
-**Arbeitsform:** Pitchteam
+5. **Berechnen** Sie mit M4, wie sich die Finanzierungslücke durch eine mögliche Beteiligung von 300.000 Euro verändern würde.
 
-1. **Prüfen** Sie in M4 die angefragten 300.000 Euro und deren Verwendung. **Stellen** Sie die Finanzierungslücke vor und nach dieser möglichen Beteiligung übersichtlich untereinander **dar**. **Kennzeichnen** Sie die noch nicht gesicherte Restfinanzierung.
+   **Zwischenergebnis** · Die Rechnung zeigt die Finanzierungslücke vor und nach der Beteiligung. Sie weist die Beträge für Betriebsmittel und Reserve sowie für Investitionen aus und kennzeichnet die ungesicherte Restfinanzierung.
 
-2. **Begründen** Sie das vorgegebene Verhandlungsangebot von insgesamt 20 Prozent Anteilen für das Angel-Team: ein erwarteter Nutzen und ein Nachteil. **Entscheiden** Sie sich für ein wesentliches Geschäftsrisiko und eine passende Gegenmaßnahme für Ihren Pitch. Eine Unternehmensbewertung wird nicht verlangt.
+6. **Begründen** Sie, warum BioCasa dem Angel-Team insgesamt 20 Prozent der Unternehmensanteile anbieten könnte (M2, M4, M7).
 
+   **Zwischenergebnis** · Stichpunkte nennen einen Nutzen und einen Nachteil für das Gründerteam sowie ein Geschäftsrisiko mit Gegenmaßnahme. Die 20 Prozent sind als Verhandlungsannahme erkennbar.
 
 #### Durchführen
 
 **Arbeitszeit:** 2 Unterrichtsstunden
 
-**Arbeitsform:** Pitchteam und Rückmeldegruppe
+7. **Präsentieren** Sie nach einer Probe mit Zeitmessung Ihre begründete Kapitalanfrage vor dem Angel-Team (M3–M5).
 
-**Erstellen** Sie Ihr Pitchdeck mit höchstens fünf Folien und **erproben** Sie es einmal mit der Uhr. **Präsentieren** Sie anschließend in höchstens vier Minuten; alle Teammitglieder übernehmen eine kurze Sprechrolle. **Beantworten** Sie zwei Minuten lang Rückfragen und unterscheiden Sie dabei Planwerte, Annahmen und Zusagen.
+   **Handlungsergebnis** · Alle tragen zum vierminütigen Pitch mit höchstens fünf Folien bei. Das Team erläutert Anteilangebot, Mittelverwendung, offene Restfinanzierung, Risiko und Gegenmaßnahme. Auch in der zweiminütigen Fragerunde bleiben Planwerte, Annahmen und Zusagen klar getrennt.
 
-Handlungsergebnis: kurzes Pitchdeck mit begründeter Kapitalanfrage und mündlichem Pitch.
-
-#### Überprüfen
+#### Kontrollieren / Überprüfen
 
 **Arbeitszeit:** 0,5 Unterrichtsstunden
 
-**Arbeitsform:** Rückmeldegruppe ↔ Pitchteam
+8. **Überarbeiten** Sie anhand der Rückmeldung einer anderen Gruppe eine zentrale Folie oder Aussage Ihres Pitches (M6).
 
-**Überprüfen** Sie als Rückmeldegruppe den Pitch anhand der fünf Kriterien in M6. **Geben** Sie dem Pitchteam eine Stärke und einen konkreten Verbesserungshinweis. Das Pitchteam **überarbeitet** daraufhin eine zentrale Folie oder Aussage und **begründet** die Änderung in einem Satz.
+   **Prüfergebnis** · Der Rückmeldebogen bewertet alle fünf Kriterien und nennt eine Stärke und eine Verbesserungsmöglichkeit. Ein Satz begründet die Änderung. Fehler bei der Finanzierungslücke oder bei Zusagen haben Vorrang.
 
 #### Reflektieren
 
 **Arbeitszeit:** 0,5 Unterrichtsstunden
 
-**Arbeitsform:** Einzelarbeit
+9. **Reflektieren** Sie Ihren eigenen Beitrag zur Begründung der Kapitalanfrage vor dem Angel-Team.
 
-**Reflektieren** Sie Ihren eigenen Beitrag in drei kurzen Sätzen: Welche Aussage hat überzeugt? Welche Rückfrage war schwierig? Was werden Sie beim nächsten Pitch konkret besser machen?
+   **Reflexion** · Drei Sätze beschreiben eine überzeugende eigene Aussage, eine schwierige Rückfrage und eine konkrete Verbesserung für den nächsten Pitch.
 
 ## 6. Materialien M1–M6
 
@@ -2021,138 +1922,78 @@ Die Rechtsformentscheidung ist deshalb keine Formalität am Ende eines Gründung
 **Arbeitsform:** Einzelarbeit, anschließend Rechtsform-Expertengruppen und Stammgruppen  
 **Materialien:** M1 bis M6 sowie Finanzierungsergebnis aus LS 4
 
-1. **Identifizieren** Sie in der Handlungssituation und M1 das zentrale Entscheidungsproblem. **Nennen** Sie die Informationen, die Bank, Leasinggesellschaft und Vermieter vor Vertragsschluss benötigen.
+1. **Analysieren** Sie die Anforderungen der vier Gründenden und ihrer Vertragspartner an die Rechtsform von BioCasa (M1–M3).
 
-   **Arbeiten** Sie aus M2 die Interessen, Beiträge, Haftungsbereitschaft und gewünschten Entscheidungsrechte der vier Gründerinnen und Gründer **heraus**.
+   **Zwischenergebnis** · Ein Fallsteckbrief nennt Frist, geforderte Angaben und drei Verpflichtungen mit Beträgen. Für jede Person zeigt er Geldbeitrag, Fachbeitrag, gewünschten Einfluss und Haltung zur persönlichen Haftung. Offene Fragen sind markiert.
 
-   **Analysieren** Sie M3. **Erläutern** Sie anhand von drei Verpflichtungen, weshalb die Haftungsfrage bei BioCasa wirtschaftlich bedeutsam ist.
+2. **Vergleichen** Sie in der Stammgruppe, wie gut Einzelunternehmen, OHG, KG und GmbH zu BioCasa passen (M4, M7).
 
-2. Erschließen Sie in Expertengruppen jeweils eine Rechtsform aus M4. **Stellen** Sie dar:
+   **Zwischenergebnis** · Die Tabelle vergleicht Kaufmannseigenschaft, Firma, Gründung, Beteiligte, Mindestkapital, Geschäftsführung, Vertretung, Haftung und Handelsregister. Sie zeigt Chancen und Risiken für BioCasa. Fundstellen belegen die Angaben zu Register, Vertretung und Haftung.
 
-   • mögliche Eigentümer/Gesellschafter,
+3. **Beurteilen** Sie für die Fälle A bis D, wessen Vermögen bei einer Haftung für die jeweilige Forderung betroffen ist (M3–M4).
 
-   • Mindestkapital,
+   **Zwischenergebnis** · Die Tabelle zeigt, wer für die Forderung über 180.000 Euro bei jeder Rechtsform einsteht. Sie klärt die Haftung bei vorzeitigem Mietvertrag, geleisteter Kommanditeinlage und persönlicher Bürgschaft. Die Korrekturen der fünf Aussagen in M4, Abschnitt F, sind mit Gesetzesstellen belegt.
 
-   • Gründungs- und Registeranforderungen,
+4. **Skizzieren** Sie die Gründungsschritte bis zum Abschluss des Mietvertrags durch die eingetragene BioCasa GmbH (M4, M6).
 
-   • Geschäftsführung,
-
-   • Vertretung,
-
-   • Haftung,
-
-   • besondere Eignung und Risiken für BioCasa.
-
-   **Vergleichen** Sie in den Stammgruppen Einzelunternehmen, OHG, KG und GmbH anhand derselben Merkmale. Trennen Sie konsequent:
-
-   • **Geschäftsführung:** interne Leitung und Entscheidungszuständigkeit,
-
-   • **Vertretung:** rechtsgeschäftliches Handeln gegenüber Dritten.
-
-3. **Bestimmen** Sie mithilfe von M3 und M4 die möglichen Haftungsfolgen in den folgenden Fällen:
-
-   • BioCasa kann eine Lieferantenforderung von 180.000 Euro nicht bezahlen.
-
-   • Ein Vertrag wird im Namen einer geplanten GmbH vor deren Handelsregistereintragung geschlossen.
-
-   • Eine Kommanditistin hat ihre vereinbarte Einlage vollständig geleistet.
-
-   • Ein GmbH-Gesellschafter übernimmt freiwillig eine persönliche Bankbürgschaft.
-
-   **Überprüfen** Sie die Aussagen im ungeprüften Chat-Auszug in M4 anhand der Gesetzesinformationen. Korrigieren Sie jede falsche oder zu pauschale Aussage.
-
-4. **Analysieren** Sie M6. **Arbeiten** Sie die Schritte heraus, die von einer Rechtsformentscheidung bis zu einem wirksamen Auftreten der Gesellschaft erforderlich sind.
-
-   **Zwischensicherung:** Jede Stammgruppe gibt eine vollständig ausgefüllte Rechtsformvergleichstabelle ab. Jede Aussage zu Haftung, Register oder Vertretung enthält eine Fundstelle aus M4.
+   **Zwischenergebnis** · Der Zeitplan führt von der Firmenvorprüfung über Beurkundung und Einlagen bis zur Registereintragung. Er zeigt, wer BioCasa vertreten darf und was Christian bei vorzeitiger Unterschrift riskiert.
 
 #### Planen
 
 **Arbeitszeit:** 2 Unterrichtsstunden  
 **Arbeitsform:** Vierergruppen mit Gründerrollen
 
-5. **Prüfen** Sie die Entscheidungskriterien und Gewichte in M5. **Begründen** Sie, ob die Gewichtung zur BioCasa-Situation passt. Änderungen sind nur mit einstimmiger Begründung möglich; die Summe muss 100 Prozent ergeben.
+5. **Begründen** Sie anhand der Interessen und Risiken aus M1–M3 die Gewichtung der sieben Kriterien in M5.
 
-6. **Erstellen** Sie einen Ablauf für die Rechtsformentscheidung: Ausschluss zwingend ungeeigneter Varianten, Bewertung der verbleibenden Varianten, Sensitivitätsprüfung und Gestaltung der Beteiligungs- und Entscheidungsregeln.
+   **Zwischenergebnis** · Der Vorschlag belegt jedes Gewicht mit Angaben zum Fall und ergibt insgesamt 100 Prozent. Änderungen an M5 sind einstimmig beschlossen und begründet.
 
-7. **Bestimmen** Sie zwei Grenzbedingungen, die eine Rechtsform unabhängig von ihrer Gesamtpunktzahl erfüllen muss. Beispiele: alle vier können beteiligt sein; persönliche Haftung für die langfristigen Großverpflichtungen wird vermieden.
+6. **Entwickeln** Sie ein Verfahren zur Rechtsformwahl, das zwingende Anforderungen von bloßen Vorteilen trennt (M5).
 
-8. **Entwickeln** Sie selbstständig mindestens zwei Modelle für Beteiligung und Leitung. Berücksichtigen Sie Geldbeiträge, fachliche Beiträge, operative Verantwortung und Schutz vor Alleinentscheidungen bei außergewöhnlichen Geschäften.
+   **Zwischenergebnis** · Der Ablaufplan enthält zwei begründete Ausschlussbedingungen, die Bewertung nach Punkten, die Sensitivitätsprüfung und die Festlegung von Beteiligungs- und Entscheidungsregeln.
+
+7. **Entwerfen** Sie zwei Beteiligungsmodelle für das Gründerteam, die Kapital, Verantwortung und Einfluss unterschiedlich verteilen (M2, M4, M6).
+
+   **Zwischenergebnis** · Beide Modelle berücksichtigen Geld- und Fachbeiträge und regeln Anteile, Stimmrechte, Zuständigkeiten im Alltag und die Zustimmung zu außergewöhnlichen Geschäften.
 
 #### Entscheiden
 
 **Arbeitszeit:** 2 Unterrichtsstunden  
 **Arbeitsform:** Vierergruppen
 
-9. **Beurteilen** Sie die vier Rechtsformen mithilfe der gewichteten Matrix aus M5.
+8. **Beurteilen** Sie mit der Entscheidungsmatrix aus M5, welche Rechtsform am besten zu BioCasa passt.
 
-   **Überprüfen** Sie Ihr Ergebnis durch eine Sensitivitätsfrage: Bleibt die Rangfolge bestehen, wenn das Kriterium „Haftungsschutz“ oder „geringer Formalaufwand“ um zehn Prozentpunkte anders gewichtet wird?
+   **Zwischenergebnis** · Die Matrix enthält je Kriterium 1 bis 5 Punkte, jeweils begründet mit einer Rechtsfolge für BioCasa und multipliziert mit dem Gewicht. Die Empfehlung berücksichtigt beide Ausschlussbedingungen und vergleicht die Rangfolgen vor und nach der Verschiebung von zehn Prozentpunkten vom Haftungsschutz zum Formalaufwand.
 
-   **Beurteilen** Sie die Rechtsformen abschließend und **begründen** Sie Ihre Empfehlung. Eine hohe Punktzahl allein genügt nicht; Grenzbedingungen und konkrete Rechtsfolgen müssen berücksichtigt werden.
+9. **Begründen** Sie für die empfohlene Rechtsform, wie sich die Interessen der vier Gründenden ausgleichen lassen (M2, M4, M6).
 
-10. **Entwickeln** Sie selbstständig für die empfohlene Form eine konkrete Ausgestaltung zu:
-
-   • Beteiligung bzw. Rollen der vier Personen,
-
-   • Geschäftsführung,
-
-   • Vertretung nach außen,
-
-   • Zustimmungsvorbehalte für außergewöhnliche Geschäfte,
-
-   • nächsten formalen Schritt und verantwortliche Person.
-
-   **Begründen** Sie, wie Ihr Modell den Konflikt zwischen Christians Kapitalbeitrag und den fachlichen Beiträgen der drei anderen Personen bearbeitet.
+   **Zwischenergebnis** · Der Vorschlag begründet Anteile, Einlagen und Stimmrechte mit Geld- und Fachbeiträgen. Er trennt Geschäftsführung und interne Zustimmungsvorbehalte von der Vertretung nach außen und nennt den nächsten Schritt mit Zuständigkeit.
 
 #### Durchführen
 
 **Arbeitszeit:** 3 Unterrichtsstunden  
 **Arbeitsform:** Vierergruppen
 
-11. Setzen Sie die Entscheidung in einer fachlich belegten Unterlage für das nächste Gründermeeting, die Bank und das vorbereitende Notariatsgespräch um. Die Unterlage muss die geprüften Alternativen, Entscheidungskriterien, konkrete Empfehlung, geplante Leitungs- und Vertretungsregeln, Risiken sowie die unmittelbar folgenden Gründungsschritte enthalten. Sie ersetzt keinen Gesellschaftsvertrag.
+10. **Erstellen** Sie eine Beschlussvorlage zur Rechtsformwahl für das Gründerteam, die Bank und das Notariat.
 
-   **Handlungsergebnis: Beschlussvorlage zur Rechtsform**
+   **Handlungsergebnis** · Die Vorlage begründet die Empfehlung anhand der Kriterien, Alternativen und Haftungsrisiken. Sie nennt Firma, Kapital, Beteiligungen und Regeln für Leitung und Vertretung. Der Gründungsplan berücksichtigt die Zehntagesfrist.
 
 #### Kontrollieren / Überprüfen
 
 **Arbeitszeit:** 1 Unterrichtsstunde  
 **Arbeitsform:** Rechtscheck durch eine andere Gruppe
 
-12. **Überprüfen** Sie die Beschlussvorlage anhand folgender Fragen:
+11. **Überarbeiten** Sie Ihre Beschlussvorlage anhand des Prüfprotokolls einer anderen Gruppe (M4–M6).
 
-   • Sind alle vier Pflichtrechtsformen korrekt verglichen?
-
-   • Werden Geschäftsführung und Vertretung unterschieden?
-
-   • Stimmen Aussagen zu Mindestkapital, Register und Haftung mit M4 überein?
-
-   • Wird beschränkte Haftung nicht als vollständiger Schutz in jeder Situation dargestellt?
-
-   • Passen Beteiligung, Leitung und Zustimmungsvorbehalte zu den Gründerinteressen?
-
-   • Sind ungewöhnlich hohe Verpflichtungen aus M3 berücksichtigt?
-
-   • Wird die Rechtsform nachvollziehbar aus Kriterien statt aus einem Einzelmerkmal abgeleitet?
-
-   • Ist der nächste Gründungsschritt korrekt und terminiert?
-
-   • Bleiben Punkte, die Notariat, Rechts- oder Steuerberatung erfordern, als Prüfauftrag gekennzeichnet?
-
-   Dokumentieren Sie jede Korrektur mit Fundstelle. Die Erstellergruppe überarbeitet ihre Beschlussvorlage vor der abschließenden Abstimmung.
+   **Prüfergebnis** · Fundstellen belegen Korrekturen zu Rechtsformen, Kapital, Register, Haftung, Geschäftsführung und Vertretung. Die Vorlage nennt Verpflichtungen, Gründerinteressen, den nächsten Termin und offene Fragen für Notariat, Rechts- oder Steuerberatung.
 
 #### Reflektieren
 
 **Arbeitszeit:** 1 Unterrichtsstunde  
 **Arbeitsform:** Einzelarbeit und Plenum
 
-13. • Welches Rechtsformmerkmal hatte den größten Einfluss auf Ihr Urteil?
+12. **Reflektieren** Sie, wie tragfähig Ihre Rechtsformempfehlung bei nur 30.000 Euro Eigenmitteln wäre.
 
-   • Welche persönliche Gründerposition konnten Sie fachlich nachvollziehen, obwohl Sie sie nicht teilen?
-
-   • Warum ist „beschränkte Haftung“ keine Garantie, niemals persönlich in Anspruch genommen zu werden?
-
-   • Welche Entscheidung gehört in die Beschlussvorlage und welche zwingend in ein späteres Notariats-/Beratungsgespräch?
-
-   • Wie würden Sie Ihre Entscheidung verändern, wenn BioCasa nur 30.000 Euro statt 362.500 Euro Eigenmittel hätte?
+   **Reflexion** · Drei Stichpunkte erläutern das ausschlaggebende Rechtsformmerkmal, einen Fall persönlicher Haftung und die Folgen der geringeren Eigenmittel für Ihre Entscheidung.
 
 ## 6. Materialien M1–M6
 
@@ -2490,118 +2331,82 @@ Damit kulminieren mehrere Entscheidungen, die in den vorherigen Lernsituationen 
 **Arbeitsform:** Einzelarbeit, anschließend Expertengruppen „Vertrag“, „Zahlung“, „Reklamation“ und „Personal“  
 **Materialien:** M1 bis M6
 
-1. **Ordnen** Sie die Dokumente in M1 chronologisch und **stellen** Sie für jedes Dokument Absender, Empfänger, Datum, Erklärungsinhalt und rechtliche Funktion **dar**.
+1. **Prüfen** Sie anhand der fünf Dokumente in M1 und der Regeln in M4, wann und zu welchen Bedingungen ein wirksamer Kaufvertrag zustande kam.
 
-   **Überprüfen** Sie mithilfe von M4, wann ein Kaufvertrag zustande gekommen ist. **Begründen** Sie, weshalb die Bestellung und die Auftragsbestätigung jeweils nicht ohne Weiteres als bloße Annahme der vorherigen Erklärung gelten.
+   **Zwischenergebnis** · Die Zeitleiste nennt Absender, Empfänger, Datum und rechtliche Wirkung je Dokument. Sie belegt Vertretungsbefugnis, Zugang, Vertragsinhalt und Hauptpflichten. Eine Notiz erklärt die wirtschaftlichen Folgen von Liefertermin und Zahlungsziel.
 
-   **Arbeiten** Sie den endgültigen Vertragsinhalt **heraus**: Vertragsparteien, Produkte, Menge, Preis, Lieferort, Liefertermin, Qualitätsanforderungen und Zahlungsbedingung.
+2. **Vergleichen** Sie die vier Zahlungsoptionen für einen Folgeauftrag über 52.200 Euro netto aus Sicht von BioCasa und Küstengrün (M2).
 
-   **Überprüfen** Sie die Wirksamkeit des Vertrags. Berücksichtigen Sie Geschäftsfähigkeit bzw. Rechtsfähigkeit, Vertretungsbefugnis, Übereinstimmung der Erklärungen, mögliche Formanforderungen und rechtlich zulässigen Inhalt.
+   **Zwischenergebnis** · Die Tabelle zeigt je Option den Zahlungszeitpunkt und die Berechnung der direkten Kosten. Sie vergleicht Liquidität, Ausfallrisiko, Planbarkeit des Zahlungseingangs und Kundenakzeptanz.
 
-   **Stellen** Sie die Hauptpflichten von BioCasa und Küstengrün aus dem Kaufvertrag **dar** und **erläutern** Sie die wirtschaftlichen Folgen für beide Seiten.
+3. **Beurteilen** Sie, welche Forderungen von Küstengrün berechtigt und welche noch zu prüfen sind (M3–M5).
 
-2. **Vergleichen** Sie die vier Zahlungsmöglichkeiten aus M2 hinsichtlich Zeitpunkt, Liquiditätswirkung, Ausfallrisiko, Kosten, Steuerbarkeit und Kundenakzeptanz. **Berechnen** Sie die unmittelbaren Kosten jeder Option für einen Folgeauftrag über 52.200 Euro netto.
+   **Zwischenergebnis** · Die Prüfnotiz belegt Mängel und Warenwert der 360 betroffenen Einheiten. Sie klärt die Untersuchungs- und Rügepflicht, Käuferrechte und Nacherfüllung. Der Einbehalt und die Zusatzforderung von 900 Euro sind getrennt beurteilt.
 
-3. **Analysieren** Sie die Liefer- und Reklamationsunterlagen in M3 und M5. **Bestimmen** Sie Art und Umfang der Abweichungen sowie den Netto-Warenwert der 360 betroffenen Einheiten.
+4. **Vergleichen** Sie, wie die drei Beschäftigungsformen den Personalbedarf für 13 Wochen decken (M6).
 
-   **Überprüfen** Sie mit M4, ob Küstengrün die Ware rechtzeitig untersucht und die Mängel rechtzeitig angezeigt hat. **Arbeiten** Sie die grundsätzlich möglichen Käuferrechte und die vorrangig zu prüfende Nacherfüllung **heraus**.
-
-   **Analysieren** Sie die interne Ursachen- und Bestandsnotiz M5. **Beurteilen** Sie, welche Reaktion rechtlich möglich, wirtschaftlich vertretbar und für die Kundenbeziehung geeignet ist. Trennen Sie bestätigte Sachverhalte, offene Fragen und nicht belegte Zusatzforderungen.
-
-4. **Vergleichen** Sie die drei Beschäftigungsoptionen aus M6 nach verfügbarer Arbeitszeit, Kosten im 13-Wochen-Zeitraum, Kosten je verfügbarer Stunde, Einarbeitung, Flexibilität, Qualitätswirkung und langfristiger Bindung.
-
-   **Überprüfen** Sie den Arbeitsvertragsentwurf in M6 mithilfe der Quellenhinweise. **Erläutern** Sie, welche Bedeutung Schriftform der Befristung, Vertragsdauer, Tätigkeit, Arbeitszeit, Vergütung, Urlaub und Beendigung haben.
-
-   **Zwischensicherung:** Jede Expertengruppe erstellt eine Prüfnotiz mit drei Spalten: gesicherter Befund – rechtliche/wirtschaftliche Bedeutung – Folgerung für BioCasa. Aussagen ohne Material- oder Gesetzesbezug werden nicht in die Stammgruppen übernommen.
+   **Zwischenergebnis** · Die Tabelle vergleicht Bedarf und verfügbare Stunden, Gesamtkosten, Kosten je verfügbarer Stunde, Einarbeitung, Flexibilität, Qualität und Personalbindung. Die Vertragsprüfung erfasst Befristung, Dauer, Tätigkeit, Arbeitszeit, Vergütung, Urlaub und Beendigung.
 
 #### Planen
 
 **Arbeitszeit:** 3 Unterrichtsstunden  
 **Arbeitsform:** Stammgruppen
 
-5. **Erstellen** Sie einen Ablaufplan für die Bearbeitung des Großauftrags. Priorisieren Sie Maßnahmen, die noch am Tag der Reklamation erfolgen müssen.
+5. **Planen** Sie die Bearbeitung der Reklamation vom Eingang der Mängelrüge bis zur Nacherfüllung (M3–M5).
 
-   **Bestimmen** Sie, welche Informationen die Antwort an Küstengrün enthalten muss, welche intern bleiben und welche vor einer Anerkennung noch geprüft werden.
+   **Zwischenergebnis** · Der Ablaufplan nennt Sofortmaßnahmen am Liefertag und Fristen für Antwort und Ersatzlieferung. Er trennt Angaben für die Kundenmail von internen Notizen und offenen Prüfungen.
 
-6. **Entwickeln** Sie selbstständig Kriterien für die Auswahl einer Zahlungsmöglichkeit bei Folgeaufträgen. Berücksichtigen Sie sowohl BioCasa als auch Küstengrün.
+6. **Entwickeln** Sie Kriterien für die Wahl der Zahlungsart und der Beschäftigungsform (M2, M6).
 
-   **Entwickeln** Sie selbstständig Kriterien für die Personalentscheidung. Berücksichtigen Sie gesicherte Stunden, Kosten, Qualität, Einarbeitungszeit, Flexibilität und erwartete Anschlussauslastung.
+   **Zwischenergebnis** · Zwei Listen begründen die Kriterien. Bei der Zahlung zählen die Interessen beider Unternehmen, beim Personal Stundenbedarf, Kosten, Qualität, Einarbeitung, Flexibilität und Anschlussauslastung.
 
-7. **Erstellen** Sie eine Übersicht der Bestandteile einer vollständigen Auftragsdokumentation: Vertragsprüfung, Zahlungsempfehlung, Reklamationsbearbeitung, Ursachenmaßnahme und Personalentscheidung. **Bestimmen** Sie für jeden Teil eine verantwortliche Gründerrolle.
+7. **Gliedern** Sie die Auftragsakte zum ersten Großauftrag von Küstengrün.
+
+   **Zwischenergebnis** · Die Übersicht ordnet Kaufvertrag, Zahlung, Reklamation, Maßnahmen gegen Fehlerursachen und Personal jeweils einer verantwortlichen Person aus dem Gründerteam zu.
 
 #### Entscheiden
 
 **Arbeitszeit:** 2 Unterrichtsstunden  
 **Arbeitsform:** Stammgruppen
 
-8. **Überprüfen** Sie abschließend, welche Vertragsbedingungen gelten, und **begründen** Sie Ihre Feststellung anhand der Dokumentenkette und M4.
+8. **Begründen** Sie, welche Zahlungsbedingung BioCasa für Folgeaufträge mit Küstengrün vereinbaren sollte (M1, M2, M4).
 
-   **Beurteilen** Sie die Zahlungsmöglichkeiten und **entscheiden** Sie über eine Empfehlung für Folgeaufträge. Stellen Sie dar, welche Zustimmung oder Vorbereitung der Kundin dafür benötigt wird.
+   **Zwischenergebnis** · Die Empfehlung vergleicht Kosten und Folgen für beide Betriebe. Sie unterscheidet die belegte Regelung des Erstauftrags vom neuen Vorschlag und nennt nötige Zustimmungen und Vorbereitungen bei Küstengrün.
 
-9. **Entwickeln** Sie selbstständig eine begründete Reaktion auf die Mängelrüge: Art und Termin der Nacherfüllung, Umgang mit beschädigter Ware, Dokumentenkorrektur, Kommunikation zum zurückgehaltenen Betrag und Umgang mit der zusätzlichen Kostenforderung.
+9. **Entwickeln** Sie eine rechtlich und wirtschaftlich begründete Lösung für die Reklamation von Küstengrün (M3–M5).
 
-   **Bestimmen** Sie mindestens drei interne Maßnahmen, mit denen Fehlmenge und Verpackungsschaden künftig vermieden oder früh erkannt werden.
+   **Zwischenergebnis** · Der Maßnahmenplan regelt Ersatzmenge und Termin, Abholung, Kosten, Korrektur des Lieferscheins, offenen Rechnungsbetrag und Zusatzforderung. Drei Kontrollen setzen an den Ursachen der Mengen- und Verpackungsfehler an.
 
-10. **Beurteilen** Sie die Beschäftigungsoptionen und **begründen** Sie die Auswahl einer Option sowie erforderliche Anpassungen am Vertragsentwurf. Erläutern Sie, wie die Lösung den Stundenbedarf deckt und zugleich das Risiko einer Fehlauslastung begrenzt.
+10. **Begründen** Sie, wie BioCasa die Lücke von 360 Stunden bei noch unsicheren Folgeaufträgen schließen sollte (M6).
+
+   **Zwischenergebnis** · Die Entscheidung berücksichtigt Stunden, Kosten, Qualität und Auslastungsrisiko. Ein Vermerk erläutert, welche Änderungen oder Prüfungen der Arbeitsvertrag erfordert oder weshalb der Entwurf entfällt.
 
 #### Durchführen
 
 **Arbeitszeit:** 3 Unterrichtsstunden  
 **Arbeitsform:** Stammgruppen
 
-11. Führen Sie die geprüften und begründeten Entscheidungen zu einer unmittelbar nutzbaren betrieblichen Dokumentation zusammen. Die Kundenkommunikation muss als versandfertige E-Mail enthalten sein; interne Bewertungen und Rechtsquellen bleiben davon klar getrennt.
+11. **Erstellen** Sie die Auftragsakte „Erster Großauftrag“ mit einer versandfertigen Antwort an Küstengrün.
 
-   **Handlungsergebnis: Auftragsakte „Erster Großauftrag“**
+   **Handlungsergebnis** · Die Akte belegt Vertrag, Zahlungswahl, Umgang mit Mängeln, Kontrollen und Personalentscheidung mit Berechnungen und Rechtsquellen. Die separate Kundenmail nennt Ersatztermin, Abholung, Zahlungsabstimmung, Umgang mit der Zusatzforderung und eine Ansprechperson.
 
 #### Kontrollieren / Überprüfen
 
 **Arbeitszeit:** 2 Unterrichtsstunden  
 **Arbeitsform:** Auditgruppe
 
-12. Eine andere Gruppe führt einen Auftragsaudit durch. **Überprüfen** Sie:
+12. **Überarbeiten** Sie Ihre Auftragsakte anhand des Prüfprotokolls einer anderen Gruppe (M1–M6).
 
-   • Ist das Zustandekommen des Vertrags chronologisch und rechtlich richtig bestimmt?
-
-   • Sind alle endgültigen Vertragsinhalte eindeutig festgehalten?
-
-   • Werden Geschäftsführung/Vertretung und Wirksamkeit korrekt berücksichtigt?
-
-   • Ist die Zahlungsempfehlung gerechnet und aus beiden Unternehmensperspektiven beurteilt?
-
-   • Sind Art, Menge und Wert der Mängel korrekt?
-
-   • Wird die rechtzeitige Mängelanzeige nach § 377 HGB berücksichtigt?
-
-   • Reagiert BioCasa zuerst angemessen auf das Nacherfüllungsverlangen?
-
-   • Enthält die Kundenmail Anerkennung, Lösung, Termin und Ansprechpartner, ohne ungeprüfte Forderungen vorschnell anzuerkennen?
-
-   • Sind Ursachenmaßnahmen konkret, verantwortlich und überprüfbar?
-
-   • Deckt die Personalentscheidung den Stundenbedarf?
-
-   • Sind Kosten und Bindungsfolgen der Beschäftigungsformen korrekt verglichen?
-
-   • Passt der geprüfte Arbeitsvertrag zur empfohlenen Beschäftigung?
-
-   Klassifizieren Sie Abweichungen als „rechtlich kritisch“, „wirtschaftlich kritisch“ oder „kommunikativ verbesserungsbedürftig“. Die Erstellergruppe korrigiert alle kritischen Punkte und dokumentiert die Änderung.
+   **Prüfergebnis** · Das Protokoll ordnet Befunde nach Recht, Wirtschaftlichkeit und Kommunikation. Korrekturen zu Vertrag und Vertretung, Zahlungskosten, Menge und Warenwert, § 377 HGB, Nacherfüllung, Kundenmail, Ursachen, Personalbedarf und Arbeitsvertrag sind belegt.
 
 #### Reflektieren
 
 **Arbeitszeit:** 1 Unterrichtsstunde  
 **Arbeitsform:** Einzelarbeit und Abschlussrunde
 
-13. • An welcher Stelle der Dokumentenkette war besondere Sorgfalt nötig, um den Vertrag richtig zu bestimmen?
+13. **Reflektieren** Sie, wie BioCasa den ersten Großauftrag abgewickelt hat und was zwei verbindliche Folgeaufträge ändern würden.
 
-   • Welche schnelle Kundenreaktion ist möglich, ohne ungeprüfte Forderungen anzuerkennen?
-
-   • Wie wirkt eine längere Zahlungsfrist gleichzeitig auf BioCasa und Küstengrün?
-
-   • Welche Personalentscheidung würden Sie treffen, wenn die zwei angekündigten Folgeaufträge verbindlich würden?
-
-   • Welche Verbindung erkennen Sie zwischen Geschäftsidee aus LS 1, Planung aus LS 3 und der Reklamationsbearbeitung in LS 6?
-
-   • Welche Lerntechnik hat Ihnen geholfen, mehrere Rechts- und Unternehmensfragen in einer Auftragsakte zu koordinieren?
+   **Reflexion** · Drei begründete Stichpunkte erläutern eine kritische Stelle beim Vertragsschluss, die Reaktion auf die Mängelrüge und die Personalentscheidung bei veränderter Auslastung.
 
 ## 6. Materialien M1–M6
 

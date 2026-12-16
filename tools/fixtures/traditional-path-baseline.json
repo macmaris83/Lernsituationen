@@ -6,72 +6,67 @@
       "0:1:1": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "ebbe9544"
+        "signature": "83801869"
       },
       "0:1:4": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "d070b778"
+        "signature": "1c7282fb"
       },
       "0:1:6": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "d90e90c7"
+        "signature": "62668721"
       },
       "1:1:1": {
         "phase": "planen",
         "mode": 1,
-        "signature": "578fae9f"
+        "signature": "e5222369"
       },
       "1:1:2": {
         "phase": "planen",
         "mode": 1,
-        "signature": "59fa0f79"
+        "signature": "609db8a2"
       },
       "1:1:3": {
         "phase": "planen",
         "mode": 1,
-        "signature": "ed45c510"
+        "signature": "cfbe90a7"
       },
       "1:1:4": {
         "phase": "planen",
         "mode": 1,
-        "signature": "ec52b732"
+        "signature": "279927fd"
       },
       "2:1:1": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "44116659"
+        "signature": "0bd4c1cf"
       },
       "2:1:2": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "233d4cbf"
+        "signature": "869a2861"
       },
       "2:1:3": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "8b9fc9de"
-      },
-      "2:1:4": {
-        "phase": "entscheiden",
-        "mode": 1,
-        "signature": "c1bb7ef4"
+        "signature": "3432554d"
       },
       "3:1:1": {
         "phase": "durchfuehren",
         "mode": 1,
-        "signature": "2fa80218"
+        "signature": "24d05357"
       },
       "4:1:1": {
         "phase": "bewerten",
         "mode": 1,
-        "signature": "0f7c6e7a"
+        "signature": "04728a4d"
       },
       "5:1:1": {
         "phase": "reflektieren",
         "mode": 1,
-        "signature": "fbb7bdb5"
+        "signature": "b5439a46"
       }
     },
     "frames": {
@@ -79,7 +74,7 @@
         {
           "id": "0:1:1",
           "number": "1",
-          "body": "89bbd55c34b9a37bdb31ba5ba843d6e9a12268e4e0faffcdde332bd3e1418360",
+          "body": "9974e24dd842cc344cc7f47ec15e8ef3b4ba1681a8c8c2f7b095e9b745836b99",
           "minutes": [
             "71"
           ]
@@ -87,7 +82,7 @@
         {
           "id": "0:1:4",
           "number": "2",
-          "body": "f38776c949676284d81c19f166c40f32e36af43737ae37503983dec2d6bfe00e",
+          "body": "06f7df4f2d734c1f62ffbc6f2685e03977e2db5b622258f083bbb627113e88d5",
           "minutes": [
             "45.5"
           ]
@@ -95,7 +90,7 @@
         {
           "id": "0:1:6",
           "number": "3",
-          "body": "5118c8d4125f572f9734dd2f0e5e1b258c8038c57892d9392921be336a20efe7",
+          "body": "c8f5529a421076414af8e0fb05a99d8a9e33aa6986522b6a670053ff63a83e31",
           "minutes": [
             "63.5"
           ]
@@ -105,7 +100,7 @@
         {
           "id": "1:1:1",
           "number": "4",
-          "body": "eee91c83c846a0e948974109b38be4fe967711819bfee0f47dc35d5e6903df4d",
+          "body": "dd1d5df2da31a34b718e68d766e6efc8222b0eb3ed9b4b2a7c8bf9683f6a3aa7",
           "minutes": [
             "23.5"
           ]
@@ -113,7 +108,7 @@
         {
           "id": "1:1:2",
           "number": "5",
-          "body": "391f12c736d2b761ec4317a83d0ad472706a7e565fd9c2d9f02c21e16c6c3346",
+          "body": "f3ecc1802fb14e7e963e4b5c19a61fa1c0aceea90f86c4eca76e5c5cea59c66e",
           "minutes": [
             "27.0"
           ]
@@ -121,7 +116,7 @@
         {
           "id": "1:1:3",
           "number": "6",
-          "body": "5a1320704bd44f214400558fbfc9f3fc47a55c8a61ffec891d41936e608de960",
+          "body": "694b4b880fdde823841eae6726d4ae67a7c6e93cd6614d7487e0a349e558d4a8",
           "minutes": [
             "22.0"
           ]
@@ -129,7 +124,7 @@
         {
           "id": "1:1:4",
           "number": "7",
-          "body": "537ef732ecc8ec62a43725abd69d5c30cd311942defb932abf1cf612acaec47b",
+          "body": "177eefc6402748e2f7ac94e3cd2893c186b60b68c47f281df1c4deb54b825999",
           "minutes": [
             "17.5"
           ]
@@ -139,7 +134,7 @@
         {
           "id": "2:1:1",
           "number": "8",
-          "body": "bce833b3392d4ea8f8fd39a0942c2e8a113439cc29c7ed3c7e3d0758095238a3",
+          "body": "ab99bc4e1f4d671a12fdbf8d1b263297bffaae19854e6907a09097361d83e0e8",
           "minutes": [
             "31.0"
           ]
@@ -147,7 +142,7 @@
         {
           "id": "2:1:2",
           "number": "9",
-          "body": "727717931beb071fc76c0053104ef387772142da5772ccfa26e104e8b1766cfb",
+          "body": "2666d9a0fe9f0b92b2e76499f1650de83bdf886c5fe3804ecc9bc5325d2bbf73",
           "minutes": [
             "14.5"
           ]
@@ -155,25 +150,17 @@
         {
           "id": "2:1:3",
           "number": "10",
-          "body": "68891dc11870553d94512d445698bde7d6dc87e09dea6c3a1cd1ce2145f92f72",
+          "body": "bd40bac954305a8f718097cd17d863aed9d6a256a8a1f92e29eca2e5c1d0e361",
           "minutes": [
-            "26.0"
-          ]
-        },
-        {
-          "id": "2:1:4",
-          "number": "11",
-          "body": "b8ddfb34c7ad29931bc5f7cb7d38366e4df1fbb01d6ab783ffb1880cf97729f0",
-          "minutes": [
-            "18.5"
+            "44.5"
           ]
         }
       ],
       "durchfuehren": [
         {
           "id": "3:1:1",
-          "number": "12",
-          "body": "75d4bddb5d63dd74f1f9b67ed81835ff8759c0d34d17fda7bd15de6c2f472b02",
+          "number": "11",
+          "body": "c2366ed828661925c06a3cdbd44fcf76dd4f234d10f59d91079ae0ed497f1bb1",
           "minutes": [
             "90.0"
           ]
@@ -182,8 +169,8 @@
       "bewerten": [
         {
           "id": "4:1:1",
-          "number": "13",
-          "body": "84a68af9da5893a386c21c42c7cae2fb7e1ef4cc926f141c97fd8c2a576e9bdf",
+          "number": "12",
+          "body": "391f9fec675925acb7b8441bbe97372db3b0faaf8a3148fbf32e464ccace1c23",
           "minutes": [
             "45.0"
           ]
@@ -192,8 +179,8 @@
       "reflektieren": [
         {
           "id": "5:1:1",
-          "number": "14",
-          "body": "1d900ecad3e5da2a8d843fb55f64f407b2282b616238fb491194dbfa8213ca55",
+          "number": "13",
+          "body": "c008e6c8b72854083b8a285e9c94556d83660b6aa76c696ba562937c66e550a9",
           "minutes": [
             "45.0"
           ]
@@ -306,77 +293,67 @@
       "0:1:1": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "375dd919"
+        "signature": "a30a2d97"
       },
       "0:1:3": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "125a0898"
+        "signature": "ed2bb9a8"
       },
       "0:1:5": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "8c74356e"
+        "signature": "c80c073c"
       },
       "0:1:7": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "d85f6a74"
+        "signature": "043d07c2"
       },
       "1:1:1": {
         "phase": "planen",
         "mode": 1,
-        "signature": "20ea2817"
-      },
-      "1:1:2": {
-        "phase": "planen",
-        "mode": 1,
-        "signature": "6119b93f"
-      },
-      "1:1:3": {
-        "phase": "planen",
-        "mode": 1,
-        "signature": "077f2149"
+        "signature": "f53e931b"
       },
       "1:1:4": {
         "phase": "planen",
         "mode": 1,
-        "signature": "4159939f"
+        "signature": "ed550909"
       },
       "2:1:1": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "bfd07582"
+        "signature": "10ae831c"
       },
       "2:1:2": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "b753e807"
+        "signature": "17b85e8d"
       },
       "2:1:3": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "2354e0dd"
+        "signature": "ece9d84f"
       },
       "2:1:4": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "49a99b72"
+        "signature": "7c133f4e"
       },
       "3:1:1": {
         "phase": "durchfuehren",
         "mode": 1,
-        "signature": "c38c953c"
+        "signature": "4ffa04b3"
       },
       "4:1:1": {
         "phase": "bewerten",
         "mode": 1,
-        "signature": "de8e108f"
+        "signature": "fab4d830"
       },
       "5:1:1": {
         "phase": "reflektieren",
         "mode": 1,
-        "signature": "d359c929"
+        "signature": "0a4b3e97"
       }
     },
     "frames": {
@@ -384,7 +361,7 @@
         {
           "id": "0:1:1",
           "number": "1",
-          "body": "97f537d37b291c9d658cd8786471bc9d174fad9ef4ff39eacbba634870d532e6",
+          "body": "5a0de1829ca9b1c5e9c74df4bb5e9ac46a992bc2638c6b30b2b159b3bee3d076",
           "minutes": [
             "33"
           ]
@@ -392,7 +369,7 @@
         {
           "id": "0:1:3",
           "number": "2",
-          "body": "95d2dd902a7aeb25365787c83869ff21a9a2250d9defa8d81740028928d225e8",
+          "body": "9b70aee41fe7d3582437be3537c3a62d7c11d67edbbb24cd4b8029b3facf9b4a",
           "minutes": [
             "33"
           ]
@@ -400,7 +377,7 @@
         {
           "id": "0:1:5",
           "number": "3",
-          "body": "4df257334595b2a06d0f192a44746e42348bb5149db4afa55e362d8e7ccfce50",
+          "body": "6931bf3d215b88a88d62c2d6a6fe6b82b33e45f9567feb6d0b3fd46e90dabecf",
           "minutes": [
             "38"
           ]
@@ -408,7 +385,7 @@
         {
           "id": "0:1:7",
           "number": "4",
-          "body": "25dd3cee0274fd375aacf73872b8139b50d9502dbf9b73fe1afef18957d3034f",
+          "body": "58ef066d8b9cfb65fa87f977090e60c81a1e0889cd4d7b3e1d189f38260c1b53",
           "minutes": [
             "31"
           ]
@@ -418,31 +395,15 @@
         {
           "id": "1:1:1",
           "number": "5",
-          "body": "79b505543cf1f662d294da2ba56d51ea45829a0ea476fd5a99adf11e6dc2e04c",
+          "body": "433cae9df30d2da0e71b3ffbf4379314ddc7e968fb8a26456bceb953e8eab860",
           "minutes": [
-            "21.0"
-          ]
-        },
-        {
-          "id": "1:1:2",
-          "number": "6",
-          "body": "f4ca1eb59f32002869ec3fda07f031ade9094a11db31f5ea2e9dcfdbfce32f57",
-          "minutes": [
-            "16.0"
-          ]
-        },
-        {
-          "id": "1:1:3",
-          "number": "7",
-          "body": "3b22fbcd43a08bce55c653b9e96806387082412e158f0a39aed87a3532a58c91",
-          "minutes": [
-            "14.0"
+            "51"
           ]
         },
         {
           "id": "1:1:4",
-          "number": "8",
-          "body": "47d499843ae145c68ef16f3a71ac779ee785693a66be3896c1eea6afaf883726",
+          "number": "6",
+          "body": "f89029ffceec17cfbcf218784c05c7839ddf8e00ef3e24a73fb217a0537bd68e",
           "minutes": [
             "16.5"
           ]
@@ -451,32 +412,32 @@
       "entscheiden": [
         {
           "id": "2:1:1",
-          "number": "9",
-          "body": "70f4a1bd007e0f16e4fde0641b59e8c49a96491917f557a0d7c5c599de8dff61",
+          "number": "7",
+          "body": "7bc0fd2eb40e31010dca0cd9ea83047651608c1e608a56589f4122bc6f9b1c73",
           "minutes": [
             "7.5"
           ]
         },
         {
           "id": "2:1:2",
-          "number": "10",
-          "body": "bb7cbbe478f885a264bddaff3ee6b7aab1bda0494570db1085e9a712fd2ead7b",
+          "number": "8",
+          "body": "156abfb7c925eaf467c4925b7633d49156ae65e8cc3a36ebb8053fb04dc7704b",
           "minutes": [
             "16.0"
           ]
         },
         {
           "id": "2:1:3",
-          "number": "11",
-          "body": "d263588e770650aa4560c5c8b697b8491d7420ee5df6c08f09b51d1385cd9728",
+          "number": "9",
+          "body": "18e83e62b72c20cab5710dac9920dd358ab2a49a76a545f1f5f55143b6c94dbb",
           "minutes": [
             "9.0"
           ]
         },
         {
           "id": "2:1:4",
-          "number": "12",
-          "body": "8d4d4b25bb925948f92ad94328a7ff6accab2c5fc46416eed5ca27062fcce4a1",
+          "number": "10",
+          "body": "bc7a3543b1210bd2214c8b6b7e9b024bd5e051c40c3f96a867b75b134709aec9",
           "minutes": [
             "12.5"
           ]
@@ -485,8 +446,8 @@
       "durchfuehren": [
         {
           "id": "3:1:1",
-          "number": "13",
-          "body": "e48ae5c3cbeef6b4eaca331854907ec7052b5cd9b62e0910ba6ef4ed0b06acaf",
+          "number": "11",
+          "body": "a5b72506cf98295d74a82c4f0497fe271aa18082726f0a25eeebacb368a02451",
           "minutes": [
             "67.5"
           ]
@@ -495,8 +456,8 @@
       "bewerten": [
         {
           "id": "4:1:1",
-          "number": "14",
-          "body": "6f0150a75f627e1aad8bcbe85873a8d0d913b50e6afa476c6c7e2d6ea5e5036e",
+          "number": "12",
+          "body": "f13a2e381d1a0e59efb72f8f9095d6c845818a1d1f4567c75a877cc64768cb44",
           "minutes": [
             "22.5"
           ]
@@ -505,8 +466,8 @@
       "reflektieren": [
         {
           "id": "5:1:1",
-          "number": "15",
-          "body": "0a7a235e7839f5fcec61558cba72c9b6ca6adbdc0dbea2074af58e6303e70379",
+          "number": "13",
+          "body": "46276ef66fd894a50591895c14127c865394e227aa8f9f2ccd13fd63cece529f",
           "minutes": [
             "22.5"
           ]
@@ -619,72 +580,67 @@
       "0:1:1": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "fc08cb4d"
+        "signature": "b234aa59"
       },
       "0:1:3": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "a0e0c216"
+        "signature": "e2386cdf"
       },
       "0:1:6": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "941ca6c3"
+        "signature": "2c2e1218"
       },
       "0:1:8": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "1330ab47"
+        "signature": "1d8e7e9c"
       },
       "1:1:1": {
         "phase": "planen",
         "mode": 1,
-        "signature": "50899217"
+        "signature": "dc3449e6"
       },
       "1:1:2": {
         "phase": "planen",
         "mode": 1,
-        "signature": "92f89937"
+        "signature": "01792be7"
       },
       "1:1:3": {
         "phase": "planen",
         "mode": 1,
-        "signature": "0f673ab1"
-      },
-      "1:1:4": {
-        "phase": "planen",
-        "mode": 1,
-        "signature": "a63ab9bb"
+        "signature": "cbf09edb"
       },
       "2:1:1": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "f669e83d"
+        "signature": "75641026"
       },
       "2:1:3": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "19c7d405"
+        "signature": "e7687232"
       },
       "2:1:4": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "1be85e0d"
+        "signature": "b9d0d578"
       },
       "3:1:1": {
         "phase": "durchfuehren",
         "mode": 1,
-        "signature": "2545ae4d"
+        "signature": "9c1a0259"
       },
       "4:1:1": {
         "phase": "bewerten",
         "mode": 1,
-        "signature": "0053ca2f"
+        "signature": "5202db4d"
       },
       "5:1:1": {
         "phase": "reflektieren",
         "mode": 1,
-        "signature": "8e530da4"
+        "signature": "7d9ae287"
       }
     },
     "frames": {
@@ -692,7 +648,7 @@
         {
           "id": "0:1:1",
           "number": "1",
-          "body": "1300a44e55417f8f8e2daa9ecd97af65d85103ca72787c77656bc5d101dd013b",
+          "body": "646ca8100a8ba1999178e7f1f3c7ea1a26b0694290c3b085824a6e389a849031",
           "minutes": [
             "53.5"
           ]
@@ -700,7 +656,7 @@
         {
           "id": "0:1:3",
           "number": "2",
-          "body": "7073188c8ff727ccc46dee3c4d3f26a459faac5fcc8d205a346952a79d92e82d",
+          "body": "9ea1bcfc6391a67a300a5d0b3868f5d2b5465b34131552c2620c7257a34b9f17",
           "minutes": [
             "92"
           ]
@@ -708,7 +664,7 @@
         {
           "id": "0:1:6",
           "number": "3",
-          "body": "ccbb9b219930d3bd2d5de76cba02106b05495499a0ebc7234f677f93ee0ceec1",
+          "body": "b13706e425e5cefe9c4f141e2e33f466b082bf7528dbd96d1a9c8e10e6d6456c",
           "minutes": [
             "66"
           ]
@@ -716,7 +672,7 @@
         {
           "id": "0:1:8",
           "number": "4",
-          "body": "6036cbd34c084c0b94cf649fec0b7bfd09a1ebec53b8841629bb69dc043c8002",
+          "body": "6430b91c665da7495d0d22be866c42f5b481a9434ce46327d896ca665049e4da",
           "minutes": [
             "58.5"
           ]
@@ -726,7 +682,7 @@
         {
           "id": "1:1:1",
           "number": "5",
-          "body": "a4afc495a3293b28b853876c85bb634538832232919a0643ab519a141b8a0d8a",
+          "body": "82c51d4bb765ec6be8c6c60fa435dfc7fbe22e7101121be54686f12de789e7c1",
           "minutes": [
             "35.0"
           ]
@@ -734,7 +690,7 @@
         {
           "id": "1:1:2",
           "number": "6",
-          "body": "f19b51eed1d81753238c6a96dfa87fa1fd95a73232cf12ae06c337738d0a4b59",
+          "body": "1663a720ae8c786769252ad118f7a159be556b3cc4d3b9ba6aef38246b5254a0",
           "minutes": [
             "39.5"
           ]
@@ -742,41 +698,33 @@
         {
           "id": "1:1:3",
           "number": "7",
-          "body": "80133dd31fce3d21a0956e37606b711529a776cc34fa5b9c72932725aa72ab8a",
+          "body": "884389f95060577f812e04faa94460ab2cf9b4a6dd482c0ea2d0dada3a2a98cc",
           "minutes": [
-            "33.5"
-          ]
-        },
-        {
-          "id": "1:1:4",
-          "number": "8",
-          "body": "795918cd43ac224c3b3dda858369f62c45cebb11ac9c21ca66c09e442b19c46b",
-          "minutes": [
-            "27.0"
+            "60.5"
           ]
         }
       ],
       "entscheiden": [
         {
           "id": "2:1:1",
-          "number": "9",
-          "body": "d0fe924c5e3838eff2f17020e909af193ada0899038c98cfa72d9e2a22af3744",
+          "number": "8",
+          "body": "506f90971033b6b4f6c16e2986b6282aef14b1a1ca82be3187d39355134a4edb",
           "minutes": [
             "44.5"
           ]
         },
         {
           "id": "2:1:3",
-          "number": "10",
-          "body": "7c14724cf112a190685b9d4528e687d6dee919b3375aca7be31688c644bc9f9a",
+          "number": "9",
+          "body": "a884c63eb12b1514a273b206eebad8acfdd5c7d8572225f042202703fa57288d",
           "minutes": [
             "29.5"
           ]
         },
         {
           "id": "2:1:4",
-          "number": "11",
-          "body": "e0e30236a0d3497e5b06f346be8114486c4ca8e62cc253dc6b1ba668202dcbfe",
+          "number": "10",
+          "body": "9722c6bde9252f5f7f9ffcbc71a0752c4cadaa17588ead924b010ccfb39693bd",
           "minutes": [
             "61"
           ]
@@ -785,8 +733,8 @@
       "durchfuehren": [
         {
           "id": "3:1:1",
-          "number": "12",
-          "body": "3437a0a2af0dcee40e6aebece65ba0e210d23fc1e557c23347a754b96675c77b",
+          "number": "11",
+          "body": "435eb6f6ec5de738eda8b4e75bd558c63eab600153c45d30702da20fbf0996e7",
           "minutes": [
             "180.0"
           ]
@@ -795,8 +743,8 @@
       "bewerten": [
         {
           "id": "4:1:1",
-          "number": "13",
-          "body": "b5904831ea57dac69fa04cc52317f060b58065a162446914d68ecefa2895a337",
+          "number": "12",
+          "body": "e5207a53c1d89d898dec1faece8d6eeb726768754aee24af8c5f3ade17db4953",
           "minutes": [
             "45.0"
           ]
@@ -805,8 +753,8 @@
       "reflektieren": [
         {
           "id": "5:1:1",
-          "number": "14",
-          "body": "94aec91a6f37d5b4baf414f2f7be01d6cb0a5d4e6a3dccb8ff9943cf1bec7a2e",
+          "number": "13",
+          "body": "2f94a26b9dc886bb8b6e774bb02b2fe63a43d4a0896a947364e9b8a8002067b1",
           "minutes": [
             "45.0"
           ]
@@ -919,47 +867,47 @@
       "0:1:1": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "1eb859f9"
+        "signature": "367a547f"
       },
       "0:1:2": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "fff8648b"
+        "signature": "21d308a4"
       },
       "1:1:1": {
         "phase": "planen",
         "mode": 1,
-        "signature": "a82427ec"
+        "signature": "b24c7ef8"
       },
       "1:1:2": {
         "phase": "planen",
         "mode": 1,
-        "signature": "cbbeb348"
+        "signature": "5d66de4d"
       },
       "2:1:1": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "08da2962"
+        "signature": "14a64f39"
       },
       "2:1:2": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "0486745e"
+        "signature": "465552c2"
       },
       "3:1:1": {
         "phase": "durchfuehren",
         "mode": 1,
-        "signature": "e624e92d"
+        "signature": "d8af5431"
       },
       "4:1:1": {
         "phase": "bewerten",
         "mode": 1,
-        "signature": "df22daba"
+        "signature": "956707bc"
       },
       "5:1:1": {
         "phase": "reflektieren",
         "mode": 1,
-        "signature": "adc7959b"
+        "signature": "ea9b4d1b"
       }
     },
     "frames": {
@@ -967,7 +915,7 @@
         {
           "id": "0:1:1",
           "number": "1",
-          "body": "57bf1422c61b78147684b54bfda992008eb6b05816fba8868df140ad942cbc9f",
+          "body": "23788d69f4b8e15a4409a2687dd52ac0bb326241c3125d2c7b6e5d21738a1baa",
           "minutes": [
             "22.5"
           ]
@@ -975,7 +923,7 @@
         {
           "id": "0:1:2",
           "number": "2",
-          "body": "abb452100b855588fe1e2b7e40be3b9248801986c2944aa0e86f2035cd34ed4c",
+          "body": "7d979604074600ad828185f4401386b1f486c70f63588248265db6bdbd7347b0",
           "minutes": [
             "22.5"
           ]
@@ -985,7 +933,7 @@
         {
           "id": "1:1:1",
           "number": "3",
-          "body": "2d479539921d2806a11fb4863d15941e6cc40637b188fbce0e1511562e0ee297",
+          "body": "5445b628fd1417d7bb107a8c8239f6c887c7e839e1511400c3d094d2a72f1c87",
           "minutes": [
             "22.5"
           ]
@@ -993,7 +941,7 @@
         {
           "id": "1:1:2",
           "number": "4",
-          "body": "c90c0e7dad5d649b28a517d4d81dc4144de008d0178c65a02aa5a469d626d3cd",
+          "body": "6c8340458f7c2a776fd463c97a62d28f92ca5ce27ccfcafd8e53bd56af5e8cc3",
           "minutes": [
             "22.5"
           ]
@@ -1003,7 +951,7 @@
         {
           "id": "2:1:1",
           "number": "5",
-          "body": "f8d4e056f4b453d797d785b578bcf5131ebb5cb5b3e20dfa034a827ea616c578",
+          "body": "f539768e876a8696e56491d64cc2b6407a2985ccdb81aac94be5d40172fa7e71",
           "minutes": [
             "22.5"
           ]
@@ -1011,7 +959,7 @@
         {
           "id": "2:1:2",
           "number": "6",
-          "body": "907ad6e60fee0a7ff206271e5693b1fb01ab83c1c8c6308190dafa8af3819386",
+          "body": "e5dd185b6a105ff855c7893a7f591eff6eed29bfca674d9b764986f232541437",
           "minutes": [
             "22.5"
           ]
@@ -1021,7 +969,7 @@
         {
           "id": "3:1:1",
           "number": "7",
-          "body": "80cda059447fe212e0edf96b23267ae37c4b38de2662312e85997c247d99e377",
+          "body": "b4b4aca9b6eda32427c8e28eaaa084acf6bc5bfeab950d90c6e1a0d7cc346c86",
           "minutes": [
             "90.0"
           ]
@@ -1031,7 +979,7 @@
         {
           "id": "4:1:1",
           "number": "8",
-          "body": "b2d471c31491a080e64a8105db3a062f1327234dafc307c2f19a70b2a1d14a1e",
+          "body": "b065fb85c3faa1c9ce0fa793c9f2061f62e4062e5efff0aa24ead35f7dd025c2",
           "minutes": [
             "22.5"
           ]
@@ -1041,7 +989,7 @@
         {
           "id": "5:1:1",
           "number": "9",
-          "body": "d743729ab8f5630183c6ea0361c676a7615aff29a4a9e1d919dcc81ae516e5cc",
+          "body": "da8de5deface10094d2f9331308a5622cdd153f41147004ac682e35a5e001dec",
           "minutes": [
             "22.5"
           ]
@@ -1154,67 +1102,62 @@
       "0:1:1": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "06769686"
+        "signature": "79266b73"
       },
       "0:1:4": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "4238a896"
+        "signature": "b8f6aceb"
       },
       "0:1:6": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "4e78f370"
+        "signature": "94a9c7ca"
       },
       "0:1:8": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "93ab317e"
+        "signature": "337717fd"
       },
       "1:1:1": {
         "phase": "planen",
         "mode": 1,
-        "signature": "258bff52"
+        "signature": "02f910df"
       },
       "1:1:2": {
         "phase": "planen",
         "mode": 1,
-        "signature": "ffb0b233"
-      },
-      "1:1:3": {
-        "phase": "planen",
-        "mode": 1,
-        "signature": "39648723"
+        "signature": "e6dc8eb4"
       },
       "1:1:4": {
         "phase": "planen",
         "mode": 1,
-        "signature": "5b8e29e4"
+        "signature": "870411cf"
       },
       "2:1:1": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "ee90ba38"
+        "signature": "c5845006"
       },
       "2:1:4": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "4fb1afb0"
+        "signature": "26398c57"
       },
       "3:1:1": {
         "phase": "durchfuehren",
         "mode": 1,
-        "signature": "428ccfb0"
+        "signature": "6e462b07"
       },
       "4:1:1": {
         "phase": "bewerten",
         "mode": 1,
-        "signature": "8aa51d57"
+        "signature": "9dcbd743"
       },
       "5:1:1": {
         "phase": "reflektieren",
         "mode": 1,
-        "signature": "c1805f2a"
+        "signature": "369d1e1d"
       }
     },
     "frames": {
@@ -1222,7 +1165,7 @@
         {
           "id": "0:1:1",
           "number": "1",
-          "body": "c5999965e9faae1a9ee3e918c4749d6f6c5d59903408a4b006c80d139c9f7f08",
+          "body": "3ea99d24016fb0e8dbd40f1e8287b7d99355c5580d65587a6e9542b260032aea",
           "minutes": [
             "66.5"
           ]
@@ -1230,7 +1173,7 @@
         {
           "id": "0:1:4",
           "number": "2",
-          "body": "92818a976609c3a3eae19206508878df17e89a4ce5ce28b33986f3b1c4daed32",
+          "body": "211caf38e0bb00de5741b57588c9bda29228146f0153d2e84e1cf893e23835b0",
           "minutes": [
             "52.5"
           ]
@@ -1238,7 +1181,7 @@
         {
           "id": "0:1:6",
           "number": "3",
-          "body": "295efa4d31371ddb240779cfb469b4046a2776b9bd84d7d7b2912be777d89b1c",
+          "body": "89bc8ed5510b43783805e57ae357375086c4d39c0a5bd2bdf8f0a27d759840ec",
           "minutes": [
             "59"
           ]
@@ -1246,7 +1189,7 @@
         {
           "id": "0:1:8",
           "number": "4",
-          "body": "47d08c44f31d51e102b5875173bf439775dba3af473c0caa066a5e8e6bc36d27",
+          "body": "0955cc3da231a6e84e2aed0530ede582e189469871ed5eef75f1db92e75b2c25",
           "minutes": [
             "47"
           ]
@@ -1256,7 +1199,7 @@
         {
           "id": "1:1:1",
           "number": "5",
-          "body": "16688ae39340da3b67fd2c1077de9853303cd666940557d30983b77b67dd0a95",
+          "body": "89a508edcb313af6a26e9b0b2b5b4a57475608de2062434e97bb280536c3c4d4",
           "minutes": [
             "24.0"
           ]
@@ -1264,23 +1207,15 @@
         {
           "id": "1:1:2",
           "number": "6",
-          "body": "c7cfad1ec59f26904c538daf833d9f2d13e1cb4c41eb09c7b5b13818ebe61428",
+          "body": "e1e32e40229490dad6ed11db2e52126d396ac3055cae8cbdde7e701f4c84eecb",
           "minutes": [
-            "21.0"
-          ]
-        },
-        {
-          "id": "1:1:3",
-          "number": "7",
-          "body": "efc793fd8d82c7d519a29122c51704a8f50689e8b405cdf55fa212b818e2dd6f",
-          "minutes": [
-            "23.0"
+            "44"
           ]
         },
         {
           "id": "1:1:4",
-          "number": "8",
-          "body": "b8a561f0d66a96146f6c91610f193430bb1076ca79fd308ea84c01dc554d661c",
+          "number": "7",
+          "body": "c72d12927db846a2468ded67690cce6a0782875576ede9f3bb79919a2c618952",
           "minutes": [
             "22.0"
           ]
@@ -1289,16 +1224,16 @@
       "entscheiden": [
         {
           "id": "2:1:1",
-          "number": "9",
-          "body": "db87dbe31d68a59319f69e43fea49a395e1e266e30cd1dd82dcf5a77d4794932",
+          "number": "8",
+          "body": "52a2f488359c697a3448bab849ff4b19890c2066edeacfd6ee41700b6fd8c536",
           "minutes": [
             "51"
           ]
         },
         {
           "id": "2:1:4",
-          "number": "10",
-          "body": "df8983b1f6a51e873b154c03ee4ddc6935a88ba744d04336d45d67fda5e0c200",
+          "number": "9",
+          "body": "aa08061516357f739174c3cf5c60f2bfc2dce1ed24f647831ec62e4c1fc8fe23",
           "minutes": [
             "39"
           ]
@@ -1307,8 +1242,8 @@
       "durchfuehren": [
         {
           "id": "3:1:1",
-          "number": "11",
-          "body": "d287cf82010a31d1c0d56caa58c77a509871af9b5381769cf6591eef13fc336e",
+          "number": "10",
+          "body": "a767bed20896ee7bb4b97305fbb298367b136aa20b5adbdb49d6405f439dd1e0",
           "minutes": [
             "135.0"
           ]
@@ -1317,8 +1252,8 @@
       "bewerten": [
         {
           "id": "4:1:1",
-          "number": "12",
-          "body": "f701079639bf5d7e500b80919b3ed8c97b6215d2d2e5100f538ff6b072d9868b",
+          "number": "11",
+          "body": "b0cb0f9691d45df2fd7d36b888b864ce5bb3a4b2e278a7858f871ea9b5e162f1",
           "minutes": [
             "45.0"
           ]
@@ -1327,8 +1262,8 @@
       "reflektieren": [
         {
           "id": "5:1:1",
-          "number": "13",
-          "body": "a84a8f971beb3e9fd712c001f4d005d1e7169a71b854e7e0da43c2134713730e",
+          "number": "12",
+          "body": "dd9623f8e7aa935dfc1313df3794b0834b56dec70dd26c2b9013495738b1616b",
           "minutes": [
             "45.0"
           ]
@@ -1441,67 +1376,67 @@
       "0:1:1": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "8fa56872"
+        "signature": "7a43f192"
       },
       "0:1:6": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "82c71f63"
+        "signature": "f8f21e0f"
       },
       "0:1:7": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "736dfef0"
+        "signature": "716aa0f4"
       },
       "0:1:10": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "f05e2f8c"
+        "signature": "54fab003"
       },
       "1:1:1": {
         "phase": "planen",
         "mode": 1,
-        "signature": "1db67fd7"
+        "signature": "052829ee"
       },
       "1:1:3": {
         "phase": "planen",
         "mode": 1,
-        "signature": "0c1cfcce"
+        "signature": "82f4a0b9"
       },
       "1:1:5": {
         "phase": "planen",
         "mode": 1,
-        "signature": "95c62c06"
+        "signature": "a2a5d1e3"
       },
       "2:1:1": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "0b93bb7b"
+        "signature": "7643431d"
       },
       "2:1:3": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "0a7cfab1"
+        "signature": "49ac675c"
       },
       "2:1:4": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "74f67d42"
+        "signature": "9f18bd91"
       },
       "3:1:1": {
         "phase": "durchfuehren",
         "mode": 1,
-        "signature": "e5f25c8f"
+        "signature": "2b0c34ba"
       },
       "4:1:1": {
         "phase": "bewerten",
         "mode": 1,
-        "signature": "253ca116"
+        "signature": "416c61d3"
       },
       "5:1:1": {
         "phase": "reflektieren",
         "mode": 1,
-        "signature": "c57f11fb"
+        "signature": "aab077d3"
       }
     },
     "frames": {
@@ -1509,7 +1444,7 @@
         {
           "id": "0:1:1",
           "number": "1",
-          "body": "afeefcbea11104ff5aeb45e8c65c3f6ef7103196a06f314a4786bcd2c34f6822",
+          "body": "56d8bc9ada3bf942ab1a26102fc0d10f5dd81aac25ecbc244c3b984b0a025ee4",
           "minutes": [
             "87.5"
           ]
@@ -1517,7 +1452,7 @@
         {
           "id": "0:1:6",
           "number": "2",
-          "body": "b9e19d90140b86f7d0f48aa86f18400a47a47bf157fd44e1ed70adeb0825f6f3",
+          "body": "f84dc71c7b24215145d533a65c05744bcc12c102e454308f94c1ee56bf654391",
           "minutes": [
             "20.5"
           ]
@@ -1525,7 +1460,7 @@
         {
           "id": "0:1:7",
           "number": "3",
-          "body": "a00ffbb24bba250a6582fc286149196df8ddafa9d949f459321910dda13c19e9",
+          "body": "0ebf4ca35a15cd95a5be9d9229105e0fb70dfefefbd98fb77f11b04f42a9007a",
           "minutes": [
             "60"
           ]
@@ -1533,7 +1468,7 @@
         {
           "id": "0:1:10",
           "number": "4",
-          "body": "80a2f4370b5d31e4dc18c623a8f9b5f77c595ae054151e233e763577b78c24cd",
+          "body": "e40cdaff4cd626efca59c14efd050e0110c324599f64d8ffd49434fec565d98e",
           "minutes": [
             "57"
           ]
@@ -1543,7 +1478,7 @@
         {
           "id": "1:1:1",
           "number": "5",
-          "body": "cbb4782f25375dc370e27834c8017b9e11f16590b0102ec489a5b9f2845f24ec",
+          "body": "e1e688e57c949358499dde1fd4d7f64bb88564210312ae53e5096cdfe5824ea5",
           "minutes": [
             "55"
           ]
@@ -1551,7 +1486,7 @@
         {
           "id": "1:1:3",
           "number": "6",
-          "body": "e7797aa4d43bfbe070c194d394de5eba3f6be9e7444447810193643ccc58f4ed",
+          "body": "9fdfed1618bac2aa38b24bc00c918466d8a5df480cefead70c81a905d086ae0f",
           "minutes": [
             "51"
           ]
@@ -1559,7 +1494,7 @@
         {
           "id": "1:1:5",
           "number": "7",
-          "body": "9e98094423500ba2222a595ea1bb46edc7cb2b1dd01d709e704f9009f44ba8af",
+          "body": "915635672410985c48b6c6c54c13c6dc598ff08d56d6885b8a3bf2ef837ea196",
           "minutes": [
             "29.0"
           ]
@@ -1569,7 +1504,7 @@
         {
           "id": "2:1:1",
           "number": "8",
-          "body": "9a6f282fd51d2e2237dee3698c9a599b19c617f1e5c6092449d5394ca208f352",
+          "body": "24b136eea30c0c7a94a98cee60915ab89947dfe3f8fd00e3ce70a83736e2b774",
           "minutes": [
             "33.5"
           ]
@@ -1577,7 +1512,7 @@
         {
           "id": "2:1:3",
           "number": "9",
-          "body": "4ec1aab14893c489a44154b8b6e6f16535118d8d5256fd2b2442cd51ae81175f",
+          "body": "1bd08d3f4ef1cb5a51694698554ff8247673fbf3933ea1036446575c27cb5dbc",
           "minutes": [
             "35.5"
           ]
@@ -1585,7 +1520,7 @@
         {
           "id": "2:1:4",
           "number": "10",
-          "body": "05cfef2684e8185e96e2b3e879594ee55683b6dcf35639cf2796505c916f2cd1",
+          "body": "e9280cbbea00ee2c6b7a73c9540b80c6607044d9b085027acada1d31821d27be",
           "minutes": [
             "21.0"
           ]
@@ -1595,7 +1530,7 @@
         {
           "id": "3:1:1",
           "number": "11",
-          "body": "2a67040ac3167c763d7e6ca4ac0185630f5e7f09416416501629d76acfb9e883",
+          "body": "84cbbde09274789e68cf49611779f1ac6c981e84097279afcc8e9d454bafafe9",
           "minutes": [
             "135.0"
           ]
@@ -1605,7 +1540,7 @@
         {
           "id": "4:1:1",
           "number": "12",
-          "body": "873d7d760b0094ab94dc21acc6c0fe0bd0095b4001f876ca475529d9cdbd1e3e",
+          "body": "4f01e86e071640a7006881f67ff619bf104b7e739bfe86dad9d942ea6fb72add",
           "minutes": [
             "90.0"
           ]
@@ -1615,7 +1550,7 @@
         {
           "id": "5:1:1",
           "number": "13",
-          "body": "c63f021fb55c81624b1fc34aa7af7d7b5441fcdef274af3d67c52fb4409a79ab",
+          "body": "508370ca74d6a9c1f901678ecddf43142412a2fa32eeb58ed6233ecbe028a216",
           "minutes": [
             "45.0"
           ]
@@ -2049,67 +1984,52 @@
       "0:1:1": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "bc1ae44a"
+        "signature": "e0d7287b"
       },
       "0:1:2": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "99b78eaf"
+        "signature": "02a10531"
       },
       "0:1:3": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "5e3727d6"
+        "signature": "66e77d2a"
       },
       "1:1:1": {
         "phase": "planen",
         "mode": 1,
-        "signature": "799f031d"
+        "signature": "a01efd0a"
       },
       "2:1:1": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "1146b259"
+        "signature": "9e51cdb7"
       },
       "2:1:2": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "f224b51a"
-      },
-      "2:1:3": {
-        "phase": "entscheiden",
-        "mode": 1,
-        "signature": "13779d75"
+        "signature": "af485d0e"
       },
       "3:1:1": {
         "phase": "durchfuehren",
         "mode": 1,
-        "signature": "e83440f5"
-      },
-      "3:1:2": {
-        "phase": "durchfuehren",
-        "mode": 1,
-        "signature": "845108dc"
+        "signature": "d2cd5140"
       },
       "4:1:1": {
         "phase": "bewerten",
         "mode": 1,
-        "signature": "2890cb23"
-      },
-      "4:1:2": {
-        "phase": "bewerten",
-        "mode": 1,
-        "signature": "ffd2fd9a"
+        "signature": "4dd1dd51"
       },
       "5:1:1": {
         "phase": "reflektieren",
         "mode": 1,
-        "signature": "a06f1822"
+        "signature": "ce75aeb2"
       },
       "5:1:2": {
         "phase": "reflektieren",
         "mode": 1,
-        "signature": "0be32fc0"
+        "signature": "a0435361"
       }
     },
     "frames": {
@@ -2117,7 +2037,7 @@
         {
           "id": "0:1:1",
           "number": "1",
-          "body": "faa85dadda9a78fc6c96511eda0c7ce60782d1a30b83a87665a52562e31242f2",
+          "body": "f28b204b52f89299275e5eab4681e637796b2289a415fda738419997af459c5c",
           "minutes": [
             "25"
           ]
@@ -2125,7 +2045,7 @@
         {
           "id": "0:1:2",
           "number": "2",
-          "body": "c1090b6b6fbd0bb30f1eba0d2f5ce2e0150a9be758d7dbc7715ba3539b2bd064",
+          "body": "8af1b62bce92d4b431fb628a3e7354855f1aa43cd897f3026206f783f4042c27",
           "minutes": [
             "20"
           ]
@@ -2133,7 +2053,7 @@
         {
           "id": "0:1:3",
           "number": "3",
-          "body": "9b5272cde34e919eb8a76640c739f1398d618fd4c3a7e7615d7707145f69c477",
+          "body": "9cab91256ec2a6a10618671267289723f4ff19ecf23c0e7c98bd6e8faae7caca",
           "minutes": [
             "15"
           ]
@@ -2143,7 +2063,7 @@
         {
           "id": "1:1:1",
           "number": "4",
-          "body": "40f9cb0162baa8ff366b4488f9808b229f6d37a7b005fb4f414d5c306bef9087",
+          "body": "b3a11bb7591eb14980d34a88ed2cbaac6b0027a25b3c77ed495f9c7d9966563c",
           "minutes": [
             "25"
           ]
@@ -2153,7 +2073,7 @@
         {
           "id": "2:1:1",
           "number": "5",
-          "body": "6dc41800378fdc052cc0674ceff06c861d07b272b83473b965a057fae2e1bdb7",
+          "body": "bf31d70a0ecc8d61a6b2c9ae09c8dc151d4ecbfda30843f98a30590ada3354fa",
           "minutes": [
             "30"
           ]
@@ -2161,69 +2081,45 @@
         {
           "id": "2:1:2",
           "number": "6",
-          "body": "e30d19836ba0c74c2b0aa6fdb68fd52a0f56e891eda0489ffe34a07834bbd4dc",
+          "body": "b9c85e2cdb2a1a929cff36d9ca3bf726c88802c5d472a715b5f711bad92eb420",
           "minutes": [
-            "20"
-          ]
-        },
-        {
-          "id": "2:1:3",
-          "number": "7",
-          "body": "2d9821c9cfc9b370a3ab50b04f57cf2d426f5982f33456f317a2387fb1874b87",
-          "minutes": [
-            "10"
+            "30"
           ]
         }
       ],
       "durchfuehren": [
         {
           "id": "3:1:1",
-          "number": "8",
-          "body": "1a9be794649f3653b69746f71c7fae3f665bdfb6e7872978b0d9468cedfe7a2c",
+          "number": "7",
+          "body": "413600054b87b2b12a3a8008246a8845e8da9dd30b8fed2893acd57364f9dcf6",
           "minutes": [
-            "40"
-          ]
-        },
-        {
-          "id": "3:1:2",
-          "number": "9",
-          "body": "210a1c36bc9d9614c19e5318d05a4557b664a4f4a390de057faf13b75b5c7307",
-          "minutes": [
-            "20"
+            "60"
           ]
         }
       ],
       "bewerten": [
         {
           "id": "4:1:1",
-          "number": "10",
-          "body": "4bf048f5da88aedc1c4b40cfaeca8855ef4f4f2ee8aa15fe594fd3cfdf792c65",
+          "number": "8",
+          "body": "c74b598143a8878b7a62b63768ae489ccdf435bd5388f5393b24bb92d57f936b",
           "minutes": [
-            "15"
-          ]
-        },
-        {
-          "id": "4:1:2",
-          "number": "11",
-          "body": "e000360c206ef7ee2a9354b31b903ce64eec29940f01ac2de66379930d410f94",
-          "minutes": [
-            "15"
+            "30"
           ]
         }
       ],
       "reflektieren": [
         {
           "id": "5:1:1",
-          "number": "12",
-          "body": "aab3227984ea8d8834ef8533eda19d243883bcea16d027996b17acfaf03572c6",
+          "number": "9",
+          "body": "89a972563784cca5636a2e3ac1d94294ab3c9dbb3b3368104608300a258b4ec8",
           "minutes": [
             "5"
           ]
         },
         {
           "id": "5:1:2",
-          "number": "13",
-          "body": "b771567f3bb3f702501ba5e80006b3d577d1a815843533c9a6eb6444bdd1d238",
+          "number": "10",
+          "body": "280f289992976ebcc14cc0f4cc35ba0e06c2efe4c60a0a7811724fb92bc00f17",
           "minutes": [
             "5"
           ]
@@ -2307,77 +2203,62 @@
       "0:1:1": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "9e2e702a"
+        "signature": "26e0b5c8"
       },
       "0:1:4": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "5a2a1ea6"
+        "signature": "05f70462"
       },
       "0:1:6": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "5769c296"
+        "signature": "90c25a8c"
       },
       "1:1:1": {
         "phase": "planen",
         "mode": 1,
-        "signature": "bfc38b8b"
+        "signature": "37b391ee"
       },
       "1:1:2": {
         "phase": "planen",
         "mode": 1,
-        "signature": "d6938ee8"
-      },
-      "1:1:3": {
-        "phase": "planen",
-        "mode": 1,
-        "signature": "b812f862"
+        "signature": "20301365"
       },
       "2:1:1": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "2de37db5"
+        "signature": "b4573586"
       },
       "2:1:2": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "6cbb8e6d"
+        "signature": "3003ca41"
       },
       "2:1:4": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "8bc02cc7"
+        "signature": "9e4b7189"
       },
       "3:1:1": {
         "phase": "durchfuehren",
         "mode": 1,
-        "signature": "19d25e8b"
-      },
-      "3:1:2": {
-        "phase": "durchfuehren",
-        "mode": 1,
-        "signature": "44a55cee"
+        "signature": "bfaf680a"
       },
       "4:1:1": {
         "phase": "bewerten",
         "mode": 1,
-        "signature": "6ce85943"
-      },
-      "4:1:2": {
-        "phase": "bewerten",
-        "mode": 1,
-        "signature": "02e788e4"
+        "signature": "2312de6b"
       },
       "5:1:1": {
         "phase": "reflektieren",
         "mode": 1,
-        "signature": "89eb2f66"
+        "signature": "7690b908"
       },
       "5:1:2": {
         "phase": "reflektieren",
         "mode": 1,
-        "signature": "33cac931"
+        "signature": "9bbc473d"
       }
     },
     "frames": {
@@ -2385,7 +2266,7 @@
         {
           "id": "0:1:1",
           "number": "1",
-          "body": "02802f124354a75b8fcd856e2507a97cd4753e91dbe7d4f7d7ab9ad8662cb171",
+          "body": "517f7afd01139f1475be94e8710661c139fe3bd50ccf534b83ef61c5abf89d8d",
           "minutes": [
             "65"
           ]
@@ -2393,7 +2274,7 @@
         {
           "id": "0:1:4",
           "number": "2",
-          "body": "35078007277ed8d65e598c967d4adf0c991279c5756521fe9188b993dce44bc8",
+          "body": "7867fc3be52974302f484af2ba93e0095daf8f62f76979c3a2c8b865db7e8a33",
           "minutes": [
             "25"
           ]
@@ -2401,7 +2282,7 @@
         {
           "id": "0:1:6",
           "number": "3",
-          "body": "74b92d2c7e00174bfa1cf40f475dbb0b88fd239d81eaa472b1d1b2e84c762c9d",
+          "body": "e10c4997af3df3ff5b1a0b6b19c5c71e486badc393a0c576958c2983ab3df6eb",
           "minutes": [
             "15"
           ]
@@ -2411,7 +2292,7 @@
         {
           "id": "1:1:1",
           "number": "4",
-          "body": "e85eba2440ba94830f6de45f7236e2670f56268d692e6f71b7fa2604520ee976",
+          "body": "f81ad2e1c334445edcc9f3ebaa6a308a022dd650cbb7c3a15afe1a62aef28bf8",
           "minutes": [
             "20"
           ]
@@ -2419,41 +2300,33 @@
         {
           "id": "1:1:2",
           "number": "5",
-          "body": "ca10abbc486ab809beb0cbb6614d3fc2b0bf2fe5ae548b87831fa692c1b14bfc",
+          "body": "85e5c28125bdaf40c93295f82853ea688842357110f29932f7156b8a045cfdd1",
           "minutes": [
-            "20"
-          ]
-        },
-        {
-          "id": "1:1:3",
-          "number": "6",
-          "body": "7626974367c0cbbd2803bbdf1d4062daaa1678b07ef24bcfd8e925b7c8c55561",
-          "minutes": [
-            "10"
+            "30"
           ]
         }
       ],
       "entscheiden": [
         {
           "id": "2:1:1",
-          "number": "7",
-          "body": "a14090a715f4b37b19d3b342c021183f81bdc689c5547370b3c883aa33759ecf",
+          "number": "6",
+          "body": "62b6b1222aa8e91120de867d6de6309b2b07003cb899610c28d965f182f45978",
           "minutes": [
             "20"
           ]
         },
         {
           "id": "2:1:2",
-          "number": "8",
-          "body": "8b365449c1d89a9624823eeb0a7336996a959e6b36fc34c2218924ddaba64f7e",
+          "number": "7",
+          "body": "1c0197eca45db77bf003121ea439824a57328fe59b00dadf3e1d5155a3c8bce0",
           "minutes": [
             "30"
           ]
         },
         {
           "id": "2:1:4",
-          "number": "9",
-          "body": "a108880e81cd908334dcc7a5dabef8b8ccd7d883afedefcfd53a9b44f8dbcae2",
+          "number": "8",
+          "body": "a5482be297f499d89742e211658e46fe4435acb590ed7109c5cffe881a1390ff",
           "minutes": [
             "40"
           ]
@@ -2462,52 +2335,36 @@
       "durchfuehren": [
         {
           "id": "3:1:1",
-          "number": "10",
-          "body": "b5e54a347e3645696c9fd8969879f8de35df2b306be0c3d23e16cb65a3c79cb7",
+          "number": "9",
+          "body": "faf721c00203786086591dc2d1a147c9de7df862adb8ec290031e2d7e7aa5b43",
           "minutes": [
-            "45"
-          ]
-        },
-        {
-          "id": "3:1:2",
-          "number": "11",
-          "body": "f4cca46ca4e90082cee9b8b9cc8e45fc70abe84ef9caa05b75eb2894a54f6323",
-          "minutes": [
-            "20"
+            "65"
           ]
         }
       ],
       "bewerten": [
         {
           "id": "4:1:1",
-          "number": "12",
-          "body": "44cf307067e995ed151f988366bad7cc9101c592d93363fbf064524eadd6af03",
+          "number": "10",
+          "body": "f0dd0722eb837c746cfaf117ed969b9a6b10bc40cd71289f8137c4c758e067be",
           "minutes": [
-            "25"
-          ]
-        },
-        {
-          "id": "4:1:2",
-          "number": "13",
-          "body": "327507fa990057072fbb46f955409b79340575bb72db14812657a48136517449",
-          "minutes": [
-            "15"
+            "40"
           ]
         }
       ],
       "reflektieren": [
         {
           "id": "5:1:1",
-          "number": "14",
-          "body": "014831a7e58ec5ebf091f37f5e9755655a22ea583cbb00a47db93d43337a8f10",
+          "number": "11",
+          "body": "284f2e64a3703cc7d20ba419f9c9e917ba6b62664c34090adbf62898b3af4353",
           "minutes": [
             "10"
           ]
         },
         {
           "id": "5:1:2",
-          "number": "15",
-          "body": "0cbac880b62aa409140c4e20ed8da48a8381886561bf9c7208d7da874bba3378",
+          "number": "12",
+          "body": "327efa13af39ebc934a32ecc7369d668533f76da1d5bb5c2a946989b5561b18f",
           "minutes": [
             "5"
           ]
@@ -2591,72 +2448,67 @@
       "0:1:1": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "eb241863"
+        "signature": "2108e484"
       },
       "0:1:3": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "e83d0a22"
+        "signature": "4c7857c9"
       },
       "0:1:5": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "1405733c"
+        "signature": "c0348961"
       },
       "1:1:1": {
         "phase": "planen",
         "mode": 1,
-        "signature": "93f07171"
+        "signature": "a1270b48"
       },
       "1:1:2": {
         "phase": "planen",
         "mode": 1,
-        "signature": "3c997cd2"
+        "signature": "ee728a42"
       },
       "1:1:3": {
         "phase": "planen",
         "mode": 1,
-        "signature": "63769d81"
+        "signature": "226689c0"
       },
       "2:1:1": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "3cd363f3"
+        "signature": "cd0b544f"
       },
       "2:1:2": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "0e0dd404"
+        "signature": "918a7f1e"
       },
       "2:1:3": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "81a2b66a"
+        "signature": "65970540"
       },
       "3:1:1": {
         "phase": "durchfuehren",
         "mode": 1,
-        "signature": "a3aabb71"
+        "signature": "e223b5a5"
       },
       "4:1:1": {
         "phase": "bewerten",
         "mode": 1,
-        "signature": "dd621243"
-      },
-      "4:1:2": {
-        "phase": "bewerten",
-        "mode": 1,
-        "signature": "8bd7b4d0"
+        "signature": "07852c9b"
       },
       "5:1:1": {
         "phase": "reflektieren",
         "mode": 1,
-        "signature": "ab0c939a"
+        "signature": "0ead612c"
       },
       "5:1:2": {
         "phase": "reflektieren",
         "mode": 1,
-        "signature": "c5ab2dfb"
+        "signature": "7e23400f"
       }
     },
     "frames": {
@@ -2664,7 +2516,7 @@
         {
           "id": "0:1:1",
           "number": "1",
-          "body": "b346ae74fb449cc8b714dcb44401927206e01b1ca690262e96a2b06095c350a3",
+          "body": "4fdd17af4babe3a21f9a4c1883ecb56e2297f1f3644f9add6361385f9b6b0df1",
           "minutes": [
             "45"
           ]
@@ -2672,7 +2524,7 @@
         {
           "id": "0:1:3",
           "number": "2",
-          "body": "140ea7e5d0dfc658e8f9d914a336d444d1ffd43f38f3c73868eabe05c84e72e2",
+          "body": "430c73f4ae65407e45d5f898f306e8b42f5467f2e52a91ff9c16c3b57cc765b2",
           "minutes": [
             "40"
           ]
@@ -2680,7 +2532,7 @@
         {
           "id": "0:1:5",
           "number": "3",
-          "body": "8f5cd64022773b06dbd25df4b175900d8ecce11cfa36c3e6a41fff3771e542f7",
+          "body": "02e241b7d4002baf7e38ff7995225081333cbd700da43bfd8b9cd4c4693b2607",
           "minutes": [
             "30"
           ]
@@ -2690,7 +2542,7 @@
         {
           "id": "1:1:1",
           "number": "4",
-          "body": "56f00f7945b8b21b8bf9d0929801e7fe8c6331931b75784de4a1653a551a64dc",
+          "body": "c10de5d8e19ed3cceacf68bed2d7746e16edb58047dfb5b8eb70c26beb5271ea",
           "minutes": [
             "5"
           ]
@@ -2698,7 +2550,7 @@
         {
           "id": "1:1:2",
           "number": "5",
-          "body": "dbf363cd9baedc695801b1e9c8d7a79f4055de5b756e4bea43c8b3e54276947f",
+          "body": "e6fdedb52652e958708c4b1d3c2a6f6d1af5e043ebd3c03e1897cc41863412aa",
           "minutes": [
             "25"
           ]
@@ -2706,7 +2558,7 @@
         {
           "id": "1:1:3",
           "number": "6",
-          "body": "5d5eda877fcf065ff7f468fd5fe29389273b3b05801c53209b78f4b78556d687",
+          "body": "9201eeab17521be4518b480cdb53ff84c0ced4e6955927d0fa182a18f79f0af7",
           "minutes": [
             "15"
           ]
@@ -2716,7 +2568,7 @@
         {
           "id": "2:1:1",
           "number": "7",
-          "body": "7a3c76bf3eaef46c0e9f94ffbd9695036bd65f651fc9b15e92183ef37ad27b23",
+          "body": "a6fae6f47cfbadc43ffae2a30748ae070e7eb633105475d7955417a6d0ec8bf2",
           "minutes": [
             "20"
           ]
@@ -2724,7 +2576,7 @@
         {
           "id": "2:1:2",
           "number": "8",
-          "body": "410431706135ed7484377cd3038989ec6842e0d29d6dc45de7dddd89311cd5bd",
+          "body": "b2357bb484b895ba596cfa8483c4b904f5046e4c1d1cdc93fd63d08e383f491f",
           "minutes": [
             "15"
           ]
@@ -2732,7 +2584,7 @@
         {
           "id": "2:1:3",
           "number": "9",
-          "body": "4c9992d6ff4b8c6e422405d03c781673c1f16a97df627671b310cd395eb96a0b",
+          "body": "e449d0b9967695b589545487811fe15f88c4f1953c8a1c356bd44bf25bb35100",
           "minutes": [
             "10"
           ]
@@ -2742,7 +2594,7 @@
         {
           "id": "3:1:1",
           "number": "10",
-          "body": "b5e48dd78e743aeda4232aec7f41b43efdc46dd285d7ad117595d31fa20a15b8",
+          "body": "2c3f7cbf5d657f5b80bb50fcfacd270701d982d9eb22949cd16b76a3fe5a6325",
           "minutes": [
             "60"
           ]
@@ -2752,33 +2604,25 @@
         {
           "id": "4:1:1",
           "number": "11",
-          "body": "9ffcd9a572dcbb78f7888fe1e80b5f54a665e475bad8e847ecfd6b1fc6e44136",
+          "body": "d9332f0070d35da32921095f951adff8403f6afbd1b452e1fe2519d269b85b8b",
           "minutes": [
-            "20"
-          ]
-        },
-        {
-          "id": "4:1:2",
-          "number": "12",
-          "body": "c17c6d1867200bd4d9a6d6e98890bb89087bf1ab49c66926d2c8139df342bce3",
-          "minutes": [
-            "20"
+            "40"
           ]
         }
       ],
       "reflektieren": [
         {
           "id": "5:1:1",
-          "number": "13",
-          "body": "5e1c21aae79e3a2e6eacb8fb56da3382950c66080a0e0ddda39c609c324d0c26",
+          "number": "12",
+          "body": "aff7717fd3b0e56e4e77800744c8a995990383d831438c131d88429d31a8225d",
           "minutes": [
             "10"
           ]
         },
         {
           "id": "5:1:2",
-          "number": "14",
-          "body": "c3a6fbee8a5392d4694d523979cbe99d85ffc29e1627249715ea023aace254f9",
+          "number": "13",
+          "body": "fae70eae3d6aaa5adf04f85fa5a2ae19ff93e0d00381acc484f56ab1715839a4",
           "minutes": [
             "5"
           ]
@@ -2862,77 +2706,67 @@
       "0:1:1": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "af705649"
+        "signature": "cb5015c6"
       },
       "0:1:2": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "44463b72"
+        "signature": "5f5fc622"
       },
       "0:1:3": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "8d1e4081"
+        "signature": "bbf05151"
       },
       "0:1:4": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "a258ae6f"
+        "signature": "be3da533"
       },
       "1:1:1": {
         "phase": "planen",
         "mode": 1,
-        "signature": "55e67275"
+        "signature": "1388a893"
       },
       "1:1:2": {
         "phase": "planen",
         "mode": 1,
-        "signature": "a17f4a70"
+        "signature": "352df985"
       },
       "2:1:1": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "33fd5a86"
+        "signature": "d7cb8b14"
       },
       "2:1:2": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "ed29528b"
+        "signature": "cea79395"
       },
       "2:1:3": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "09280491"
+        "signature": "18230738"
       },
       "3:1:1": {
         "phase": "durchfuehren",
         "mode": 1,
-        "signature": "98406a74"
-      },
-      "3:1:2": {
-        "phase": "durchfuehren",
-        "mode": 1,
-        "signature": "a637a38b"
+        "signature": "685d75b1"
       },
       "4:1:1": {
         "phase": "bewerten",
         "mode": 1,
-        "signature": "41ed3d04"
-      },
-      "4:1:2": {
-        "phase": "bewerten",
-        "mode": 1,
-        "signature": "48da8da5"
+        "signature": "a1ca24ac"
       },
       "5:1:1": {
         "phase": "reflektieren",
         "mode": 1,
-        "signature": "09be56f0"
+        "signature": "24d17b9f"
       },
       "5:1:2": {
         "phase": "reflektieren",
         "mode": 1,
-        "signature": "e9ca5441"
+        "signature": "0416576a"
       }
     },
     "frames": {
@@ -2940,7 +2774,7 @@
         {
           "id": "0:1:1",
           "number": "1",
-          "body": "d32f6ae06103b6b395db5dc49a1d311a12f45c5291b7b944d59e770e57de3c7f",
+          "body": "c934dcaa219a5a23586d763b2bc162c82256c8d1af4385ed9a3137f78e7aeb2d",
           "minutes": [
             "30"
           ]
@@ -2948,7 +2782,7 @@
         {
           "id": "0:1:2",
           "number": "2",
-          "body": "236c91797801fff7aa82778ba3ce0820ff00aa5cb90dfd11d36580758f0eeb6a",
+          "body": "31d00129ab1ac6b3d16d34b33042dcbbc9cf2105f990d6193d6402a2030b7d8a",
           "minutes": [
             "15"
           ]
@@ -2956,7 +2790,7 @@
         {
           "id": "0:1:3",
           "number": "3",
-          "body": "0b8158452c00c527a897c76d81c5ea15d4ed1182c38ed22f3e78cd063b742d13",
+          "body": "623db722249f90321a4a14748132611ca925bf4e4e61585a64dfc944812ed68a",
           "minutes": [
             "25"
           ]
@@ -2964,7 +2798,7 @@
         {
           "id": "0:1:4",
           "number": "4",
-          "body": "a25d130746b47cb2b7e34c5d8f1313e55c7666463df468693d89734ff6d8157c",
+          "body": "6b5a271532fd8a04e4657df02fe589ae3160be29adddffc734498bae16c90b57",
           "minutes": [
             "15"
           ]
@@ -2974,7 +2808,7 @@
         {
           "id": "1:1:1",
           "number": "5",
-          "body": "5abb995d8d2b7d473a1c2ec9f267259bc80d84b2923f7a581bcfc9669601f673",
+          "body": "44364ffdd9e1e2f83e3f9164e0688da267afe84874a225e2d5794f53ba398a0e",
           "minutes": [
             "15"
           ]
@@ -2982,7 +2816,7 @@
         {
           "id": "1:1:2",
           "number": "6",
-          "body": "113e4dc6ae9210761e129cef77ffc85643610b5f9f84e43cf03eee71974ad2cd",
+          "body": "537cfcee915b00e7804ced156ee6726f9ff4fa9db7022bf027f5f2b2251b228e",
           "minutes": [
             "20"
           ]
@@ -2992,7 +2826,7 @@
         {
           "id": "2:1:1",
           "number": "7",
-          "body": "80e097559e2fa03c408a4f4b4e5af14983051ed746ff63b602203fb5eed7f859",
+          "body": "a16e30f2ac851c54082dfb940498422fe01ccefcd52b26871608eb198e559200",
           "minutes": [
             "15"
           ]
@@ -3000,7 +2834,7 @@
         {
           "id": "2:1:2",
           "number": "8",
-          "body": "11b3b3b0f5b2ee91c05c0e7abd6f08876775fa523a8699fd9a75a1d7eb879f7d",
+          "body": "49d68ad0ff5ec55fb9d63312c135ba0c023a3d0680ccfa795f5fd1c7497695a0",
           "minutes": [
             "20"
           ]
@@ -3008,7 +2842,7 @@
         {
           "id": "2:1:3",
           "number": "9",
-          "body": "c72a8a5d7e41b460bb699cc25153c791497cbb6037296cde2a8e53dd4a5bbbcf",
+          "body": "83ec5d0545abb4159579f04f501de3c81d666c954fbdec7a3c91be8a34787e6c",
           "minutes": [
             "20"
           ]
@@ -3018,51 +2852,35 @@
         {
           "id": "3:1:1",
           "number": "10",
-          "body": "1aeef8307fac7037ecfea0f1fbf1b40e39043895fe64a8ade0f202ad7bfed953",
+          "body": "340f678f8672b7030411caf92a3436f90adc73ba8db908f04a158e0ca57f176d",
           "minutes": [
-            "45"
-          ]
-        },
-        {
-          "id": "3:1:2",
-          "number": "11",
-          "body": "f986f8591e867a634e29c77cd3c0855d67491f5f7a6a6cc6e46258a9f05fbf44",
-          "minutes": [
-            "15"
+            "60"
           ]
         }
       ],
       "bewerten": [
         {
           "id": "4:1:1",
-          "number": "12",
-          "body": "7662689e7a3a2e7319048c302ab79940261ac6c923a822c343aa3c56ea1c1479",
+          "number": "11",
+          "body": "06a15af7f601bbfec4b7a145938ba8b96a89f4794da3cbae5b3d21d09a222906",
           "minutes": [
-            "20"
-          ]
-        },
-        {
-          "id": "4:1:2",
-          "number": "13",
-          "body": "9a2bb3ad1b5ad789d531f15daf0d7514b668a75f43056a690b23c049eb18d878",
-          "minutes": [
-            "15"
+            "35"
           ]
         }
       ],
       "reflektieren": [
         {
           "id": "5:1:1",
-          "number": "14",
-          "body": "3b5333bc7a64531acb67a38a67ad6fb6375e7ba7237933c720b075a815a7b8aa",
+          "number": "12",
+          "body": "ada3d3bc75f07da82e95663e4ddda463b4ac86ec3455b8392379ac92d1474ccd",
           "minutes": [
             "10"
           ]
         },
         {
           "id": "5:1:2",
-          "number": "15",
-          "body": "a00e46146e41d554f0dd175228d6c034fd525d04a2ca66e615ad8845f741e209",
+          "number": "13",
+          "body": "0a9b96c04a4af893b75f9439add176ccd25d2572c37846841be5b9c65879f2e8",
           "minutes": [
             "5"
           ]
@@ -3146,62 +2964,52 @@
       "0:1:1": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "12e1f8d1"
+        "signature": "a351900a"
       },
       "1:1:1": {
         "phase": "planen",
         "mode": 1,
-        "signature": "28b678ed"
+        "signature": "10421db4"
       },
       "1:1:2": {
         "phase": "planen",
         "mode": 1,
-        "signature": "0b777055"
+        "signature": "9aa37674"
       },
       "2:1:1": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "4d2c3ba1"
+        "signature": "96d01b9e"
       },
       "2:1:2": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "7e600497"
+        "signature": "0e28bc10"
       },
       "2:1:3": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "75e066ed"
+        "signature": "75ab6a10"
       },
       "3:1:1": {
         "phase": "durchfuehren",
         "mode": 1,
-        "signature": "06655178"
-      },
-      "3:1:2": {
-        "phase": "durchfuehren",
-        "mode": 1,
-        "signature": "af056cb6"
+        "signature": "d23dc8a8"
       },
       "4:1:1": {
         "phase": "bewerten",
         "mode": 1,
-        "signature": "26420124"
-      },
-      "4:1:2": {
-        "phase": "bewerten",
-        "mode": 1,
-        "signature": "749b5436"
+        "signature": "54f639e6"
       },
       "5:1:1": {
         "phase": "reflektieren",
         "mode": 1,
-        "signature": "b4da970f"
+        "signature": "a7f4b77f"
       },
       "5:1:2": {
         "phase": "reflektieren",
         "mode": 1,
-        "signature": "dafdb8b6"
+        "signature": "a205428b"
       }
     },
     "frames": {
@@ -3209,7 +3017,7 @@
         {
           "id": "0:1:1",
           "number": "1",
-          "body": "385009a8128010aa09b7513fedaca21d67e3c0e37c49153360ced4ac57c445b7",
+          "body": "b46513fe6aecf6bbbbdb47a9ae2696a019b1e303e5274db8583cf42459cf47d8",
           "minutes": [
             "55"
           ]
@@ -3219,7 +3027,7 @@
         {
           "id": "1:1:1",
           "number": "2",
-          "body": "a589694ab04444491c750f7ccde49e8f19baf9634b7f6642b97345422857884d",
+          "body": "d823e865372dea8a94c3480e5cbb4f4cab3159b4ecea452bb5311c89512eac17",
           "minutes": [
             "20"
           ]
@@ -3227,7 +3035,7 @@
         {
           "id": "1:1:2",
           "number": "3",
-          "body": "aa34279c5876ca8cb659debefc5b9299ac643170818f099c28c9015ceedab45a",
+          "body": "88c6296978e2484eff869b9a607c6b64f6dc7227aa9add2935eda8f23a846785",
           "minutes": [
             "25"
           ]
@@ -3237,7 +3045,7 @@
         {
           "id": "2:1:1",
           "number": "4",
-          "body": "0b60ecf89a5af47ecc4131f654271523035eda757f1516dbc5df05ce933a9466",
+          "body": "aa3e1a97491fbe5e999e361583f3044459d614590e4ccbf3628b659cbc81ef96",
           "minutes": [
             "25"
           ]
@@ -3245,7 +3053,7 @@
         {
           "id": "2:1:2",
           "number": "5",
-          "body": "b28cb8401cd290aaf1e8ea0313216a8ada23dcf89089d11f9524fd47cdd22beb",
+          "body": "798ccc8ac6a03fba4e2e22d9b0772d820e8c2a171d8377e63a96905507b466b2",
           "minutes": [
             "20"
           ]
@@ -3253,7 +3061,7 @@
         {
           "id": "2:1:3",
           "number": "6",
-          "body": "93fa6cfa3af7b4f84a38a70c48c9cf7e3b3c125520e078adb799ff21cb09b4f0",
+          "body": "f2b48a890ab451eaed765b7639ce240e9984fe70b9639693a2e67c75256d4008",
           "minutes": [
             "20"
           ]
@@ -3263,51 +3071,35 @@
         {
           "id": "3:1:1",
           "number": "7",
-          "body": "cdc4360b31e87c8dc401dd08e3e1d17bf9e75d86d9eadc4a0901728ee0ef5f5c",
+          "body": "8336d7903bfe106de7ac448d79f18ab5e808ddda5e3caa680a084eaea3b97557",
           "minutes": [
-            "45"
-          ]
-        },
-        {
-          "id": "3:1:2",
-          "number": "8",
-          "body": "2f4943e5c5c286b907033e7d5b9fa0be51306a0cef95d68fcf02737521b18a09",
-          "minutes": [
-            "20"
+            "65"
           ]
         }
       ],
       "bewerten": [
         {
           "id": "4:1:1",
-          "number": "9",
-          "body": "23b210714d080dd2540bb403e8fa09a12346a876b09df4badcf1297fc1652746",
+          "number": "8",
+          "body": "1808bd3ade2db74d60c0f810aeae7b18e0b9895aa9093eb4a4486c8b96099199",
           "minutes": [
-            "20"
-          ]
-        },
-        {
-          "id": "4:1:2",
-          "number": "10",
-          "body": "6966a40103924e0376a1eae606dad8dd457c2b92488bccc6d8931ac6b03a1873",
-          "minutes": [
-            "15"
+            "35"
           ]
         }
       ],
       "reflektieren": [
         {
           "id": "5:1:1",
-          "number": "11",
-          "body": "b0d0fc71256b246ebb32861f254906edc6bee829c78b00a18e1522c3e224c7c9",
+          "number": "9",
+          "body": "b7418d94fe993a87ca5a3d36f2600eca56ba364aeffe796cfac2baad86c28c74",
           "minutes": [
             "10"
           ]
         },
         {
           "id": "5:1:2",
-          "number": "12",
-          "body": "1852a9da3180a1c624dd7a6206d70bb8ba12824d2976bdb70c1377c8725492d9",
+          "number": "10",
+          "body": "91c7e608c838c85bbbbf55dd3d1e215ebab85458be2e55aab37707dcf0d7047a",
           "minutes": [
             "5"
           ]
@@ -3391,67 +3183,57 @@
       "0:1:1": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "7a002185"
+        "signature": "641e6a42"
       },
       "0:1:3": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "25a770ff"
+        "signature": "0345d054"
       },
       "0:1:5": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "717c3fed"
+        "signature": "0986afd2"
       },
       "1:1:1": {
         "phase": "planen",
         "mode": 1,
-        "signature": "6510d556"
+        "signature": "6625202f"
       },
       "1:1:2": {
         "phase": "planen",
         "mode": 1,
-        "signature": "718e7bac"
+        "signature": "1fa6be4a"
       },
       "2:1:1": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "7a7e5783"
-      },
-      "2:1:2": {
-        "phase": "entscheiden",
-        "mode": 1,
-        "signature": "fa85d562"
+        "signature": "6b64eb13"
       },
       "2:1:3": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "980b235d"
+        "signature": "601a0eaf"
       },
       "3:1:1": {
         "phase": "durchfuehren",
         "mode": 1,
-        "signature": "9dcfebf6"
+        "signature": "f8baf1ee"
       },
       "4:1:1": {
         "phase": "bewerten",
         "mode": 1,
-        "signature": "169af9ff"
-      },
-      "4:1:2": {
-        "phase": "bewerten",
-        "mode": 1,
-        "signature": "37adf987"
+        "signature": "409bbbc7"
       },
       "5:1:1": {
         "phase": "reflektieren",
         "mode": 1,
-        "signature": "e1c6feb4"
+        "signature": "7c415de7"
       },
       "5:1:2": {
         "phase": "reflektieren",
         "mode": 1,
-        "signature": "8a670646"
+        "signature": "d1a21554"
       }
     },
     "frames": {
@@ -3459,7 +3241,7 @@
         {
           "id": "0:1:1",
           "number": "1",
-          "body": "360a715f7cf4a3c829ab0f4b660581e0081a4205465cb940cff26337fc9f5ccf",
+          "body": "07d835cec647fe612d542452c2fe7e76e8e4c6be43a56ce9bfc78eee4310268f",
           "minutes": [
             "40"
           ]
@@ -3467,7 +3249,7 @@
         {
           "id": "0:1:3",
           "number": "2",
-          "body": "ccaf8c897d83bf319341330082d223844b42c9cf7eca0f228d1b941da5f207e8",
+          "body": "ae2c7623563979ed7c5e506ccf6a188eae9442068371c17dc6f46786f800fc74",
           "minutes": [
             "40"
           ]
@@ -3475,7 +3257,7 @@
         {
           "id": "0:1:5",
           "number": "3",
-          "body": "6277423aa87b9b76284c003d4f07a82575abecbf2430fa5243abf849ddffcbef",
+          "body": "0db19e40ac51b3a1d90b6e46c65076611d18b5858163d86b8435c1a303dda8b0",
           "minutes": [
             "25"
           ]
@@ -3485,7 +3267,7 @@
         {
           "id": "1:1:1",
           "number": "4",
-          "body": "fa7b8ae201eb0c6943a6c6558a08a2aad67ca8453d2b44cd16105296d1820158",
+          "body": "2b09d7ba9dd9294956a8db4aa14ac09410f95c4c4b6ecd7eff7ea8712d647822",
           "minutes": [
             "20"
           ]
@@ -3493,7 +3275,7 @@
         {
           "id": "1:1:2",
           "number": "5",
-          "body": "24a6f14f05cae8a94e58cf7d7e238816a56c24fe69ac99750be66aad6f5fbad2",
+          "body": "1c80e3ddbbe88cfa099215ee6f9f25679fd50fc893b44913245da243b0de6f61",
           "minutes": [
             "20"
           ]
@@ -3503,23 +3285,15 @@
         {
           "id": "2:1:1",
           "number": "6",
-          "body": "728f3977e145a56a261f13ed1f014b4c8eff77bdda30f249674f3c14f38a983b",
+          "body": "2f0027a70410ef2b03a1c081b49c2acdf670a26a6e07e6f6e00bc5abf851b43e",
           "minutes": [
-            "15"
-          ]
-        },
-        {
-          "id": "2:1:2",
-          "number": "7",
-          "body": "03bf3508ddb7000c4d97f01db742c9547dbf26b80c3f1a089ba10f70fae025ed",
-          "minutes": [
-            "20"
+            "35"
           ]
         },
         {
           "id": "2:1:3",
-          "number": "8",
-          "body": "22425badd84b265733869f779af2ed318d5bb62d698abc3e870427f6053e7b47",
+          "number": "7",
+          "body": "7a7b6564ebccb14536a306114682432fb5c033324032634bf3be3050cbc98a99",
           "minutes": [
             "15"
           ]
@@ -3528,8 +3302,8 @@
       "durchfuehren": [
         {
           "id": "3:1:1",
-          "number": "9",
-          "body": "7780574376bc3dc4c5d6fc2bfd6fb95b2d69b81cbf852b33c2fd9072f503f59a",
+          "number": "8",
+          "body": "bc0c1a791ef1dffcc905279caf0175be7e38e3e279eb5054342e7ec87c17901d",
           "minutes": [
             "60"
           ]
@@ -3538,34 +3312,26 @@
       "bewerten": [
         {
           "id": "4:1:1",
-          "number": "10",
-          "body": "95abd0844b857fabf1f9f06c005d2831edc3b483b38a29dc16e68f49185cf410",
+          "number": "9",
+          "body": "6e914b279f87c0463c147fe234bd2882beb0d603e66179cd08a0a880c94bbc1e",
           "minutes": [
-            "20"
-          ]
-        },
-        {
-          "id": "4:1:2",
-          "number": "11",
-          "body": "426f5ee79191300dd82fa89e2667ebf74bc09dd366eabb7e8b3166f8cd61dee9",
-          "minutes": [
-            "20"
+            "40"
           ]
         }
       ],
       "reflektieren": [
         {
           "id": "5:1:1",
-          "number": "12",
-          "body": "5bfa4430d8dd6d037a8fbdf74c471d07f0e6452e910076de166b77382499d0b0",
+          "number": "10",
+          "body": "e335c8fe934fb15c07bbbe6afaf25578915cb94fc5b7a6c13a752aed7f7d608d",
           "minutes": [
             "10"
           ]
         },
         {
           "id": "5:1:2",
-          "number": "13",
-          "body": "1c04125603649af74975ae4c5964f568b1f2750dc79b97fac9ebfb2a63573191",
+          "number": "11",
+          "body": "2937c494f2bc137a3d3ebc5b4c64bf265519db58f3f258d7b7292bd4cb6456fd",
           "minutes": [
             "5"
           ]
@@ -3649,87 +3415,72 @@
       "0:1:1": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "25a76fb0"
+        "signature": "d284a93f"
       },
       "0:1:3": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "fabaf555"
+        "signature": "93bc4dee"
       },
       "0:1:5": {
         "phase": "informieren",
         "mode": 1,
-        "signature": "32da0c69"
+        "signature": "b39d558a"
       },
       "1:1:1": {
         "phase": "planen",
         "mode": 1,
-        "signature": "d0870c0a"
-      },
-      "1:1:2": {
-        "phase": "planen",
-        "mode": 1,
-        "signature": "685a521a"
+        "signature": "0027aa1b"
       },
       "1:1:3": {
         "phase": "planen",
         "mode": 1,
-        "signature": "c419b653"
+        "signature": "9f394ec0"
       },
       "2:1:1": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "e2558574"
+        "signature": "fcb1c565"
       },
       "2:1:2": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "ade57f68"
+        "signature": "cf207309"
       },
       "2:1:3": {
         "phase": "entscheiden",
         "mode": 1,
-        "signature": "5865cd72"
+        "signature": "b1455723"
       },
       "3:1:1": {
         "phase": "durchfuehren",
         "mode": 1,
-        "signature": "8d4b55f3"
+        "signature": "329538f1"
       },
       "3:1:2": {
         "phase": "durchfuehren",
         "mode": 1,
-        "signature": "de3730ca"
+        "signature": "11a56b25"
       },
       "4:1:1": {
         "phase": "bewerten",
         "mode": 1,
-        "signature": "caaa79f8"
-      },
-      "4:1:2": {
-        "phase": "bewerten",
-        "mode": 1,
-        "signature": "eff573a2"
+        "signature": "9e0cba78"
       },
       "4:1:3": {
         "phase": "bewerten",
         "mode": 1,
-        "signature": "8255e10d"
+        "signature": "28859628"
       },
       "5:1:1": {
         "phase": "reflektieren",
         "mode": 1,
-        "signature": "fb94f1cf"
-      },
-      "5:1:2": {
-        "phase": "reflektieren",
-        "mode": 1,
-        "signature": "2e592be6"
+        "signature": "8982cd99"
       },
       "5:1:3": {
         "phase": "reflektieren",
         "mode": 1,
-        "signature": "c5358b02"
+        "signature": "1a28fdf6"
       }
     },
     "frames": {
@@ -3737,7 +3488,7 @@
         {
           "id": "0:1:1",
           "number": "1",
-          "body": "f2f301783bd176fdb6cfbdb11ccb4b29f4ce3047c97b34adceff417912672c37",
+          "body": "5c09fb677a03b9faa3429fdb44d848cddf755325b86a17691340eea6d7e91c2a",
           "minutes": [
             "40"
           ]
@@ -3745,7 +3496,7 @@
         {
           "id": "0:1:3",
           "number": "2",
-          "body": "bee86d474f1557441ec3552ca816ab7af756264b0dbbd8718a977dc678b90eef",
+          "body": "6112679b9883a636abdca91f16c7d7a79a222fad7bbe943b736db6da5928385b",
           "minutes": [
             "40"
           ]
@@ -3753,7 +3504,7 @@
         {
           "id": "0:1:5",
           "number": "3",
-          "body": "268b8891f3fe95068995ab8519e30427b2c709915a444bf6182a5b963ebdb44a",
+          "body": "74af42c2ba8c7d113cbf90b506342e72ebc284582bd800b82e9dd265e3d7396b",
           "minutes": [
             "15"
           ]
@@ -3763,23 +3514,15 @@
         {
           "id": "1:1:1",
           "number": "4",
-          "body": "9d6f72123a2060403f26af256c412aae788df0d97e383ddd6185e29aa1b8ee4d",
+          "body": "0914eb5f799672a08dc7b77f347e39efa7437f43f9b950e7cb63d07ae43a7f3a",
           "minutes": [
-            "20"
-          ]
-        },
-        {
-          "id": "1:1:2",
-          "number": "5",
-          "body": "01d7aebdc4fccbe6d8cbc812cb4bbd4c6556a4551bb4cc8372edd09096e3c16b",
-          "minutes": [
-            "15"
+            "35"
           ]
         },
         {
           "id": "1:1:3",
-          "number": "6",
-          "body": "be9e87f93e78ca5ac94931e75d78425ea9b2a29f1c2445aab61a1fbfc187cf99",
+          "number": "5",
+          "body": "e176c7004a47071fca5a3af8101cd78b6484ed7ecfa34eed97e66aeb915286e4",
           "minutes": [
             "20"
           ]
@@ -3788,24 +3531,24 @@
       "entscheiden": [
         {
           "id": "2:1:1",
-          "number": "7",
-          "body": "827e0a2625147ee5d3b587585d7d8ac8d91866f09a31ac0661b12d4fbcb18bac",
+          "number": "6",
+          "body": "9d2f9c373ca02016cce3d5eb9af2afa63f641547c42c6e5c27eb8e6e46f8de96",
           "minutes": [
             "30"
           ]
         },
         {
           "id": "2:1:2",
-          "number": "8",
-          "body": "558f3f759e357caedb46b6812994baa1f5a85f592f2e4b17bb9cf3035cf95084",
+          "number": "7",
+          "body": "da8ceb432b432045237a8edbda1cc1e3454be1798e0ae98a4b322adc329917ca",
           "minutes": [
             "20"
           ]
         },
         {
           "id": "2:1:3",
-          "number": "9",
-          "body": "247a552d03edbee7862ecffaa7285c0ea0ab644840db640af0f891dd3774896d",
+          "number": "8",
+          "body": "1343675bbcc340e8ae830d430e4ac22145fd10813d26a42a17c23bee53890ae9",
           "minutes": [
             "15"
           ]
@@ -3814,16 +3557,16 @@
       "durchfuehren": [
         {
           "id": "3:1:1",
-          "number": "10",
-          "body": "69e22c6407c7f96c0f31297a29b235152cf810696927114c73ed43f88c8467c2",
+          "number": "9",
+          "body": "1ceefac934ca3d177bf84ec85858eb7d8a2975dcde6a42d521d846bfe737f967",
           "minutes": [
             "45"
           ]
         },
         {
           "id": "3:1:2",
-          "number": "11",
-          "body": "6b6c1ed49114f7973297141f75249a0132f7089f2b79e2e57c01244e1f5fb619",
+          "number": "10",
+          "body": "a1bff7fa6f7efe808b7eb78b0916be64c8f214cf5e40b88259e933fd74f5db3e",
           "minutes": [
             "20"
           ]
@@ -3832,24 +3575,16 @@
       "bewerten": [
         {
           "id": "4:1:1",
-          "number": "12",
-          "body": "0753af232f13f33c0d4dd4d655db06ffb4f9c1509581e680d323b5b335f237c3",
+          "number": "11",
+          "body": "41da0694dac41fbec5f518f1e64b651889ae0af147ff01f0364dc838889bb692",
           "minutes": [
-            "20"
-          ]
-        },
-        {
-          "id": "4:1:2",
-          "number": "13",
-          "body": "3f818a9be44470dd14acb31403db92fe3cea917445f79c8f330515952a683113",
-          "minutes": [
-            "20"
+            "40"
           ]
         },
         {
           "id": "4:1:3",
-          "number": "14",
-          "body": "a7278d33155db297a64949bd79821caceb3441622dee5346ba29094038f7ae22",
+          "number": "12",
+          "body": "2aef784154a3c6b10f91f543b0371a0d4cab1976ca0cad8cad3e7ca19b5d9dcd",
           "minutes": [
             "15"
           ]
@@ -3858,24 +3593,16 @@
       "reflektieren": [
         {
           "id": "5:1:1",
-          "number": "15",
-          "body": "68a39f79277fd2fc4c046e962291ab2cbc1cb620c9d44cd16d45ccaf83371b3c",
+          "number": "13",
+          "body": "3016d9bfbfb0a4ad17530ba813ae2bf2db4a2c50c58a650c11c486b985a660df",
           "minutes": [
-            "5"
-          ]
-        },
-        {
-          "id": "5:1:2",
-          "number": "16",
-          "body": "10475af598762b6f25ad73f5240aae5875016497d4984a3206b52675641fd432",
-          "minutes": [
-            "5"
+            "10"
           ]
         },
         {
           "id": "5:1:3",
-          "number": "17",
-          "body": "b22e41f5f23b816a5f2c64b015f317f9e7aaddfa59a782fc056c62e3438e611b",
+          "number": "14",
+          "body": "3dd8ace708beb17c1f2d5564b21cf2c03fb0aad7a71269138875bd5ee78e3baa",
           "minutes": [
             "5"
           ]
