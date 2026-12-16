@@ -1,7 +1,7 @@
 {
-  "version": "2.0.8",
+  "version": "2.0.9",
   "formVersion": "1.8.8",
   "updated": "2026-12-16",
-  "changes": "Kompetenzbezogene Arbeitsaufträge mit fett gesetzten Operatoren, überprüfbaren Ergebnissen und direkt verknüpftem Fachglossar. GoodNotes und Gesamtdruck aktualisiert. Optionales, lokal eingebettetes BRC-Lernvideo (Sprachfassung V2) in Informieren mit Untertiteln und Sprechertext; Aufgaben, Punkte und Lernstand unverändert.",
-  "formSourceSha256": "5b55b9db5a7e1ef3839537eda389a33778750d8bb0512a5e5b56b7d90f323a71"
+  "changes": "BioCasa-Fallbeispiele und direkte Begriffsvorschau bei Berührung oder Mausbewegung ohne Lupensymbol. Kompetenzbezogene Arbeitsaufträge mit fett gesetzten Operatoren, überprüfbaren Ergebnissen und direkt verknüpftem Fachglossar. GoodNotes und Gesamtdruck aktualisiert. Optionales, lokal eingebettetes BRC-Lernvideo (Sprachfassung V2) in Informieren mit Untertiteln und Sprechertext; Aufgaben, Punkte und Lernstand unverändert.",
+  "formSourceSha256": "dcdff943c600a16b437a2d8134e96f6448f2a26ce338632dedaee909edf1312a"
 }

@@ -15,14 +15,14 @@ die vorhandenen Schnittstellen der LS-Vorlagen verwenden. Die eigenständigen
 Lernpfadübungen und BioCasa OS verwenden andere Oberflächen und sind nicht Teil
 dieses Formmasters.
 
-## Glossar mit Lupenfunktion
+## Glossar mit Begriffsvorschau
 
 Falls ein Master `assets/ls-glossary-data.js` enthält, ergänzt der Formmaster
-auf den Lern- und Materialseiten die Glossarsuche und die Lupe am Fachbegriff.
+auf den Lern- und Materialseiten die Glossarsuche und eine Vorschau bei Berührung oder Mausbewegung.
 Die Datei gehört zum jeweiligen Master. Jeder Eintrag enthält den Fachbegriff,
 mindestens drei erläuternde Sätze und bei Bedarf einen Fallbezug. Belegte
 Alternativbezeichnungen und Abkürzungen können im Feld `aliases` stehen.
-Suche und Lupenverweise führen bei diesen Bezeichnungen zum selben Eintrag. In Reflektieren ergänzt `ls-reflection.js` eine Auswertung aus dem vorhandenen Lernstand. Sie weist Fachbegriffe nur bei einem vorhandenen Check aus. Die Dateien werden aus `Formmaster/assets/` synchronisiert. Die
+Suche und Wortverweise führen bei diesen Bezeichnungen zum selben Eintrag. In Reflektieren ergänzt `ls-reflection.js` eine Auswertung aus dem vorhandenen Lernstand. Sie weist Fachbegriffe nur bei einem vorhandenen Check aus. Die Dateien werden aus `Formmaster/assets/` synchronisiert. Die
 Glossaränderungen fließen in die Paketversion des jeweiligen Masters ein.
 
 ## Gestaltung zentral ändern

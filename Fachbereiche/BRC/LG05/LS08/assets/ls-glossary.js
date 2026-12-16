@@ -9,23 +9,8 @@
     if (cls) el.className = cls;
     return el;
   };
-  const icon = () => {
-    const ns = 'http://www.w3.org/2000/svg';
-    const svg = document.createElementNS(ns, 'svg');
-    svg.setAttribute('viewBox', '0 0 24 24');
-    svg.setAttribute('aria-hidden', 'true');
-    svg.setAttribute('fill', 'none');
-    svg.setAttribute('stroke', 'currentColor');
-    svg.setAttribute('stroke-width', '2');
-    const lens = document.createElementNS(ns, 'circle');
-    lens.setAttribute('cx', '10.5'); lens.setAttribute('cy', '10.5'); lens.setAttribute('r', '6');
-    const handle = document.createElementNS(ns, 'path');
-    handle.setAttribute('d', 'm15 15 5 5');
-    svg.append(lens, handle);
-    return svg;
-  };
   function button(label, cls) {
-    const b = make('button', '', cls); b.type = 'button'; b.setAttribute('aria-label', label); b.title = label; b.setAttribute('aria-haspopup', 'dialog'); b.append(icon()); return b;
+    const b = make('button', '', cls); b.type = 'button'; b.setAttribute('aria-label', label); b.setAttribute('aria-haspopup', 'dialog'); return b;
   }
   const modal = make('dialog', '', 'ls-glossary-modal');
   const title = make('h2', 'Glossar'); title.id = 'ls-glossary-title'; modal.setAttribute('aria-labelledby', title.id);
@@ -60,6 +45,15 @@
     const parts = entry.definition.match(/^(.+(?:\p{L}|M\d)[.!?])\s+([\p{Lu}\d].*)$/u);
     return parts ? [parts[1], parts[2]] : [entry.definition, ''];
   }
+  const cases = {
+    'LG01-LS01':'Geschäftsidee', 'LG01-LS02':'Gründungsberatung', 'LG01-LS03':'Businessplan',
+    'LG01-LS04':'Pitch', 'LG01-LS05':'Rechtsformwahl', 'LG01-LS06':'Auftrag von Küstengrün',
+    'LG05-LS04':'Lieferkette für NoordVers', 'LG05-LS05':'Personalplanung',
+    'LG05-LS06':'Schichtmodelle', 'LG05-LS07':'Teamführung', 'LG05-LS08':'Reorganisation',
+    'LG05-LS09':'Betriebsrat', 'LG05-LS10':'Pilotprojekt'
+  };
+  const topic = cases[window.SOZPAED?.id?.replace(/^BRC-/, '')];
+  const caseLabel = topic ? 'BioCasa · ' + topic : 'Fallbeispiel';
   function draw(exact) {
     const query = normalize(search.value.trim());
     const found = ordered.filter((entry, index) => exact ? entry.term === exact : searchText[index].includes(query));
@@ -71,8 +65,7 @@
       if (item.aliases?.length) dd.append(make('div', item.aliases.join(' · '), 'ls-glossary-aliases'));
       if (example) {
         const box = make('div', '', 'ls-glossary-example');
-        const caption = item.context || /BioCasa|Küstengrün|NoordVers|Schirum/.test(example)
-          ? 'Beispiel aus dem Fall' : 'Anwendung';
+        const caption = caseLabel;
         box.append(make('strong', caption), make('p', example));
         dd.append(box);
       }
@@ -154,10 +147,76 @@
       }
     }
   }
+  // Touch coordinates follow the finger even with implicit pointer capture.
+  const fly = make('aside', '', 'ls-term-preview');
+  fly.hidden = true;
+  fly.id = 'ls-term-preview';
+  fly.setAttribute('role', 'tooltip');
+  document.body.append(fly);
+  const byTerm = new Map(ordered.map(entry => [entry.term, entry]));
+  let current, lastTouch = -Infinity;
+  function dismiss() {
+    current?.removeAttribute('aria-describedby');
+    current = null;
+    fly.hidden = true;
+  }
+  function preview(node) {
+    if (!node || modal.open) return dismiss();
+    if (node === current) return;
+    dismiss();
+    current = node;
+    const entry = byTerm.get(node.dataset.term);
+    const [meaning, example] = explanation(entry);
+    fly.replaceChildren(make('strong', entry.term), make('p', meaning),
+      make('strong', caseLabel), make('p', example));
+    fly.hidden = false;
+    node.setAttribute('aria-describedby', fly.id);
+    const box = node.getBoundingClientRect();
+    const x = box.left + (box.width - fly.offsetWidth) / 2;
+    const above = box.top - fly.offsetHeight - 14;
+    const y = above >= 8 ? above : box.bottom + 14;
+    fly.style.left = Math.max(8, Math.min(innerWidth - fly.offsetWidth - 8, x)) + 'px';
+    fly.style.top = Math.max(8, Math.min(innerHeight - fly.offsetHeight - 8, y)) + 'px';
+  }
+  const inline = element => element?.closest?.('.ls-glossary-inline');
+  root.addEventListener('pointerover', e => {
+    if (e.pointerType === 'mouse') preview(inline(e.target));
+  });
+  root.addEventListener('pointerout', e => {
+    if (e.pointerType === 'mouse' && inline(e.target) !== inline(e.relatedTarget)) dismiss();
+  });
+  function follow(e) {
+    lastTouch = performance.now();
+    const point = e.touches[0];
+    preview(e.touches.length === 1 && inline(document.elementFromPoint(point.clientX, point.clientY)));
+  }
+  for (const type of ['touchstart','touchmove']) document.addEventListener(type, follow, {passive:true});
+  document.addEventListener('touchcancel', dismiss);
+  document.addEventListener('pointerdown', e => {
+    if (!inline(e.target)) dismiss();
+    else if (e.pointerType !== 'mouse') {
+      lastTouch = performance.now();
+      preview(inline(e.target));
+    }
+  }, true);
+  root.addEventListener('focusin', e => {
+    if (inline(e.target)?.matches(':focus-visible')) preview(inline(e.target));
+  });
+  root.addEventListener('focusout', dismiss);
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && current) {e.stopPropagation(); dismiss();}
+  }, true);
+  window.addEventListener('scroll', dismiss, true);
+  window.addEventListener('resize', dismiss);
   root.addEventListener('click', event => {
     const lookup = event.target.closest('.ls-glossary-inline');
     if (!lookup) return;
     event.stopPropagation();
+    if (event.detail && (event.pointerType === 'touch' || performance.now() - lastTouch < 800)) {
+      preview(lookup);
+      return;
+    }
+    dismiss();
     open(lookup.dataset.term, lookup);
   }, true);
   // Der Aufgabenfokus kann die Vorschau aus dem aktuellen DOM klonen.

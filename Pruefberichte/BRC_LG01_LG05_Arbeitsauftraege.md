@@ -1,26 +1,26 @@
 # BRC · Arbeitsaufträge und Downloads für LG 1 und LG 5
 
-**Version 2.0.8** · 13 Lernsituationen · 78 Aufgabenphasen · 156 Arbeitsaufträge
+**Version 2.0.9** · 13 Lernsituationen · 78 Aufgabenphasen · 156 Arbeitsaufträge
 
 Die Übersicht verknüpft jede Lernsituation mit ihrem SCORM-Paket und dem vollständigen A4-Dokument. Unter der Tabelle stehen die Fachkompetenzen und die zugehörigen Aufgaben mit den erwarteten Ergebnissen.
 
-Im Aufgabenfokus öffnet ein Klick auf ein gepunktet unterstrichenes Wort die Erklärung mit Fallbeispiel. Die Glossarsuche erfasst auch Abkürzungen und den Text der Erklärungen.
+Beim Berühren oder Überstreichen eines gepunktet unterstrichenen Wortes erscheint die Erklärung mit einem Beispiel aus dem jeweiligen BioCasa-Fall. Antippen außerhalb der Vorschau schließt sie. Die Glossarsuche erfasst auch Abkürzungen und den Text der Erklärungen.
 
 | LG | LS | Thema | Aufträge | Begriffe | Moodle | Druck |
 |---|---|---|---:|---:|---|---|
-| 01 | 01 | Eine Geschäftsidee entwickeln | 13 | 87 | [ZIP](../Downloads/BRC-LG01-LS01/BRC_LG01_LS01_v2.0.8_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG01/LS01/pdf/LG01_LS01_Gesamtdruck_A4.pdf) |
-| 01 | 02 | Eine Unternehmensberatung besuchen | 13 | 84 | [ZIP](../Downloads/BRC-LG01-LS02/BRC_LG01_LS02_v2.0.8_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG01/LS02/pdf/LG01_LS02_Gesamtdruck_A4.pdf) |
-| 01 | 03 | Einen Business-Plan erstellen | 13 | 112 | [ZIP](../Downloads/BRC-LG01-LS03/BRC_LG01_LS03_v2.0.8_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG01/LS03/pdf/LG01_LS03_Gesamtdruck_A4.pdf) |
-| 01 | 04 | Bei Business-Angels pitchen | 9 | 66 | [ZIP](../Downloads/BRC-LG01-LS04/BRC_LG01_LS04_v2.0.8_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG01/LS04/pdf/LG01_LS04_Gesamtdruck_A4.pdf) |
-| 01 | 05 | Ein Unternehmen gründen | 12 | 134 | [ZIP](../Downloads/BRC-LG01-LS05/BRC_LG01_LS05_v2.0.8_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG01/LS05/pdf/LG01_LS05_Gesamtdruck_A4.pdf) |
-| 01 | 06 | Geschäfte abwickeln | 13 | 175 | [ZIP](../Downloads/BRC-LG01-LS06/BRC_LG01_LS06_v2.0.8_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG01/LS06/pdf/LG01_LS06_Gesamtdruck_A4.pdf) |
-| 05 | 04 | Supply Chain gestalten | 10 | 89 | [ZIP](../Downloads/BRC-LG05-LS04/BRC_LG05_LS04_v2.0.8_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG05/LS04/pdf/LS04_Lernpaket_Gesamtdruck_A4.pdf) |
-| 05 | 05 | Personalbedarf und Personalentwicklung planen | 12 | 105 | [ZIP](../Downloads/BRC-LG05-LS05/BRC_LG05_LS05_v2.0.8_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG05/LS05/pdf/LS05_Lernpaket_Gesamtdruck_A4.pdf) |
-| 05 | 06 | Arbeitszeit und Anreize gestalten | 13 | 88 | [ZIP](../Downloads/BRC-LG05-LS06/BRC_LG05_LS06_v2.0.8_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG05/LS06/pdf/LS06_Lernpaket_Gesamtdruck_A4.pdf) |
-| 05 | 07 | Führungskonzepte entwickeln | 13 | 80 | [ZIP](../Downloads/BRC-LG05-LS07/BRC_LG05_LS07_v2.0.8_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG05/LS07/pdf/LS07_Lernpaket_Gesamtdruck_A4.pdf) |
-| 05 | 08 | Organisation und Reorganisation gestalten | 10 | 102 | [ZIP](../Downloads/BRC-LG05-LS08/BRC_LG05_LS08_v2.0.8_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG05/LS08/pdf/LS08_Lernpaket_Gesamtdruck_A4.pdf) |
-| 05 | 09 | Interessenvertretung beurteilen | 11 | 125 | [ZIP](../Downloads/BRC-LG05-LS09/BRC_LG05_LS09_v2.0.8_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG05/LS09/pdf/LS09_Lernpaket_Gesamtdruck_A4.pdf) |
-| 05 | 10 | Changeprozesse gestalten | 14 | 99 | [ZIP](../Downloads/BRC-LG05-LS10/BRC_LG05_LS10_v2.0.8_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG05/LS10/pdf/LS10_Lernpaket_Gesamtdruck_A4.pdf) |
+| 01 | 01 | Eine Geschäftsidee entwickeln | 13 | 87 | [ZIP](../Downloads/BRC-LG01-LS01/BRC_LG01_LS01_v2.0.9_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG01/LS01/pdf/LG01_LS01_Gesamtdruck_A4.pdf) |
+| 01 | 02 | Eine Unternehmensberatung besuchen | 13 | 84 | [ZIP](../Downloads/BRC-LG01-LS02/BRC_LG01_LS02_v2.0.9_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG01/LS02/pdf/LG01_LS02_Gesamtdruck_A4.pdf) |
+| 01 | 03 | Einen Business-Plan erstellen | 13 | 112 | [ZIP](../Downloads/BRC-LG01-LS03/BRC_LG01_LS03_v2.0.9_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG01/LS03/pdf/LG01_LS03_Gesamtdruck_A4.pdf) |
+| 01 | 04 | Bei Business-Angels pitchen | 9 | 66 | [ZIP](../Downloads/BRC-LG01-LS04/BRC_LG01_LS04_v2.0.9_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG01/LS04/pdf/LG01_LS04_Gesamtdruck_A4.pdf) |
+| 01 | 05 | Ein Unternehmen gründen | 12 | 134 | [ZIP](../Downloads/BRC-LG01-LS05/BRC_LG01_LS05_v2.0.9_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG01/LS05/pdf/LG01_LS05_Gesamtdruck_A4.pdf) |
+| 01 | 06 | Geschäfte abwickeln | 13 | 175 | [ZIP](../Downloads/BRC-LG01-LS06/BRC_LG01_LS06_v2.0.9_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG01/LS06/pdf/LG01_LS06_Gesamtdruck_A4.pdf) |
+| 05 | 04 | Supply Chain gestalten | 10 | 89 | [ZIP](../Downloads/BRC-LG05-LS04/BRC_LG05_LS04_v2.0.9_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG05/LS04/pdf/LS04_Lernpaket_Gesamtdruck_A4.pdf) |
+| 05 | 05 | Personalbedarf und Personalentwicklung planen | 12 | 105 | [ZIP](../Downloads/BRC-LG05-LS05/BRC_LG05_LS05_v2.0.9_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG05/LS05/pdf/LS05_Lernpaket_Gesamtdruck_A4.pdf) |
+| 05 | 06 | Arbeitszeit und Anreize gestalten | 13 | 88 | [ZIP](../Downloads/BRC-LG05-LS06/BRC_LG05_LS06_v2.0.9_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG05/LS06/pdf/LS06_Lernpaket_Gesamtdruck_A4.pdf) |
+| 05 | 07 | Führungskonzepte entwickeln | 13 | 80 | [ZIP](../Downloads/BRC-LG05-LS07/BRC_LG05_LS07_v2.0.9_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG05/LS07/pdf/LS07_Lernpaket_Gesamtdruck_A4.pdf) |
+| 05 | 08 | Organisation und Reorganisation gestalten | 10 | 102 | [ZIP](../Downloads/BRC-LG05-LS08/BRC_LG05_LS08_v2.0.9_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG05/LS08/pdf/LS08_Lernpaket_Gesamtdruck_A4.pdf) |
+| 05 | 09 | Interessenvertretung beurteilen | 11 | 125 | [ZIP](../Downloads/BRC-LG05-LS09/BRC_LG05_LS09_v2.0.9_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG05/LS09/pdf/LS09_Lernpaket_Gesamtdruck_A4.pdf) |
+| 05 | 10 | Changeprozesse gestalten | 14 | 99 | [ZIP](../Downloads/BRC-LG05-LS10/BRC_LG05_LS10_v2.0.9_SCORM12.zip) | [PDF](../Fachbereiche/BRC/LG05/LS10/pdf/LS10_Lernpaket_Gesamtdruck_A4.pdf) |
 
 ## Was sich geändert hat
 

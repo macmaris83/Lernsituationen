@@ -8,10 +8,10 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG01/LS01",
-      "version": "2.0.8",
+      "version": "2.0.9",
       "archiveStem": "BRC_LG01_LS01",
       "formVersion": "1.8.8",
-      "formSourceSha256": "1ccd4baee8183deac49efd131bf09073e066b5c94c0e71c3ef6fce22bc68fe6e"
+      "formSourceSha256": "8aa5c2928652579692ee1fe3b58e4b89b20d2d7fac72b52d747c0b4267113ead"
     },
     {
       "id": "BRC-LG01-LS02",
@@ -19,10 +19,10 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG01/LS02",
-      "version": "2.0.8",
+      "version": "2.0.9",
       "archiveStem": "BRC_LG01_LS02",
       "formVersion": "1.8.8",
-      "formSourceSha256": "5c2450591784c102a2bd0d81c6e36c3fa3025c869e0acd3337da597755418177"
+      "formSourceSha256": "534590ff1891b47fc36c91afbca5d3cb9fe2ab5de554007cc7df938b545d8d21"
     },
     {
       "id": "BRC-LG01-LS03",
@@ -30,10 +30,10 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG01/LS03",
-      "version": "2.0.8",
+      "version": "2.0.9",
       "archiveStem": "BRC_LG01_LS03",
       "formVersion": "1.8.8",
-      "formSourceSha256": "5b55b9db5a7e1ef3839537eda389a33778750d8bb0512a5e5b56b7d90f323a71"
+      "formSourceSha256": "dcdff943c600a16b437a2d8134e96f6448f2a26ce338632dedaee909edf1312a"
     },
     {
       "id": "BRC-LG01-LS04",
@@ -41,10 +41,10 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG01/LS04",
-      "version": "2.0.8",
+      "version": "2.0.9",
       "archiveStem": "BRC_LG01_LS04",
       "formVersion": "1.8.8",
-      "formSourceSha256": "1c1bcce7ce9478a6f2842b733ad978b0b88f94270a0ae65a003d1ff3354843ea"
+      "formSourceSha256": "44556732e64b5d0a3889aa6ca76e0d9d402a222c5401b089e1ec6668b621daa4"
     },
     {
       "id": "BRC-LG01-LS05",
@@ -52,10 +52,10 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG01/LS05",
-      "version": "2.0.8",
+      "version": "2.0.9",
       "archiveStem": "BRC_LG01_LS05",
       "formVersion": "1.8.8",
-      "formSourceSha256": "258b5c35b13d20ba711245561c9ff080e05177b092690c08db996d7a2d75e7b3"
+      "formSourceSha256": "dad40c40e19fff7c1cb4e04521bb95b3b05a5fd5d7a457df0629ecd14f1b13a0"
     },
     {
       "id": "BRC-LG01-LS06",
@@ -63,10 +63,10 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG01/LS06",
-      "version": "2.0.8",
+      "version": "2.0.9",
       "archiveStem": "BRC_LG01_LS06",
       "formVersion": "1.8.8",
-      "formSourceSha256": "114a1e210f86e183357023f434ab0b704a8671372621efcdbfce9f80bce1e730"
+      "formSourceSha256": "7d4b9f6c97afc2fd17ad60d112ab5d239e6d845ce9a4bc97e8c4e0b94b4c9300"
     },
     {
       "id": "BRC-BIOCASA-OS",
@@ -115,10 +115,10 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG05/LS04",
-      "version": "2.0.8",
+      "version": "2.0.9",
       "archiveStem": "BRC_LG05_LS04",
       "formVersion": "1.8.8",
-      "formSourceSha256": "0a549d1f4e3858fb766dbd8a3e005b0dbaca1eaeb54ae137a5139570b91664fa"
+      "formSourceSha256": "233fd0533533515be8441bb1efd30d027de31d57bd3b620c7fc7b51f2fe6f1d9"
     },
     {
       "id": "BRC-LG05-LS05",
@@ -126,10 +126,10 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG05/LS05",
-      "version": "2.0.8",
+      "version": "2.0.9",
       "archiveStem": "BRC_LG05_LS05",
       "formVersion": "1.8.8",
-      "formSourceSha256": "980d6904c9de09967bc07989104c60ef8c990aca6f08deab9db1d190c8fb7d76"
+      "formSourceSha256": "dc38c2c53d66d386a05f1b46533d1872f60715da0520a8e8d59f97547a868597"
     },
     {
       "id": "BRC-LG05-LS06",
@@ -137,10 +137,10 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG05/LS06",
-      "version": "2.0.8",
+      "version": "2.0.9",
       "archiveStem": "BRC_LG05_LS06",
       "formVersion": "1.8.8",
-      "formSourceSha256": "caf12ea2d490819cb2b69131304fc8d990ec1a2ab302de083220f39b4ab2442e"
+      "formSourceSha256": "2d0604a5238b2b907cc799c2fe4e18e96a1ba4cbdb275833aeba4f34958f4c09"
     },
     {
       "id": "BRC-LG05-LS07",
@@ -148,10 +148,10 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG05/LS07",
-      "version": "2.0.8",
+      "version": "2.0.9",
       "archiveStem": "BRC_LG05_LS07",
       "formVersion": "1.8.8",
-      "formSourceSha256": "640d963fa5ad90045be0e18d44883bd5d104b3b2960b02370036c2087ae702e4"
+      "formSourceSha256": "990a1de3e27d6e277a49be87576462bca2694541f67d0db6ef30a2448e851ccb"
     },
     {
       "id": "BRC-LG05-LS08",
@@ -159,10 +159,10 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG05/LS08",
-      "version": "2.0.8",
+      "version": "2.0.9",
       "archiveStem": "BRC_LG05_LS08",
       "formVersion": "1.8.8",
-      "formSourceSha256": "23876ea6e447d8fcd8ec061f79923f98f170bd08a0222e044134f2c7853c7195"
+      "formSourceSha256": "fac913f61f88cce30403d1ee6797210b3c0c9d5c55712f6f19d9074faa565d71"
     },
     {
       "id": "BRC-LG05-LS09",
@@ -170,10 +170,10 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG05/LS09",
-      "version": "2.0.8",
+      "version": "2.0.9",
       "archiveStem": "BRC_LG05_LS09",
       "formVersion": "1.8.8",
-      "formSourceSha256": "43ddffc9fde8add07351d2ac904a590aedefad91918bc1fd9d5c98cb81a5e647"
+      "formSourceSha256": "d7d30636b88bc99ee249e48d98a9f2d4b1754416638f5ec43f7fdc58eeda4a28"
     },
     {
       "id": "BRC-LG05-LS10",
@@ -181,10 +181,10 @@
       "bereich": "BRC",
       "typ": "Lernsituation",
       "master": "Fachbereiche/BRC/LG05/LS10",
-      "version": "2.0.8",
+      "version": "2.0.9",
       "archiveStem": "BRC_LG05_LS10",
       "formVersion": "1.8.8",
-      "formSourceSha256": "6887cf5de3febd2658e60fe54fb8d048b4b63016c447bdaa0f2fb46424f10527"
+      "formSourceSha256": "b40d4d7bc3165eb7e00836caeffecfb722dadffb0c0699696a49c73beab0d4da"
     },
     {
       "id": "GESCHICHTE-J1914-Deutsches_Reich",

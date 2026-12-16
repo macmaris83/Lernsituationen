@@ -3,7 +3,7 @@
 Die Reihe setzt den bereitgestellten narrativen Reihenplan mit der zuletzt
 freigegebenen Oberfläche und SCORM-Technik um. Sechs Lernsituationen umfassen
 zusammen **74 Unterrichtsstunden**. Die aktuellen Schülerpakete verwenden den
-tradierten Lernweg W1. In Version 2.0.8 enthalten die 36 Aufgabenphasen zusammen 73 Arbeitsaufträge.
+tradierten Lernweg W1. In Version 2.0.9 enthalten die 36 Aufgabenphasen zusammen 73 Arbeitsaufträge.
 Jeder Auftrag beginnt mit einem fett gesetzten Operator. Im zweiten Absatz steht, woran sich das erwartete Ergebnis erkennen lässt.
 
 | LS | Lernsituation | Umfang | SCORM-Paket |
