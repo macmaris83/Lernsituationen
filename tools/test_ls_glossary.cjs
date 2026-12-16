@@ -69,6 +69,7 @@ async function checkPreview(page, item, entries, base) {
     assert.ok(entries.some(entry => entry.term === term));
     assert.deepEqual(await page.locator('.ls-term-preview > strong').allTextContents(), [term]);
     const box = fly.locator('.ls-glossary-example');
+    assert.equal(await box.locator('strong').innerText(), 'Beispiel');
     assert.equal(await box.locator('img').count(), 1);
     assert.ok(await box.evaluate(node => getComputedStyle(node).backgroundColor === 'rgb(243, 248, 231)' &&
       parseFloat(getComputedStyle(node).marginLeft) > 0));

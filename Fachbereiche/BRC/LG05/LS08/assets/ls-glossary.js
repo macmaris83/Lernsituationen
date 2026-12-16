@@ -31,7 +31,7 @@
     'LG05-LS09':'Betriebsrat', 'LG05-LS10':'Pilotprojekt'
   };
   const topic = cases[window.SOZPAED?.id?.replace(/^BRC-/, '')];
-  const caseLabel = topic ? 'BioCasa · ' + topic : 'Fallbeispiel';
+  const caseLabel = 'Beispiel';
   function exampleHeading() {
     const heading = make('strong', caseLabel);
     if (topic) {

@@ -1,6 +1,6 @@
 # BioCasa LG05 · Lernsituationen 04–10
 
-Die sieben Schülerpakete liegen als fortlaufende Master in `LS04` bis `LS10`. Version 2.0.11 enthält 83 Arbeitsaufträge in 42 Phasen. Jeder Auftrag beginnt mit einem fett gesetzten Operator und nennt im zweiten Absatz das erwartete Ergebnis. Die GoodNotes-PDFs und der Gesamtdruck greifen denselben Aufgabenstand auf. Das Manifest jedes Masters startet `scorm.html` als SCORM-1.2-SCO. Einzeln erzeugte Moodle-Pakete erscheinen nach dem Export im zentralen Downloadverzeichnis.
+Die sieben Schülerpakete liegen als fortlaufende Master in `LS04` bis `LS10`. Version 2.0.12 enthält 83 Arbeitsaufträge in 42 Phasen. Jeder Auftrag beginnt mit einem fett gesetzten Operator und nennt im zweiten Absatz das erwartete Ergebnis. Die GoodNotes-PDFs und der Gesamtdruck greifen denselben Aufgabenstand auf. Das Manifest jedes Masters startet `scorm.html` als SCORM-1.2-SCO. Einzeln erzeugte Moodle-Pakete erscheinen nach dem Export im zentralen Downloadverzeichnis.
 
 Im Aufgabenfokus, in der Handlungssituation und in den Materialien öffnen markierte Fachbegriffe direkt die passende Erklärung mit Beispiel. Nur der ausgewählte Begriff erscheint mit einem eingerückten, hellgrünen BioCasa-Beispiel. Die Phase Reflektieren zeigt die erreichten XP, erledigten Aufgaben, richtig beantworteten Fallfragen und den Stand des Fachbegriffschecks. Ein pausierter Fachbegriffscheck bleibt für den Abschluss erforderlich.
 
