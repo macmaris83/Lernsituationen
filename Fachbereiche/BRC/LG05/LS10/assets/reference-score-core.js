@@ -28,7 +28,7 @@ K.metadataFrom=function(data,parser){
 };
 function flashcardValid(p,meta){const f=meta.flashcard,c=p.fc;return !!f&&!!c&&c.schema===1&&c.version===3&&c.id===meta.id&&c.signature===f.signature;}
 function flashcardComplete(p,meta){return !meta.flashcard||(flashcardValid(p,meta)&&p.fc.complete===true);}
-function flashcardCanContinue(p,meta){return !meta.flashcard||(flashcardValid(p,meta)&&(p.fc.complete===true||p.fc.acknowledged===true));}
+function flashcardCanContinue(p,meta){return !meta.flashcard||(flashcardValid(p,meta)&&(p.fc.complete===true||p.fc.acknowledged===true||p.fc.data?.state?.deferred===true));}
 function blockedBy(p,meta,page,mode=p.m){
  if(window.SOZ_TEACHER_VIEW?.active)return null;
  if(page==='handlungssituation.html')return p.o?null:'index';

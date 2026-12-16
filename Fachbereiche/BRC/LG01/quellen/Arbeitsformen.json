@@ -1,39 +1,28 @@
 {
-  "LS04:informieren:1:1": {
-    "kind": "individual",
-    "label": "Einzelarbeit"
-  },
-  "LS04:informieren:1:2": {
-    "kind": "pair",
-    "label": "Partnerarbeit"
-  },
-  "LS04:planen:1:1": {
-    "kind": "group",
-    "label": "Pitchteam"
-  },
-  "LS04:planen:1:2": {
-    "kind": "group",
-    "label": "Pitchteam"
-  },
-  "LS04:entscheiden:1:1": {
-    "kind": "group",
-    "label": "Pitchteam"
-  },
-  "LS04:entscheiden:1:2": {
-    "kind": "group",
-    "label": "Pitchteam"
-  },
-  "LS04:durchfuehren:1:1": {
-    "kind": "group",
-    "label": "Pitchteam und Rückmeldegruppe"
-  },
-  "LS04:bewerten:1:1": {
+  "LS01:bewerten:1:1": {
     "kind": "partner-groups",
-    "label": "Rückmeldegruppe ↔ Pitchteam"
+    "label": "Partnergruppen · Peer-Check",
+    "reason": "Eine unabhängige Gegengruppe prüft das vollständige Produkt; die Erstellergruppe entscheidet begründet über Feedback und überarbeitet anschließend."
   },
-  "LS04:reflektieren:1:1": {
-    "kind": "individual",
-    "label": "Einzelarbeit"
+  "LS01:durchfuehren:1:1": {
+    "kind": "group",
+    "label": "Vierergruppe · Zusammenführung",
+    "reason": "Die vereinbarten Teilbeiträge werden arbeitsteilig umgesetzt, geprüft und gemeinsam zu einem konsistenten Handlungsergebnis verbunden."
+  },
+  "LS01:entscheiden:1:1": {
+    "kind": "group",
+    "label": "Gründerrollen · Entscheidungsrunde",
+    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
+  },
+  "LS01:entscheiden:1:2": {
+    "kind": "group",
+    "label": "Gründerrollen · Entscheidungsrunde",
+    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
+  },
+  "LS01:entscheiden:1:3": {
+    "kind": "group",
+    "label": "Gründerrollen · Entscheidungsrunde",
+    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
   },
   "LS01:informieren:1:1": {
     "kind": "individual",
@@ -70,40 +59,40 @@
     "label": "Partnerarbeit",
     "reason": "Zielbeziehungen wird passend zur Aufgabe im Tandem vorbereitet oder gemeinsam koordiniert; Partnerentwürfe werden in der Vierer-/Stammgruppe abgestimmt."
   },
-  "LS01:entscheiden:1:1": {
-    "kind": "group",
-    "label": "Gründerrollen · Entscheidungsrunde",
-    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
-  },
-  "LS01:entscheiden:1:2": {
-    "kind": "group",
-    "label": "Gründerrollen · Entscheidungsrunde",
-    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
-  },
-  "LS01:entscheiden:1:3": {
-    "kind": "group",
-    "label": "Gründerrollen · Entscheidungsrunde",
-    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
-  },
-  "LS01:entscheiden:1:4": {
-    "kind": "group",
-    "label": "Gründerrollen · Entscheidungsrunde",
-    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
-  },
-  "LS01:durchfuehren:1:1": {
-    "kind": "group",
-    "label": "Vierergruppe · Zusammenführung",
-    "reason": "Die vereinbarten Teilbeiträge werden arbeitsteilig umgesetzt, geprüft und gemeinsam zu einem konsistenten Handlungsergebnis verbunden."
-  },
-  "LS01:bewerten:1:1": {
-    "kind": "partner-groups",
-    "label": "Partnergruppen · Peer-Check",
-    "reason": "Eine unabhängige Gegengruppe prüft das vollständige Produkt; die Erstellergruppe entscheidet begründet über Feedback und überarbeitet anschließend."
-  },
   "LS01:reflektieren:1:1": {
     "kind": "individual",
     "label": "Einzelarbeit",
     "reason": "Persönliche Urteile, eigene Lernentwicklung und der nächste Lernschritt werden individuell dokumentiert; die vorgesehene anschließende Runde bleibt erhalten."
+  },
+  "LS02:bewerten:1:1": {
+    "kind": "partner-groups",
+    "label": "Partnergruppen · Plancheck",
+    "reason": "Eine unabhängige Gegengruppe prüft das vollständige Produkt; die Erstellergruppe entscheidet begründet über Feedback und überarbeitet anschließend."
+  },
+  "LS02:durchfuehren:1:1": {
+    "kind": "group",
+    "label": "Vierergruppe · Zusammenführung",
+    "reason": "Die vereinbarten Teilbeiträge werden arbeitsteilig umgesetzt, geprüft und gemeinsam zu einem konsistenten Handlungsergebnis verbunden."
+  },
+  "LS02:entscheiden:1:1": {
+    "kind": "group",
+    "label": "Vierergruppe · Beratungswahl",
+    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
+  },
+  "LS02:entscheiden:1:2": {
+    "kind": "group",
+    "label": "Vierergruppe · Beratungswahl",
+    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
+  },
+  "LS02:entscheiden:1:3": {
+    "kind": "group",
+    "label": "Vierergruppe · Beratungswahl",
+    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
+  },
+  "LS02:entscheiden:1:4": {
+    "kind": "group",
+    "label": "Vierergruppe · Beratungswahl",
+    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
   },
   "LS02:informieren:1:1": {
     "kind": "individual",
@@ -127,58 +116,43 @@
   },
   "LS02:planen:1:1": {
     "kind": "group",
-    "label": "Vierergruppe",
-    "reason": "Maßnahmenfolge wird passend zur Aufgabe im Tandem vorbereitet oder gemeinsam koordiniert; Partnerentwürfe werden in der Vierer-/Stammgruppe abgestimmt."
+    "label": "Vierergruppe → Partnerarbeit",
+    "reason": "Maßnahmenfolge wird passend zur Aufgabe im Tandem vorbereitet oder gemeinsam koordiniert; Partnerentwürfe werden in der Vierer-/Stammgruppe abgestimmt. Gründerrollen wird passend zur Aufgabe im Tandem vorbereitet oder gemeinsam koordiniert; Partnerentwürfe werden in der Vierer-/Stammgruppe abgestimmt. Erledigungsnachweise wird passend zur Aufgabe im Tandem vorbereitet oder gemeinsam koordiniert; Partnerentwürfe werden in der Vierer-/Stammgruppe abgestimmt."
   },
   "LS02:planen:1:2": {
     "kind": "group",
     "label": "Vierergruppe",
-    "reason": "Gründerrollen wird passend zur Aufgabe im Tandem vorbereitet oder gemeinsam koordiniert; Partnerentwürfe werden in der Vierer-/Stammgruppe abgestimmt."
-  },
-  "LS02:planen:1:3": {
-    "kind": "pair",
-    "label": "Partnerarbeit",
-    "reason": "Erledigungsnachweise wird passend zur Aufgabe im Tandem vorbereitet oder gemeinsam koordiniert; Partnerentwürfe werden in der Vierer-/Stammgruppe abgestimmt."
-  },
-  "LS02:planen:1:4": {
-    "kind": "group",
-    "label": "Vierergruppe",
     "reason": "Beratungskriterien wird passend zur Aufgabe im Tandem vorbereitet oder gemeinsam koordiniert; Partnerentwürfe werden in der Vierer-/Stammgruppe abgestimmt."
-  },
-  "LS02:entscheiden:1:1": {
-    "kind": "group",
-    "label": "Vierergruppe · Beratungswahl",
-    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
-  },
-  "LS02:entscheiden:1:2": {
-    "kind": "group",
-    "label": "Vierergruppe · Beratungswahl",
-    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
-  },
-  "LS02:entscheiden:1:3": {
-    "kind": "group",
-    "label": "Vierergruppe · Beratungswahl",
-    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
-  },
-  "LS02:entscheiden:1:4": {
-    "kind": "group",
-    "label": "Vierergruppe · Beratungswahl",
-    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
-  },
-  "LS02:durchfuehren:1:1": {
-    "kind": "group",
-    "label": "Vierergruppe · Zusammenführung",
-    "reason": "Die vereinbarten Teilbeiträge werden arbeitsteilig umgesetzt, geprüft und gemeinsam zu einem konsistenten Handlungsergebnis verbunden."
-  },
-  "LS02:bewerten:1:1": {
-    "kind": "partner-groups",
-    "label": "Partnergruppen · Plancheck",
-    "reason": "Eine unabhängige Gegengruppe prüft das vollständige Produkt; die Erstellergruppe entscheidet begründet über Feedback und überarbeitet anschließend."
   },
   "LS02:reflektieren:1:1": {
     "kind": "individual",
     "label": "Einzelarbeit",
     "reason": "Persönliche Urteile, eigene Lernentwicklung und der nächste Lernschritt werden individuell dokumentiert; die vorgesehene anschließende Runde bleibt erhalten."
+  },
+  "LS03:bewerten:1:1": {
+    "kind": "partner-groups",
+    "label": "Prüfgruppen · Konsistenzcheck",
+    "reason": "Eine unabhängige Gegengruppe prüft das vollständige Produkt; die Erstellergruppe entscheidet begründet über Feedback und überarbeitet anschließend."
+  },
+  "LS03:durchfuehren:1:1": {
+    "kind": "group",
+    "label": "Stammgruppe · Redaktion",
+    "reason": "Die vereinbarten Teilbeiträge werden arbeitsteilig umgesetzt, geprüft und gemeinsam zu einem konsistenten Handlungsergebnis verbunden."
+  },
+  "LS03:entscheiden:1:1": {
+    "kind": "group",
+    "label": "Stammgruppe · Geschäftsführung",
+    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
+  },
+  "LS03:entscheiden:1:2": {
+    "kind": "group",
+    "label": "Stammgruppe · Geschäftsführung",
+    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
+  },
+  "LS03:entscheiden:1:3": {
+    "kind": "group",
+    "label": "Stammgruppe · Geschäftsführung",
+    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
   },
   "LS03:informieren:1:1": {
     "kind": "individual",
@@ -213,42 +187,77 @@
   "LS03:planen:1:3": {
     "kind": "group",
     "label": "Stammgruppe",
-    "reason": "Entscheidungskriterien wird passend zur Aufgabe im Tandem vorbereitet oder gemeinsam koordiniert; Partnerentwürfe werden in der Vierer-/Stammgruppe abgestimmt."
-  },
-  "LS03:planen:1:4": {
-    "kind": "group",
-    "label": "Stammgruppe",
-    "reason": "Dokumentationsregeln wird passend zur Aufgabe im Tandem vorbereitet oder gemeinsam koordiniert; Partnerentwürfe werden in der Vierer-/Stammgruppe abgestimmt."
-  },
-  "LS03:entscheiden:1:1": {
-    "kind": "group",
-    "label": "Stammgruppe · Geschäftsführung",
-    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
-  },
-  "LS03:entscheiden:1:2": {
-    "kind": "group",
-    "label": "Stammgruppe · Geschäftsführung",
-    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
-  },
-  "LS03:entscheiden:1:3": {
-    "kind": "group",
-    "label": "Stammgruppe · Geschäftsführung",
-    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
-  },
-  "LS03:durchfuehren:1:1": {
-    "kind": "group",
-    "label": "Stammgruppe · Redaktion",
-    "reason": "Die vereinbarten Teilbeiträge werden arbeitsteilig umgesetzt, geprüft und gemeinsam zu einem konsistenten Handlungsergebnis verbunden."
-  },
-  "LS03:bewerten:1:1": {
-    "kind": "partner-groups",
-    "label": "Prüfgruppen · Konsistenzcheck",
-    "reason": "Eine unabhängige Gegengruppe prüft das vollständige Produkt; die Erstellergruppe entscheidet begründet über Feedback und überarbeitet anschließend."
+    "reason": "Entscheidungskriterien wird passend zur Aufgabe im Tandem vorbereitet oder gemeinsam koordiniert; Partnerentwürfe werden in der Vierer-/Stammgruppe abgestimmt. Dokumentationsregeln wird passend zur Aufgabe im Tandem vorbereitet oder gemeinsam koordiniert; Partnerentwürfe werden in der Vierer-/Stammgruppe abgestimmt."
   },
   "LS03:reflektieren:1:1": {
     "kind": "individual",
     "label": "Einzelarbeit",
     "reason": "Persönliche Urteile, eigene Lernentwicklung und der nächste Lernschritt werden individuell dokumentiert; die vorgesehene anschließende Runde bleibt erhalten."
+  },
+  "LS04:bewerten:1:1": {
+    "kind": "partner-groups",
+    "label": "Rückmeldegruppe ↔ Pitchteam",
+    "reason": ""
+  },
+  "LS04:durchfuehren:1:1": {
+    "kind": "group",
+    "label": "Pitchteam und Rückmeldegruppe",
+    "reason": ""
+  },
+  "LS04:entscheiden:1:1": {
+    "kind": "group",
+    "label": "Pitchteam",
+    "reason": ""
+  },
+  "LS04:entscheiden:1:2": {
+    "kind": "group",
+    "label": "Pitchteam",
+    "reason": ""
+  },
+  "LS04:informieren:1:1": {
+    "kind": "individual",
+    "label": "Einzelarbeit",
+    "reason": ""
+  },
+  "LS04:informieren:1:2": {
+    "kind": "pair",
+    "label": "Partnerarbeit",
+    "reason": ""
+  },
+  "LS04:planen:1:1": {
+    "kind": "group",
+    "label": "Pitchteam",
+    "reason": ""
+  },
+  "LS04:planen:1:2": {
+    "kind": "group",
+    "label": "Pitchteam",
+    "reason": ""
+  },
+  "LS04:reflektieren:1:1": {
+    "kind": "individual",
+    "label": "Einzelarbeit",
+    "reason": ""
+  },
+  "LS05:bewerten:1:1": {
+    "kind": "partner-groups",
+    "label": "Partnergruppen · Rechtscheck",
+    "reason": "Eine unabhängige Gegengruppe prüft das vollständige Produkt; die Erstellergruppe entscheidet begründet über Feedback und überarbeitet anschließend."
+  },
+  "LS05:durchfuehren:1:1": {
+    "kind": "group",
+    "label": "Vierergruppe · Zusammenführung",
+    "reason": "Die vereinbarten Teilbeiträge werden arbeitsteilig umgesetzt, geprüft und gemeinsam zu einem konsistenten Handlungsergebnis verbunden."
+  },
+  "LS05:entscheiden:1:1": {
+    "kind": "group",
+    "label": "Gründerrollen · Rechtsformwahl",
+    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
+  },
+  "LS05:entscheiden:1:2": {
+    "kind": "group",
+    "label": "Gründerrollen · Rechtsformwahl",
+    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
   },
   "LS05:informieren:1:1": {
     "kind": "individual",
@@ -278,42 +287,42 @@
   "LS05:planen:1:2": {
     "kind": "group",
     "label": "Vierergruppe",
-    "reason": "Entscheidungsablauf wird passend zur Aufgabe im Tandem vorbereitet oder gemeinsam koordiniert; Partnerentwürfe werden in der Vierer-/Stammgruppe abgestimmt."
+    "reason": "Entscheidungsablauf wird passend zur Aufgabe im Tandem vorbereitet oder gemeinsam koordiniert; Partnerentwürfe werden in der Vierer-/Stammgruppe abgestimmt. Grenzbedingungen wird passend zur Aufgabe im Tandem vorbereitet oder gemeinsam koordiniert; Partnerentwürfe werden in der Vierer-/Stammgruppe abgestimmt."
   },
   "LS05:planen:1:3": {
     "kind": "group",
     "label": "Vierergruppe",
-    "reason": "Grenzbedingungen wird passend zur Aufgabe im Tandem vorbereitet oder gemeinsam koordiniert; Partnerentwürfe werden in der Vierer-/Stammgruppe abgestimmt."
-  },
-  "LS05:planen:1:4": {
-    "kind": "group",
-    "label": "Vierergruppe",
     "reason": "Beteiligungsmodelle wird passend zur Aufgabe im Tandem vorbereitet oder gemeinsam koordiniert; Partnerentwürfe werden in der Vierer-/Stammgruppe abgestimmt."
-  },
-  "LS05:entscheiden:1:1": {
-    "kind": "group",
-    "label": "Gründerrollen · Rechtsformwahl",
-    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
-  },
-  "LS05:entscheiden:1:2": {
-    "kind": "group",
-    "label": "Gründerrollen · Rechtsformwahl",
-    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
-  },
-  "LS05:durchfuehren:1:1": {
-    "kind": "group",
-    "label": "Vierergruppe · Zusammenführung",
-    "reason": "Die vereinbarten Teilbeiträge werden arbeitsteilig umgesetzt, geprüft und gemeinsam zu einem konsistenten Handlungsergebnis verbunden."
-  },
-  "LS05:bewerten:1:1": {
-    "kind": "partner-groups",
-    "label": "Partnergruppen · Rechtscheck",
-    "reason": "Eine unabhängige Gegengruppe prüft das vollständige Produkt; die Erstellergruppe entscheidet begründet über Feedback und überarbeitet anschließend."
   },
   "LS05:reflektieren:1:1": {
     "kind": "individual",
     "label": "Einzelarbeit",
     "reason": "Persönliche Urteile, eigene Lernentwicklung und der nächste Lernschritt werden individuell dokumentiert; die vorgesehene anschließende Runde bleibt erhalten."
+  },
+  "LS06:bewerten:1:1": {
+    "kind": "partner-groups",
+    "label": "Auditgruppe ↔ Erstellergruppe",
+    "reason": "Eine unabhängige Gegengruppe prüft das vollständige Produkt; die Erstellergruppe entscheidet begründet über Feedback und überarbeitet anschließend."
+  },
+  "LS06:durchfuehren:1:1": {
+    "kind": "group",
+    "label": "Vierergruppe · Zusammenführung",
+    "reason": "Die vereinbarten Teilbeiträge werden arbeitsteilig umgesetzt, geprüft und gemeinsam zu einem konsistenten Handlungsergebnis verbunden."
+  },
+  "LS06:entscheiden:1:1": {
+    "kind": "group",
+    "label": "Stammgruppe · Fallentscheidung",
+    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
+  },
+  "LS06:entscheiden:1:2": {
+    "kind": "group",
+    "label": "Stammgruppe · Fallentscheidung",
+    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
+  },
+  "LS06:entscheiden:1:3": {
+    "kind": "group",
+    "label": "Stammgruppe · Fallentscheidung",
+    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
   },
   "LS06:informieren:1:1": {
     "kind": "individual",
@@ -349,31 +358,6 @@
     "kind": "group",
     "label": "Stammgruppe",
     "reason": "Gründerrollen wird passend zur Aufgabe im Tandem vorbereitet oder gemeinsam koordiniert; Partnerentwürfe werden in der Vierer-/Stammgruppe abgestimmt."
-  },
-  "LS06:entscheiden:1:1": {
-    "kind": "group",
-    "label": "Stammgruppe · Fallentscheidung",
-    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
-  },
-  "LS06:entscheiden:1:2": {
-    "kind": "group",
-    "label": "Stammgruppe · Fallentscheidung",
-    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
-  },
-  "LS06:entscheiden:1:3": {
-    "kind": "group",
-    "label": "Stammgruppe · Fallentscheidung",
-    "reason": "Unternehmerische Auswahl, Gründerinteressen und Folgen müssen gemeinsam begründet und verantwortet werden; die einzelnen Perspektiven bleiben sichtbar."
-  },
-  "LS06:durchfuehren:1:1": {
-    "kind": "group",
-    "label": "Vierergruppe · Zusammenführung",
-    "reason": "Die vereinbarten Teilbeiträge werden arbeitsteilig umgesetzt, geprüft und gemeinsam zu einem konsistenten Handlungsergebnis verbunden."
-  },
-  "LS06:bewerten:1:1": {
-    "kind": "partner-groups",
-    "label": "Auditgruppe ↔ Erstellergruppe",
-    "reason": "Eine unabhängige Gegengruppe prüft das vollständige Produkt; die Erstellergruppe entscheidet begründet über Feedback und überarbeitet anschließend."
   },
   "LS06:reflektieren:1:1": {
     "kind": "individual",

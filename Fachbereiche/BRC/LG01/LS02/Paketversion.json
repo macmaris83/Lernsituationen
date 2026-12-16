@@ -1,7 +1,7 @@
 {
-  "version": "1.8.13",
+  "version": "2.0.8",
   "formVersion": "1.8.8",
-  "updated": "2026-11-11",
-  "changes": "Ausschließlich tradierter Lernweg 1. Alternative Aufgaben, Lernwege und PDF-Dateien entfernt; W1-Aufgaben, Kennungen, PDFs und vorhandene Lernstände erhalten.",
-  "formSourceSha256": "ef82820421a0ae3b7a1271ca48239ad7691976eca95a8436e4775b92aaafb152"
+  "updated": "2026-12-16",
+  "changes": "Kompetenzbezogene Arbeitsaufträge mit fett gesetzten Operatoren, überprüfbaren Ergebnissen und direkt verknüpftem Fachglossar. GoodNotes und Gesamtdruck aktualisiert.",
+  "formSourceSha256": "5c2450591784c102a2bd0d81c6e36c3fa3025c869e0acd3337da597755418177"
 }

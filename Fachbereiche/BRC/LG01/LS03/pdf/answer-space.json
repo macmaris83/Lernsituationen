@@ -1,0 +1,67 @@
+{
+  "0:1:1": {
+    "lines": 22,
+    "area": "grid",
+    "reason": "Fünf Produktkonzepte werden nach vier Merkmalen verglichen und auf das Unternehmensproblem bezogen."
+  },
+  "0:1:3": {
+    "lines": 28,
+    "area": "grid",
+    "reason": "Marktprofil und Wettbewerbsvergleich benötigen eine strukturierte Fläche für mehrere Vergleichsdaten und Marketingentscheidungen."
+  },
+  "0:1:6": {
+    "lines": 32,
+    "area": "grid",
+    "reason": "Die Kapital- und Kapazitätsrechnung umfasst mehrere Ausgabenblöcke, Absatz, Kapazität und operativen Zahlungsmittelüberschuss."
+  },
+  "0:1:8": {
+    "lines": 26,
+    "area": "lines",
+    "reason": "Der Kurzbericht dokumentiert zu mehreren Widersprüchen Datenbasis, Auswertung, Entscheidung, Annahme und Risiko."
+  },
+  "1:1:1": {
+    "lines": 24,
+    "area": "grid",
+    "reason": "Der Arbeitsplan ordnet den Kapiteln Zuständigkeiten, Materialien, Zwischenergebnisse und Prüftermine zu."
+  },
+  "1:1:2": {
+    "lines": 18,
+    "area": "grid",
+    "reason": "Ein Ablaufdiagramm kann die Abhängigkeiten von Markt, Mengen, Personal, Kapazität und Finanzierung sichtbar machen."
+  },
+  "1:1:3": {
+    "lines": 18,
+    "area": "lines",
+    "reason": "Die gemeinsame Prüfliste braucht getrennte Einträge für fachliche Kriterien und Dokumentationsregeln."
+  },
+  "2:1:1": {
+    "lines": 16,
+    "area": "lines",
+    "reason": "Die Auswahl von Sortiment, Zielgruppe und Positionierung soll für jede Entscheidung mit Marktdaten begründet werden."
+  },
+  "2:1:3": {
+    "lines": 12,
+    "area": "lines",
+    "reason": "Die Begründung verbindet die Marketinginstrumente mit konkreten Angaben und einem Unternehmensziel."
+  },
+  "2:1:4": {
+    "lines": 22,
+    "area": "grid",
+    "reason": "Die Entscheidungstabelle vergleicht Produktionsoptionen einschließlich Absatz, Risiken, Gegenmaßnahmen und Annahmen."
+  },
+  "3:1:1": {
+    "lines": 64,
+    "area": "lines",
+    "reason": "Der vollständige Businessplan benötigt mehrere Seiten für Kapitel, Zahlenbezüge, offene Annahmen und Zusammenfassung."
+  },
+  "4:1:1": {
+    "lines": 24,
+    "area": "grid",
+    "reason": "Das umfangreiche Prüfprotokoll hält mehrere Abweichungen mit Fundstelle, Begründung und Korrektur nebeneinander fest."
+  },
+  "5:1:1": {
+    "lines": 12,
+    "area": "grid",
+    "reason": "Neben der Reflexion bleiben Karos für die Auswirkung eines um zwanzig Prozent geringeren Absatzes."
+  }
+}
