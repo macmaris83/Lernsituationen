@@ -1,7 +1,7 @@
 {
-  "version": "2.0.10",
+  "version": "2.0.11",
   "formVersion": "1.8.8",
   "updated": "2026-12-16",
   "changes": "BioCasa-Fallbeispiele und direkte Begriffsvorschau bei Berührung oder Mausbewegung ohne Lupensymbol. Kompetenzbezogene Arbeitsaufträge mit fett gesetzten Operatoren, überprüfbaren Ergebnissen und direkt verknüpftem Fachglossar. GoodNotes und Gesamtdruck aktualisiert. Optionales, lokal eingebettetes BRC-Lernvideo (Sprachfassung V2) in Informieren mit Untertiteln und Sprechertext; Aufgaben, Punkte und Lernstand unverändert.",
-  "formSourceSha256": "5f136a1fc95791f87f864860747e785e5cb2e3f0b59d757bf132e63e633c183f"
+  "formSourceSha256": "188aa07995f919604bd4f1c6d475590f6deddcb7c60ccbbabf6508a8acf4d1b4"
 }

@@ -3,7 +3,7 @@
 Die Reihe setzt den bereitgestellten narrativen Reihenplan mit der zuletzt
 freigegebenen Oberfläche und SCORM-Technik um. Sechs Lernsituationen umfassen
 zusammen **74 Unterrichtsstunden**. Die aktuellen Schülerpakete verwenden den
-tradierten Lernweg W1. In Version 2.0.10 enthalten die 36 Aufgabenphasen zusammen 73 Arbeitsaufträge.
+tradierten Lernweg W1. In Version 2.0.11 enthalten die 36 Aufgabenphasen zusammen 73 Arbeitsaufträge.
 Jeder Auftrag beginnt mit einem fett gesetzten Operator. Im zweiten Absatz steht, woran sich das erwartete Ergebnis erkennen lässt.
 
 | LS | Lernsituation | Umfang | SCORM-Paket |
@@ -32,7 +32,7 @@ vollständigen Auftrag, Kompetenz, Uhr, Arbeitsform und KI-Hilfe. Erledigt marki
 und Weiter klicken sind zwei getrennte Handlungen. Materialwechsel erhält den
 Bezug zur konkreten Aufgabe und zum Lernweg. Aus dem Material führt nur der
 schwebende Button zur Aufgabe zurück; die Phasenübersicht bleibt unterhalb des
-Materials erreichbar. Im Aufgabenfokus, in der Handlungssituation und in den Materialien öffnen markierte Fachbegriffe den passenden Glossareintrag. Mit der Volltextsuche lassen sich auch Beispiele und Abkürzungen finden. Die Phase Reflektieren zeigt die erreichten XP, erledigten Aufgaben und richtig beantworteten Fallfragen.
+Materials erreichbar. Im Aufgabenfokus, in der Handlungssituation und in den Materialien öffnen markierte Fachbegriffe den passenden Glossareintrag. Nur der ausgewählte Begriff erscheint mit einem eingerückten, hellgrünen BioCasa-Beispiel. Die Phase Reflektieren zeigt die erreichten XP, erledigten Aufgaben und richtig beantworteten Fallfragen.
 
 ## Arbeitshefte, Druck und Bearbeitung
 

@@ -55,58 +55,25 @@ function checkData(item) {
   return entries;
 }
 
-async function checkDialog(page, item, entries, base) {
-  await page.goto(`${base}handlungssituation.html`);
-  const launch = page.getByRole('button', { name: 'Glossar öffnen' });
-  const dialog = page.getByRole('dialog', { name: 'Glossar' });
-  const search = dialog.getByRole('searchbox', { name: 'Fachbegriff suchen' });
-  await launch.click();
-  assert.equal(await dialog.locator('dt').count(), entries.length, item.id);
-  const displayed = await dialog.locator('dt').evaluateAll(nodes => nodes.map(node => ({
-    term: node.textContent,
-    definition: node.nextElementSibling.firstChild.nodeValue,
-    example: node.nextElementSibling.querySelector('.ls-glossary-example p')?.textContent || '',
-    aliases: node.nextElementSibling.querySelector('.ls-glossary-aliases')?.textContent || '',
-  })));
-  const definitions = new Map(entries.map(entry => [entry.term, entry]));
-  for (const term of displayed) {
-    const { aliases = [], definition, context } = definitions.get(term.term);
-    assert.equal(term.aliases, aliases.join(' · '), item.id);
-    assert.ok(term.example, item.id + ' · ' + term.term + ': Anwendungsbezug fehlt');
-    assert.equal(context ? term.definition : term.definition + ' ' + term.example, definition, item.id);
-    if (context) assert.equal(term.example, context, item.id);
-  }
-
-  await search.fill(entries[0].term);
-  assert.ok((await dialog.locator('dt').allTextContents()).includes(entries[0].term), item.id);
-  const aliasEntry = entries.find(entry => entry.aliases?.length);
-  if (aliasEntry) {
-    await search.fill(aliasEntry.aliases[0]);
-    assert.ok((await dialog.locator('dt').allTextContents()).includes(aliasEntry.term), item.id);
-  }
-  await search.fill(entries[0].definition.slice(0, 40));
-  assert.ok((await dialog.locator('dt').allTextContents()).includes(entries[0].term), item.id);
-  await dialog.getByRole('button', { name: 'Alle Begriffe' }).click();
-  assert.equal(await dialog.locator('dt').count(), entries.length, item.id);
-  await search.fill('qqqqgibtesnicht');
-  assert.equal(await dialog.locator('dt').count(), 0, item.id);
-  assert.equal(await dialog.getByRole('status').isVisible(), true, item.id);
-  await page.keyboard.press('Escape');
-  assert.equal(await dialog.isVisible(), false, item.id);
-  assert.equal(await launch.evaluate(element => element === document.activeElement), true, item.id);
-
-  const inline = page.locator('.ls-glossary-inline:visible').first();
-  if (await inline.count()) {
-    const term = await inline.getAttribute('data-term');
-    await inline.click();
-    assert.deepEqual(await dialog.locator('dt').allTextContents(), [term], item.id);
-    await dialog.getByRole('button', { name: 'Schließen' }).click();
-    assert.equal(await inline.evaluate(element => element === document.activeElement), true, item.id);
-  }
-
-  for (const learnerPage of ['index.html', 'm1.html']) {
-    await page.goto(`${base}${learnerPage}`);
-    assert.equal(await launch.isVisible(), true, `${item.id} · ${learnerPage}`);
+async function checkPreview(page, item, entries, base) {
+  for (const name of ['handlungssituation.html','index.html','m1.html']) {
+    await page.goto(base + name);
+    assert.equal(await page.locator('.ls-glossary-launch,.ls-glossary-modal,#ls-glossary-search').count(), 0, item.id);
+    const word = page.locator('.ls-glossary-inline:visible').first();
+    if (!await word.count() && name !== 'index.html') continue;
+    await word.scrollIntoViewIfNeeded();
+    await page.waitForTimeout(250);
+    await word.click();
+    const fly = page.locator('.ls-term-preview');
+    const term = await word.getAttribute('data-term');
+    assert.ok(entries.some(entry => entry.term === term));
+    assert.deepEqual(await page.locator('.ls-term-preview > strong').allTextContents(), [term]);
+    const box = fly.locator('.ls-glossary-example');
+    assert.equal(await box.locator('img').count(), 1);
+    assert.ok(await box.evaluate(node => getComputedStyle(node).backgroundColor === 'rgb(243, 248, 231)' &&
+      parseFloat(getComputedStyle(node).marginLeft) > 0));
+    await page.keyboard.press('Escape');
+    assert.equal(await fly.isVisible(), false);
   }
 }
 
@@ -140,9 +107,11 @@ async function checkTaskFocus(page, base) {
   const term = await lookup.getAttribute('data-term');
   assert.ok(term && (await lookup.textContent()).trim(), 'Das ganze Wort muss anklickbar sein');
   const before = await page.evaluate(() => JSON.stringify(SOZ_PROGRESS.read()));
+  await lookup.scrollIntoViewIfNeeded();
+  await page.waitForTimeout(500);
   await lookup.press('Enter');
-  const dialog = page.getByRole('dialog', { name: 'Glossar' });
-  assert.deepEqual(await dialog.locator('dt').allTextContents(), [term]);
+  const dialog = page.locator('.ls-term-preview');
+  assert.deepEqual(await page.locator('.ls-term-preview > strong').allTextContents(), [term]);
   await page.keyboard.press('Escape');
   assert.equal(await dialog.isVisible(), false);
   assert.equal(await focus.isVisible(), true);
@@ -181,7 +150,7 @@ async function main() {
         if ((error.stack || '').includes('ls-glossary')) errors.push(error.message);
       });
       await page.route('**/*', route => route.request().url().startsWith(origin) ? route.continue() : route.abort());
-      await checkDialog(page, item, entries, base);
+      await checkPreview(page, item, entries, base);
       await checkTaskFocus(page, base);
       assert.deepEqual(errors, [], item.id);
       await page.close();
