@@ -1,0 +1,47 @@
+.lesson-content button.ls-glossary-inline {
+  display:inline; max-width:100%; min-width:0; min-height:0; margin:0; padding:0;
+  color:#14516d; background:none; border:none; border-radius:0; box-shadow:none;
+  font:inherit; text-align:inherit; vertical-align:baseline; white-space:normal;
+  overflow-wrap:anywhere; hyphens:auto; cursor:pointer;
+  text-decoration:underline dotted #366b7e; text-underline-offset:.16em;
+}
+.lesson-content button.ls-glossary-inline:hover {background:#e2f2fa; text-decoration-style:solid;}
+@media print {
+  .lesson-content button.ls-glossary-inline {display:inline!important; color:inherit; text-decoration:none;}
+}
+
+.ls-reflection dl {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));gap:1.2rem;margin:.5rem 0;}
+.ls-reflection dt {font-size:.92rem;}
+.ls-reflection dd {margin:0;font-weight:700;font-variant-numeric:tabular-nums;}
+.ls-reflection meter {display:block;width:100%;height:1.1rem;}
+.ls-reflection a:not([hidden]) {display:inline-block;margin-top:.7rem;}
+body.task-focus .ls-reflection {display:none;}
+@media (max-width:460px) {
+  .lesson-content .focus-task-footer {grid-template-columns:1fr 1fr;}
+  .lesson-content .focus-task-footer .task-completion {grid-column:1/-1;grid-row:1;}
+  .lesson-content .focus-task-footer .focus-back-actions {grid-column:1;grid-row:2;}
+  .lesson-content .focus-task-footer .focus-next {grid-column:2;grid-row:2;}
+}
+@media print {.ls-reflection {display:none!important;}}
+
+.ls-term-preview {
+  position:fixed; z-index:2147483646; pointer-events:auto; box-sizing:border-box;
+  width:min(25rem,calc(100vw - 16px)); max-height:calc(100vh - 16px);
+  overflow:auto; overscroll-behavior:contain; padding:12px 15px; background:white;
+  color:#173758; border:1px solid #aac7dc; border-left:4px solid #007da9;
+  border-radius:12px; box-shadow:0 6px 26px #102f5040; text-align:left;
+  font:15px/1.38 system-ui,sans-serif; overflow-wrap:anywhere; hyphens:auto;
+}
+.ls-term-preview p {margin:3px 0 10px; text-align:left;}
+.ls-term-preview p:last-child {margin-bottom:0;}
+.ls-term-preview strong:last-of-type {color:#116246;}
+.ls-term-preview[hidden] {display:none;}
+
+.ls-term-preview .ls-glossary-example {
+  margin:10px 0 0 16px; padding:10px 12px;
+  background:#f3f8e7; border-left:4px solid #84af39; border-radius:8px;
+  color:#203e31;
+}
+.ls-term-preview .ls-glossary-example p {margin:6px 0 0;}
+.lesson-content button.ls-glossary-inline:focus-visible {outline:2px solid #1a5284;outline-offset:2px;}
+@media print {.ls-term-preview {display:none!important;}}

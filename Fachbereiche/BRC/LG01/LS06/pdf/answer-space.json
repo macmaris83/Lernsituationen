@@ -1,0 +1,67 @@
+{
+  "0:1:1": {
+    "lines": 28,
+    "area": "grid",
+    "reason": "Die Dokumentenkette braucht Spalten für Absender, Empfänger, Datum und Funktion sowie Raum für Vertragsanalyse und Folgen."
+  },
+  "0:1:6": {
+    "lines": 22,
+    "area": "grid",
+    "reason": "Die Tabelle vergleicht vier Zahlungsoptionen anhand von sechs Kriterien und enthält Platz für Kostenrechnungen."
+  },
+  "0:1:7": {
+    "lines": 24,
+    "area": "grid",
+    "reason": "Die Prüfnotiz verbindet Mengen- und Wertrechnung mit Fristen, Käuferrechten und der Einordnung von Befunden."
+  },
+  "0:1:10": {
+    "lines": 26,
+    "area": "grid",
+    "reason": "Drei Beschäftigungsoptionen erfordern vergleichbare Stunden- und Kostenrechnungen sowie mehrere Vertragsprüfpunkte."
+  },
+  "1:1:1": {
+    "lines": 20,
+    "area": "grid",
+    "reason": "Der Ablaufplan ordnet Sofortmaßnahmen, Kundeninformation, interne Notizen und offene Prüfungen."
+  },
+  "1:1:3": {
+    "lines": 16,
+    "area": "lines",
+    "reason": "Auswahlkriterien für Zahlung und Personal werden aus beiden Perspektiven mit kurzen Erläuterungen notiert."
+  },
+  "1:1:5": {
+    "lines": 12,
+    "area": "grid",
+    "reason": "Die Gliederung weist fünf Aktenteilen eine verantwortliche Gründerrolle zu."
+  },
+  "2:1:1": {
+    "lines": 16,
+    "area": "lines",
+    "reason": "Die Zahlungsempfehlung wird ausformuliert und mit Vertragsbedingungen, Fundstellen und erforderlicher Zustimmung belegt."
+  },
+  "2:1:3": {
+    "lines": 24,
+    "area": "grid",
+    "reason": "Der Maßnahmenplan dokumentiert Termine, Beträge, Dokumentenkorrektur, Zusatzforderung und drei Vorbeugemaßnahmen."
+  },
+  "2:1:4": {
+    "lines": 14,
+    "area": "grid",
+    "reason": "Die Entscheidung verbindet den Stundenvergleich mit Auslastungsrisiken und konkreten Änderungen am Vertragsentwurf."
+  },
+  "3:1:1": {
+    "lines": 54,
+    "area": "lines",
+    "reason": "Die vollständige Auftragsakte und die getrennte versandfertige Kundenmail brauchen Platz für mehrere ausformulierte Abschnitte und Belege."
+  },
+  "4:1:1": {
+    "lines": 30,
+    "area": "grid",
+    "reason": "Das kategorisierte Prüfprotokoll hält mehrere Korrekturen einschließlich Mengen, Zahlungsrechnungen und Fristen fest."
+  },
+  "5:1:1": {
+    "lines": 12,
+    "area": "lines",
+    "reason": "Die drei Reflexionspunkte brauchen jeweils Platz für eine fallbezogene Begründung."
+  }
+}

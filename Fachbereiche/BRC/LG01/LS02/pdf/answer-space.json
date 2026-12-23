@@ -1,0 +1,67 @@
+{
+  "0:1:1": {
+    "lines": 18,
+    "area": "grid",
+    "reason": "Die Übersicht stellt vier Risiken und mehrere Kategorien von Gründungsvoraussetzungen mit Begründungen gegenüber."
+  },
+  "0:1:3": {
+    "lines": 16,
+    "area": "lines",
+    "reason": "Fünf offene Standortpunkte und drei Kompetenz- oder Zuständigkeitsfragen erhalten jeweils Platz für Erläuterungen."
+  },
+  "0:1:5": {
+    "lines": 30,
+    "area": "grid",
+    "reason": "Die Quellentabelle erfasst vier Merkmale je zuständiger Stelle und zusätzlich drei Urteile zu ungeprüften Links."
+  },
+  "0:1:7": {
+    "lines": 16,
+    "area": "grid",
+    "reason": "Die Übersicht braucht Platz für rechtliche Voraussetzungen, zuständige Stellen und Quellen sowie einen begründenden Satz."
+  },
+  "1:1:1": {
+    "lines": 24,
+    "area": "grid",
+    "reason": "Die vorläufige Maßnahmenliste vergleicht mehrere Maßnahmen nach Zeitfenster, Verantwortung, Vertretung und Nachweis."
+  },
+  "1:1:4": {
+    "lines": 9,
+    "area": "lines",
+    "reason": "Drei ausformulierte Auswahlkriterien sollen mit Risiko, Kompetenz und Zeitplan verknüpft werden."
+  },
+  "2:1:1": {
+    "lines": 10,
+    "area": "grid",
+    "reason": "Die offenen Aufgaben werden anhand dreier Kriterien priorisiert."
+  },
+  "2:1:2": {
+    "lines": 14,
+    "area": "grid",
+    "reason": "Die Übersicht begründet zwei Beratungsleistungen und ordnet die übrigen Aufgaben zu."
+  },
+  "2:1:3": {
+    "lines": 10,
+    "area": "lines",
+    "reason": "Reihenfolge und Zuständigkeit kritischer Maßnahmen brauchen kurze Begründungen."
+  },
+  "2:1:4": {
+    "lines": 10,
+    "area": "grid",
+    "reason": "Für rechtsformabhängige Entscheidungen werden Termine oder Auslöser gegenübergestellt."
+  },
+  "3:1:1": {
+    "lines": 38,
+    "area": "grid",
+    "reason": "Der vollständige Gründungsfahrplan benötigt mehrere Zeilen pro Maßnahme und Platz für sieben Spalten."
+  },
+  "4:1:1": {
+    "lines": 16,
+    "area": "lines",
+    "reason": "Die Gruppenrückmeldung und die daraus abgeleiteten Änderungen am Fahrplan werden dokumentiert."
+  },
+  "5:1:1": {
+    "lines": 9,
+    "area": "lines",
+    "reason": "Die drei Reflexionspunkte erhalten Raum für Begründungen und ein Beispiel zur wirtschaftlichen Folge."
+  }
+}

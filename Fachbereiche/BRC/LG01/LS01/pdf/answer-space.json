@@ -1,0 +1,67 @@
+{
+  "0:1:1": {
+    "lines": 24,
+    "area": "grid",
+    "reason": "Die Ausgangsdiagnose umfasst eine Profiltabelle für vier Personen sowie Stichpunkte zu Folgen und Kundenbedürfnissen."
+  },
+  "0:1:4": {
+    "lines": 20,
+    "area": "grid",
+    "reason": "Die Übersicht ordnet Ziele nach zwei Merkmalen und dokumentiert Beiträge und Konflikte für vier Anspruchsgruppen."
+  },
+  "0:1:6": {
+    "lines": 20,
+    "area": "grid",
+    "reason": "Die Prozessskizze reicht vom Einkauf bis zum Zahlungseingang und wird durch Notizen für die Präsentation ergänzt."
+  },
+  "1:1:1": {
+    "lines": 16,
+    "area": "grid",
+    "reason": "Der Arbeitsplan bündelt acht Themen in einer gegliederten Übersicht."
+  },
+  "1:1:2": {
+    "lines": 10,
+    "area": "lines",
+    "reason": "Vier Prüfkriterien brauchen jeweils Platz für eine vollständige Formulierung."
+  },
+  "1:1:3": {
+    "lines": 14,
+    "area": "grid",
+    "reason": "Sechs Ziele werden mit Messgröße und Termin erfasst."
+  },
+  "1:1:4": {
+    "lines": 12,
+    "area": "grid",
+    "reason": "Die Übersicht stellt harmonische, konfliktbehaftete und neutrale Zielbeziehungen einander gegenüber."
+  },
+  "2:1:1": {
+    "lines": 12,
+    "area": "lines",
+    "reason": "Diskussionsnotizen halten Argumente zu beiden Varianten aus vier Gründerrollen fest."
+  },
+  "2:1:2": {
+    "lines": 12,
+    "area": "grid",
+    "reason": "Die Bewertungstabelle benötigt Platz für zwei Varianten und vier Kriterien."
+  },
+  "2:1:3": {
+    "lines": 14,
+    "area": "lines",
+    "reason": "Die begründete Startentscheidung dokumentiert gewählte Elemente und den Umgang mit zwei Zielkonflikten."
+  },
+  "3:1:1": {
+    "lines": 32,
+    "area": "lines",
+    "reason": "Die Tischvorlage enthält eine ausformulierte Geschäftsidee mit Materialbelegen, begründeten Entscheidungen und offenen Beratungsfragen."
+  },
+  "4:1:1": {
+    "lines": 20,
+    "area": "lines",
+    "reason": "Die Überarbeitung benötigt Raum für die Gruppenrückmeldung und ausformulierte Korrekturen an der Tischvorlage."
+  },
+  "5:1:1": {
+    "lines": 9,
+    "area": "lines",
+    "reason": "Für drei Reflexionspunkte sind jeweils mehrere Zeilen für Begründung und persönlichen Bezug vorgesehen."
+  }
+}

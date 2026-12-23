@@ -5,8 +5,16 @@
    Local persistence or prepared SCORM package bridge; no external assets required. */
 (() => {
   'use strict';
-  const root = document.getElementById('begriffscheck-app');
-  if (!root || window.RENO_FC_BRIDGE_MODE) return;
+  if (window.RENO_FC_BRIDGE_MODE) return;
+  // Some W1 pages provide only the lesson container. Keep its phase gate intact.
+  let root = document.getElementById('begriffscheck-app');
+  if (!root) {
+    const host = document.querySelector('body[data-flashcard-lesson] .lesson-content');
+    if (!host) return;
+    root = document.createElement('div');
+    root.id = 'begriffscheck-app';
+    host.append(root);
+  }
   const TEST_CONFIG = window.RENO_FLASHCARD_CONFIG;
   const PACKAGE = window.RENO_FLASHCARD_PACKAGE;
   const PHASE_FILES = ['index.html','handlungssituation.html','informieren.html','planen.html','entscheiden.html','durchfuehren.html','bewerten.html','reflektieren.html'];
@@ -94,7 +102,7 @@
     return {known: cards.filter((_, i) => state.results[i].latest?.correct === true), gaps: cards.filter((_, i) => state.results[i].latest?.correct === false), untested: cards.filter((_, i) => state.results[i].latest === null)};
   }
   function complete() {return groups().known.length === cards.length && pendingCount() === 0;}
-  function canOpenPhases() {return !!window.SOZ_TEACHER_VIEW?.active || PACKAGE?.readOnly || (state.checkFinished && (complete() || state.acknowledged));}
+  function canOpenPhases() {return !!window.SOZ_TEACHER_VIEW?.active || PACKAGE?.readOnly || state.deferred === true || (state.checkFinished && (complete() || state.acknowledged));}
   function packageStatus() {
     return {complete: complete(), known: groups().known.length, total: cards.length,
       pending: pendingCount(), started: state.started, acknowledged: state.acknowledged};
@@ -119,20 +127,59 @@
     catch (_) {storageAvailable = false;}
     return storageAvailable;
   }
-  function pauseAndReturn() {
-    // Keep the exact active card, draft and feedback; this is not an end/summary.
-    const showError = () => {
-      let note = root.querySelector('[data-pause-error]');
-      if (!note) {note = document.createElement('p'); note.className = 'b-save-error'; note.dataset.pauseError = ''; note.setAttribute('role', 'alert'); root.querySelector('.b-pause-navigation').after(note);}
-      note.textContent = storageLabel();
-      note.scrollIntoView?.({block: 'nearest'});
-    };
-    if (!save()) {showError(); return;}
-    if (PACKAGE?.isHosted) {
-      if (PACKAGE.navigate('informieren.html')) return;
-      storageAvailable = false; showError(); return;
+  function navigationError(message) {
+    let note = root.querySelector('[data-pause-error]');
+    if (!note) {
+      note = document.createElement('p');
+      note.className = 'b-save-error';
+      note.dataset.pauseError = '';
+      note.setAttribute('role', 'alert');
+      root.querySelector('.b-pause-navigation').after(note);
     }
-    window.location.assign('informieren.html');
+    note.textContent = message || storageLabel();
+    note.scrollIntoView?.({block: 'nearest'});
+  }
+  function blocked(page) {
+    return PACKAGE?.isHosted && !PACKAGE.readOnly &&
+      window.SOZ_PROGRESS_CORE.blockedBy(window.SOZ_PROGRESS.read(), window.SOZ_PROGRESS_META, page);
+  }
+  function returnPage() {
+    // The local preview loads a new bridge per page. Accept only sibling phase pages.
+    const hostPage = PACKAGE?.returnPage;
+    const source = document.referrer && new URL(document.referrer);
+    const previous = source && new URL('.', source).href === new URL('.', location.href).href
+      ? source.pathname.split('/').pop() : '';
+    const candidate = PHASE_FILES.includes(hostPage) ? hostPage : previous;
+    return PHASE_FILES.includes(candidate) && !blocked(candidate) ? candidate : 'informieren.html';
+  }
+  function navigateSaved(page) {
+    if (blocked(page)) return navigationError('Bearbeite zuerst die Aufgaben der vorherigen Phase.');
+    if (PACKAGE?.isHosted) {
+      if (!PACKAGE.navigate(page)) navigationError(PACKAGE.message || 'Die Lernseite konnte nicht geöffnet werden.');
+    } else window.location.assign(page);
+  }
+  function pauseAndReturn() {
+    if (!save()) return navigationError();
+    navigateSaved(returnPage());
+  }
+  function deferCheck() {
+    if (!PACKAGE?.isHosted || PACKAGE.readOnly || complete()) return;
+    if (blocked(window.SOZ_PROGRESS_META.flashcard.fileName)) {
+      return navigationError('Bearbeite zuerst alle Aufgaben der Phase Informieren.');
+    }
+    // Preserve the active card, answer draft and feedback. No completion or XP is awarded.
+    state.deferred = true;
+    if (!save()) {
+      delete state.deferred;
+      return navigationError();
+    }
+    navigateSaved('planen.html');
+  }
+  function checkNavigation() {
+    const back = button('pause', activeStage() && !complete() ? '← Pausieren und zurück' : '← Zurück', 'b-secondary b-btn-ghost');
+    if (!PACKAGE?.isHosted || state.stage === 'summary') return back;
+    if (canOpenPhases()) return back + button('plan', 'Weiter zu Planen →', 'b-primary b-btn-primary');
+    return back + button('skip-check', 'Fachbegriffscheck überspringen', 'b-primary b-btn-primary');
   }
   function cleanAnswer(answer) {
     if (!answer || typeof answer.correct !== 'boolean' || !['sure', 'unsure'].includes(answer.certainty) || typeof answer.selected !== 'string') return null;
@@ -177,6 +224,7 @@
     state.stage = saved.stage; state.started = saved.started === true; state.checkFinished = saved.checkFinished === true;
     state.phaseIndex = validPhase(saved.phaseIndex) ? saved.phaseIndex : 3;
     state.acknowledged = saved.acknowledged === true;
+    if (saved.deferred === true) state.deferred = true;
     state.endedBy = saved.endedBy === 'Zeit abgelaufen' ? 'Check pausiert' : typeof saved.endedBy === 'string' ? saved.endedBy.slice(0, 120) : '';
     state.results = saved.results.map(r => ({first: cleanAnswer(r?.first), latest: cleanAnswer(r?.latest), bonus: r?.bonus === 1 ? 1 : 0,
       history: Array.isArray(r?.history) ? r.history.map(cleanAnswer).filter(Boolean) : []}));
@@ -331,9 +379,13 @@
   function openPhase(index) {
     if (!validPhase(index) || !canOpenPhases()) return;
     if (window.SOZ_TEACHER_VIEW?.active) { window.location.assign(PHASE_FILES[index]); return; }
+    if (PACKAGE?.isHosted) {
+      if (!save()) return navigationError();
+      return navigateSaved(PHASE_FILES[index]);
+    }
     if (state.stage === 'practice') state.practiceDraft = {uid: current().uid, selected: state.selected, certainty: state.certainty, feedback: state.feedback};
     state.phaseIndex = index; state.stage = 'plan';
-    if (PACKAGE?.isHosted) {save(); if (PACKAGE.navigate(PHASE_FILES[index])) return; state.stage = 'summary';} state.selected = null; state.certainty = null; state.feedback = null;
+    state.selected = null; state.certainty = null; state.feedback = null;
     render(); showCurrentCard();
   }
   function reminder() {
@@ -352,10 +404,11 @@
     return `<section class="b-phase-overview" aria-labelledby="b-phase-heading"><p class="b-phase-overline">Phasenübersicht</p><h2 class="b-phase-heading" id="b-phase-heading">Die acht Stationen der Lernsituation</h2><ol class="b-phase-track">${stations.map(([label, caption, icon], i) => {
       const done = i < 2 || (planning && i === 2); const active = i === activeIndex;
       const test = i === 2 ? `<button type="button" class="b-test-point${finished ? ' is-complete' : state.started && state.checkFinished ? ' has-open' : ''}" data-action="test" aria-label="Fachbegriffscheck${finished ? ' – vollständig' : state.checkFinished ? ' – zur Auswertung' : ' – aktuelle Testseite'}" ${planning ? '' : 'aria-current="page"'} data-tooltip="Fachbegriffscheck"><i data-lucide="clipboard-check" aria-hidden="true"></i></button>` : '';
+      const available = unlocked && !blocked(PHASE_FILES[i]);
       const phaseControl = i >= 3
-        ? `<button type="button" class="b-phase-node b-phase-link" data-action="phase" data-phase="${i}" aria-label="Phase ${label} öffnen" ${unlocked ? '' : 'disabled'} ${active ? 'aria-current="step"' : ''}><i data-lucide="${icon}" aria-hidden="true"></i></button>`
+        ? `<button type="button" class="b-phase-node b-phase-link" data-action="phase" data-phase="${i}" aria-label="Phase ${label} öffnen" ${available ? '' : 'disabled'} ${active ? 'aria-current="step"' : ''}><i data-lucide="${icon}" aria-hidden="true"></i></button>`
         : window.SOZ_TEACHER_VIEW?.active ? `<span class="b-phase-node"><a href="${PHASE_FILES[i]}" aria-label="Phase ${label} öffnen"><i data-lucide="${icon}" aria-hidden="true"></i></a>${test}</span>` : `<span class="b-phase-node"><i data-lucide="${icon}" aria-hidden="true"></i>${test}</span>`;
-      return `<li class="b-phase-step ${active ? 'is-current' : done ? 'is-done' : i >= 3 && unlocked ? 'is-available' : 'is-locked'}"${active ? ' aria-current="step"' : ''}>${phaseControl}<span class="b-phase-label">${label}</span><span class="b-phase-caption">${caption}</span></li>`;
+      return `<li class="b-phase-step ${active ? 'is-current' : done ? 'is-done' : i >= 3 && available ? 'is-available' : 'is-locked'}"${active ? ' aria-current="step"' : ''}>${phaseControl}<span class="b-phase-label">${label}</span><span class="b-phase-caption">${caption}</span></li>`;
     }).join('')}</ol></section>`;
   }
   function header() {
@@ -410,7 +463,7 @@
   function checkExit() {
     if (PACKAGE?.readOnly || !['intro', 'check', 'practice'].includes(state.stage)) return '';
     const practice = state.stage === 'practice';
-    const label = practice ? 'Nacharbeit pausieren' : state.stage === 'intro' ? 'Check überspringen und auswerten' : 'Check abkürzen und auswerten';
+    const label = practice ? 'Nacharbeit pausieren' : 'Zwischenstand auswerten';
     return `<aside class="b-check-exit" aria-label="Fachbegriffscheck abkürzen"><p>${practice ? 'Dein Pflichtstapel bleibt gespeichert.' : 'Offene Begriffe bleiben als Nacharbeitsauftrag erhalten.'}</p>${button(practice ? 'leave-practice' : 'end', label, 'b-check-exit-button')}</aside>`;
   }
   let displayedGrade = null;
@@ -419,7 +472,7 @@
     const currentGrade = PACKAGE?.getGrade?.();
     const pointGain = currentGrade && displayedGrade !== null && storageAvailable ? Math.max(0,currentGrade.points-displayedGrade) : 0;
     if(currentGrade)displayedGrade=currentGrade.points;
-    root.innerHTML = `${reminder()}${!storageAvailable && PACKAGE?.isHosted ? '<p class="b-save-error" role="alert">' + esc(storageLabel()) + '</p>' : ''}<div class="b-shell b-app">${header()}<div class="b-layout"><main class="b-main">${state.stage === 'summary' ? summary() : state.stage === 'plan' ? plan() : question()}<nav class="b-pause-navigation" aria-label="Zur vorherigen Lernphase">${button('pause', 'zurück', 'b-secondary b-btn-ghost')}</nav></main>${sidebar()}</div><footer class="b-footer"><span>Begriffe verstehen · Sicherheit einschätzen · gezielt weiterlernen</span><span>${esc(storageLabel())}</span></footer></div>`;
+    root.innerHTML = `${reminder()}${!storageAvailable && PACKAGE?.isHosted ? '<p class="b-save-error" role="alert">' + esc(storageLabel()) + '</p>' : ''}<div class="b-shell b-app">${header()}<div class="b-layout"><main class="b-main">${state.stage === 'summary' ? summary() : state.stage === 'plan' ? plan() : question()}<nav class="b-pause-navigation" aria-label="Lernweg fortsetzen" style="flex-wrap:wrap;gap:12px">${checkNavigation()}</nav>${PACKAGE?.isHosted && !PACKAGE.readOnly && !complete() ? '<p class="b-muted">Offene Karten bleiben im Stapel. Über den Fachbegriffscheck kannst du später an derselben Stelle weiterarbeiten.</p>' : ''}</main>${sidebar()}</div><footer class="b-footer"><span>Begriffe verstehen · Sicherheit einschätzen · gezielt weiterlernen</span><span>${esc(storageLabel())}</span></footer></div>`;
     if (typeof lucide !== 'undefined') lucide.createIcons({attrs: {width: 20, height: 20, 'stroke-width': 2}});
     if(pointGain>0)window.SOZ_POINTS_UI.award(root.querySelector('.b-feedback .point-badge'),pointGain);
     window.SOZ_PROGRESS?.render();
@@ -438,6 +491,7 @@
   root.addEventListener('click', event => {
     const control = event.target.closest('[data-action]'); if (!control || control.disabled) return;
     switch (control.dataset.action) {
+      case 'skip-check': deferCheck(); break;
       case 'pause': pauseAndReturn(); break;
       case 'start': start(); break;
       case 'check': submit(); break;
