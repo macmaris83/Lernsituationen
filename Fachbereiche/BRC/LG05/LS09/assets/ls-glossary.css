@@ -25,8 +25,9 @@ body.task-focus .ls-reflection {display:none;}
 @media print {.ls-reflection {display:none!important;}}
 
 .ls-term-preview {
-  position:fixed; z-index:2147483646; pointer-events:none; box-sizing:border-box;
-  width:min(25rem,calc(100vw - 16px)); padding:12px 15px; background:white;
+  position:fixed; z-index:2147483646; pointer-events:auto; box-sizing:border-box;
+  width:min(25rem,calc(100vw - 16px)); max-height:calc(100vh - 16px);
+  overflow:auto; overscroll-behavior:contain; padding:12px 15px; background:white;
   color:#173758; border:1px solid #aac7dc; border-left:4px solid #007da9;
   border-radius:12px; box-shadow:0 6px 26px #102f5040; text-align:left;
   font:15px/1.38 system-ui,sans-serif; overflow-wrap:anywhere; hyphens:auto;

@@ -103,65 +103,144 @@
   fly.setAttribute('role', 'tooltip');
   document.body.append(fly);
   const byTerm = new Map(entries.map(entry => [entry.term, entry]));
-  let current;
+  let current, inputMode, suppressedHover, suppressFocus;
+  fly.tabIndex = -1;
   function dismiss() {
     current?.removeAttribute('aria-describedby');
-    current = null;
+    current = inputMode = null;
     fly.hidden = true;
     fly.replaceChildren();
   }
-  function preview(node) {
+  function place() {
+    if (!current) return;
+    if (!current.isConnected) return dismiss();
+    const viewport = window.visualViewport;
+    const left = viewport?.offsetLeft ?? 0, top = viewport?.offsetTop ?? 0;
+    const width = viewport?.width ?? innerWidth, height = viewport?.height ?? innerHeight;
+    const right = left + width, bottom = top + height;
+    const margin = 8, gap = 14;
+    const box = current.getBoundingClientRect();
+    fly.style.maxWidth = Math.max(1, width - 2 * margin) + 'px';
+    fly.style.maxHeight = Math.max(1, height - 2 * margin) + 'px';
+    const above = Math.max(0, Math.min(height - 2 * margin, box.top - top - margin - gap));
+    const below = Math.max(0, Math.min(height - 2 * margin, bottom - margin - box.bottom - gap));
+    const useAbove = above >= fly.offsetHeight || (below < fly.offsetHeight && above >= below);
+    fly.style.maxHeight = Math.max(1, useAbove ? above : below) + 'px';
+    const x = box.left + (box.width - fly.offsetWidth) / 2;
+    const y = useAbove ? box.top - fly.offsetHeight - gap : box.bottom + gap;
+    fly.style.left = Math.max(left + margin, Math.min(right - fly.offsetWidth - margin, x)) + 'px';
+    fly.style.top = Math.max(top + margin, Math.min(bottom - fly.offsetHeight - margin, y)) + 'px';
+  }
+  function preview(node, mode) {
     if (!node) return dismiss();
-    if (node === current) return;
+    if (node === current) {
+      inputMode = mode;
+      return;
+    }
     dismiss();
     current = node;
+    inputMode = mode;
     const entry = byTerm.get(node.dataset.term);
     const [meaning, example] = explanation(entry);
     const exampleBox = make('div', '', 'ls-glossary-example');
     exampleBox.append(exampleHeading(), make('p', example));
     fly.replaceChildren(make('strong', entry.term), make('p', meaning), exampleBox);
     fly.hidden = false;
+    fly.scrollTop = 0;
     node.setAttribute('aria-describedby', fly.id);
-    const box = node.getBoundingClientRect();
-    const x = box.left + (box.width - fly.offsetWidth) / 2;
-    const above = box.top - fly.offsetHeight - 14;
-    const y = above >= 8 ? above : box.bottom + 14;
-    fly.style.left = Math.max(8, Math.min(innerWidth - fly.offsetWidth - 8, x)) + 'px';
-    fly.style.top = Math.max(8, Math.min(innerHeight - fly.offsetHeight - 8, y)) + 'px';
+    place();
   }
   const inline = element => element?.closest?.('.ls-glossary-inline');
-  root.addEventListener('pointerover', e => {
-    if (e.pointerType === 'mouse') preview(inline(e.target));
-  });
-  root.addEventListener('pointerout', e => {
-    if (e.pointerType === 'mouse' && inline(e.target) !== inline(e.relatedTarget)) dismiss();
+  // Der Abstand zwischen Wort und Vorschau bleibt beim Lesen überquerbar.
+  // Tastaturfokus hat Vorrang vor nebensächlichen Mausbewegungen.
+  function crossingGap(x, y) {
+    const word = current.getBoundingClientRect(), card = fly.getBoundingClientRect();
+    const between = card.bottom <= word.top
+      ? y >= card.bottom - 1 && y <= word.top + 1
+      : card.top >= word.bottom && y >= word.bottom - 1 && y <= card.top + 1;
+    return between && x >= Math.min(word.left, card.left) && x <= Math.max(word.right, card.right);
+  }
+  function mouse(e) {
+    if (e.pointerType !== 'mouse') return;
+    const node = inline(e.target);
+    if (suppressedHover && node !== suppressedHover) suppressedHover = null;
+    if (inputMode === 'focus') return;
+    if (current && (node === current || fly.contains(e.target) || crossingGap(e.clientX, e.clientY))) return;
+    if (node && node !== suppressedHover && root.contains(node)) preview(node, 'hover');
+    else if (current && inputMode === 'hover') dismiss();
+  }
+  document.addEventListener('pointerover', mouse);
+  document.addEventListener('pointermove', mouse);
+  document.addEventListener('pointerout', e => {
+    if (e.pointerType === 'mouse' && !e.relatedTarget) {
+      suppressedHover = null;
+      if (inputMode === 'hover') dismiss();
+    }
   });
   function follow(e) {
+    if (fly.contains(e.target)) return;
     const point = e.touches[0];
-    preview(e.touches.length === 1 && inline(document.elementFromPoint(point.clientX, point.clientY)));
+    const target = point && document.elementFromPoint(point.clientX, point.clientY);
+    if (fly.contains(target)) return;
+    const node = e.touches.length === 1 && inline(target);
+    if (node && root.contains(node)) preview(node, 'touch');
+    else if (inputMode === 'touch') dismiss();
   }
   for (const type of ['touchstart','touchmove']) document.addEventListener(type, follow, {passive:true});
-  document.addEventListener('touchcancel', dismiss);
+  document.addEventListener('touchcancel', () => {if (inputMode === 'touch') dismiss();});
   document.addEventListener('pointerdown', e => {
-    if (!inline(e.target)) dismiss();
-    else if (e.pointerType !== 'mouse') {
-      preview(inline(e.target));
-    }
+    if (fly.contains(e.target)) return;
+    const node = inline(e.target);
+    if (!node || !root.contains(node)) dismiss();
+    else if (e.pointerType !== 'mouse') preview(node, 'touch');
   }, true);
   root.addEventListener('focusin', e => {
-    if (inline(e.target)?.matches(':focus-visible')) preview(inline(e.target));
+    const node = inline(e.target);
+    if (node && node !== suppressFocus && node.matches(':focus-visible')) preview(node, 'focus');
   });
-  root.addEventListener('focusout', dismiss);
+  root.addEventListener('focusout', e => {
+    if (current === inline(e.target) && !fly.contains(e.relatedTarget)) dismiss();
+  });
+  fly.addEventListener('focusout', e => {
+    if (e.relatedTarget !== current) dismiss();
+  });
   document.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && current) {e.stopPropagation(); dismiss();}
+    if (!current) return;
+    if (e.key === 'Escape') {
+      e.stopPropagation();
+      const node = current;
+      const returnFocus = fly.contains(document.activeElement);
+      suppressedHover = node;
+      dismiss();
+      if (returnFocus) {
+        suppressFocus = node;
+        node.focus({preventScroll:true});
+        suppressFocus = null;
+      }
+      return;
+    }
+    // Lange Erläuterungen lassen sich auch ohne Maus lesen; Tab bleibt frei.
+    if (inputMode !== 'focus' || e.target !== current || fly.scrollHeight <= fly.clientHeight) return;
+    const step = {ArrowDown:40, ArrowUp:-40, PageDown:fly.clientHeight, PageUp:-fly.clientHeight}[e.key];
+    if (step !== undefined) {
+      e.preventDefault();
+      e.stopPropagation();
+      fly.scrollTop += step;
+    }
   }, true);
-  window.addEventListener('scroll', dismiss, true);
-  window.addEventListener('resize', dismiss);
+  window.addEventListener('scroll', e => {
+    if (!(e.target instanceof Node) || !fly.contains(e.target)) place();
+  }, true);
+  window.addEventListener('resize', place);
+  window.visualViewport?.addEventListener('resize', place);
+  window.visualViewport?.addEventListener('scroll', place);
   root.addEventListener('click', event => {
     const lookup = event.target.closest('.ls-glossary-inline');
     if (!lookup) return;
     event.stopPropagation();
-    preview(lookup);
+    suppressedHover = null;
+    preview(lookup, event.detail === 0 || lookup.matches(':focus-visible') ? 'focus' :
+      event.pointerType === 'touch' || (current === lookup && inputMode === 'touch') ? 'touch' : 'hover');
   }, true);
   // Der Aufgabenfokus kann die Vorschau aus dem aktuellen DOM klonen.
   // Im geschlossenen Akkordeon bleibt der Wortlaut ohne zweite Schaltfläche.
